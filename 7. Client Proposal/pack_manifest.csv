@@ -1,0 +1,35 @@
+client,tier,why,state,filing_status,survey_household,builder_index,advisor_archetypes,n_advisor_pis,advisor_target,advisor_notes,folder
+CP01,showcase,S1 couple with an annuity,NY,married_joint,177,901,ANNUITY|BALANCED|INCOME,3,3,,clients/CP01
+CP02,showcase,"S2 couple with a plan, IRAs and stocks",TX,married_joint,1208,902,MISPLACED|MODEL|BALANCED,3,3,,clients/CP02
+CP03,showcase,S3 single with a plan and IRAs,VA,single,4461,903,MODEL|MISPLACED,2,2,,clients/CP03
+CP04,showcase,S4 retired couple with large IRAs,CO,married_joint,2304,904,MODEL|BALANCED|INCOME,3,3,,clients/CP04
+CP05,stress,T1 concentrated stock position,CA,married_joint,3539,905,BALANCED|INCOME,2,2,,clients/CP05
+CP06,stress,"T3 100-250K, employed, still saving",TN,single,2473,907,MODEL,1,1,,clients/CP06
+CP07,stress,"T4 aged 74+, IRA is 60%+ of the assets",GA,married_joint,1617,908,BALANCED|MISPLACED,2,2,,clients/CP07
+CP08,boundary,B2 oldest household,ME,married_joint,4266,910,INCOME,1,1,,clients/CP08
+CP09,boundary,B3 couple filing married-separately,OR,married_separate,2579,911,,0,0,,clients/CP09
+CP10,boundary,B4 Michigan couple (state tax refused by the tax engine),MI,married_joint,1981,912,MODEL,1,1,,clients/CP10
+CP11,realistic,R1 quota draw: 50-59 couple employee 1M-5M,TX,married_joint,1793,913,MISPLACED,1,1,,clients/CP11
+CP12,realistic,R2 quota draw: 60-64 couple employee 1M-5M,FL,married_joint,3154,914,INCOME|MODEL,2,2,,clients/CP12
+CP13,realistic,R3 quota draw: <50 couple employee 1M-5M,PA,married_joint,2700,915,GROWTH,1,1,,clients/CP13
+CP14,realistic,R4 quota draw: 50-59 couple self_employed 300K-1M,OH,married_joint,1734,916,,0,0,,clients/CP14
+CP15,realistic,R5 quota draw: 50-59 couple employee 1M-5M,WA,married_joint,2821,917,MODEL|MISPLACED,2,2,,clients/CP15
+CP16,realistic,R6 quota draw: 73+ single employee 300K-1M,GA,single,79,918,MODEL,1,1,,clients/CP16
+CP17,realistic,R7 quota draw: 73+ single not_working 300K-1M,NC,single,626,919,,0,0,,clients/CP17
+CP18,realistic,R8 quota draw: 65-72 single self_employed 300K-1M,AZ,single,591,920,MODEL,1,1,,clients/CP18
+CP19,new,"N1 hand-typed household (61, couple, one spouse retiring in two years, Colorado)",CO,married_joint,4211,921,INCOME|BALANCED,2,2,,clients/CP19
+CP20,outcome_showcase,constructed (SLEEVE flaw: a 30% sleeve in long Treasuries bought at a higher price beside the kept core),VA,married_joint,674,1004,INCOME|BALANCED,2,2,,clients/CP20
+CP21,outcome_showcase,constructed (TLT flaw: the in-scope fund accounts sit in long Treasury funds bought at a higher price),TN,married_joint,191,1007,BALANCED|INCOME,2,2,,clients/CP21
+CP22,outcome_showcase,constructed (TLT flaw: the in-scope fund accounts sit in long Treasury funds bought at a higher price),TX,married_joint,1349,1017,BALANCED|INCOME|MODEL,3,3,,clients/CP22
+CP23,outcome_showcase,constructed (TLT flaw: the in-scope fund accounts sit in long Treasury funds bought at a higher price),TN,married_joint,1177,1023,INCOME|MODEL|BALANCED,3,3,,clients/CP23
+CP24,outcome_showcase,constructed (TLT flaw: the in-scope fund accounts sit in long Treasury funds bought at a higher price),SD,married_joint,3279,1029,MODEL|BALANCED|INCOME,3,3,,clients/CP24
+CP25,outcome_showcase,constructed (TLT flaw: the in-scope fund accounts sit in long Treasury funds bought at a higher price),WY,married_joint,1770,1031,BALANCED|MODEL,2,2,,clients/CP25
+CP26,outcome_showcase,constructed (TLT flaw: the in-scope fund accounts sit in long Treasury funds bought at a higher price),WA,married_joint,1801,1037,INCOME|MODEL,2,2,,clients/CP26
+CP27,outcome_showcase,constructed (TLT flaw: the in-scope fund accounts sit in long Treasury funds bought at a higher price),NH,married_joint,1312,1059,INCOME|GROWTH|BALANCED,3,3,,clients/CP27
+CP28,outcome_showcase,constructed (TLT flaw: the in-scope fund accounts sit in long Treasury funds bought at a higher price),FL,married_joint,4329,1019,MISPLACED|BALANCED,2,2,,clients/CP28
+CP29,outcome_showcase,constructed (TLT flaw: the in-scope fund accounts sit in long Treasury funds bought at a higher price),WY,married_joint,2881,1047,MODEL|BALANCED|MISPLACED,3,3,,clients/CP29
+CP30,outcome_showcase,constructed (SLEEVE flaw: a 30% sleeve in long Treasuries bought at a higher price beside the kept core),OH,married_joint,1734,1018,MODEL,1,1,,clients/CP30
+CP31,outcome_showcase,constructed (SLEEVE flaw: a 30% sleeve in long Treasuries bought at a higher price beside the kept core),VA,married_joint,4489,1020,BALANCED|MISPLACED|MODEL,3,3,,clients/CP31
+CP32,outcome_showcase,constructed (TLT flaw: the in-scope fund accounts sit in long Treasury funds bought at a higher price),NH,married_joint,497,1011,GROWTH|MISPLACED|MODEL,3,3,,clients/CP32
+CP33,outcome_showcase,constructed (TLT flaw: the in-scope fund accounts sit in long Treasury funds bought at a higher price),WA,married_joint,3637,1053,BALANCED|MODEL|GROWTH,3,3,,clients/CP33
+CP34,outcome_showcase,constructed (TLT flaw: the in-scope fund accounts sit in long Treasury funds bought at a higher price),NV,married_joint,2948,1057,BALANCED,1,1,,clients/CP34

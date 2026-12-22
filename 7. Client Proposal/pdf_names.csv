@@ -1,0 +1,194 @@
+client,label_in_result_files,name_in_investor_pdf
+CP01,Optimiser PI,Shrink 5% of A4 floor TIPS 80%
+CP01,Optimiser PI 2,Shrink 5% of A4 floor TIPS 100%
+CP01,Optimiser PI 3,Shrink 5% of Benchmark 60/40
+CP01,Optimiser PI 4,A6 goals-DP
+CP01,Advisor PI 1,Advisor proposal
+CP01,Advisor PI 2,Alternative 1
+CP01,Advisor PI 3,Alternative 2
+CP02,Optimiser PI,Shrink 2% of A3 HRP (λ25)
+CP02,Optimiser PI 2,Shrink 5% of A3 ERC (λ25)
+CP02,Advisor PI 1,Advisor proposal
+CP02,Advisor PI 2,Alternative 1
+CP02,Advisor PI 3,Alternative 2
+CP03,Optimiser PI,Blend 20% of Growth
+CP03,Optimiser PI 2,Blend 20% of Defensive
+CP03,Optimiser PI 3,Shrink 2% of A5 glide S25 to 40%
+CP03,Advisor PI 1,Advisor proposal
+CP03,Advisor PI 2,Alternative 1
+CP04,Optimiser PI,Shrink 2% of A5 glide S25 to 40%
+CP04,Optimiser PI 2,Shrink 2% of A4 floor TIPS 80%
+CP04,Optimiser PI 3,A4 floor TIPS 100%
+CP04,Optimiser PI 4,A3 ERC (λ5)
+CP04,Advisor PI 1,Advisor proposal
+CP04,Advisor PI 2,Alternative 1
+CP04,Advisor PI 3,Alternative 2
+CP05,Optimiser PI,Shrink 1% of A3 HRP (λ25)
+CP05,Optimiser PI 2,A3 ERC (λ5)
+CP05,Optimiser PI 3,Benchmark 1/N
+CP05,Optimiser PI 4,A5 glide S25 to 30%
+CP05,Advisor PI 1,Advisor proposal
+CP05,Advisor PI 2,Alternative 1
+CP06,Optimiser PI,Shrink 2% of Benchmark target-date
+CP06,Optimiser PI 2,Shrink 5% of Benchmark 60/40
+CP06,Optimiser PI 3,Shrink 5% of Benchmark 1/N
+CP06,Optimiser PI 4,A6 goals-DP
+CP06,Advisor PI 1,Advisor proposal
+CP07,Optimiser PI,Blend 10% of A4 floor TIPS 80%
+CP07,Optimiser PI 2,Blend 10% of A4 floor TIPS 100%
+CP07,Optimiser PI 3,Shrink 10% of A5 glide S25 to 40%
+CP07,Optimiser PI 4,A6 goals-DP
+CP07,Advisor PI 1,Advisor proposal
+CP07,Advisor PI 2,Alternative 1
+CP08,Optimiser PI,Shrink 5% of A5 glide S25 to 30%
+CP08,Optimiser PI 2,A6 goals-DP
+CP08,Optimiser PI 3,Benchmark 1/N
+CP08,Optimiser PI 4,Benchmark 60/40
+CP08,Advisor PI 1,Advisor proposal
+CP09,Optimiser PI,Shrink 5% of A3 ERC (λ5)
+CP09,Optimiser PI 2,Shrink 5% of A3 HRP (λ5)
+CP10,Optimiser PI,Shrink 10% of A5 glide S25 to 30%
+CP10,Optimiser PI 2,Shrink 2% of A3 ERC (λ25)
+CP10,Optimiser PI 3,A6 goals-DP
+CP10,Optimiser PI 4,A3 HRP (λ5)
+CP10,Advisor PI 1,Advisor proposal
+CP11,Optimiser PI,Shrink 1% of A3 ERC (λ100)
+CP11,Optimiser PI 2,Shrink 1% of A3 HRP (λ100)
+CP11,Optimiser PI 3,A6 goals-DP
+CP11,Advisor PI 1,Advisor proposal
+CP12,Optimiser PI,Shrink 1% of A5 glide S15 to 40%
+CP12,Optimiser PI 2,A6 goals-DP
+CP12,Optimiser PI 3,A3 ERC (λ5)
+CP12,Optimiser PI 4,A3 HRP (λ5)
+CP12,Advisor PI 1,Advisor proposal
+CP12,Advisor PI 2,Alternative 1
+CP13,Optimiser PI,Max net growth
+CP13,Optimiser PI 2,Lowest transition cost
+CP13,Optimiser PI 3,Blend 78% of Growth
+CP13,Optimiser PI 4,Lowest turnover
+CP13,Advisor PI 1,Advisor proposal
+CP14,Optimiser PI,Shrink 2% of A5 glide S15 to 40%
+CP14,Optimiser PI 2,Shrink 5% of A3 ERC (λ100)
+CP14,Optimiser PI 3,Shrink 5% of A3 HRP (λ100)
+CP14,Optimiser PI 4,A6 goals-DP
+CP15,Optimiser PI,Shrink 5% of A5 glide S25 to 40%
+CP15,Optimiser PI 2,A3 ERC (λ5)
+CP15,Optimiser PI 3,A3 HRP (λ5)
+CP15,Advisor PI 1,Advisor proposal
+CP15,Advisor PI 2,Alternative 1
+CP16,Optimiser PI,Blend 1% of A5 glide S25 to 30%
+CP16,Optimiser PI 2,Shrink 5% of Defensive
+CP16,Optimiser PI 3,Shrink 5% of A3 ERC (λ100)
+CP16,Optimiser PI 4,A6 goals-DP
+CP16,Advisor PI 1,Advisor proposal
+CP17,Optimiser PI,Blend 12% of Growth
+CP17,Optimiser PI 2,Blend 12% of Balanced
+CP17,Optimiser PI 3,A6 goals-DP
+CP17,Optimiser PI 4,Shrink 50% of A3 HRP (λ100)
+CP18,Optimiser PI,Blend 51% of Defensive
+CP18,Optimiser PI 2,Blend 35% of Growth
+CP18,Optimiser PI 3,Blend 31% of Benchmark 1/N
+CP18,Optimiser PI 4,A6 goals-DP
+CP18,Advisor PI 1,Advisor proposal
+CP19,Optimiser PI,A6 goals-DP
+CP19,Optimiser PI 2,Shrink 5% of A5 glide S15 to 40%
+CP19,Optimiser PI 3,A3 ERC (λ5)
+CP19,Optimiser PI 4,A3 HRP (λ5)
+CP19,Advisor PI 1,Advisor proposal
+CP19,Advisor PI 2,Alternative 1
+CP20,Optimiser PI,Blend 25% of Minimal change
+CP20,Optimiser PI 2,Blend 22% of Balanced
+CP20,Optimiser PI 3,Blend 79% of Defensive
+CP20,Optimiser PI 4,A5 glide S25 to 40%
+CP20,Advisor PI 1,Advisor proposal
+CP20,Advisor PI 2,Alternative 1
+CP21,Optimiser PI,Blend 88% of Growth
+CP21,Optimiser PI 2,Max net growth
+CP21,Optimiser PI 3,Balanced
+CP21,Optimiser PI 4,Blend 71% of Benchmark 60/40
+CP21,Advisor PI 1,Advisor proposal
+CP21,Advisor PI 2,Alternative 1
+CP22,Optimiser PI,Shrink 1% of A3 ERC (λ5)
+CP22,Optimiser PI 2,Shrink 1% of Benchmark 1/N
+CP22,Optimiser PI 3,Shrink 1% of Benchmark target-date
+CP22,Optimiser PI 4,A5 glide S25 to 30%
+CP22,Advisor PI 1,Advisor proposal
+CP22,Advisor PI 2,Alternative 1
+CP22,Advisor PI 3,Alternative 2
+CP23,Optimiser PI,Growth
+CP23,Optimiser PI 2,Benchmark target-date
+CP23,Optimiser PI 3,Minimal change
+CP23,Optimiser PI 4,Balanced
+CP23,Advisor PI 1,Advisor proposal
+CP23,Advisor PI 2,Alternative 1
+CP23,Advisor PI 3,Alternative 2
+CP24,Optimiser PI,Blend 79% of Defensive
+CP24,Optimiser PI 2,Blend 51% of Minimal change
+CP24,Optimiser PI 3,Blend 54% of Balanced
+CP24,Optimiser PI 4,A5 glide S25 to 30%
+CP24,Advisor PI 1,Advisor proposal
+CP24,Advisor PI 2,Alternative 1
+CP24,Advisor PI 3,Alternative 2
+CP25,Optimiser PI,Growth
+CP25,Optimiser PI 2,A6 goals-DP
+CP25,Optimiser PI 3,Shrink 1% of A4 floor TIPS 80%
+CP25,Optimiser PI 4,Shrink 1% of A4 floor TIPS 100%
+CP25,Advisor PI 1,Advisor proposal
+CP25,Advisor PI 2,Alternative 1
+CP26,Optimiser PI,Blend 62% of Growth
+CP26,Optimiser PI 2,Blend 94% of Minimal change
+CP26,Optimiser PI 3,Blend 66% of Balanced
+CP26,Optimiser PI 4,A5 glide S25 to 40%
+CP26,Advisor PI 1,Advisor proposal
+CP26,Advisor PI 2,Alternative 1
+CP27,Optimiser PI,Blend 91% of Growth
+CP27,Optimiser PI 2,Balanced
+CP27,Optimiser PI 3,Blend 55% of Benchmark target-date
+CP27,Optimiser PI 4,Benchmark 1/N
+CP27,Advisor PI 1,Advisor proposal
+CP27,Advisor PI 2,Alternative 1
+CP27,Advisor PI 3,Alternative 2
+CP28,Optimiser PI,Blend 98% of Minimal change
+CP28,Optimiser PI 2,Max net growth
+CP28,Optimiser PI 3,Blend 60% of Balanced
+CP28,Optimiser PI 4,A3 ERC (λ5)
+CP28,Advisor PI 1,Advisor proposal
+CP28,Advisor PI 2,Alternative 1
+CP29,Optimiser PI,Blend 51% of Growth
+CP29,Optimiser PI 2,Blend 49% of Balanced
+CP29,Optimiser PI 3,Blend 95% of Defensive
+CP29,Optimiser PI 4,A5 glide S25 to 30%
+CP29,Advisor PI 1,Advisor proposal
+CP29,Advisor PI 2,Alternative 1
+CP29,Advisor PI 3,Alternative 2
+CP30,Optimiser PI,Growth
+CP30,Optimiser PI 2,Balanced
+CP30,Optimiser PI 3,A6 goals-DP
+CP30,Optimiser PI 4,Max net growth
+CP30,Advisor PI 1,Advisor proposal
+CP31,Optimiser PI,Blend 44% of Minimal change
+CP31,Optimiser PI 2,Blend 44% of Balanced
+CP31,Optimiser PI 3,Blend 34% of Growth
+CP31,Optimiser PI 4,Defensive
+CP31,Advisor PI 1,Advisor proposal
+CP31,Advisor PI 2,Alternative 1
+CP31,Advisor PI 3,Alternative 2
+CP32,Optimiser PI,Blend 86% of Growth
+CP32,Optimiser PI 2,Max net growth
+CP32,Optimiser PI 3,Benchmark 1/N
+CP32,Optimiser PI 4,Balanced
+CP32,Advisor PI 1,Advisor proposal
+CP32,Advisor PI 2,Alternative 1
+CP32,Advisor PI 3,Alternative 2
+CP33,Optimiser PI,Blend 80% of Growth
+CP33,Optimiser PI 2,Blend 80% of Benchmark 1/N
+CP33,Optimiser PI 3,Benchmark 60/40
+CP33,Optimiser PI 4,A5 glide S25 to 40%
+CP33,Advisor PI 1,Advisor proposal
+CP33,Advisor PI 2,Alternative 1
+CP33,Advisor PI 3,Alternative 2
+CP34,Optimiser PI,Max net growth
+CP34,Optimiser PI 2,Blend 89% of Growth
+CP34,Optimiser PI 3,Blend 71% of Benchmark 1/N
+CP34,Optimiser PI 4,A4 floor TIPS 80%
+CP34,Advisor PI 1,Advisor proposal
