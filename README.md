@@ -10,10 +10,6 @@ real switch incurs, and say whether moving is worth it.
 
 **Bronze Medalist — Inter IIT Tech Meet 2026–27**
 
-Awarded Bronze Medal for the LPL Financial problem statement, developing Tokos — a tax-aware portfolio transition platform.## 🥉 Achievement
-
-**Bronze Medalist — Inter IIT Tech Meet 2026–27**
-
 Awarded Bronze Medal for the LPL Financial problem statement, developing Tokos — a tax-aware portfolio transition platform.
 ```
 frontend/   Next.js 15 — the advisor's four steps and the analysis dashboard
