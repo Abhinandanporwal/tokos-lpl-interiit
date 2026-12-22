@@ -6,7 +6,15 @@ portfolio, compare it against one or more proposals after every cost that a
 real switch incurs, and say whether moving is worth it.
 
 **Live at [tokos-california.trade](https://tokos-california.trade).**
+## 🥉 Achievement
 
+**Bronze Medalist — Inter IIT Tech Meet 2026–27**
+
+Awarded Bronze Medal for the LPL Financial problem statement, developing Tokos — a tax-aware portfolio transition platform.## 🥉 Achievement
+
+**Bronze Medalist — Inter IIT Tech Meet 2026–27**
+
+Awarded Bronze Medal for the LPL Financial problem statement, developing Tokos — a tax-aware portfolio transition platform.
 ```
 frontend/   Next.js 15 — the advisor's four steps and the analysis dashboard
 backend/    FastAPI    — normalises input, drives the engines, serves artifacts
