@@ -1,0 +1,130 @@
+{
+ "year_basis": 2025,
+ "std": {
+  "single": 15750,
+  "mfj": 31500,
+  "hoh": 23625.0
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 0,
+  "mfj": 0,
+  "dependent": 0
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 2100
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "taxable",
+  "ira": "taxable",
+  "tiers": [],
+  "covers": [],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "exclude_pct",
+  "pct": 0.25
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-AZ-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "std": [
+   "https://azdor.gov/forms/individual-income-tax-highlights (2025: $15,750 single, $31,500 joint)"
+  ],
+  "age65": [
+   "https://azdor.gov/sites/default/files/document/FORMS_INDIVIDUAL_2025_BookletX_Vol1.pdf (line 13: x $2,100)"
+  ],
+  "ss": [
+   "https://www.azleg.gov/ars/43/01022.htm (43-1022(10): amount included under IRC 86 subtracted)"
+  ],
+  "cg": [
+   "https://www.azleg.gov/ars/43/01022.htm (43-1022(22)(c): 25% of net LTCG, assets acquired after 2011)"
+  ],
+  "std_hoh": [
+   "data L-B0454-V00005 (2025)"
+  ]
+ },
+ "unverified": [
+  "std 2026 (2025 value used)"
+ ],
+ "notes": [
+  "Government pension subtraction ($2,500) not modelled: personas hold private plans and IRAs.",
+  "LTCG subtraction applies only to assets bought after 2011; all lots are assumed to qualify (logged)."
+ ],
+ "state": "AZ",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.025
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.025
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.025
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-AZ-2026-ordinary_income-single-01-bracket_rate",
+    "T-brackets-BR-AZ-2026-ordinary_income-single-01-bracket_lower"
+   ],
+   "notes": []
+  },
+  "mfj": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-AZ-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+    "T-brackets-BR-AZ-2026-ordinary_income-married_filing_jointly-01-bracket_lower"
+   ],
+   "notes": []
+  },
+  "hoh": {
+   "source": "loop",
+   "tax_year": 2025,
+   "fact_ids": [
+    "L-B0454-V00001"
+   ],
+   "notes": []
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": [
+  {
+   "state": "AZ",
+   "fs": "hoh",
+   "check": "bracket year",
+   "result": "OLDER",
+   "detail": "newest valid schedule is 2025 (loop)"
+  }
+ ]
+}

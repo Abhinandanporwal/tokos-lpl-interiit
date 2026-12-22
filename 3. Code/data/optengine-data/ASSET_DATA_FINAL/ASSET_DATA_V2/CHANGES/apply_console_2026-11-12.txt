@@ -1,0 +1,90 @@
+﻿=== 1. split basis fix ===
+  BIL    split 2017-11-30 ratio 0.5 | file B0020__T-BIL__BIL_distributions.csv | our amounts / Yahoo before=0.4997 after=1.0004 | own data before/after the split: payment/close 0.20, payment amount 0.20 | rows changed (all events of this file)=12
+  BKLC   split 2026-07-20 ratio 3 | file BNY_Mellon_BKLC_Dividends_Distributions.xlsx | our amounts / Yahoo before=3.0010 after= | own data before/after the split: payment/close n/a, payment amount n/a | rows changed (all events of this file)=25
+  FSPHX  split 2018-08-10 ratio 10 | file fidelity_distributions_34_funds.csv.xlsx | our amounts / Yahoo before=10.0000 after=1.0000 | own data before/after the split: payment/close 5.66, payment amount n/a | rows changed (all events of this file)=5
+  FSPTX  split 2018-08-10 ratio 10 | file fidelity_distributions_34_funds.csv.xlsx | our amounts / Yahoo before=10.0000 after=1.0000 | own data before/after the split: payment/close 7.30, payment amount n/a | rows changed (all events of this file)=6
+  MDYG   split 2018-06-13 ratio 3 | file spdr_ETFs_dividends.csv | our amounts / Yahoo before=2.9991 after=1.0001 | own data before/after the split: payment/close 5.12, payment amount 5.13 | rows changed (all events of this file)=6
+  MDYV   split 2018-06-13 ratio 2 | file spdr_ETFs_dividends.csv | our amounts / Yahoo before=1.9991 after=0.9998 | own data before/after the split: payment/close 2.75, payment amount 2.81 | rows changed (all events of this file)=6
+  QQQE   split 2017-05-01 ratio 2 | file Direxion_QQQE_Dividends_Distributions.xlsx | our amounts / Yahoo before=2.0031 after=1.0007 | own data before/after the split: payment/close 1.98, payment amount 1.68 | rows changed (all events of this file)=2
+  SCHA   split 2022-03-11 ratio 2 | file Schwab_ETF_Dividend_Distributions_10_Years.xlsx | our amounts / Yahoo before=4.0000 after=1.0022 | own data before/after the split: payment/close 1.78, payment amount 2.20 | rows changed (all events of this file)=33
+  SCHA   split 2024-10-11 ratio 2 | file Schwab_ETF_Dividend_Distributions_10_Years.xlsx | our amounts / Yahoo before=2.0000 after=1.0022 | own data before/after the split: payment/close 1.94, payment amount 1.71 | rows changed (all events of this file)=33
+  SCHB   split 2022-03-11 ratio 2 | file Schwab_ETF_Dividend_Distributions_10_Years.xlsx | our amounts / Yahoo before=5.9986 after=1.0021 | own data before/after the split: payment/close 1.34, payment amount 1.51 | rows changed (all events of this file)=34
+  SCHB   split 2024-10-11 ratio 3 | file Schwab_ETF_Dividend_Distributions_10_Years.xlsx | our amounts / Yahoo before=2.9957 after=1.0021 | own data before/after the split: payment/close 3.31, payment amount 2.81 | rows changed (all events of this file)=34
+  SCHD   split 2024-10-11 ratio 3 | file Schwab_ETF_Dividend_Distributions_10_Years.xlsx | our amounts / Yahoo before=2.9987 after=0.9994 | own data before/after the split: payment/close 2.99, payment amount 2.84 | rows changed (all events of this file)=32
+  SCHG   split 2022-03-11 ratio 2 | file Schwab_ETF_Dividend_Distributions_10_Years.xlsx | our amounts / Yahoo before=7.9904 after=0.9982 | own data before/after the split: payment/close 1.48, payment amount 1.82 | rows changed (all events of this file)=35
+  SCHG   split 2024-10-11 ratio 4 | file Schwab_ETF_Dividend_Distributions_10_Years.xlsx | our amounts / Yahoo before=3.9863 after=0.9982 | own data before/after the split: payment/close 3.75, payment amount 3.03 | rows changed (all events of this file)=35
+  SCHH   split 2022-03-11 ratio 2 | file Schwab_ETF_Dividend_Distributions_10_Years.xlsx | our amounts / Yahoo before=1.9988 after=0.9995 | own data before/after the split: payment/close 1.36, payment amount 1.61 | rows changed (all events of this file)=23
+  SCHM   split 2024-10-11 ratio 3 | file Schwab_ETF_Dividend_Distributions_10_Years.xlsx | our amounts / Yahoo before=2.9966 after=0.9980 | own data before/after the split: payment/close 3.08, payment amount 2.77 | rows changed (all events of this file)=34
+  SCHP   split 2024-10-11 ratio 2 | file SCHP_distributions.csv | our amounts / Yahoo before=1.9993 after=1.0000 | own data before/after the split: payment/close 1.97, payment amount 1.92 | rows changed (all events of this file)=75
+  SCHV   split 2024-10-11 ratio 3 | file Schwab_ETF_Dividend_Distributions_10_Years.xlsx | our amounts / Yahoo before=2.9995 after=1.0013 | own data before/after the split: payment/close 3.28, payment amount 2.91 | rows changed (all events of this file)=33
+  SCHX   split 2022-03-11 ratio 2 | file Schwab_ETF_Dividend_Distributions_10_Years.xlsx | our amounts / Yahoo before=6.0000 after=1.0025 | own data before/after the split: payment/close 1.33, payment amount 1.50 | rows changed (all events of this file)=34
+  SCHX   split 2024-10-11 ratio 3 | file Schwab_ETF_Dividend_Distributions_10_Years.xlsx | our amounts / Yahoo before=2.9970 after=1.0025 | own data before/after the split: payment/close 3.38, payment amount 2.86 | rows changed (all events of this file)=34
+  SLYG   split 2018-06-13 ratio 4 | file spdr_ETFs_dividends.csv | our amounts / Yahoo before=3.9997 after=1.0002 | own data before/after the split: payment/close 19.61, payment amount 18.75 | rows changed (all events of this file)=6
+  SLYV   split 2018-06-13 ratio 2 | file spdr_ETFs_dividends.csv | our amounts / Yahoo before=2.0002 after=0.9998 | own data before/after the split: payment/close 5.82, payment amount 5.95 | rows changed (all events of this file)=6
+  SPMD   split 2017-10-16 ratio 3 | file spdr_ETFs_dividends.csv | our amounts / Yahoo before=3.0010 after=0.9998 | own data before/after the split: payment/close 2.91, payment amount 2.57 | rows changed (all events of this file)=4
+  SPSM   split 2017-10-16 ratio 3 | file spdr_ETFs_dividends.csv | our amounts / Yahoo before=2.9982 after=0.9999 | own data before/after the split: payment/close 2.81, payment amount 2.43 | rows changed (all events of this file)=4
+  SPTM   split 2017-10-16 ratio 6 | file spdr_ETFs_dividends.csv | our amounts / Yahoo before=5.9977 after=1.0002 | own data before/after the split: payment/close 6.25, payment amount 5.34 | rows changed (all events of this file)=4
+  SPYG   split 2017-10-16 ratio 4 | file spdr_ETFs_dividends.csv | our amounts / Yahoo before=4.0009 after=1.0000 | own data before/after the split: payment/close 4.55, payment amount 3.69 | rows changed (all events of this file)=4
+  SPYM   split 2017-10-16 ratio 4 | file spdr_ETFs_dividends.csv | our amounts / Yahoo before=4.0011 after=1.0003 | own data before/after the split: payment/close 3.99, payment amount 3.42 | rows changed (all events of this file)=4
+  SPYV   split 2017-10-16 ratio 4 | file spdr_ETFs_dividends.csv | our amounts / Yahoo before=3.9998 after=0.9999 | own data before/after the split: payment/close 3.07, payment amount 2.85 | rows changed (all events of this file)=4
+  VGT    split 2026-04-21 ratio 8 | file Vanguard_ETF_Dividends_Distributions_Combined.xlsx | our amounts / Yahoo before=7.9995 after=0.9997 | own data before/after the split: payment/close 7.28, payment amount 5.37 | rows changed (all events of this file)=38
+  VIOG   split 2023-03-14 ratio 2 | file Vanguard_ETF_Dividends_Distributions_Combined.xlsx | our amounts / Yahoo before=2.0000 after=0.9997 | own data before/after the split: payment/close 1.87, payment amount 1.76 | rows changed (all events of this file)=25
+  VIOO   split 2023-03-14 ratio 2 | file Vanguard_ETF_Dividends_Distributions_Combined.xlsx | our amounts / Yahoo before=1.9999 after=1.0001 | own data before/after the split: payment/close 1.65, payment amount n/a | rows changed (all events of this file)=7
+  VIOV   split 2023-03-14 ratio 2 | file Vanguard_ETF_Dividends_Distributions_Combined.xlsx | our amounts / Yahoo before=1.9997 after=1.0000 | own data before/after the split: payment/close 1.83, payment amount 1.73 | rows changed (all events of this file)=25
+  VO     split 2026-04-21 ratio 4 | file Vanguard_ETF_Dividends_Distributions_Combined.xlsx | our amounts / Yahoo before=4.0000 after=1.0006 | own data before/after the split: payment/close 4.39, payment amount 3.97 | rows changed (all events of this file)=38
+  VONG   split 2021-04-20 ratio 4 | file Vanguard_ETF_Dividends_Distributions_Combined.xlsx | our amounts / Yahoo before=3.9991 after=0.9990 | own data before/after the split: payment/close 4.95, payment amount 3.89 | rows changed (all events of this file)=18
+  VONV   split 2021-04-20 ratio 2 | file Vanguard_ETF_Dividends_Distributions_Combined.xlsx | our amounts / Yahoo before=1.9994 after=0.9996 | own data before/after the split: payment/close 2.49, payment amount 1.95 | rows changed (all events of this file)=18
+  VOOG   split 2026-04-21 ratio 6 | file Vanguard_ETF_Dividends_Distributions_Combined.xlsx | our amounts / Yahoo before=5.9981 after=1.0006 | own data before/after the split: payment/close 6.76, payment amount 5.72 | rows changed (all events of this file)=38
+  VTWO   split 2021-04-20 ratio 2 | file Vanguard_ETF_Dividends_Distributions_Combined.xlsx | our amounts / Yahoo before=2.0000 after=0.9999 | own data before/after the split: payment/close 2.06, payment amount 1.66 | rows changed (all events of this file)=18
+  VUG    split 2026-04-21 ratio 6 | file Vanguard_ETF_Dividends_Distributions_Combined.xlsx | our amounts / Yahoo before=6.0000 after=1.0016 | own data before/after the split: payment/close 6.15, payment amount 5.42 | rows changed (all events of this file)=38
+  XLB    split 2025-12-05 ratio 2 | file spdr_ETFs_dividends.csv | our amounts / Yahoo before=1.9995 after=1.0003 | own data before/after the split: payment/close 2.21, payment amount 1.99 | rows changed (all events of this file)=36
+  XLE    split 2025-12-05 ratio 2 | file spdr_ETFs_dividends.csv | our amounts / Yahoo before=2.0002 after=1.0003 | own data before/after the split: payment/close 2.34, payment amount 1.89 | rows changed (all events of this file)=37
+  XLK    split 2025-12-05 ratio 2 | file spdr_ETFs_dividends.csv | our amounts / Yahoo before=1.9999 after=0.9989 | own data before/after the split: payment/close 2.47, payment amount 1.82 | rows changed (all events of this file)=36
+  XLU    split 2025-12-05 ratio 2 | file spdr_ETFs_dividends.csv | our amounts / Yahoo before=2.0002 after=1.0010 | own data before/after the split: payment/close 2.05, payment amount 1.90 | rows changed (all events of this file)=36
+  XLY    split 2025-12-05 ratio 2 | file spdr_ETFs_dividends.csv | our amounts / Yahoo before=2.0002 after=0.9999 | own data before/after the split: payment/close 2.07, payment amount 1.98 | rows changed (all events of this file)=36
+  not applied:
+
+=== 2. money-market income fill ===
+  SPAXX fiscal year to 2017-04: SEC 0.12% | months with real data  0 (sum 0.000) | months filled 12 (sum 0.120)
+  SPAXX fiscal year to 2018-04: SEC 0.78% | months with real data  0 (sum 0.000) | months filled 12 (sum 0.777)
+  SPAXX fiscal year to 2019-04: SEC 1.79% | months with real data  0 (sum 0.000) | months filled 12 (sum 1.774)
+  SPAXX fiscal year to 2020-04: SEC 1.42% | months with real data  0 (sum 0.000) | months filled 12 (sum 1.410)
+  SPAXX fiscal year to 2021-04: SEC 0.01% | months with real data  0 (sum 0.000) | months filled 12 (sum 0.010)
+  SPAXX fiscal year to 2022-04: SEC 0.01% | months with real data  0 (sum 0.000) | months filled 12 (sum 0.010)
+  SPAXX fiscal year to 2023-04: SEC 2.72% | months with real data 12 (sum 2.692) | months filled  0 (sum 0.000) (real months already exceed the SEC total by 0.008: nothing added)
+  SPAXX fiscal year to 2024-04: SEC 5.05% | months with real data 12 (sum 4.953) | months filled  0 (sum 0.000) (real months already exceed the SEC total by 0.026: nothing added)
+  SPAXX fiscal year to 2025-04: SEC 4.57% | months with real data 12 (sum 4.493) | months filled  0 (sum 0.000) (real months already exceed the SEC total by 0.025: nothing added)
+  SPAXX fiscal year to 2026-04: SEC 3.72% | months with real data 11 (sum 3.411) | months filled  1 (sum 0.242)
+     rows to add: derived from adjusted close=53, SEC-total proxy=67, T-bill-minus-fee proxy=0 ; sourced payment dates already in the table=0
+  SWVXX fiscal year to 2016-12: SEC 0.25% | months with real data  0 (sum 0.000) | months filled 12 (sum 0.250)
+  SWVXX fiscal year to 2017-12: SEC 0.81% | months with real data  0 (sum 0.000) | months filled 12 (sum 0.807)
+  SWVXX fiscal year to 2018-12: SEC 1.79% | months with real data  0 (sum 0.000) | months filled 12 (sum 1.774)
+  SWVXX fiscal year to 2019-12: SEC 2.07% | months with real data  0 (sum 0.000) | months filled 12 (sum 2.049)
+  SWVXX fiscal year to 2020-12: SEC 0.44% | months with real data  0 (sum 0.000) | months filled 12 (sum 0.439)
+  SWVXX fiscal year to 2021-12: SEC 0.04% | months with real data  0 (sum 0.000) | months filled 12 (sum 0.040)
+  SWVXX fiscal year to 2022-12: SEC 1.54% | months with real data 12 (sum 1.560) | months filled  0 (sum 0.000) (real months already exceed the SEC total by 0.032: nothing added)
+  SWVXX fiscal year to 2023-12: SEC 5.03% | months with real data 12 (sum 4.891) | months filled  0 (sum 0.017)
+  SWVXX fiscal year to 2024-12: SEC 5.12% | months with real data 12 (sum 5.036) | months filled  0 (sum 0.000) (real months already exceed the SEC total by 0.043: nothing added)
+  SWVXX fiscal year to 2025-12: SEC 4.14% | months with real data 12 (sum 4.067) | months filled  0 (sum 0.000) (real months already exceed the SEC total by 0.010: nothing added)
+     rows to add: derived from adjusted close=58, SEC-total proxy=62, T-bill-minus-fee proxy=1 ; sourced payment dates already in the table=0
+  VMFXX fiscal year to 2017-08: SEC 0.60% | months with real data  2 (sum 0.160) | months filled 10 (sum 0.440)
+  VMFXX fiscal year to 2018-08: SEC 1.40% | months with real data 12 (sum 1.410) | months filled  0 (sum 0.000) (real months already exceed the SEC total by 0.010: nothing added)
+  VMFXX fiscal year to 2019-08: SEC 2.20% | months with real data 11 (sum 2.080) | months filled  1 (sum 0.120)
+  VMFXX fiscal year to 2020-08: SEC 1.00% | months with real data 12 (sum 1.020) | months filled  0 (sum 0.000) (real months already exceed the SEC total by 0.020: nothing added)
+  VMFXX fiscal year to 2021-08: SEC 0.02% | months with real data  0 (sum 0.000) | months filled 12 (sum 0.020)
+  VMFXX fiscal year to 2022-08: SEC 0.48% | months with real data  6 (sum 0.480) | months filled  6 (sum 0.000)
+  VMFXX fiscal year to 2023-08: SEC 4.27% | months with real data 12 (sum 4.250) | months filled  0 (sum 0.020)
+  VMFXX fiscal year to 2024-08: SEC 5.29% | months with real data 12 (sum 5.305) | months filled  0 (sum 0.000) (real months already exceed the SEC total by 0.015: nothing added)
+  VMFXX fiscal year to 2025-08: SEC 4.40% | months with real data 12 (sum 4.418) | months filled  0 (sum 0.000) (real months already exceed the SEC total by 0.018: nothing added)
+  VMFXX fiscal year to 2026-08: SEC 3.71% | months with real data 11 (sum 3.448) | months filled  1 (sum 0.262)
+     rows to add: derived from adjusted close=29, SEC-total proxy=22, T-bill-minus-fee proxy=0 ; sourced payment dates already in the table=63
+
+=== 3. closes not adjusted for a fund split ===
+  FSPHX  split 2018-08-10 ratio 10 | our close on the split day / day before = 0.0997 (1/ratio = 0.1000) | price rows before the split: 439
+  FSPTX  split 2018-08-10 ratio 10 | our close on the split day / day before = 0.0993 (1/ratio = 0.1000) | price rows before the split: 439
+  SWLVX  split 2025-08-15 ratio 4 | our close on the split day / day before = 0.2496 (1/ratio = 0.2500) | price rows before the split: 1922
+  SWMCX  split 2025-08-15 ratio 5 | our close on the split day / day before = 0.1995 (1/ratio = 0.2000) | price rows before the split: 1922
+  SWPPX  split 2025-08-15 ratio 6 | our close on the split day / day before = 0.1662 (1/ratio = 0.1667) | price rows before the split: 2201
+price rows changed: 6923
+
+WRITTEN: 6 distribution tables rewritten (two new columns), split rows changed=875, money-market rows added=292, register rows=55

@@ -1,0 +1,122 @@
+{
+ "year_basis": 2025,
+ "std": "federal",
+ "personal": {
+  "kind": "credit",
+  "single": 40,
+  "mfj": 80,
+  "dependent": 40
+ },
+ "age65": {
+  "kind": "credit",
+  "per_person": 20
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "exclusion",
+  "ira": "exclusion",
+  "tiers": [
+   {
+    "min_age": 55,
+    "per_person": 1000000000000.0
+   }
+  ],
+  "covers": [
+   "pension",
+   "ira"
+  ],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-IA-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "statewide_default",
+  "base": "state_tax"
+ },
+ "src": {
+  "std": [
+   "https://revenue.iowa.gov/media/4435/download?inline= (starting point is federal taxable income from 2023)"
+  ],
+  "ss": [
+   "same: 'Iowa does not tax Social Security benefits'"
+  ],
+  "retirement": [
+   "https://revenue.iowa.gov/taxes/tax-guidance/individual-income-tax/retirement-income-tax-guidance (55+: all pension, IRA, 401(k) income excluded)"
+  ],
+  "personal": [
+   "data ST-02 2025 loop: $40 per personal credit, $40 per dependent, $20 per 65+ credit"
+  ],
+  "local": [
+   "same booklet line 19: school district surtax = Iowa tax x district rate"
+  ]
+ },
+ "unverified": [
+  "2026 rate (from compiled brackets)"
+ ],
+ "notes": [
+  "With federal taxable income as the start, the federal deduction (incl. 65+ add-on) applies."
+ ],
+ "state": "IA",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.038
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.038
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.038
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "loop",
+   "tax_year": 2026,
+   "fact_ids": [
+    "L-B0048-V00002"
+   ],
+   "notes": []
+  },
+  "mfj": {
+   "source": "loop",
+   "tax_year": 2026,
+   "fact_ids": [
+    "L-B0048-V00002"
+   ],
+   "notes": []
+  },
+  "hoh": {
+   "source": "loop",
+   "tax_year": 2026,
+   "fact_ids": [
+    "L-B0048-V00002"
+   ],
+   "notes": []
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": []
+}

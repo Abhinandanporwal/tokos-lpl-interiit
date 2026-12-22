@@ -1,0 +1,263 @@
+/* ---------------------------------------------------------------------------
+   Landing page.
+
+   Ported from the static landing mock-up (index.html + css/base.css +
+   css/landing.css). Everything is scoped under `.wp` so none of it reaches
+   the intake or analysis pages, which run on the Tokos tokens in
+   styles/tokens.css and share class names like `.display` and `.nav`.
+--------------------------------------------------------------------------- */
+
+@font-face {
+  font-family: "Inter Tight";
+  src: url("/fonts/inter-tight-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+.wp {
+  --forest-950: #0f2206;
+  --forest-900: #152d09;
+  --forest-800: #1d3d0e;
+  --forest-700: #2a5314;
+  --lime: #8fe468;
+  --lime-bright: #9bef6f;
+  --lime-soft: #d9f5c8;
+  --orange: #e2682d;
+  --orange-soft: #f9c5a6;
+  --cyan: #8ad8d4;
+  --wp-ink: #12230a;
+  --paper: #f3f5f0;
+  --wp-muted: #5d6857;
+  --line: #dfe4da;
+  --wp-font: "Inter Tight", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --ease: cubic-bezier(.22, .8, .24, 1);
+
+  font-family: var(--wp-font);
+  color: var(--wp-ink);
+  background: var(--paper);
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* The app's body is --page (pale blue) and 14px system-ui; the landing owns
+   the whole viewport while it is mounted. */
+body:has(.wp) { background: var(--paper); margin: 0; }
+html:has(.wp) { scroll-behavior: smooth; }
+
+.wp h1, .wp h2, .wp h3, .wp h4, .wp p { margin: 0; }
+.wp a { color: inherit; text-decoration: none; }
+.wp svg { display: block; }
+.wp *, .wp *::before, .wp *::after { box-sizing: border-box; }
+
+/* globals.css has a bare `.display { font-family: var(--font-display) }` for
+   the app's Source Serif headings. The landing reuses the same class name, so
+   the face has to be restated here or every heading on this page comes out
+   serif. */
+.wp .display {
+  font-family: var(--wp-font);
+  font-weight: 850;
+  text-transform: uppercase;
+  letter-spacing: -0.025em;
+  line-height: .93;
+}
+
+.wp .brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; letter-spacing: .02em; font-size: 15px; }
+.wp .brand svg { width: 18px; height: 18px; }
+
+.wp .wrap { width: min(1160px, 100% - 64px); margin-inline: auto; }
+
+/* ----- Nav ----- */
+.wp .nav {
+  position: fixed; inset: 0 0 auto 0; z-index: 50;
+  display: flex; align-items: center; gap: 28px;
+  height: 56px; padding: 0 clamp(16px, 4vw, 52px);
+  color: var(--wp-ink);
+  transition: background .35s var(--ease), color .35s var(--ease), backdrop-filter .35s;
+}
+.wp .nav::before {            /* soft glass strip while over the photo */
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(to bottom, rgba(255,255,255,.62), rgba(255,255,255,.28));
+  backdrop-filter: blur(10px) saturate(1.2);
+  -webkit-backdrop-filter: blur(10px) saturate(1.2);
+  transition: opacity .35s;
+}
+.wp .nav.scrolled { color: #fff; background: rgba(21, 45, 9, .92); backdrop-filter: blur(12px); }
+.wp .nav.scrolled::before { opacity: 0; }
+.wp .nav-links { display: flex; gap: 22px; font-size: 13px; font-weight: 600; }
+.wp .nav-links a { opacity: .9; transition: opacity .2s; }
+.wp .nav-links a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 4px; }
+.wp .nav-actions { margin-left: auto; display: flex; gap: 10px; align-items: center; }
+
+.wp .pill {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  height: 32px; padding: 0 16px; border-radius: 999px;
+  font-size: 12.5px; font-weight: 700; letter-spacing: .005em; white-space: nowrap;
+  transition: transform .2s var(--ease), box-shadow .2s, background .2s;
+}
+.wp .pill:hover { transform: translateY(-1px); }
+.wp .pill-lime { background: var(--lime); color: var(--forest-900); }
+.wp .pill-lime:hover { background: var(--lime-bright); box-shadow: 0 6px 18px -6px rgba(143,228,104,.8); }
+.wp .pill-ghost { background: rgba(21,45,9,.1); color: inherit; }
+.wp .nav.scrolled .pill-ghost { background: rgba(255,255,255,.1); }
+.wp .pill-dark { background: var(--forest-900); color: var(--lime); height: 40px; padding: 0 22px; font-size: 14px; }
+.wp .pill-dark:hover { box-shadow: 0 10px 24px -10px rgba(21,45,9,.8); }
+.wp .pill-light { background: rgba(255,255,255,.72); color: var(--forest-900); height: 40px; padding: 0 22px; font-size: 14px; backdrop-filter: blur(6px); }
+.wp .pill-light:hover { background: #fff; }
+.wp .pill-lg { height: 52px; padding: 0 30px; font-size: 16px; }
+
+/* ----- Hero ----- */
+.wp .hero {
+  position: relative; isolation: isolate; overflow: hidden;
+  min-height: max(100svh, 780px);
+  display: grid; justify-items: center; align-content: start;
+  padding-top: clamp(84px, 13vh, 140px);
+  background: #bfe3d3;
+}
+.wp .hero-img {
+  position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%;
+  object-fit: cover; object-position: 50% 78%;
+  animation: wpHeroZoom 2.4s var(--ease) both;
+  transform-origin: 50% 70%;
+  will-change: transform;
+}
+@keyframes wpHeroZoom { from { transform: scale(1.07); filter: saturate(.9); } to { transform: scale(1); filter: none; } }
+.wp .hero-scrim {          /* keeps the headline readable over foliage / sky */
+  position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(62% 46% at 50% 26%, rgba(255,255,255,.78), rgba(255,255,255,.42) 58%, transparent 82%),
+    linear-gradient(to bottom, rgba(255,255,255,.18), transparent 40%);
+}
+.wp .hero-copy { text-align: center; width: min(760px, 100% - 40px); }
+.wp .hero-title { font-size: clamp(46px, 7.4vw, 104px); color: var(--forest-900); animation: wpRise .9s .1s var(--ease) both; }
+.wp .hero-sub {
+  margin: clamp(14px, 2.4vh, 24px) auto 0; max-width: 640px;
+  font-size: clamp(14px, 1.25vw, 17px); font-weight: 600; line-height: 1.5; color: #142a0a;
+  animation: wpRise .9s .25s var(--ease) both;
+}
+.wp .hero-cta { margin-top: clamp(16px, 3vh, 28px); display: flex; gap: 12px; justify-content: center; animation: wpRise .9s .4s var(--ease) both; }
+@keyframes wpRise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+
+.wp .scroll-cue {
+  position: absolute; left: 50%; bottom: 20px; transform: translateX(-50%);
+  display: grid; justify-items: center; gap: 8px;
+  font-size: 10.5px; letter-spacing: .22em; text-transform: uppercase; font-weight: 700;
+  color: #fff; text-shadow: 0 1px 6px rgba(0,0,0,.45);
+}
+.wp .scroll-cue i { width: 1px; height: 26px; background: linear-gradient(#fff, transparent); animation: wpCue 1.8s infinite var(--ease); transform-origin: top; }
+@keyframes wpCue { 0% { transform: scaleY(0); } 50% { transform: scaleY(1); } 100% { transform: scaleY(1); opacity: 0; } }
+
+/* ----- Why it matters ----- */
+.wp .why { background: var(--forest-900); color: var(--lime); padding: clamp(80px, 14vh, 150px) 0 clamp(80px, 12vh, 130px); }
+.wp .eyebrow { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; font-weight: 600; }
+.wp .why .eyebrow { color: rgba(217,245,200,.65); margin-bottom: 28px; }
+.wp .why-title { font-size: clamp(40px, 5.8vw, 86px); max-width: 9.4em; color: var(--lime); }
+.wp .why-grid { margin-top: clamp(40px, 7vh, 80px); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; max-width: 880px; margin-left: auto; }
+.wp .why-copy { color: rgba(217,245,200,.78); font-size: 17px; line-height: 1.55; max-width: 38ch; }
+
+/* ----- What's inside ----- */
+.wp .inside { background: #fff; padding: clamp(70px, 11vh, 120px) 0 clamp(80px, 12vh, 130px); }
+.wp .inside .eyebrow, .wp .how .eyebrow { color: var(--wp-muted); margin-bottom: 22px; }
+.wp .sec-title { font-size: clamp(40px, 5.6vw, 80px); color: var(--wp-ink); }
+.wp .cards { margin-top: clamp(40px, 6vh, 64px); display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
+.wp .qcard {
+  background: #f1f2ef; border-radius: 18px; padding: 16px 16px 20px; min-height: 290px;
+  display: flex; flex-direction: column;
+  box-shadow: 0 1px 0 rgba(255,255,255,.8) inset, 0 10px 30px -18px rgba(15,34,6,.3);
+  transition: transform .35s var(--ease), box-shadow .35s;
+}
+.wp .qcard:hover { transform: translateY(-6px); box-shadow: 0 1px 0 rgba(255,255,255,.8) inset, 0 22px 40px -18px rgba(15,34,6,.38); }
+.wp .qnum { font-size: 11px; font-weight: 700; color: var(--wp-ink); }
+.wp .qviz { width: 100%; height: 92px; margin: 14px 0 18px; }
+.wp .qcard h3 { font-size: 19px; line-height: .98; margin-bottom: 10px; }
+.wp .qcard p { font-size: 12.5px; line-height: 1.5; color: var(--wp-muted); }
+
+/* ----- How it works ----- */
+.wp .how { background: #fff; padding: 0 0 clamp(70px, 11vh, 120px); }
+.wp .engines { margin-top: clamp(36px, 6vh, 60px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 2px solid var(--wp-ink); }
+.wp .engine { padding: 18px 36px 8px 0; }
+.wp .engine + .engine { padding-left: 36px; border-left: 1px solid var(--line); }
+.wp .engine .qnum { display: block; margin-bottom: 12px; }
+.wp .engine h3 { font-size: clamp(22px, 2.3vw, 30px); margin-bottom: 14px; max-width: 8em; }
+.wp .engine p { font-size: 14px; line-height: 1.55; color: var(--wp-muted); max-width: 34ch; }
+
+/* ----- CTA ----- */
+.wp .cta { background: var(--lime); text-align: center; padding: clamp(90px, 16vh, 170px) 20px clamp(90px, 14vh, 150px); display: grid; justify-items: center; gap: 34px; }
+.wp .cta-title { font-size: clamp(54px, 9.6vw, 142px); color: var(--forest-950); }
+
+/* ----- Footer ----- */
+.wp .foot { background: var(--forest-900); color: #fff; padding: 54px 0 72px; }
+.wp .foot-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; }
+.wp .foot h4 { font-size: 13px; font-weight: 700; margin-bottom: 8px; }
+.wp .foot p { font-size: 12.5px; line-height: 1.55; color: rgba(255,255,255,.66); max-width: 36ch; }
+
+/* ----- Reveal ----- */
+.wp .reveal { opacity: 0; transform: translateY(26px); filter: blur(6px); transition: opacity .9s var(--ease), transform .9s var(--ease), filter .9s var(--ease); }
+.wp .reveal.in { opacity: 1; transform: none; filter: none; }
+.wp .cards .reveal:nth-child(2), .wp .engines .reveal:nth-child(2) { transition-delay: .08s; }
+.wp .cards .reveal:nth-child(3), .wp .engines .reveal:nth-child(3) { transition-delay: .16s; }
+.wp .cards .reveal:nth-child(4) { transition-delay: .24s; }
+.wp .cards .reveal:nth-child(5) { transition-delay: .32s; }
+
+/* ----- Intake flow strip + CTA sub-link ----- */
+.wp .flow { list-style: none; margin: clamp(28px, 4vw, 44px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.wp .flow a {
+  display: grid; gap: 4px; height: 100%; padding: 16px 18px; border-radius: 20px; background: var(--paper);
+  font-size: 15px; font-weight: 750; color: var(--forest-900); transition: transform .25s var(--ease), box-shadow .25s;
+}
+.wp .flow a:hover { transform: translateY(-2px); box-shadow: 0 18px 30px -22px rgba(21,45,9,.6); }
+.wp .flow b {
+  width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; margin-bottom: 6px;
+  background: var(--forest-900); color: var(--lime); font-size: 11.5px;
+}
+.wp .flow li:last-child b { background: var(--lime); color: var(--forest-900); }
+.wp .flow span { font-size: 12.5px; font-weight: 500; color: #5d6857; line-height: 1.4; }
+
+/* ----- Responsive ----- */
+@media (max-width: 1020px) {
+  .wp .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .wp .nav-links { display: none; }
+  .wp .flow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
+  .wp .wrap { width: calc(100% - 40px); }
+  .wp .hero-cta { flex-wrap: wrap; }
+  .wp .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .wp .why-grid, .wp .engines, .wp .foot-grid { grid-template-columns: 1fr; }
+  .wp .why-grid { margin-left: 0; gap: 20px; }
+  .wp .engine, .wp .engine + .engine { padding: 20px 0 12px; border-left: 0; border-top: 1px solid var(--line); }
+  .wp .engines { border-top: 2px solid var(--wp-ink); }
+  .wp .engine:first-child { border-top: 0; }
+  .wp .nav .pill-ghost { display: none; }
+}
+@media (max-width: 460px) {
+  .wp .cards { grid-template-columns: 1fr; }
+  .wp .qcard { min-height: 0; }
+  .wp .flow { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wp *, .wp *::before, .wp *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+  html:has(.wp) { scroll-behavior: auto !important; }
+}
+
+/* ---------------------------------------------------------------------------
+   Brand mark across the nav's colour change.
+
+   `.nav.scrolled` swaps the bar from a glass strip over the photograph to
+   solid dark green. The ink logo is unreadable on that, so both tones are
+   stacked and cross-faded on the same timing as the bar itself. Opacity only:
+   nothing reflows, and the layout height comes from the ink copy.
+--------------------------------------------------------------------------- */
+.wp .brand-swap { position: relative; display: block; line-height: 0; }
+.wp .brand-swap img { transition: opacity .3s ease; }
+.wp .brand-swap .bm-light { position: absolute; left: 0; top: 0; opacity: 0; }
+.wp .nav.scrolled .brand-swap .bm-ink { opacity: 0; }
+.wp .nav.scrolled .brand-swap .bm-light { opacity: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  .wp .brand-swap img { transition: none; }
+}

@@ -1,0 +1,27 @@
+{
+ "title": "evidence_loop.csv",
+ "columns": [
+  "vid",
+  "record_id",
+  "batch_id",
+  "item_id",
+  "jurisdiction",
+  "tax_year",
+  "param",
+  "doc_type",
+  "authority_class",
+  "needs_primary_confirmation",
+  "source_url",
+  "original_url",
+  "archive_timestamp",
+  "archive_digest_check",
+  "locator",
+  "quote",
+  "source_file",
+  "text_file",
+  "source_sha256",
+  "verified_at_utc",
+  "compares_to"
+ ],
+ "note": "one row per loop record cited by a fact; quote is verbatim from source_file; source_sha256 is the hash of the downloaded document (documents are not in the zip)"
+}

@@ -1,0 +1,16 @@
+{
+  "_note": "Inflation inputs. 'path_a' is the team's single deterministic path 2027-2100 (inputs/INFLATION_PATH_2026-11-16, merged from the main branch on 16 Nov 2026; method and limits in INFLATION_REVIEW.md). The constant rates are kept ONLY as labelled comparison cases; they were my temporary choices of 15 Nov (RE-34, superseded by RE-100).",
+  "default": "path_a",
+  "path_a": {
+    "file": "inputs/INFLATION_PATH_2026-11-16/inflation_path_A_2027_2100.csv",
+    "rate_column": "annual_inflation_rate",
+    "expected_sha256": "1181a959054aff143cd4b98087e75bf27e0b1d599a989c6aab41a597c4911eb3",
+    "_what": "rate(n) = 2.40% + (3.93% - 2.40%) x 0.65^n; start = CPI-W change to Sep 2026, long run = Social Security Trustees 2026, persistence fitted 1915-2025. Year 1 = the 12 months after the valuation date, mostly 2027."
+  },
+  "constant_market_2_23": 0.0223,
+  "_constant_market_2_23": "10-year market-implied inflation on 2026-11-06 (04_TIPS breakeven T10YIE). Comparison case.",
+  "constant_low": 0.0167,
+  "_constant_low": "lowest-tenth value of the same daily series over 2016-2026. Comparison case.",
+  "constant_high": 0.0316,
+  "_constant_high": "consumer prices, yearly averages 1913 to 2024. Comparison case."
+}

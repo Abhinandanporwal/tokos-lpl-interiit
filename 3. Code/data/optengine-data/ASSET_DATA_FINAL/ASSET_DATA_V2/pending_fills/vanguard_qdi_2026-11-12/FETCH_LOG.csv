@@ -1,0 +1,8 @@
+file,url,status,bytes,sha256,retrieved_utc
+QDI_2024.xlsx,https://advisors.vanguard.com/content/dam/fas/pdfs/Qualified%20dividend%20income_2024final.xlsx,ok,25384,3790bec33530c679ec1816d8c82953a613ac862a3545c7fd681991bfed69d394,2026-11-12T14:07:19Z
+QDI_2023.xlsx,https://advisors.vanguard.com/content/dam/fas/pdfs/QDI_2023_year_end_figures.xlsx,HTTP 404,0,,2026-11-12T14:07:21Z
+QDI_2022.xlsx,https://advisors.vanguard.com/content/dam/fas/pdfs/QDI_2022%20year-end%20figures.xlsx,ok,24452,dca88c8317bdb37a33157b23134aaf8c0a4aa436c54d3f85dcfba0ce311280cc,2026-11-12T14:07:24Z
+QDI_2021.xlsx,https://advisors.vanguard.com/content/dam/fas/pdfs/2021QDIarchive.xlsx,ok,30702,adb62d4017ab5de9d8ac7aa86916210a3cdb03c38c0ba2dea9036861cb8ad549,2026-11-12T14:07:25Z
+QDI_2020.xlsx,https://advisors.vanguard.com/content/dam/fas/pdfs/2020_QDI_Archive_File.xlsx,ok,23668,d072319b726545d5229f8f1223a99d0aef98f5b5a84199e4a66ab60e3f07404c,2026-11-12T14:07:27Z
+QDI_2025_page.html,https://advisors.vanguard.com/tax-center/qualified-dividend-income,ok,1796,1d20a6d3c972c5424338d3c1448d61d2d8235ffbc45bf3ba0e3580752f9490fa,2026-11-12T14:07:29Z
+year_end_distributions_2025_page.html,https://advisors.vanguard.com/tax-center/year-end-distributions,ok,1796,1d20a6d3c972c5424338d3c1448d61d2d8235ffbc45bf3ba0e3580752f9490fa,2026-11-12T14:07:31Z

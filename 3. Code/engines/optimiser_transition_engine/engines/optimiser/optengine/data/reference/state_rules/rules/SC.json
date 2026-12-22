@@ -1,0 +1,147 @@
+{
+ "year_basis": 2026,
+ "std": {
+  "single": 15000,
+  "mfj": 30000,
+  "hoh": 22500.0
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 0,
+  "mfj": 0,
+  "dependent": 0
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 15000,
+  "reduced_by_retirement": true
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "exclusion",
+  "ira": "exclusion",
+  "tiers": [
+   {
+    "min_age": 0,
+    "per_person": 3000
+   },
+   {
+    "min_age": 65,
+    "per_person": 10000
+   }
+  ],
+  "covers": [
+   "pension",
+   "ira"
+  ],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "exclude_pct",
+  "pct": 0.44
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-SC-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "rate": [
+   "https://www.dor.sc.gov/income-tax-individual-income-tax-reform (Information Letter #26-20, Act 110 of 2026: 1.99% below $30,000; 5.21% minus $966 from $30,000; starts from federal AGI; SCIAD $15,000 / $30,000)",
+   "https://www.dor.sc.gov/iit"
+  ],
+  "retirement": [
+   "https://www.dor.sc.gov/tax-tips/retirees-lower-your-individual-income-tax-bill-these-five-tips (retirement deduction $3,000 under 65, $10,000 65+; 65+ deduction $15,000 less the retirement deduction; SS exempt)"
+  ],
+  "std_hoh": [
+   "data L-B0084-V00030 (2026)"
+  ]
+ },
+ "unverified": [
+  "SCIAD reduction by federal AGI (amounts not read)",
+  "44% LTCG deduction after Act 110 (pre-2026 rule kept)"
+ ],
+ "notes": [
+  "The 2026 bracket thresholds are the same for all filing statuses."
+ ],
+ "state": "SC",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0,
+    0.0199
+   ],
+   [
+    30000,
+    0.0521
+   ]
+  ],
+  "mfj": [
+   [
+    0,
+    0.0199
+   ],
+   [
+    30000,
+    0.0521
+   ]
+  ],
+  "hoh": [
+   [
+    0,
+    0.0199
+   ],
+   [
+    30000,
+    0.0521
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.0199
+    ],
+    [
+     30000.0,
+     0.0521
+    ]
+   ]
+  },
+  "mfj": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.0199
+    ],
+    [
+     30000.0,
+     0.0521
+    ]
+   ]
+  },
+  "hoh": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": null,
+   "note": "hoh uses the single override"
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": []
+}

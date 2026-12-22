@@ -1,0 +1,46 @@
+{
+  "case": "01",
+  "title": "Single wages and unrealized ETF appreciation",
+  "passed": true,
+  "checks": {
+    "validation_matches_expected": true,
+    "unresolved_annual_total_not_zero": true,
+    "annual_fields_not_confused_with_diagnostics": true,
+    "gross": true,
+    "deduction": true,
+    "taxable": true,
+    "regular_tax": true,
+    "texas_tax_zero": true,
+    "unrealized_gain_not_taxed": true,
+    "negative_contract_and_overlap_probes": true
+  },
+  "expected": {
+    "validation": "complete",
+    "annual_income_tax_total": null,
+    "scope": "Supported numeric diagnostic or explicitly expected coverage refusal.",
+    "gross": "133000",
+    "deduction": "16100.0",
+    "taxable": "116900.0",
+    "regular_tax": "20654.000",
+    "policy_fact_ids": [
+      "T-parameters-24-standard_deduction",
+      "T-parameters-4..1.0-ordinary_brackets.rate",
+      "T-parameters-4..2.0-ordinary_brackets.rate",
+      "T-parameters-4..3.0-ordinary_brackets.rate",
+      "T-parameters-4..4.0-ordinary_brackets.rate",
+      "T-parameters-4..5.0-ordinary_brackets.rate",
+      "T-parameters-4..6.0-ordinary_brackets.rate",
+      "T-parameters-4..7.0-ordinary_brackets.rate",
+      "T-parameters-4..1.1-ordinary_brackets.up_to_taxable_income",
+      "T-parameters-4..2.1-ordinary_brackets.up_to_taxable_income",
+      "T-parameters-4..3.1-ordinary_brackets.up_to_taxable_income",
+      "T-parameters-4..4.1-ordinary_brackets.up_to_taxable_income",
+      "T-parameters-4..5.1-ordinary_brackets.up_to_taxable_income",
+      "T-parameters-4..6.1-ordinary_brackets.up_to_taxable_income"
+    ]
+  },
+  "actual_regular_tax": "20654.00",
+  "validation": "complete",
+  "finality": "unsupported",
+  "scope": "Expected calculations/refusals only; annual tax coverage remains incomplete."
+}

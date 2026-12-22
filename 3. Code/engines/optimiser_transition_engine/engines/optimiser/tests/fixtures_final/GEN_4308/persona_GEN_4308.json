@@ -1,0 +1,475 @@
+{
+ "schema_version": "0.12.0",
+ "persona_id": "GEN_4308",
+ "label": "CT: married joint, 63, employee, risk same (generated)",
+ "origin": "realistic",
+ "generation": {
+  "tier": "realistic_pool",
+  "log_density": null,
+  "density_percentile": null,
+  "passes_realism_checklist": null,
+  "coverage_cell": null
+ },
+ "seed": 4308,
+ "valuation_date": "2026-11-07",
+ "tax_year": 2026,
+ "household": {
+  "filing_status": "married_joint",
+  "state": "CT",
+  "retirement_state": null,
+  "dependents": [],
+  "primary": {
+   "date_of_birth": "1963-11-06",
+   "retirement_age": 65,
+   "earned_income": {
+    "annual_gross": 396700.0,
+    "real_growth_rate": 0.008,
+    "self_employed": false
+   },
+   "social_security": {
+    "claim_age": 65,
+    "annual_benefit_at_claim_age": 43400.0,
+    "benefit_at_full_retirement_age": 50000.0
+   },
+   "new_investment_from_income": {
+    "basis": "fixed_dollars",
+    "amount": 3700
+   },
+   "contributions": {
+    "traditional_401k": 0,
+    "roth_401k": 0,
+    "after_tax_401k": 0,
+    "traditional_ira": 0,
+    "roth_ira": 0,
+    "taxable_savings": 0,
+    "employer_match": 0,
+    "sep_or_solo_401k": 0,
+    "simple_ira": 0,
+    "hsa": 0,
+    "education_529": 0,
+    "nondeductible_ira": 0,
+    "health_fsa": 0,
+    "trump_account": 0
+   },
+   "tax_residency_status": "us_citizen",
+   "employment_status": "employee",
+   "is_blind": false,
+   "can_be_claimed_as_dependent": false,
+   "has_valid_ssn": true,
+   "covered_by_workplace_plan": false,
+   "plan_features": {
+    "allows_after_tax_contributions": false,
+    "accepts_incoming_rollovers": false
+   },
+   "prior_year_fica_wages": 396700.0,
+   "separation_from_service_age": null,
+   "disabled_or_terminally_ill": false,
+   "military_status": "none",
+   "five_percent_owner_of_employer": false,
+   "business_entity_type": null,
+   "qbi_eligible": null,
+   "last_indirect_rollover_date": null,
+   "rmd_taken_this_year": null,
+   "health": {
+    "coverage_before_medicare": "retiree_plan",
+    "enrolled_in_medicare": false,
+    "hsa_eligible": false,
+    "ltc_insurance_policy": false,
+    "ltc_annual_premium": 0
+   },
+   "work_locality": null,
+   "aotc_years_claimed": 0,
+   "disabled_for_state_purposes": false,
+   "service_connected_disability_rating": null
+  },
+  "spouse": {
+   "date_of_birth": "1965-07-20",
+   "retirement_age": 60,
+   "earned_income": {
+    "annual_gross": 0.0,
+    "real_growth_rate": 0.0,
+    "self_employed": false
+   },
+   "social_security": {
+    "claim_age": 62,
+    "annual_benefit_at_claim_age": 17200.0,
+    "benefit_at_full_retirement_age": 24500.0
+   },
+   "new_investment_from_income": {
+    "basis": "fixed_dollars",
+    "amount": 0
+   },
+   "contributions": {
+    "traditional_401k": 0,
+    "roth_401k": 0,
+    "after_tax_401k": 0,
+    "traditional_ira": 0,
+    "roth_ira": 0,
+    "taxable_savings": 0,
+    "employer_match": 0,
+    "sep_or_solo_401k": 0,
+    "simple_ira": 0,
+    "hsa": 0,
+    "education_529": 0,
+    "nondeductible_ira": 0,
+    "health_fsa": 0,
+    "trump_account": 0
+   },
+   "tax_residency_status": "us_citizen",
+   "employment_status": "retired",
+   "is_blind": false,
+   "can_be_claimed_as_dependent": false,
+   "has_valid_ssn": true,
+   "covered_by_workplace_plan": false,
+   "plan_features": {
+    "allows_after_tax_contributions": false,
+    "accepts_incoming_rollovers": false
+   },
+   "prior_year_fica_wages": null,
+   "separation_from_service_age": 60,
+   "disabled_or_terminally_ill": false,
+   "military_status": "none",
+   "five_percent_owner_of_employer": false,
+   "business_entity_type": null,
+   "qbi_eligible": null,
+   "last_indirect_rollover_date": null,
+   "rmd_taken_this_year": null,
+   "health": {
+    "coverage_before_medicare": "aca_marketplace",
+    "enrolled_in_medicare": false,
+    "hsa_eligible": false,
+    "ltc_insurance_policy": false,
+    "ltc_annual_premium": 0
+   },
+   "work_locality": null,
+   "aotc_years_claimed": 0,
+   "disabled_for_state_purposes": false,
+   "service_connected_disability_rating": null
+  },
+  "full_year_state_resident": true,
+  "local_jurisdiction": null,
+  "school_district": null,
+  "other_state_income_states": [],
+  "planned_move": null,
+  "spouse_death_year": null,
+  "mfs_facts": null,
+  "unmarried_partner": false,
+  "other_state_residence_facts": []
+ },
+ "retirement": {
+  "withdrawal_start_age": 65.0,
+  "withdrawal_rate": 0.0433,
+  "income_need": {
+   "annual_amount": 148000.0,
+   "basis": "pre_tax"
+  },
+  "checkpoint_ages": [
+   70,
+   80
+  ],
+  "spending_pattern": "constant_real",
+  "legacy_goal_amount": 0,
+  "other_income": [],
+  "health_costs": {
+   "annual_before_medicare": 0.0,
+   "annual_after_medicare": 0.0
+  },
+  "legacy_importance": "none",
+  "pension_lump_sum_offered": null,
+  "survivor_spending_fraction": 0.61,
+  "essential_spending_share": 0.78
+ },
+ "wealth": {
+  "investable_wealth": 1901000.0,
+  "home_equity": 0,
+  "mortgage_balance": 0,
+  "other_debts": 34500.0,
+  "other_assets": 211400.0,
+  "home_value": 0,
+  "annual_property_tax": 0,
+  "mortgage_interest_rate": null,
+  "mortgage_payoff_year": null,
+  "homestead_exemption_claimed": false,
+  "plans_to_sell_home": false,
+  "home_purchase_date": null,
+  "home_cost_basis": null,
+  "home_main_home_periods": [],
+  "home_exclusion_last_used": null,
+  "other_debts_interest_rate": 0.1119,
+  "annual_rent_paid": null
+ },
+ "risk": {
+  "change_vs_current": "same",
+  "max_tolerable_loss": 0.17
+ },
+ "profile": {
+  "investment_experience": "advanced",
+  "investment_objectives": [],
+  "exclusions": [],
+  "guaranteed_income_preference": "none",
+  "client_inflation_rate": null
+ },
+ "liquidity": {
+  "needs": [],
+  "emergency_reserve": 37000.0,
+  "cash_available_for_taxes": 26500.0,
+  "max_lockup_years": 3.0
+ },
+ "tax_inputs": {
+  "deduction_method": "standard",
+  "itemized_amount": null,
+  "capital_loss_carryover_short_term": 0.0,
+  "capital_loss_carryover_long_term": 0.0,
+  "itemized_components": null,
+  "above_the_line_adjustments": 0.0,
+  "magi_current_year_estimate": null,
+  "magi_prior_year": 380900.0,
+  "magi_two_years_ago": 363200.0,
+  "tax_exempt_interest": 0.0,
+  "prior_year_agi": null,
+  "prior_year_total_tax": null,
+  "expected_withholding": 0.0,
+  "estimated_payments_made": 0.0,
+  "suspended_passive_losses": 0.0,
+  "nol_carryover": 0.0,
+  "charitable_carryover": 0.0,
+  "student_loan_interest_paid": 0.0,
+  "education_expenses_paid": 0.0,
+  "dependent_care_expenses": 0.0,
+  "adoption_expenses": 0
+ },
+ "flags": {
+  "employer_stock": false,
+  "concentrated_position": true,
+  "expected_inheritance": false,
+  "dependent_care": false,
+  "widowed_or_divorced": false,
+  "health_driven_early_retirement": false,
+  "phased_retirement": false,
+  "planned_state_move": false,
+  "short_life_expectancy": false,
+  "business_sale_expected": false,
+  "equity_compensation": false,
+  "foreign_income_or_assets": false
+ },
+ "estate_and_giving": {
+  "has_will": false,
+  "has_trust": false,
+  "prior_taxable_gifts_total": 0.0,
+  "planned_annual_gifts": 0.0,
+  "beneficiary_relationship": "spouse",
+  "beneficiary_age": null,
+  "spouse_is_sole_beneficiary": true,
+  "expected_inheritance": null,
+  "annual_charitable_giving": 5500.0,
+  "qcd_or_daf_interest": false,
+  "heirs_expected_marginal_rate": 0.32
+ },
+ "life_events": [],
+ "transition_preferences": {
+  "max_wait_days": 180,
+  "allow_next_year_realization": true,
+  "max_tax_this_year": 34600.0
+ },
+ "derived": {
+  "risk_capacity": null,
+  "risk_profile_conflict": null,
+  "required_withdrawal_age": 75,
+  "marginal_federal_bracket": null,
+  "capital_gains_rate": null,
+  "niit_exposed": null,
+  "state_marginal_rate": null
+ },
+ "provenance": [
+  {
+   "field": "/household/state",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "uniform over the 51 jurisdictions of state_facts.csv"
+  },
+  {
+   "field": "/household/filing_status",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "copied from real record P06 with noise (V2.2 G2 anchor, SYNTHETIC)"
+  },
+  {
+   "field": "/household/primary/date_of_birth",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "copied from real record P06 with noise (V2.2 G2 anchor, SYNTHETIC)"
+  },
+  {
+   "field": "/household/primary/retirement_age",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "copied from real record P06 with noise (V2.2 G2 anchor, SYNTHETIC)"
+  },
+  {
+   "field": "/household/primary/employment_status",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "copied from real record P06 with noise (V2.2 G2 anchor, SYNTHETIC)"
+  },
+  {
+   "field": "/household/spouse/date_of_birth",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "copied from real record P06 with noise (V2.2 G2 anchor, SYNTHETIC)"
+  },
+  {
+   "field": "/household/primary/earned_income/annual_gross",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "copied from real record P06 with noise (V2.2 G2 anchor, SYNTHETIC)"
+  },
+  {
+   "field": "/household/primary/social_security",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "PIA approximated from earnings (2025 bend points); claim age = retirement age in 62-70"
+  },
+  {
+   "field": "/household/primary/life_expectancy_age",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "combined-sex period life table (approximation, not from data); sex not collected"
+  },
+  {
+   "field": "/household/dependents",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "copied from real record P06 with noise (V2.2 G2 anchor, SYNTHETIC)"
+  },
+  {
+   "field": "/wealth/investable_wealth",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "copied from real record P06 with noise (V2.2 G2 anchor, SYNTHETIC)"
+  },
+  {
+   "field": "/wealth",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "home owned with probability rising with age; value lognormal (median 420K); property tax 0.6-2.0%"
+  },
+  {
+   "field": "/risk/change_vs_current",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "drawn given funding 'zone' (withdrawal rate 4.33%): V2 record proportions x multipliers {'less': 1.0, 'same': 1.0, 'more': 1.0} (V2.1 assumption S5, SYNTHETIC)"
+  },
+  {
+   "field": "/risk/max_tolerable_loss",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "copied from real record P06 with noise (V2.2 G2 anchor, SYNTHETIC)"
+  },
+  {
+   "field": "/profile/investment_experience",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "drawn 25/50/25"
+  },
+  {
+   "field": "/profile/guaranteed_income_preference",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "drawn; 'some'/'strong' likelier from 55"
+  },
+  {
+   "field": "/profile/investment_objectives",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "0-2 objectives; 15% chance of one exclusion label"
+  },
+  {
+   "field": "/retirement/other_income",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "no other income stream"
+  },
+  {
+   "field": "/retirement/withdrawal_start_age",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "= retirement age (current age if retired)"
+  },
+  {
+   "field": "/retirement/horizon_age",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "later of the household's life expectancies, in the primary's age"
+  },
+  {
+   "field": "/retirement/income_need",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "SS + pensions + net withdrawal rate x wealth at withdrawal start (3%/yr) - health costs; rate 4.33% from band 'decision' (4.0%-7.0%) assigned by the batch quotasaturated 25%/decision 50%/hopeless 25% (V2.2 G3, owner decision 15 Nov 2026, SYNTHETIC; the band is a rate band, not a promised CI outcome)"
+  },
+  {
+   "field": "/retirement/withdrawal_rate",
+   "source_type": "derived",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "derived from the need: (need - SS - pensions) / wealth at withdrawal start (3% real growth)"
+  },
+  {
+   "field": "/retirement/legacy_importance",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "drawn 50/35/15"
+  },
+  {
+   "field": "/retirement/checkpoint_ages",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "60/70/80/90 (problem statement) where they fall between current and plan-until age"
+  },
+  {
+   "field": "/liquidity/needs",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "no liquidity need drawn"
+  },
+  {
+   "field": "/tax_inputs/deduction_method",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "itemized only with a large mortgage (50%)"
+  },
+  {
+   "field": "/retirement/health_costs",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "generator_v2.2 (V2 data, 15 Nov 2026)",
+   "note": "0 before and after Medicare: all 54 personas_V2 records carry 0 (V2.2 G10, owner decision 15 Nov 2026, until the team confirms whether income_need already includes health costs)"
+  }
+ ],
+ "unknown_fields": []
+}

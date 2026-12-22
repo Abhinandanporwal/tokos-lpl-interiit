@@ -1,0 +1,936 @@
+{
+ "differences": [
+  "federal mfs senior: V1.0 6000.0 -> V1.1 0.0",
+  "federal hoh senior_start: V1.0 inf -> V1.1 75000.0"
+ ],
+ "v10": {
+  "federal": {
+   "single": {
+    "brackets": [
+     [
+      12400.0,
+      0.1
+     ],
+     [
+      50400.0,
+      0.12
+     ],
+     [
+      105700.0,
+      0.22
+     ],
+     [
+      201775.0,
+      0.24
+     ],
+     [
+      256225.0,
+      0.32
+     ],
+     [
+      640600.0,
+      0.35
+     ],
+     [
+      "inf",
+      0.37
+     ]
+    ],
+    "std": 16100.0,
+    "add65": 2050.0,
+    "ltcg_0_upper": 49450.0,
+    "ltcg_15_upper": 545500.0,
+    "ltcg_rates": [
+     0.0,
+     0.15,
+     0.2
+    ],
+    "senior": 6000.0,
+    "senior_rate": 0.06,
+    "senior_start": 75000.0,
+    "senior_last": 2028,
+    "loss": 3000.0,
+    "niit_rate": 0.038,
+    "niit_threshold": 200000.0,
+    "ss_base": 25000.0,
+    "ss_adj": 34000.0,
+    "ss_max": 0.85
+   },
+   "mfj": {
+    "brackets": [
+     [
+      24800.0,
+      0.1
+     ],
+     [
+      100800.0,
+      0.12
+     ],
+     [
+      211400.0,
+      0.22
+     ],
+     [
+      403550.0,
+      0.24
+     ],
+     [
+      512450.0,
+      0.32
+     ],
+     [
+      768700.0,
+      0.35
+     ],
+     [
+      "inf",
+      0.37
+     ]
+    ],
+    "std": 32200.0,
+    "add65": 1650.0,
+    "ltcg_0_upper": 98900.0,
+    "ltcg_15_upper": 613700.0,
+    "ltcg_rates": [
+     0.0,
+     0.15,
+     0.2
+    ],
+    "senior": 6000.0,
+    "senior_rate": 0.06,
+    "senior_start": 150000.0,
+    "senior_last": 2028,
+    "loss": 3000.0,
+    "niit_rate": 0.038,
+    "niit_threshold": 250000.0,
+    "ss_base": 32000.0,
+    "ss_adj": 44000.0,
+    "ss_max": 0.85
+   },
+   "mfs": {
+    "brackets": [
+     [
+      12400.0,
+      0.1
+     ],
+     [
+      50400.0,
+      0.12
+     ],
+     [
+      105700.0,
+      0.22
+     ],
+     [
+      201775.0,
+      0.24
+     ],
+     [
+      256225.0,
+      0.32
+     ],
+     [
+      384350.0,
+      0.35
+     ],
+     [
+      "inf",
+      0.37
+     ]
+    ],
+    "std": 16100.0,
+    "add65": 1650.0,
+    "ltcg_0_upper": 49450.0,
+    "ltcg_15_upper": 306850.0,
+    "ltcg_rates": [
+     0.0,
+     0.15,
+     0.2
+    ],
+    "senior": 6000.0,
+    "senior_rate": 0.06,
+    "senior_start": "inf",
+    "senior_last": 2028,
+    "loss": 1500.0,
+    "niit_rate": 0.038,
+    "niit_threshold": 125000.0,
+    "ss_base": 25000.0,
+    "ss_adj": 34000.0,
+    "ss_max": 0.85
+   },
+   "hoh": {
+    "brackets": [
+     [
+      17700.0,
+      0.1
+     ],
+     [
+      67450.0,
+      0.12
+     ],
+     [
+      105700.0,
+      0.22
+     ],
+     [
+      201750.0,
+      0.24
+     ],
+     [
+      256200.0,
+      0.32
+     ],
+     [
+      640600.0,
+      0.35
+     ],
+     [
+      "inf",
+      0.37
+     ]
+    ],
+    "std": 24150.0,
+    "add65": 2050.0,
+    "ltcg_0_upper": 66200.0,
+    "ltcg_15_upper": 579600.0,
+    "ltcg_rates": [
+     0.0,
+     0.15,
+     0.2
+    ],
+    "senior": 6000.0,
+    "senior_rate": 0.06,
+    "senior_start": "inf",
+    "senior_last": 2028,
+    "loss": 3000.0,
+    "niit_rate": 0.038,
+    "niit_threshold": 200000.0,
+    "ss_base": 25000.0,
+    "ss_adj": 34000.0,
+    "ss_max": 0.85
+   },
+   "qss": {
+    "brackets": [
+     [
+      24800.0,
+      0.1
+     ],
+     [
+      100800.0,
+      0.12
+     ],
+     [
+      211400.0,
+      0.22
+     ],
+     [
+      403550.0,
+      0.24
+     ],
+     [
+      512450.0,
+      0.32
+     ],
+     [
+      768700.0,
+      0.35
+     ],
+     [
+      "inf",
+      0.37
+     ]
+    ],
+    "std": 32200.0,
+    "add65": 1650.0,
+    "ltcg_0_upper": 98900.0,
+    "ltcg_15_upper": 613700.0,
+    "ltcg_rates": [
+     0.0,
+     0.15,
+     0.2
+    ],
+    "senior": 6000.0,
+    "senior_rate": 0.06,
+    "senior_start": 75000.0,
+    "senior_last": 2028,
+    "loss": 3000.0,
+    "niit_rate": 0.038,
+    "niit_threshold": 250000.0,
+    "ss_base": 25000.0,
+    "ss_adj": 34000.0,
+    "ss_max": 0.85
+   }
+  },
+  "local": {
+   "AL": [
+    0.0,
+    "AL: local income tax only in named cities/counties; none named, 0 used"
+   ],
+   "AK": [
+    0.0,
+    "AK: no local income tax"
+   ],
+   "AZ": [
+    0.0,
+    "AZ: no local income tax"
+   ],
+   "AR": [
+    0.0,
+    "AR: no local income tax"
+   ],
+   "CA": [
+    0.0,
+    "CA: no local income tax"
+   ],
+   "CO": [
+    0.0,
+    "CO: no local income tax"
+   ],
+   "CT": [
+    0.0,
+    "CT: no local income tax"
+   ],
+   "DC": [
+    0.0,
+    "DC: no local income tax"
+   ],
+   "DE": [
+    0.0,
+    "DE: local income tax only in named cities/counties; none named, 0 used"
+   ],
+   "FL": [
+    0.0,
+    "FL: no local income tax"
+   ],
+   "GA": [
+    0.0,
+    "GA: no local income tax"
+   ],
+   "HI": [
+    0.0,
+    "HI: no local income tax"
+   ],
+   "IA": [
+    0.05,
+    "IA: no local jurisdiction named; median of 288 school_district_surtax_rate values (2025) = 0.0500 applied to state_tax (unweighted: population weights not in data)"
+   ],
+   "ID": [
+    0.0,
+    "ID: no local income tax"
+   ],
+   "IL": [
+    0.0,
+    "IL: no local income tax"
+   ],
+   "IN": [
+    0.019700000000000002,
+    "IN: no local jurisdiction named; median of 92 county_income_tax_rate values (2026) = 0.0197 applied to state_taxable (unweighted: population weights not in data)"
+   ],
+   "KS": [
+    0.0,
+    "KS: no local income tax"
+   ],
+   "KY": [
+    0.0,
+    "KY: mandatory local tax but no rate data in local_facts.csv; 0 used (flagged)"
+   ],
+   "LA": [
+    0.0,
+    "LA: no local income tax"
+   ],
+   "MA": [
+    0.0,
+    "MA: no local income tax"
+   ],
+   "MD": [
+    0.0325,
+    "MD: no local jurisdiction named; median of 2 local_income_tax_rate values (2026) = 0.0325 applied to state_taxable (unweighted: population weights not in data)"
+   ],
+   "ME": [
+    0.0,
+    "ME: no local income tax"
+   ],
+   "MI": [
+    0.0,
+    "MI: local income tax only in named cities/counties; none named, 0 used"
+   ],
+   "MN": [
+    0.0,
+    "MN: no local income tax"
+   ],
+   "MO": [
+    0.0,
+    "MO: local income tax only in named cities/counties; none named, 0 used"
+   ],
+   "MS": [
+    0.0,
+    "MS: no local income tax"
+   ],
+   "MT": [
+    0.0,
+    "MT: no local income tax"
+   ],
+   "NC": [
+    0.0,
+    "NC: no local income tax"
+   ],
+   "ND": [
+    0.0,
+    "ND: no local income tax"
+   ],
+   "NE": [
+    0.0,
+    "NE: no local income tax"
+   ],
+   "NH": [
+    0.0,
+    "NH: no local income tax"
+   ],
+   "NJ": [
+    0.0,
+    "NJ: no local income tax"
+   ],
+   "NM": [
+    0.0,
+    "NM: no local income tax"
+   ],
+   "NV": [
+    0.0,
+    "NV: no local income tax"
+   ],
+   "NY": [
+    0.0,
+    "NY: local income tax only in named cities/counties; none named, 0 used"
+   ],
+   "OH": [
+    0.015,
+    "OH: no local jurisdiction named; median of 813 municipal_income_tax_rate values (2025) = 0.0150 applied to wages (unweighted: population weights not in data)"
+   ],
+   "OK": [
+    0.0,
+    "OK: no local income tax"
+   ],
+   "OR": [
+    0.0,
+    "OR: local income tax only in named cities/counties; none named, 0 used"
+   ],
+   "PA": [
+    0.03735,
+    "PA: no local jurisdiction named; median of 6 resident_rate values (2026) = 0.0374 applied to wages (unweighted: population weights not in data)"
+   ],
+   "RI": [
+    0.0,
+    "RI: no local income tax"
+   ],
+   "SC": [
+    0.0,
+    "SC: no local income tax"
+   ],
+   "SD": [
+    0.0,
+    "SD: no local income tax"
+   ],
+   "TN": [
+    0.0,
+    "TN: no local income tax"
+   ],
+   "TX": [
+    0.0,
+    "TX: no local income tax"
+   ],
+   "UT": [
+    0.0,
+    "UT: no local income tax"
+   ],
+   "VA": [
+    0.0,
+    "VA: no local income tax"
+   ],
+   "VT": [
+    0.0,
+    "VT: no local income tax"
+   ],
+   "WA": [
+    0.0,
+    "WA: no local income tax"
+   ],
+   "WI": [
+    0.0,
+    "WI: no local income tax"
+   ],
+   "WV": [
+    0.0,
+    "WV: no local income tax"
+   ],
+   "WY": [
+    0.0,
+    "WY: no local income tax"
+   ]
+  }
+ },
+ "v11": {
+  "federal": {
+   "single": {
+    "brackets": [
+     [
+      12400.0,
+      0.1
+     ],
+     [
+      50400.0,
+      0.12
+     ],
+     [
+      105700.0,
+      0.22
+     ],
+     [
+      201775.0,
+      0.24
+     ],
+     [
+      256225.0,
+      0.32
+     ],
+     [
+      640600.0,
+      0.35
+     ],
+     [
+      "inf",
+      0.37
+     ]
+    ],
+    "std": 16100.0,
+    "add65": 2050.0,
+    "ltcg_0_upper": 49450.0,
+    "ltcg_15_upper": 545500.0,
+    "ltcg_rates": [
+     0.0,
+     0.15,
+     0.2
+    ],
+    "senior": 6000.0,
+    "senior_rate": 0.06,
+    "senior_start": 75000.0,
+    "senior_last": 2028,
+    "loss": 3000.0,
+    "niit_rate": 0.038,
+    "niit_threshold": 200000.0,
+    "ss_base": 25000.0,
+    "ss_adj": 34000.0,
+    "ss_max": 0.85
+   },
+   "mfj": {
+    "brackets": [
+     [
+      24800.0,
+      0.1
+     ],
+     [
+      100800.0,
+      0.12
+     ],
+     [
+      211400.0,
+      0.22
+     ],
+     [
+      403550.0,
+      0.24
+     ],
+     [
+      512450.0,
+      0.32
+     ],
+     [
+      768700.0,
+      0.35
+     ],
+     [
+      "inf",
+      0.37
+     ]
+    ],
+    "std": 32200.0,
+    "add65": 1650.0,
+    "ltcg_0_upper": 98900.0,
+    "ltcg_15_upper": 613700.0,
+    "ltcg_rates": [
+     0.0,
+     0.15,
+     0.2
+    ],
+    "senior": 6000.0,
+    "senior_rate": 0.06,
+    "senior_start": 150000.0,
+    "senior_last": 2028,
+    "loss": 3000.0,
+    "niit_rate": 0.038,
+    "niit_threshold": 250000.0,
+    "ss_base": 32000.0,
+    "ss_adj": 44000.0,
+    "ss_max": 0.85
+   },
+   "mfs": {
+    "brackets": [
+     [
+      12400.0,
+      0.1
+     ],
+     [
+      50400.0,
+      0.12
+     ],
+     [
+      105700.0,
+      0.22
+     ],
+     [
+      201775.0,
+      0.24
+     ],
+     [
+      256225.0,
+      0.32
+     ],
+     [
+      384350.0,
+      0.35
+     ],
+     [
+      "inf",
+      0.37
+     ]
+    ],
+    "std": 16100.0,
+    "add65": 1650.0,
+    "ltcg_0_upper": 49450.0,
+    "ltcg_15_upper": 306850.0,
+    "ltcg_rates": [
+     0.0,
+     0.15,
+     0.2
+    ],
+    "senior": 0.0,
+    "senior_rate": 0.06,
+    "senior_start": "inf",
+    "senior_last": 2028,
+    "loss": 1500.0,
+    "niit_rate": 0.038,
+    "niit_threshold": 125000.0,
+    "ss_base": 25000.0,
+    "ss_adj": 34000.0,
+    "ss_max": 0.85
+   },
+   "hoh": {
+    "brackets": [
+     [
+      17700.0,
+      0.1
+     ],
+     [
+      67450.0,
+      0.12
+     ],
+     [
+      105700.0,
+      0.22
+     ],
+     [
+      201750.0,
+      0.24
+     ],
+     [
+      256200.0,
+      0.32
+     ],
+     [
+      640600.0,
+      0.35
+     ],
+     [
+      "inf",
+      0.37
+     ]
+    ],
+    "std": 24150.0,
+    "add65": 2050.0,
+    "ltcg_0_upper": 66200.0,
+    "ltcg_15_upper": 579600.0,
+    "ltcg_rates": [
+     0.0,
+     0.15,
+     0.2
+    ],
+    "senior": 6000.0,
+    "senior_rate": 0.06,
+    "senior_start": 75000.0,
+    "senior_last": 2028,
+    "loss": 3000.0,
+    "niit_rate": 0.038,
+    "niit_threshold": 200000.0,
+    "ss_base": 25000.0,
+    "ss_adj": 34000.0,
+    "ss_max": 0.85
+   },
+   "qss": {
+    "brackets": [
+     [
+      24800.0,
+      0.1
+     ],
+     [
+      100800.0,
+      0.12
+     ],
+     [
+      211400.0,
+      0.22
+     ],
+     [
+      403550.0,
+      0.24
+     ],
+     [
+      512450.0,
+      0.32
+     ],
+     [
+      768700.0,
+      0.35
+     ],
+     [
+      "inf",
+      0.37
+     ]
+    ],
+    "std": 32200.0,
+    "add65": 1650.0,
+    "ltcg_0_upper": 98900.0,
+    "ltcg_15_upper": 613700.0,
+    "ltcg_rates": [
+     0.0,
+     0.15,
+     0.2
+    ],
+    "senior": 6000.0,
+    "senior_rate": 0.06,
+    "senior_start": 75000.0,
+    "senior_last": 2028,
+    "loss": 3000.0,
+    "niit_rate": 0.038,
+    "niit_threshold": 250000.0,
+    "ss_base": 25000.0,
+    "ss_adj": 34000.0,
+    "ss_max": 0.85
+   }
+  },
+  "local": {
+   "AL": [
+    0.0,
+    "AL: local income tax only in named cities/counties; none named, 0 used"
+   ],
+   "AK": [
+    0.0,
+    "AK: no local income tax"
+   ],
+   "AZ": [
+    0.0,
+    "AZ: no local income tax"
+   ],
+   "AR": [
+    0.0,
+    "AR: no local income tax"
+   ],
+   "CA": [
+    0.0,
+    "CA: no local income tax"
+   ],
+   "CO": [
+    0.0,
+    "CO: no local income tax"
+   ],
+   "CT": [
+    0.0,
+    "CT: no local income tax"
+   ],
+   "DC": [
+    0.0,
+    "DC: no local income tax"
+   ],
+   "DE": [
+    0.0,
+    "DE: local income tax only in named cities/counties; none named, 0 used"
+   ],
+   "FL": [
+    0.0,
+    "FL: no local income tax"
+   ],
+   "GA": [
+    0.0,
+    "GA: no local income tax"
+   ],
+   "HI": [
+    0.0,
+    "HI: no local income tax"
+   ],
+   "IA": [
+    0.05,
+    "IA: no local jurisdiction named; median of 288 school_district_surtax_rate values (2025) = 0.0500 applied to state_tax (unweighted: population weights not in data)"
+   ],
+   "ID": [
+    0.0,
+    "ID: no local income tax"
+   ],
+   "IL": [
+    0.0,
+    "IL: no local income tax"
+   ],
+   "IN": [
+    0.019700000000000002,
+    "IN: no local jurisdiction named; median of 92 county_income_tax_rate values (2026) = 0.0197 applied to state_taxable (unweighted: population weights not in data)"
+   ],
+   "KS": [
+    0.0,
+    "KS: no local income tax"
+   ],
+   "KY": [
+    0.0,
+    "KY: mandatory local tax but no rate data in local_facts.csv; 0 used (flagged)"
+   ],
+   "LA": [
+    0.0,
+    "LA: no local income tax"
+   ],
+   "MA": [
+    0.0,
+    "MA: no local income tax"
+   ],
+   "MD": [
+    0.0325,
+    "MD: no local jurisdiction named; median of 2 local_income_tax_rate values (2026) = 0.0325 applied to state_taxable (unweighted: population weights not in data)"
+   ],
+   "ME": [
+    0.0,
+    "ME: no local income tax"
+   ],
+   "MI": [
+    0.0,
+    "MI: local income tax only in named cities/counties; none named, 0 used"
+   ],
+   "MN": [
+    0.0,
+    "MN: no local income tax"
+   ],
+   "MO": [
+    0.0,
+    "MO: local income tax only in named cities/counties; none named, 0 used"
+   ],
+   "MS": [
+    0.0,
+    "MS: no local income tax"
+   ],
+   "MT": [
+    0.0,
+    "MT: no local income tax"
+   ],
+   "NC": [
+    0.0,
+    "NC: no local income tax"
+   ],
+   "ND": [
+    0.0,
+    "ND: no local income tax"
+   ],
+   "NE": [
+    0.0,
+    "NE: no local income tax"
+   ],
+   "NH": [
+    0.0,
+    "NH: no local income tax"
+   ],
+   "NJ": [
+    0.0,
+    "NJ: no local income tax"
+   ],
+   "NM": [
+    0.0,
+    "NM: no local income tax"
+   ],
+   "NV": [
+    0.0,
+    "NV: no local income tax"
+   ],
+   "NY": [
+    0.0,
+    "NY: local income tax only in named cities/counties; none named, 0 used"
+   ],
+   "OH": [
+    0.015,
+    "OH: no local jurisdiction named; median of 813 municipal_income_tax_rate values (2025) = 0.0150 applied to wages (unweighted: population weights not in data)"
+   ],
+   "OK": [
+    0.0,
+    "OK: no local income tax"
+   ],
+   "OR": [
+    0.0,
+    "OR: local income tax only in named cities/counties; none named, 0 used"
+   ],
+   "PA": [
+    0.03735,
+    "PA: no local jurisdiction named; median of 6 resident_rate values (2026) = 0.0374 applied to wages (unweighted: population weights not in data)"
+   ],
+   "RI": [
+    0.0,
+    "RI: no local income tax"
+   ],
+   "SC": [
+    0.0,
+    "SC: no local income tax"
+   ],
+   "SD": [
+    0.0,
+    "SD: no local income tax"
+   ],
+   "TN": [
+    0.0,
+    "TN: no local income tax"
+   ],
+   "TX": [
+    0.0,
+    "TX: no local income tax"
+   ],
+   "UT": [
+    0.0,
+    "UT: no local income tax"
+   ],
+   "VA": [
+    0.0,
+    "VA: no local income tax"
+   ],
+   "VT": [
+    0.0,
+    "VT: no local income tax"
+   ],
+   "WA": [
+    0.0,
+    "WA: no local income tax"
+   ],
+   "WI": [
+    0.0,
+    "WI: no local income tax"
+   ],
+   "WV": [
+    0.0,
+    "WV: no local income tax"
+   ],
+   "WY": [
+    0.0,
+    "WY: no local income tax"
+   ]
+  }
+ }
+}

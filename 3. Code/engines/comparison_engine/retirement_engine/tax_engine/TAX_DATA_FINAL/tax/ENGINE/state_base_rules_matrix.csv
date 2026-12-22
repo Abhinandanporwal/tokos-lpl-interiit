@@ -1,0 +1,52 @@
+state,START,ADD,SUB,CREDIT,PART,RATE
+AK,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX
+AL,COMPLETE (audited 15 Nov: Form 40 builds income from its own lines 5-7),NOT APPLICABLE (own tax base),LIST,RULE,RULE,HELD (engine has the rate)
+AR,RULE,NOT APPLICABLE (own tax base),LIST,RULE,RULE,HELD (engine has the rate)
+AZ,RULE,LIST,LIST,PARTIAL: Form 309 (cap) not read,RULE,HELD (engine has the rate)
+CA,RULE,PARTIAL: investor items covered (other-state bond interest); other Schedule CA additions not quoted,PARTIAL: investor items covered (U.S. interest,RULE,RULE,HELD (engine has the rate)
+CO,RULE,LIST,LIST,COMPLETE (audited 14 Nov),RULE,RULE
+CT,RULE,LIST,LIST,RULE,RULE,HELD (engine has the rate)
+DC,RULE,RULE,LIST,RULE (PARTIAL),RULE,HELD (engine has the rate)
+DE,RULE,LIST,LIST,RULE,RULE,HELD (engine has the rate)
+FL,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX
+GA,RULE,COMPLETE (audited 14 Nov),COMPLETE (audited 14 Nov),COMPLETE (audited 14 Nov),COMPLETE (audited 14 Nov),HELD (engine has the rate)
+HI,RULE,COMPLETE (audited 14 Nov),COMPLETE (audited 14 Nov),COMPLETE (audited 14 Nov),PARTIAL: the 2025 Form N-15 instructions are not on disk (the file on disk is the 2024 edition),HELD (engine has the rate)
+IA,RULE,LIST,LIST,RULE,RULE,HELD (engine has the rate)
+ID,RULE,LIST,LIST,RULE (PARTIAL),PARTIAL: Form 43 line 38 Idaho percentage read; the line that applies it to the tax is not read,HELD (engine has the rate)
+IL,RULE,COMPLETE (audited 14 Nov),COMPLETE (audited 14 Nov),COMPLETE (audited 14 Nov),COMPLETE (audited 14 Nov),HELD (engine has the rate)
+IN,RULE,LIST,LIST,PARTIAL: IT-40PNR / Schedule IN credit not available (in.gov blocked),NOTFOUND: IT-40PNR blocked (assumption recorded),HELD (engine has the rate)
+KS,RULE,LIST,LIST,RULE (PARTIAL),COMPLETE (audited 14 Nov),HELD (engine has the rate)
+KY,COMPLETE (audited 14 Nov),LIST,LIST,RULE,COMPLETE (audited 14 Nov),HELD (engine has the rate)
+LA,RULE,COMPLETE (audited 14 Nov),LIST (PARTIAL),RULE,PARTIAL: NPR worksheet lines 1-17 not quoted (lines 18-21 read),HELD (engine has the rate)
+MA,LIST,NOT APPLICABLE (own tax base),LIST,RULE,RULE,HELD (engine has the rate)
+MD,RULE,LIST,LIST,RULE,RULE,HELD (engine has the rate)
+ME,RULE,LIST,LIST,COMPLETE (audited 14 Nov),RULE,HELD (engine has the rate)
+MI,RULE,LIST,PARTIAL: Schedule 1 subtraction list not quoted,COMPLETE (audited 14 Nov),RULE,HELD (engine has the rate)
+MN,RULE,LIST,LIST,LIST,RULE,HELD (engine has the rate)
+MO,RULE,LIST,LIST,COMPLETE (audited 14 Nov),RULE,HELD (engine has the rate)
+MS,LIST,NOT APPLICABLE (own tax base),COMPLETE (audited 14 Nov),RULE,RULE,HELD (engine has the rate)
+MT,RULE,LIST,LIST,RULE,RULE,HELD (engine has the rate)
+NC,COMPLETE (audited 15 Nov),LIST,LIST,COMPLETE (audited 14 Nov),RULE,HELD (engine has the rate)
+ND,RULE,LIST,LIST,COMPLETE (audited 14 Nov),COMPLETE (audited 14 Nov),HELD (engine has the rate)
+NE,RULE,LIST,LIST,RULE,RULE,HELD (engine has the rate)
+NH,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX
+NJ,NOT APPLICABLE (own tax base),NOT APPLICABLE (own tax base),NOT APPLICABLE (own tax base),RULE,RULE,HELD (engine has the rate)
+NM,RULE,LIST,LIST,COMPLETE (audited 14 Nov),PARTIAL: PIT-B allocation rules by income type read; the PIT-B computation lines are not read,HELD (engine has the rate)
+NV,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX
+NY,RULE,COMPLETE (audited 14 Nov),PARTIAL: codes S-201 and later not quoted,PARTIAL: IT-112-R text quotes only the limit that the credit may not take NY tax below the tax without that income; the tax-paid limb is not quoted,COMPLETE (audited 14 Nov),HELD (engine has the rate)
+OH,RULE,LIST,LIST,RULE,PARTIAL: IT NRC Part C credit formula not found,HELD (engine has the rate)
+OK,RULE,LIST,LIST,RULE,RULE,HELD (engine has the rate)
+OR,RULE,PARTIAL: Publication OR-17 addition code list not quoted,RULE (PARTIAL),RULE,COMPLETE (audited 14 Nov),HELD (engine has the rate)
+PA,RULE,NOT APPLICABLE (own tax base),RULE,RULE,RULE,HELD (engine has the rate)
+RI,RULE,LIST,LIST,COMPLETE (audited 14 Nov),COMPLETE (audited 14 Nov),HELD (engine has the rate)
+SC,RULE,LIST,LIST,RULE,RULE,HELD (engine has the rate)
+SD,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX
+TN,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX
+TX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX
+UT,RULE,COMPLETE (audited 14 Nov),COMPLETE (audited 14 Nov),RULE,RULE,HELD (engine has the rate)
+VA,RULE,PARTIAL: Schedule ADJ line 2b onward not quoted,PARTIAL: Schedule ADJ lines 6b to 6d not quoted,RULE,RULE,HELD (engine has the rate)
+VT,RULE,LIST,LIST,PARTIAL: the booklet lists Schedule IN-117 but does not contain it (pages 5 and 10 read),RULE,HELD (engine has the rate)
+WA,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX
+WI,RULE,LIST,LIST,PARTIAL: Schedule OS instructions quote only the home-state limb (credit cannot be more than net tax payable to Wisconsin on the double-taxed income); the tax-paid limb is not quoted,RULE,HELD (engine has the rate)
+WV,LIST,LIST,COMPLETE (audited 14 Nov),LIST,LIST,HELD (engine has the rate)
+WY,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX,NO INCOME TAX

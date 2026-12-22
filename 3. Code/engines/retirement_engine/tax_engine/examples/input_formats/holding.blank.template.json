@@ -1,0 +1,77 @@
+{
+  "holding_id": null,
+  "holding_name": null,
+  "product_type": null,
+  "exposure_class": null,
+  "data_domain": null,
+  "product_ref": {
+    "ticker": null,
+    "cusip": null,
+    "catalog_id": null
+  },
+  "market_value": null,
+  "units": null,
+  "performance_source": {
+    "kind": null,
+    "series_ref": null,
+    "first_date": null,
+    "proxy_label": null,
+    "proxy_reason": null,
+    "distribution_data_tier": null,
+    "data_tier_label": null
+  },
+  "costs": {
+    "expense_ratio_gross": null,
+    "expense_ratio_net": null,
+    "fee_12b1": null,
+    "front_load": null,
+    "cost_to_sell_per_trade": null,
+    "cost_to_sell_pct": null,
+    "expense_source": null
+  },
+  "exit_terms": {
+    "kind": null,
+    "applies_to": null,
+    "anchor_date": null,
+    "end_date": null,
+    "schedule": null,
+    "free_withdrawal_pct": null,
+    "market_value_adjustment": null
+  },
+  "income": {
+    "trailing_yield": null,
+    "ordinary_interest": null,
+    "ordinary_dividend": null,
+    "qualified_dividend": null,
+    "tax_exempt_interest": null,
+    "tax_exempt_issuer_state": null,
+    "treasury_interest": null,
+    "reit_dividend": null,
+    "capital_gain_distribution": null,
+    "return_of_capital": null,
+    "character_source": null
+  },
+  "liquidity": {
+    "sellable": null,
+    "days_to_sell": null,
+    "lockup_end_date": null,
+    "redemption_frequency": null
+  },
+  "tax_flags": {
+    "qsbs": {
+      "flag": null,
+      "issue_date": null,
+      "issuer_gross_assets_at_issue": null
+    },
+    "qof": {
+      "flag": null,
+      "deferred_gain": null,
+      "investment_date": null
+    },
+    "k1_reporting": null,
+    "collectible": null,
+    "foreign_tax_paid": null,
+    "purchased_within_30_days": null
+  },
+  "lots": null
+}

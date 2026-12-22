@@ -1,0 +1,5 @@
+# Cross-engine round trip of the new annuity targets (30 Nov 2026)
+
+Step 1 (in the transition engine's folder, with the synthetic package on): `python roundtrip_step1_transition.py <engines/transition> <out>` writes the post-transition record of seven purchases (life, joint, deferred, CPI-linked, QLAC, FIA, RILA) with their persona and the stated income. Step 2: `python roundtrip_step2_backtest.py <backtest_engine/backtest_engine> <out>`: the back-test must finish every record (status ok). Step 3: `python roundtrip_step3_retirement.py <retirement_engine_V19> <out>`: the first year's annuity income paid must equal the STATED `annual_income_amount` (ratio 1.0000) and the  estimate flag must be absent.
+
+Result of 30 Nov 2026 (laptop, package v2.1): all seven records status ok and written as CI 0.1.1; the back-test finishes all seven (its annuity series flagged synthetic); retirement  pays the stated income for life ($6,009 on $80,000), joint ($5,531), deferred 10 years ($14,453 from age 71.5), CPI-linked ($4,718) and QLAC ($24,663 from age 76.5), ratio 1.0000, no estimate flag; the FIA and the RILA pay no income, as they should.

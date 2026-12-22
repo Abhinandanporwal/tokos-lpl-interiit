@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.venv/
+*.tmp
+results/q36_unknown_paths/stderr.txt
+
+# licensed data extracts and generator output (tools/setup_generator.py rebuilds them)
+external/
+results/generated/
+results/dashboard/
+results/soak*
+results/last_test_run_v.txt
+results/gateway_soak*
+results/catalogue_run.log
+results/hunt_misses*
+results/gateway_cases.log
+results/last_test_run*.txt
+results/soak*
+results/gateway_soak*
+results/dashboard/

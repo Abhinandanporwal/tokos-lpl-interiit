@@ -1,0 +1,47 @@
+{
+  "case": "10",
+  "title": "ACA marketplace and itemized expenses",
+  "passed": true,
+  "checks": {
+    "validation_matches_expected": true,
+    "unresolved_annual_total_not_zero": true,
+    "annual_fields_not_confused_with_diagnostics": true,
+    "gross": true,
+    "deduction": true,
+    "taxable": true,
+    "regular_tax": true,
+    "texas_tax_zero": true,
+    "aca_inputs_not_invented": true,
+    "caller_deductible_total_used_once": true,
+    "raw_components_not_automatically_deductible": true
+  },
+  "expected": {
+    "validation": "complete",
+    "annual_income_tax_total": null,
+    "scope": "Supported numeric diagnostic or explicitly expected coverage refusal.",
+    "deduction_source": "Persona/PARAMETERS.md: use existing itemized total",
+    "gross": "133000",
+    "deduction": "30000",
+    "taxable": "103000",
+    "regular_tax": "17372.000",
+    "policy_fact_ids": [
+      "T-parameters-4..1.0-ordinary_brackets.rate",
+      "T-parameters-4..2.0-ordinary_brackets.rate",
+      "T-parameters-4..3.0-ordinary_brackets.rate",
+      "T-parameters-4..4.0-ordinary_brackets.rate",
+      "T-parameters-4..5.0-ordinary_brackets.rate",
+      "T-parameters-4..6.0-ordinary_brackets.rate",
+      "T-parameters-4..7.0-ordinary_brackets.rate",
+      "T-parameters-4..1.1-ordinary_brackets.up_to_taxable_income",
+      "T-parameters-4..2.1-ordinary_brackets.up_to_taxable_income",
+      "T-parameters-4..3.1-ordinary_brackets.up_to_taxable_income",
+      "T-parameters-4..4.1-ordinary_brackets.up_to_taxable_income",
+      "T-parameters-4..5.1-ordinary_brackets.up_to_taxable_income",
+      "T-parameters-4..6.1-ordinary_brackets.up_to_taxable_income"
+    ]
+  },
+  "actual_regular_tax": "17372.00",
+  "validation": "complete",
+  "finality": "unsupported",
+  "scope": "Expected calculations/refusals only; annual tax coverage remains incomplete."
+}

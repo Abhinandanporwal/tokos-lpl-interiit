@@ -1,0 +1,121 @@
+{
+ "title": "tax facts (all fact tables share these columns)",
+ "columns": [
+  {
+   "name": "fact_id",
+   "description": "unique id: L-<loop record_id> or T-<tax-team table>-<row key>-<param>"
+  },
+  {
+   "name": "source",
+   "description": "loop (verified by the loop's tools) | tax_team (their own files, not verified by the loop)"
+  },
+  {
+   "name": "domain",
+   "description": "federal | state | local"
+  },
+  {
+   "name": "jurisdiction",
+   "description": "FED, a 2-letter state code (DC included) or STATE:Locality (e.g. OH:Akron)"
+  },
+  {
+   "name": "topic_id",
+   "description": "topic of the loop's taxonomy (reference/topics.csv); VER-records are mapped to a topic"
+  },
+  {
+   "name": "topic_group",
+   "description": "domain text of that topic"
+  },
+  {
+   "name": "topic_mapping",
+   "description": "native | mapped_from_VER | mapped_by_table | mapped_by_keyword | unmapped_VER | unmapped (approximate for tax-team keyword mappings)"
+  },
+  {
+   "name": "param",
+   "description": "parameter name as the source gives it (names drift between years and sources: see reference/param_catalog.csv)"
+  },
+  {
+   "name": "filing_status",
+   "description": "see reference/filing_status_vocabulary.csv"
+  },
+  {
+   "name": "condition",
+   "description": "free text that identifies the row inside the parameter (bracket n, age, MAGI band ...)"
+  },
+  {
+   "name": "tax_year",
+   "description": "integer year the document names, or 'undated' for rules that carry no year"
+  },
+  {
+   "name": "record_type",
+   "description": "parameter | table_row | rule_text | definition | negative_finding | calendar_event | category"
+  },
+  {
+   "name": "value_raw",
+   "description": "the value exactly as printed (text)"
+  },
+  {
+   "name": "value_num",
+   "description": "number parsed by the source tool (loop) or by this build (tax team)"
+  },
+  {
+   "name": "unit_raw",
+   "description": "unit field of the source"
+  },
+  {
+   "name": "value_std",
+   "description": "numeric value in unit_std (rates as fractions)"
+  },
+  {
+   "name": "unit_std",
+   "description": "see reference/unit_vocabulary.csv"
+  },
+  {
+   "name": "unit_flag",
+   "description": "non-empty when the unit could not be standardised safely (value_std left empty)"
+  },
+  {
+   "name": "effective_from",
+   "description": "date or empty"
+  },
+  {
+   "name": "effective_to",
+   "description": "date or empty"
+  },
+  {
+   "name": "verification",
+   "description": "loop_verified:<authority class> or the tax team's own label (OFFICIAL, SECONDARY, SOURCE_VERIFIED, STATUTORY, verified_primary, verified_secondary, derived_secondary, unverified)"
+  },
+  {
+   "name": "evidence_id",
+   "description": "loop: record_id in evidence/evidence_loop.csv; tax team: source_id in evidence/evidence_taxteam_sources.csv"
+  },
+  {
+   "name": "n_source_records",
+   "description": "identical facts merged into this row"
+  },
+  {
+   "name": "cell_newest_year",
+   "description": "newest year held for (jurisdiction, topic, param) in this build"
+  },
+  {
+   "name": "older_than_cell_newest",
+   "description": "1 when this row's year is older than cell_newest_year (e.g. a filing status that only has an older value)"
+  },
+  {
+   "name": "older_than_topic_newest",
+   "description": "1 when older than the newest year of the whole (jurisdiction, topic); informational: different parameters come from different documents"
+  },
+  {
+   "name": "is_fallback",
+   "description": "1 when tax_year < 2026 (the latest earlier year was used because no 2026 value was found)"
+  },
+  {
+   "name": "source_value_original",
+   "description": "tax team list/dict values: the original string that was exploded into this row"
+  },
+  {
+   "name": "notes",
+   "description": "source notes (truncated)"
+  }
+ ]
+}

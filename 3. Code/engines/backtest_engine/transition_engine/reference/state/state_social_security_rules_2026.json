@@ -1,0 +1,646 @@
+{
+ "dataset_id": "state_social_security_rules_2026",
+ "format_version": 1,
+ "law_year": 2026,
+ "note": "Built by tools/apply_ss_rules.py from TAX_DATA_FINAL/tax/ENGINE/current_values.csv and the provisions of state_income_tax_2026.json. See the tool for the actions.",
+ "states": {
+  "AK": {
+   "action": "no_tax",
+   "data_codes": [
+    "no_state_individual_income_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E031926"
+   ]
+  },
+  "AL": {
+   "action": "subtract",
+   "data_codes": [
+    "social_security_exempt_from_state_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033638"
+   ]
+  },
+  "AR": {
+   "action": "subtract",
+   "data_codes": [
+    "social_security_exempt_from_state_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033639"
+   ]
+  },
+  "AZ": {
+   "action": "subtract",
+   "data_codes": [
+    "social_security_exempt_from_state_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033640"
+   ]
+  },
+  "CA": {
+   "action": "subtract",
+   "data_codes": [
+    "exempt_in_2025"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E032065"
+   ]
+  },
+  "CO": {
+   "action": "colorado_age_rule",
+   "age_55_64_limits": {
+    "mfj": "95000.0",
+    "single": "75000.0"
+   },
+   "cap_above_limit": "20000.0",
+   "conditional_minimum_age": 55,
+   "data_codes": [
+    "social_security_exempt_if_all_filers_at_or_above_age"
+   ],
+   "engine_record_fully_exempt": false,
+   "limit_row_ids": [
+    "E000603",
+    "E034329",
+    "E034330",
+    "E034331"
+   ],
+   "minimum_age": 65,
+   "row_ids": [
+    "E034321"
+   ],
+   "worksheet_source": "DR 0104 booklet 2025, Social Security subtraction (line 3), taxpayers 55 to 64, read 21 Nov 2026"
+  },
+  "CT": {
+   "action": "worksheet_ct",
+   "data_codes": [
+    "social_security_conditional_not_modelled"
+   ],
+   "engine_record_fully_exempt": false,
+   "limit_row_ids": [
+    "E034332",
+    "E034333",
+    "E034334",
+    "E034335",
+    "E034336"
+   ],
+   "limits": {
+    "hoh": "100000.0",
+    "mfj": "100000.0",
+    "mfs": "75000.0",
+    "qss": "100000.0",
+    "single": "75000.0"
+   },
+   "rate": "0.25",
+   "row_ids": [
+    "E034322"
+   ],
+   "worksheet_source": "Form CT-1040 instructions (Rev. 12/25), Line 41 and the Social Security Benefit Adjustment Worksheet, read 21 Nov 2026"
+  },
+  "DC": {
+   "action": "subtract",
+   "data_codes": [
+    "subtract_federally_taxed_social_security"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033641"
+   ]
+  },
+  "DE": {
+   "action": "subtract",
+   "data_codes": [
+    "social_security_exempt_from_state_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033642"
+   ]
+  },
+  "FL": {
+   "action": "no_tax",
+   "data_codes": [
+    "no_state_individual_income_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E032195"
+   ]
+  },
+  "GA": {
+   "action": "subtract",
+   "data_codes": [
+    "subtract_federally_taxed_social_security"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033643"
+   ]
+  },
+  "HI": {
+   "action": "subtract",
+   "data_codes": [
+    "social_security_exempt_from_state_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033644"
+   ]
+  },
+  "IA": {
+   "action": "subtract",
+   "data_codes": [
+    "social_security_exempt_from_state_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033645"
+   ]
+  },
+  "ID": {
+   "action": "subtract",
+   "data_codes": [
+    "subtract_federally_taxed_social_security"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033646"
+   ]
+  },
+  "IL": {
+   "action": "subtract",
+   "data_codes": [
+    "federally_taxed_portion_subtracted"
+   ],
+   "engine_record_fully_exempt": true,
+   "row_ids": [
+    "E032404"
+   ]
+  },
+  "IN": {
+   "action": "subtract",
+   "data_codes": [
+    "social_security_exempt_from_state_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033647"
+   ]
+  },
+  "KS": {
+   "action": "subtract",
+   "data_codes": [],
+   "engine_record_fully_exempt": true,
+   "row_ids": []
+  },
+  "KY": {
+   "action": "subtract",
+   "data_codes": [
+    "social_security_exempt_from_state_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033648"
+   ]
+  },
+  "LA": {
+   "action": "subtract",
+   "data_codes": [
+    "subtract_federally_taxed_social_security"
+   ],
+   "engine_record_fully_exempt": true,
+   "row_ids": [
+    "E033649"
+   ]
+  },
+  "MA": {
+   "action": "subtract",
+   "data_codes": [
+    "social_security_exempt_from_state_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033650"
+   ]
+  },
+  "MD": {
+   "action": "subtract",
+   "data_codes": [
+    "social_security_exempt_from_state_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033651"
+   ]
+  },
+  "ME": {
+   "action": "subtract",
+   "data_codes": [
+    "subtract_federally_taxed_social_security"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033652"
+   ]
+  },
+  "MI": {
+   "action": "subtract",
+   "data_codes": [
+    "subtract_federally_taxed_social_security"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033653"
+   ]
+  },
+  "MN": {
+   "action": "worksheet_mn",
+   "alternative_base": {
+    "hoh": "69250.0",
+    "mfj": "88630.0",
+    "mfs": "44315.0",
+    "qss": "88630.0",
+    "single": "69250.0"
+   },
+   "alternative_max": {
+    "hoh": "4560.0",
+    "mfj": "5840.0",
+    "mfs": "2920.0",
+    "qss": "5840.0",
+    "single": "4560.0"
+   },
+   "constants": {
+    "alternative_rate": "0.20",
+    "divisor": "4000",
+    "divisor_married_separate": "2000",
+    "max_steps": "10",
+    "step_rate": "0.10"
+   },
+   "constants_source": "the printed worksheet (steps 4, 5 and 22), not table rows",
+   "data_codes": [
+    "social_security_conditional_not_modelled"
+   ],
+   "engine_record_fully_exempt": false,
+   "limit_row_ids": [
+    "E005124",
+    "E005126",
+    "E005128",
+    "E005130",
+    "E005132",
+    "E005134",
+    "E005135",
+    "E005136",
+    "E005137",
+    "E005138",
+    "E034337",
+    "E034338",
+    "E034339",
+    "E034340",
+    "E034341"
+   ],
+   "row_ids": [
+    "E034323"
+   ],
+   "thresholds": {
+    "hoh": "86410.0",
+    "mfj": "110780.0",
+    "mfs": "55390.0",
+    "qss": "110780.0",
+    "single": "86410.0"
+   },
+   "worksheet_source": "Schedule M1M 2026 draft, line 14 and the Worksheet for line 14 (steps 1 to 30), read 21 Nov 2026"
+  },
+  "MO": {
+   "action": "subtract",
+   "data_codes": [
+    "social_security_exempt_from_state_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E034317"
+   ]
+  },
+  "MS": {
+   "action": "subtract",
+   "data_codes": [
+    "social_security_exempt_from_state_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033654"
+   ]
+  },
+  "MT": {
+   "action": "taxed_as_federal",
+   "data_codes": [
+    "social_security_taxed_as_federal"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E034319"
+   ]
+  },
+  "NC": {
+   "action": "subtract",
+   "data_codes": [
+    "social_security_exempt_from_state_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033655"
+   ]
+  },
+  "ND": {
+   "action": "subtract",
+   "data_codes": [
+    "social_security_exempt_from_state_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E034314"
+   ]
+  },
+  "NE": {
+   "action": "subtract",
+   "data_codes": [
+    "social_security_exempt_from_state_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E034315"
+   ]
+  },
+  "NH": {
+   "action": "no_tax",
+   "data_codes": [
+    "no_state_individual_income_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E032704"
+   ]
+  },
+  "NJ": {
+   "action": "subtract",
+   "data_codes": [
+    "social_security_exempt_from_state_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033656"
+   ]
+  },
+  "NM": {
+   "action": "subtract_if_agi_at_or_below_limit",
+   "data_codes": [
+    "social_security_exempt_if_federal_agi_at_or_below_limit"
+   ],
+   "engine_record_fully_exempt": false,
+   "limit_row_ids": [
+    "E034324",
+    "E034325",
+    "E034326",
+    "E034327",
+    "E034328"
+   ],
+   "limits": {
+    "hoh": "150000.0",
+    "mfj": "150000.0",
+    "mfs": "75000.0",
+    "qss": "150000.0",
+    "single": "100000.0"
+   },
+   "row_ids": [
+    "E034320"
+   ]
+  },
+  "NV": {
+   "action": "no_tax",
+   "data_codes": [
+    "no_state_individual_income_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E032902"
+   ]
+  },
+  "NY": {
+   "action": "subtract",
+   "data_codes": [
+    "federally_taxed_portion_subtracted"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E032957"
+   ]
+  },
+  "OH": {
+   "action": "subtract",
+   "data_codes": [
+    "subtract_federally_taxed_social_security"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033657"
+   ]
+  },
+  "OK": {
+   "action": "subtract",
+   "data_codes": [
+    "subtract_federally_taxed_social_security"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033658"
+   ]
+  },
+  "OR": {
+   "action": "subtract",
+   "data_codes": [
+    "social_security_exempt_from_state_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033659"
+   ]
+  },
+  "PA": {
+   "action": "subtract",
+   "data_codes": [
+    "social_security_exempt_from_state_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033660"
+   ]
+  },
+  "RI": {
+   "action": "ri_fra_cliff",
+   "data_codes": [],
+   "engine_record_fully_exempt": false,
+   "full_retirement_age": 67,
+   "limit_row_ids": [
+    "E007697",
+    "E007699",
+    "E007701",
+    "E007704"
+   ],
+   "limits": {
+    "hoh": "107000.0",
+    "mfj": "133750.0",
+    "mfs": "107000.0",
+    "qss": "133750.0",
+    "single": "107000.0"
+   },
+   "row_ids": [],
+   "worksheet_source": "Rhode Island Retirement Income Guide (Publication 2025-01) section 3 and the 2025 RI-1040 instructions (line 1s), NBER copies, read 21 Nov 2026"
+  },
+  "SC": {
+   "action": "subtract",
+   "data_codes": [
+    "social_security_exempt_from_state_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033661"
+   ]
+  },
+  "SD": {
+   "action": "no_tax",
+   "data_codes": [
+    "no_state_individual_income_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033138"
+   ]
+  },
+  "TN": {
+   "action": "no_tax",
+   "data_codes": [
+    "no_state_individual_income_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033198"
+   ]
+  },
+  "TX": {
+   "action": "no_tax",
+   "data_codes": [
+    "no_state_individual_income_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033258"
+   ]
+  },
+  "UT": {
+   "action": "credit_in_state_calculator",
+   "data_codes": [
+    "social_security_conditional_not_modelled"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E034345"
+   ],
+   "worksheet_source": "Utah TC-40 2025 instructions, Social Security Credit Worksheet (code AH), NBER copy, read 21 Nov 2026"
+  },
+  "VA": {
+   "action": "subtract",
+   "data_codes": [
+    "subtract_federally_taxed_social_security"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033662"
+   ]
+  },
+  "VT": {
+   "action": "worksheet_vt",
+   "data_codes": [
+    "social_security_conditional_not_modelled"
+   ],
+   "engine_record_fully_exempt": false,
+   "full_below": {
+    "hoh": "55000",
+    "mfj": "70000",
+    "mfs": "55000",
+    "qss": "55000",
+    "single": "55000"
+   },
+   "limit_row_ids": [
+    "E034359",
+    "E034360",
+    "E034361",
+    "E034362",
+    "E034363",
+    "E034364",
+    "E034365",
+    "E034366",
+    "E034367",
+    "E034368",
+    "E034369"
+   ],
+   "row_ids": [
+    "E034358"
+   ],
+   "width": "10000",
+   "worksheet_source": "Vermont income tax booklet 2025, Schedule IN-112 Retirement Income Exemption worksheet (NBER copy), read 21 Nov 2026",
+   "zero_at": {
+    "hoh": "65000",
+    "mfj": "80000",
+    "mfs": "65000",
+    "qss": "65000",
+    "single": "65000"
+   }
+  },
+  "WA": {
+   "action": "no_tax",
+   "data_codes": [
+    "no_state_individual_income_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E034318"
+   ]
+  },
+  "WI": {
+   "action": "subtract",
+   "data_codes": [
+    "subtract_federally_taxed_social_security"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033663"
+   ]
+  },
+  "WV": {
+   "action": "subtract",
+   "data_codes": [
+    "social_security_exempt_from_state_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E034316"
+   ]
+  },
+  "WY": {
+   "action": "no_tax",
+   "data_codes": [
+    "no_state_individual_income_tax"
+   ],
+   "engine_record_fully_exempt": false,
+   "row_ids": [
+    "E033441"
+   ]
+  }
+ }
+}

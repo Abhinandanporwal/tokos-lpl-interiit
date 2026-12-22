@@ -1,0 +1,36 @@
+{
+  "_note": "CASE A: events path. Single filer, 2026. Edit anything below, then run: python -B tools/manual_check.py manual_test/my_cases/A_events",
+  "mode": "events",
+  "event_year": 2026,
+
+  "opening_lots": [
+    {"lot_id": "AAA-1", "owner_id": "me", "account_id": "brk", "asset_id": "AAA", "units": "100", "basis": "5000", "acquisition_date": "2023-03-15", "how_acquired": "purchase"},
+    {"lot_id": "AAA-2", "owner_id": "me", "account_id": "brk", "asset_id": "AAA", "units": "100", "basis": "8000", "acquisition_date": "2026-02-10", "how_acquired": "purchase"},
+    {"lot_id": "BBB-1", "owner_id": "me", "account_id": "brk", "asset_id": "BBB", "units": "60",  "basis": "6000", "acquisition_date": "2025-01-10", "how_acquired": "purchase"}
+  ],
+
+  "events": [
+    {"event_id": "S1", "event_type": "sale", "owner_id": "me", "account_id": "brk", "asset_id": "AAA", "effective_date": "2026-06-01", "units": "150", "gross_proceeds": "18000", "eligible_selling_cost": "30", "note": "sell 150 AAA: FIFO takes all of AAA-1, then 50 of AAA-2; 30 selling cost"},
+    {"event_id": "N1", "event_type": "annuity_withdrawal", "owner_id": "me", "account_id": "ANN1", "effective_date": "2026-07-01", "kind": "withdrawal", "amount_received": "2000", "contract_value_before": "15000", "investment_in_contract_before": "12000", "note": "annuity withdrawal, income comes out first"},
+    {"event_id": "S2", "event_type": "sale", "owner_id": "me", "account_id": "brk", "asset_id": "BBB", "effective_date": "2026-09-10", "units": "60", "gross_proceeds": "4200", "note": "loss sale of all 60 BBB"},
+    {"event_id": "P1", "event_type": "purchase", "owner_id": "me", "account_id": "brk", "asset_id": "BBB", "effective_date": "2026-09-25", "lot_id": "BBB-2", "units": "30", "gross_amount": "1500", "note": "re-buy 30 BBB 15 days later: a partial wash sale"},
+    {"event_id": "D1", "event_type": "distribution", "owner_id": "me", "account_id": "brk", "asset_id": "AAA", "effective_date": "2026-10-15", "tax_bucket": "taxable", "components": [{"character": "qualified_dividend", "amount": "400"}, {"character": "ordinary_dividend", "amount": "150"}], "note": "cash dividend, no reinvestment"},
+    {"event_id": "S3", "event_type": "sale", "owner_id": "me", "account_id": "brk", "asset_id": "BBB", "effective_date": "2026-12-01", "units": "20", "gross_proceeds": "1300", "note": "sell 20 of the replacement lot BBB-2"},
+    {"event_id": "I1", "event_type": "ira_distribution", "owner_id": "me", "account_id": "ALL_TRAD_IRA", "effective_date": "2026-12-31", "distributions": "5000", "conversions": "0", "year_end_value": "45000", "basis": "10000", "note": "IRA withdrawal with after-tax basis: Form 8606 pro rata"}
+  ],
+
+  "household": {
+    "event_income_disjoint": true,
+    "return_scope_id": "manual-case-a",
+    "filing_status": "single",
+    "coverage": {"start_date": "2026-01-01", "end_date": "2026-12-31", "owners": ["me"], "accounts": ["brk", "ANN1", "ALL_TRAD_IRA"], "income_sources": ["earnings", "capital"], "complete": true, "source_id": "my-coverage"},
+    "wash_status": {"coverage_start": "2025-11-01", "coverage_end": "2027-02-01", "source_id": "my-wash-coverage"},
+    "prior_carryovers": {"short": "0", "long": "0", "source_id": "my-prior-return"},
+    "income": {"noncapital_income": "100000", "adjustments": "0", "qualified_dividends": "0", "scope_supported": true, "source_id": "my-income"},
+    "deduction": {"method": "basic_standard", "eligible": true, "itemized_amount": null, "source_id": "my-deduction"},
+    "tax_computation": {"rate_schedule_applicable": true, "worksheet_applicable": true, "source_id": "my-worksheet"},
+    "niit": {"applicability": "not_applicable", "magi": null, "investment_income": null, "source_id": "my-niit"},
+    "credits": {"nonrefundable_eligible": "0", "source_id": "my-credits"},
+    "other_taxes": {"pre_credit": "0", "post_credit_excluding_niit": "0", "complete": true, "source_id": "my-other-taxes"}
+  }
+}

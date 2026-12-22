@@ -1,0 +1,121 @@
+{
+ "year_basis": 2026,
+ "std": {
+  "single": 0,
+  "mfj": 0,
+  "hoh": 0
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 1000,
+  "mfj": 2000,
+  "dependent": 1500
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 1000,
+  "extra_if_agi_below": {
+   "amount": 500,
+   "agi": 40000
+  }
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "taxable",
+  "ira": "taxable",
+  "tiers": [],
+  "covers": [],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-IN-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "statewide_default",
+  "base": "state_taxable"
+ },
+ "src": {
+  "rate": [
+   "https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/ (2026: 2.95%)"
+  ],
+  "personal": [
+   "https://www.in.gov/dor/files/ib26.pdf ($1,000 per exemption, $1,000 if 65+, $500 more if 65+ and FAGI < $40,000; $1,500 dependent child)"
+  ],
+  "ss": [
+   "https://www.in.gov/dor/files/ib26.pdf (SS deducted)"
+  ],
+  "local": [
+   "https://www.in.gov/dor/files/ib26.pdf (county tax owed by every resident on 1 Jan)"
+  ]
+ },
+ "unverified": [],
+ "notes": [
+  "Pensions and IRA distributions are taxable (ib26 'Taxable income includes pensions')."
+ ],
+ "state": "IN",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0,
+    0.0295
+   ]
+  ],
+  "mfj": [
+   [
+    0,
+    0.0295
+   ]
+  ],
+  "hoh": [
+   [
+    0,
+    0.0295
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.0295
+    ]
+   ]
+  },
+  "mfj": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.0295
+    ]
+   ]
+  },
+  "hoh": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.0295
+    ]
+   ],
+   "note": "hoh uses the single override"
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": []
+}

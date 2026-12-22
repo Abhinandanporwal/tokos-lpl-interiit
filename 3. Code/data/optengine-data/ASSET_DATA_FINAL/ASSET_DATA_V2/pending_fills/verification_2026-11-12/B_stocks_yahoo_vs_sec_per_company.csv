@@ -1,0 +1,502 @@
+product_id,sec_cik,yahoo_dividends_in_window,status,sec_fiscal_years,fiscal_years_compared,fiscal_years_within_1pct,median_rel_diff_annual,sec_quarters,sec_quarters_matched_by_a_yahoo_payment,verdict
+A,1090872,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+AAPL,320193,39,compared,10,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+ABBV,1551152,40,compared,9,9,9,0.0000,33,33,CONFIRMED: every fiscal year within 1% of the SEC figure
+ABNB,1559720,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+ABT,1800,40,compared,4,4,4,0.0000,18,18,CONFIRMED: every fiscal year within 1% of the SEC figure
+ACGL,947484,1,compared,2,2,1,0.5000,0,0,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+ACN,1467373,32,compared,9,8,8,0.0000,26,25,CONFIRMED: every fiscal year within 1% of the SEC figure
+ADBE,796343,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+ADI,6281,40,compared,9,9,9,0.0000,33,33,CONFIRMED: every fiscal year within 1% of the SEC figure
+ADM,7084,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+ADP,8670,40,compared,10,9,9,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+ADSK,769397,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+AEE,1002910,40,compared,9,9,9,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+AEP,4904,40,compared,9,9,9,0.0000,31,31,CONFIRMED: every fiscal year within 1% of the SEC figure
+AES,874761,40,compared,9,9,9,0.0012,39,38,CONFIRMED: every fiscal year within 1% of the SEC figure
+AFL,4977,40,compared,7,7,7,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+AIG,5272,40,compared,7,7,6,0.0000,21,21,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+AIZ,1267238,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+AJG,354190,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+AKAM,1086222,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+ALAB,1736297,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+ALB,915913,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+ALGN,1097149,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+ALL,899051,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+ALLE,1579241,38,compared,9,9,8,0.0000,30,30,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+ALNY,1178670,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+AMAT,6951,40,compared,9,9,8,0.0000,39,38,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+AMCR,1748790,36,compared,10,9,7,0.0030,24,24,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+AMD,2488,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+AME,1037868,40,compared,3,3,3,0.0000,34,34,CONFIRMED: every fiscal year within 1% of the SEC figure
+AMGN,318154,40,compared,9,9,9,0.0000,39,39,CONFIRMED: every fiscal year within 1% of the SEC figure
+AMP,820027,40,compared,1,1,1,0.0000,24,24,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+AMZN,1018724,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+ANET,1596532,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+AON,315293,39,compared,9,9,7,0.0000,30,29,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+AOS,91142,40,compared,9,9,9,0.0000,34,34,CONFIRMED: every fiscal year within 1% of the SEC figure
+APA,1841666,40,compared,7,7,7,0.0000,22,22,CONFIRMED: every fiscal year within 1% of the SEC figure
+APD,2969,40,compared,9,9,9,0.0000,33,33,CONFIRMED: every fiscal year within 1% of the SEC figure
+APH,820313,40,compared,9,9,9,0.0000,39,39,CONFIRMED: every fiscal year within 1% of the SEC figure
+APO,1858681,40,compared,6,6,6,0.0000,19,19,CONFIRMED: every fiscal year within 1% of the SEC figure
+APP,1751008,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+APTV,1521332,11,compared,4,4,3,0.0000,13,13,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+ARE,1035443,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+ARES,1176948,42,compared,4,4,3,0.0011,24,22,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+ARM,1973239,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+ASML,937966,27,no dividend-per-share fact in the SEC frames,,,,,,
+ATO,731802,40,compared,9,9,9,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+AVGO,1730168,40,compared,9,9,8,0.0000,34,34,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+AVY,8818,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+AWK,1410636,39,compared,9,9,9,0.0000,38,38,CONFIRMED: every fiscal year within 1% of the SEC figure
+AXON,1069183,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+AXP,4962,40,compared,9,9,9,0.0000,34,34,CONFIRMED: every fiscal year within 1% of the SEC figure
+AZO,866787,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+BA,12927,13,compared,3,3,3,0.0000,9,8,CONFIRMED: every fiscal year within 1% of the SEC figure
+BAC,70858,40,compared,9,9,9,0.0000,17,17,CONFIRMED: every fiscal year within 1% of the SEC figure
+BALL,9389,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+BAX,10456,40,compared,9,9,9,0.0000,33,33,CONFIRMED: every fiscal year within 1% of the SEC figure
+BBY,764478,40,compared,10,9,9,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+BDX,10795,40,compared,9,9,9,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+BE,1664703,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+BEN,38777,40,compared,10,10,10,0.0000,29,28,CONFIRMED: every fiscal year within 1% of the SEC figure
+BG,1996862,40,compared,5,5,5,0.0000,14,14,CONFIRMED: every fiscal year within 1% of the SEC figure
+BIIB,875045,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+BKNG,1075531,11,compared,2,2,0,0.8362,3,3,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+BKR,1701605,41,no dividend-per-share fact in the SEC frames,,,,,,
+BLK,2012383,40,compared,4,4,4,0.0000,10,10,CONFIRMED: every fiscal year within 1% of the SEC figure
+BMY,14272,40,compared,9,9,9,0.0000,34,34,CONFIRMED: every fiscal year within 1% of the SEC figure
+BNY,1390777,42,compared,9,9,9,0.0000,36,36,CONFIRMED: every fiscal year within 1% of the SEC figure
+BR,1383312,40,compared,10,9,9,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+BRK-B,1067983,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+BRO,79282,40,compared,9,9,6,0.0089,30,30,CLOSE: every fiscal year within 5%
+BSX,885725,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+BX,1393818,40,compared,9,9,9,0.0000,33,33,CONFIRMED: every fiscal year within 1% of the SEC figure
+BXP,1037540,40,compared,1,1,1,0.0000,7,7,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+C,831001,40,compared,0,0,0,,36,36,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+CAH,721371,40,compared,10,9,9,0.0020,27,27,CONFIRMED: every fiscal year within 1% of the SEC figure
+CARR,1783180,26,compared,6,6,6,0.0000,7,1,CONFIRMED: every fiscal year within 1% of the SEC figure
+CASY,726958,40,compared,7,6,6,0.0000,22,22,CONFIRMED: every fiscal year within 1% of the SEC figure
+CAT,18230,40,compared,9,9,9,0.0000,10,0,CONFIRMED: every fiscal year within 1% of the SEC figure
+CB,896159,38,compared,4,4,3,0.0000,17,17,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+CBOE,1374310,38,compared,9,9,8,0.0000,27,26,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+CBRE,1138118,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+CCEP,1650107,22,no dividend-per-share fact in the SEC frames,,,,,,
+CCI,1051470,40,compared,9,9,9,0.0000,39,39,CONFIRMED: every fiscal year within 1% of the SEC figure
+CCL,815097,18,compared,2,2,2,0.0000,16,16,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+CDNS,813672,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+CDW,1402057,40,compared,9,9,9,0.0000,32,32,CONFIRMED: every fiscal year within 1% of the SEC figure
+CEG,1868275,19,compared,4,4,0,2.6521,14,14,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+CF,1324404,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+CFG,759944,40,compared,9,9,9,0.0000,31,31,CONFIRMED: every fiscal year within 1% of the SEC figure
+CHD,313927,40,compared,9,9,9,0.0019,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+CHRW,1043277,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+CHTR,1091667,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+CI,1739940,27,compared,9,9,9,0.0000,25,25,CONFIRMED: every fiscal year within 1% of the SEC figure
+CIEN,936395,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+CINF,20286,41,compared,9,9,9,0.0000,16,16,CONFIRMED: every fiscal year within 1% of the SEC figure
+CL,21665,40,compared,9,9,8,0.0000,30,22,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+CLX,21076,40,compared,9,8,8,0.0000,34,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+CMCSA,1166691,40,compared,9,9,9,0.0000,34,34,CONFIRMED: every fiscal year within 1% of the SEC figure
+CME,1156375,49,compared,9,9,8,0.0000,28,28,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+CMG,1058090,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+CMI,26172,40,compared,9,9,9,0.0000,39,39,CONFIRMED: every fiscal year within 1% of the SEC figure
+CMS,811156,40,compared,9,9,9,0.0010,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+CNC,1071739,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+CNP,1130310,40,compared,7,7,6,0.0000,18,18,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+COF,927628,39,compared,1,1,1,0.0000,39,39,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+COHR,820318,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+COIN,1679788,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+COO,711404,14,compared,7,7,4,0.0000,10,10,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+COP,1163165,47,compared,9,9,6,0.0000,30,27,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+COR,1140859,52,compared,9,9,5,0.0000,30,30,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+COST,909832,43,compared,7,6,6,0.0000,22,21,CONFIRMED: every fiscal year within 1% of the SEC figure
+CPAY,1175454,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+CPRT,900075,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+CPT,906345,40,compared,9,9,9,0.0000,31,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+CRH,849395,25,compared,5,5,1,0.2632,11,11,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+CRL,1100682,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+CRM,1108524,11,compared,0,0,0,,10,10,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+CRWD,1535527,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+CRWV,1769628,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+CSCO,858877,40,compared,10,9,9,0.0000,33,33,CONFIRMED: every fiscal year within 1% of the SEC figure
+CSGP,1057352,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+CSX,277948,40,compared,9,9,8,0.0000,30,30,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+CTAS,723254,27,compared,10,9,9,0.0000,23,23,CONFIRMED: every fiscal year within 1% of the SEC figure
+CTSH,1058290,38,compared,8,8,8,0.0000,27,27,CONFIRMED: every fiscal year within 1% of the SEC figure
+CVNA,1690820,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+CVS,64803,40,compared,9,9,9,0.0000,37,37,CONFIRMED: every fiscal year within 1% of the SEC figure
+CVX,93410,40,compared,7,7,7,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+D,715957,40,compared,9,9,9,0.0005,37,34,CONFIRMED: every fiscal year within 1% of the SEC figure
+DAL,27904,27,compared,7,7,7,0.0015,18,18,CONFIRMED: every fiscal year within 1% of the SEC figure
+DASH,1792789,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+DD,1666700,40,compared,9,9,6,0.0000,25,17,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+DDOG,1561550,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+DE,315189,40,compared,9,9,9,0.0000,34,34,CONFIRMED: every fiscal year within 1% of the SEC figure
+DECK,910521,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+DELL,1571996,19,compared,4,4,4,0.0000,17,17,CONFIRMED: every fiscal year within 1% of the SEC figure
+DG,29534,40,compared,10,9,9,0.0000,39,39,CONFIRMED: every fiscal year within 1% of the SEC figure
+DGX,1022079,40,compared,1,1,1,0.0000,39,39,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+DHI,882184,40,compared,9,9,9,0.0000,38,38,CONFIRMED: every fiscal year within 1% of the SEC figure
+DHR,313616,40,no dividend-per-share fact in the SEC frames,,,,,,
+DIS,1744489,13,compared,2,2,2,0.0000,11,11,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+DLTR,935703,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+DOV,29905,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+DOW,1751788,30,compared,9,9,7,0.0000,24,24,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+DPZ,1286681,40,compared,10,9,9,0.0000,34,34,CONFIRMED: every fiscal year within 1% of the SEC figure
+DRI,940944,38,compared,10,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+DTE,936340,40,compared,9,9,9,0.0006,19,10,CONFIRMED: every fiscal year within 1% of the SEC figure
+DUK,1326160,40,compared,9,9,9,0.0000,15,15,CONFIRMED: every fiscal year within 1% of the SEC figure
+DVA,927066,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+DVN,1090012,41,compared,0,0,0,,39,38,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+DXCM,1093557,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+EBAY,1065088,31,no dividend-per-share fact in the SEC frames,,,,,,
+ECHO,1415404,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+ECL,31462,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+ED,1047862,40,compared,8,8,8,0.0000,31,31,CONFIRMED: every fiscal year within 1% of the SEC figure
+EFX,33185,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+EG,1095073,37,compared,9,9,7,0.0000,30,30,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+EIX,827052,40,compared,9,9,9,0.0006,34,34,CONFIRMED: every fiscal year within 1% of the SEC figure
+EL,1001250,39,compared,10,9,9,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+ELV,1156039,40,compared,7,7,7,0.0000,39,39,CONFIRMED: every fiscal year within 1% of the SEC figure
+EME,105634,40,compared,9,9,9,0.0000,39,39,CONFIRMED: every fiscal year within 1% of the SEC figure
+EMR,32604,39,compared,10,10,10,0.0000,39,39,CONFIRMED: every fiscal year within 1% of the SEC figure
+EOG,821189,47,compared,9,9,9,0.0000,29,24,CONFIRMED: every fiscal year within 1% of the SEC figure
+EQT,33213,33,compared,8,8,8,0.0000,25,25,CONFIRMED: every fiscal year within 1% of the SEC figure
+ERIE,922621,41,no dividend-per-share fact in the SEC frames,,,,,,
+ES,72741,40,compared,9,9,9,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+ESS,920522,40,compared,9,9,9,0.0000,32,32,CONFIRMED: every fiscal year within 1% of the SEC figure
+ETN,1551182,38,compared,9,9,7,0.0000,30,30,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+ETR,65984,39,compared,9,9,9,0.0000,28,28,CONFIRMED: every fiscal year within 1% of the SEC figure
+EVRG,1711269,40,compared,9,9,9,0.0000,26,26,CONFIRMED: every fiscal year within 1% of the SEC figure
+EW,1099800,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+EXC,1109357,40,compared,9,9,9,0.0013,28,28,CONFIRMED: every fiscal year within 1% of the SEC figure
+EXE,895126,22,compared,0,0,0,,16,16,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+EXPD,746515,20,compared,9,9,9,0.0000,5,5,CONFIRMED: every fiscal year within 1% of the SEC figure
+EXPE,1324424,21,compared,5,5,5,0.0000,17,17,CONFIRMED: every fiscal year within 1% of the SEC figure
+F,37996,34,compared,9,9,9,0.0000,25,25,CONFIRMED: every fiscal year within 1% of the SEC figure
+FANG,1539838,34,compared,8,8,6,0.0000,32,32,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+FAST,815556,42,compared,9,9,9,0.0000,39,39,CONFIRMED: every fiscal year within 1% of the SEC figure
+FCX,831259,31,compared,7,7,7,0.0000,26,26,CONFIRMED: every fiscal year within 1% of the SEC figure
+FDS,1013237,40,compared,0,0,0,,20,20,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+FDX,1048911,40,compared,10,9,9,0.0000,30,23,CONFIRMED: every fiscal year within 1% of the SEC figure
+FDXF,2082247,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+FE,1031296,40,compared,9,9,8,0.0000,37,37,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+FER,1468522,18,no dividend-per-share fact in the SEC frames,,,,,,
+FERG,2011641,27,compared,4,4,4,0.0000,11,11,CONFIRMED: every fiscal year within 1% of the SEC figure
+FFIV,1048695,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+FICO,814547,2,no dividend-per-share fact in the SEC frames,,,,,,
+FIS,1136893,40,compared,9,9,9,0.0000,30,28,CONFIRMED: every fiscal year within 1% of the SEC figure
+FISV,798354,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+FITB,35527,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+FIX,1035983,39,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+FLEX,866374,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+FOXA,1754301,16,no dividend-per-share fact in the SEC frames,,,,,,
+FRT,34903,40,compared,9,9,9,0.0000,27,27,CONFIRMED: every fiscal year within 1% of the SEC figure
+FSLR,1274494,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+FTNT,1262039,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+FTV,1659166,40,compared,7,7,7,0.0000,37,37,CONFIRMED: every fiscal year within 1% of the SEC figure
+GD,40533,40,compared,0,0,0,,30,30,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+GDDY,1609711,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+GE,40545,40,compared,9,9,9,0.0000,37,36,CONFIRMED: every fiscal year within 1% of the SEC figure
+GEHC,1932393,15,compared,3,3,3,0.0000,10,8,CONFIRMED: every fiscal year within 1% of the SEC figure
+GEN,849399,41,compared,10,9,9,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+GEV,1996810,8,compared,2,2,2,0.0000,5,4,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+GILD,882095,40,compared,9,9,9,0.0000,36,36,CONFIRMED: every fiscal year within 1% of the SEC figure
+GIS,40704,40,compared,10,9,9,0.0000,32,25,CONFIRMED: every fiscal year within 1% of the SEC figure
+GL,320335,40,compared,9,9,9,0.0000,30,28,CONFIRMED: every fiscal year within 1% of the SEC figure
+GLW,24741,40,compared,9,9,9,0.0000,24,18,CONFIRMED: every fiscal year within 1% of the SEC figure
+GM,1467858,31,compared,8,8,8,0.0000,23,23,CONFIRMED: every fiscal year within 1% of the SEC figure
+GNRC,1474735,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+GOOG,1652044,10,compared,2,2,2,0.0000,8,8,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+GOOGL,1652044,10,compared,2,2,2,0.0000,8,8,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+GPC,40987,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+GPN,1123360,39,compared,9,9,8,0.0000,28,28,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+GRMN,1121788,40,compared,7,7,4,0.0000,5,0,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+GS,886982,40,compared,9,9,9,0.0000,31,31,CONFIRMED: every fiscal year within 1% of the SEC figure
+GWW,277135,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+HAL,45012,40,compared,8,8,8,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+HAS,46080,39,compared,9,9,9,0.0000,34,34,CONFIRMED: every fiscal year within 1% of the SEC figure
+HBAN,49196,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+HCA,860730,34,compared,8,8,7,0.0000,33,32,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+HD,354950,40,compared,10,9,9,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+HIG,874766,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+HII,1501585,40,compared,9,9,9,0.0000,39,39,CONFIRMED: every fiscal year within 1% of the SEC figure
+HLT,1585689,31,compared,8,8,8,0.0000,24,24,CONFIRMED: every fiscal year within 1% of the SEC figure
+HON,773840,40,compared,9,9,9,0.0000,36,33,CONFIRMED: every fiscal year within 1% of the SEC figure
+HONA,2089271,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+HOOD,1783879,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+HPE,1645590,40,compared,9,9,6,0.0000,30,28,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+HPQ,47217,40,compared,9,9,9,0.0036,20,0,CONFIRMED: every fiscal year within 1% of the SEC figure
+HRL,48465,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+HSIC,1000228,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+HST,1070750,33,compared,8,8,8,0.0000,7,7,CONFIRMED: every fiscal year within 1% of the SEC figure
+HSY,47111,40,no dividend-per-share fact in the SEC frames,,,,,,
+HUBB,48898,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+HUM,49071,40,compared,9,9,9,0.0000,19,19,CONFIRMED: every fiscal year within 1% of the SEC figure
+HWM,4281,35,compared,9,9,5,0.0000,34,23,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+IBKR,1381197,40,compared,7,7,6,0.0000,23,23,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+IBM,51143,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+ICE,1571949,40,compared,9,9,9,0.0000,39,39,CONFIRMED: every fiscal year within 1% of the SEC figure
+IDXX,874716,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+IEX,832101,40,compared,9,9,9,0.0000,18,9,CONFIRMED: every fiscal year within 1% of the SEC figure
+IFF,51253,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+ILMN,1110803,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+INCY,879169,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+INTC,50863,31,compared,3,3,2,0.0000,9,4,CLOSE: every fiscal year within 5%
+INTU,896878,40,compared,10,9,9,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+INVH,1687229,39,compared,9,9,8,0.0000,35,35,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+IP,51434,40,compared,9,9,9,0.0010,38,38,CONFIRMED: every fiscal year within 1% of the SEC figure
+IQV,1478242,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+IR,1699150,24,no dividend-per-share fact in the SEC frames,,,,,,
+IRM,1020569,40,compared,9,9,8,0.0021,27,27,CLOSE: every fiscal year within 5%
+ISRG,1035267,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+IT,749251,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+ITW,49826,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+IVZ,914208,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+J,52988,39,compared,4,4,0,1.6991,21,19,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+JBHT,728535,40,compared,9,9,9,0.0000,36,36,CONFIRMED: every fiscal year within 1% of the SEC figure
+JBL,898293,40,compared,2,2,2,0.0000,21,21,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+JCI,833444,38,compared,9,9,8,0.0000,19,19,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+JKHY,779152,40,compared,10,9,9,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+JNJ,200406,40,compared,10,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+JPM,19617,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+KDP,1418135,40,compared,8,8,8,0.0000,28,27,CONFIRMED: every fiscal year within 1% of the SEC figure
+KEY,91576,40,compared,9,9,9,0.0000,38,38,CONFIRMED: every fiscal year within 1% of the SEC figure
+KEYS,1601046,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+KHC,1637459,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+KIM,879101,39,compared,9,9,9,0.0000,26,26,CONFIRMED: every fiscal year within 1% of the SEC figure
+KKR,1404912,39,compared,9,9,7,0.0000,25,23,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+KLAC,319201,40,compared,10,9,9,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+KMB,55785,40,compared,8,8,8,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+KMI,1506307,40,compared,9,9,9,0.0014,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+KO,21344,40,compared,9,9,9,0.0000,21,21,CONFIRMED: every fiscal year within 1% of the SEC figure
+KR,56873,40,compared,10,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+L,60086,40,compared,9,9,9,0.0080,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+LDOS,1336920,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+LEN,920760,40,compared,1,1,0,2.8722,13,13,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+LH,920148,18,compared,4,4,4,0.0000,8,8,CONFIRMED: every fiscal year within 1% of the SEC figure
+LHX,202058,40,compared,6,6,6,0.0000,21,21,CONFIRMED: every fiscal year within 1% of the SEC figure
+LII,1069202,40,compared,9,9,9,0.0000,16,16,CONFIRMED: every fiscal year within 1% of the SEC figure
+LIN,1707925,40,compared,9,9,9,0.0000,27,27,CONFIRMED: every fiscal year within 1% of the SEC figure
+LITE,1633978,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+LLY,59478,40,compared,9,9,9,0.0000,20,14,CONFIRMED: every fiscal year within 1% of the SEC figure
+LMT,936468,40,compared,9,9,9,0.0000,39,39,CONFIRMED: every fiscal year within 1% of the SEC figure
+LNT,352541,40,compared,9,9,9,0.0007,28,28,CONFIRMED: every fiscal year within 1% of the SEC figure
+LOW,60667,40,compared,10,9,9,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+LRCX,707549,40,compared,8,7,7,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+LULU,1397187,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+LUV,92380,30,compared,8,8,8,0.0000,23,23,CONFIRMED: every fiscal year within 1% of the SEC figure
+LVS,1300514,28,compared,7,7,7,0.0000,20,20,CONFIRMED: every fiscal year within 1% of the SEC figure
+LYB,1489393,40,compared,9,9,8,0.0000,32,32,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+LYV,1335258,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+MA,1141391,40,compared,7,7,7,0.0000,12,12,CONFIRMED: every fiscal year within 1% of the SEC figure
+MAR,1048286,32,compared,8,8,8,0.0000,24,24,CONFIRMED: every fiscal year within 1% of the SEC figure
+MAS,62996,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+MCD,63908,40,compared,9,9,9,0.0000,30,25,CONFIRMED: every fiscal year within 1% of the SEC figure
+MCHP,827054,40,compared,10,9,9,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+MCK,927653,40,compared,10,9,9,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+MCO,1059556,40,compared,9,9,9,0.0000,39,39,CONFIRMED: every fiscal year within 1% of the SEC figure
+MDLZ,1103982,40,compared,5,5,5,0.0000,28,28,CONFIRMED: every fiscal year within 1% of the SEC figure
+MDT,1613103,39,compared,10,9,8,0.0000,30,30,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+MELI,1099590,5,compared,1,1,1,0.0000,3,3,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+MET,1099219,40,compared,9,9,9,0.0000,33,33,CONFIRMED: every fiscal year within 1% of the SEC figure
+META,1326801,11,compared,2,2,2,0.0000,9,9,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+MGM,789570,24,compared,6,6,4,0.0048,18,18,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+MKC,63754,40,compared,9,9,9,0.0000,26,26,CONFIRMED: every fiscal year within 1% of the SEC figure
+MLM,916076,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+MMM,66740,40,compared,9,9,9,0.0000,38,38,CONFIRMED: every fiscal year within 1% of the SEC figure
+MNST,865752,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+MO,764180,40,compared,9,9,9,0.0000,31,31,CONFIRMED: every fiscal year within 1% of the SEC figure
+MOS,1285785,41,compared,9,9,5,0.0000,22,17,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+MPC,1510295,40,compared,9,9,9,0.0000,31,31,CONFIRMED: every fiscal year within 1% of the SEC figure
+MPWR,1280452,40,compared,9,9,9,0.0000,37,37,CONFIRMED: every fiscal year within 1% of the SEC figure
+MRK,310158,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+MRNA,1682852,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+MRSH,62709,40,compared,4,4,4,0.0000,22,16,CONFIRMED: every fiscal year within 1% of the SEC figure
+MRVL,1835632,40,compared,7,7,7,0.0000,20,20,CONFIRMED: every fiscal year within 1% of the SEC figure
+MS,895421,40,compared,9,9,9,0.0000,34,34,CONFIRMED: every fiscal year within 1% of the SEC figure
+MSCI,1408198,39,compared,9,9,9,0.0000,39,39,CONFIRMED: every fiscal year within 1% of the SEC figure
+MSFT,789019,40,compared,10,9,9,0.0000,39,38,CONFIRMED: every fiscal year within 1% of the SEC figure
+MSI,68505,40,compared,9,9,9,0.0000,36,36,CONFIRMED: every fiscal year within 1% of the SEC figure
+MSTR,1050446,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+MTB,36270,40,compared,4,4,4,0.0000,16,16,CONFIRMED: every fiscal year within 1% of the SEC figure
+MTD,1037646,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+MU,723125,21,compared,6,6,6,0.0000,19,19,CONFIRMED: every fiscal year within 1% of the SEC figure
+NBIS,1513845,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+NCLH,1513761,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+NDAQ,1120193,40,compared,9,9,9,0.0000,32,31,CONFIRMED: every fiscal year within 1% of the SEC figure
+NDSN,72331,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+NEE,753308,40,compared,9,9,9,0.0000,32,32,CONFIRMED: every fiscal year within 1% of the SEC figure
+NEM,1164727,41,compared,9,9,8,0.0000,33,33,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+NFLX,1065280,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+NI,1111711,40,compared,9,9,9,0.0000,30,20,CONFIRMED: every fiscal year within 1% of the SEC figure
+NKE,320187,40,compared,10,9,9,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+NOC,1133421,40,compared,9,9,9,0.0000,32,32,CONFIRMED: every fiscal year within 1% of the SEC figure
+NOW,1373715,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+NRG,1013871,40,compared,9,9,9,0.0000,32,32,CONFIRMED: every fiscal year within 1% of the SEC figure
+NSC,702165,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+NTAP,1002047,40,compared,10,9,9,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+NTRS,73124,40,compared,9,9,9,0.0000,27,27,CONFIRMED: every fiscal year within 1% of the SEC figure
+NUE,73309,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+NVDA,1045810,40,compared,10,9,9,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+NVR,906163,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+NWSA,1564708,20,compared,2,1,1,0.0000,5,5,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+NXPI,1413447,33,compared,8,8,8,0.0000,25,24,CONFIRMED: every fiscal year within 1% of the SEC figure
+ODFL,878927,39,compared,9,9,9,0.0000,37,37,CONFIRMED: every fiscal year within 1% of the SEC figure
+OKE,1039684,40,compared,9,9,9,0.0000,39,39,CONFIRMED: every fiscal year within 1% of the SEC figure
+OKTA,1660134,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+OMC,29989,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+ON,1097864,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+ORCL,1341439,40,compared,10,9,9,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+ORLY,898173,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+OTIS,1781335,26,compared,6,6,6,0.0000,20,20,CONFIRMED: every fiscal year within 1% of the SEC figure
+OXY,797468,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+P,1474432,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+PANW,1327567,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+PAYX,723531,40,compared,10,9,9,0.0000,33,33,CONFIRMED: every fiscal year within 1% of the SEC figure
+PCAR,75362,51,compared,4,4,4,0.0000,16,16,CONFIRMED: every fiscal year within 1% of the SEC figure
+PCG,1004980,16,compared,0,0,0,,3,3,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+PDD,1737806,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+PEG,788784,40,compared,9,9,9,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+PEP,77476,40,compared,9,9,9,0.0001,32,32,CONFIRMED: every fiscal year within 1% of the SEC figure
+PFE,78003,40,compared,9,9,9,0.0000,19,12,CONFIRMED: every fiscal year within 1% of the SEC figure
+PFG,1126328,40,compared,5,5,5,0.0000,17,17,CONFIRMED: every fiscal year within 1% of the SEC figure
+PG,80424,40,compared,10,9,9,0.0003,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+PGR,80661,35,compared,9,9,9,0.0000,24,24,CONFIRMED: every fiscal year within 1% of the SEC figure
+PH,76334,39,compared,10,9,9,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+PHM,822416,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+PKG,75677,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+PLTR,1321655,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+PM,1413329,40,compared,9,9,9,0.0000,34,34,CONFIRMED: every fiscal year within 1% of the SEC figure
+PNC,713676,40,compared,6,6,6,0.0000,15,15,CONFIRMED: every fiscal year within 1% of the SEC figure
+PNR,77360,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+PNW,764622,40,compared,9,9,9,0.0000,10,0,CONFIRMED: every fiscal year within 1% of the SEC figure
+PODD,1145197,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+PPG,79879,40,compared,9,9,9,0.0000,31,26,CONFIRMED: every fiscal year within 1% of the SEC figure
+PPL,922224,40,compared,9,9,9,0.0000,31,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+PRU,1137774,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+PSX,1534701,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+PTC,857005,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+PWR,1050915,32,compared,8,8,8,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+PYPL,1633917,4,compared,1,1,1,0.0000,4,4,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+Q,2058873,4,compared,1,1,1,0.0000,1,1,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+QCOM,804328,40,compared,10,10,10,0.0000,31,31,CONFIRMED: every fiscal year within 1% of the SEC figure
+RCL,884887,23,compared,6,6,6,0.0000,23,23,CONFIRMED: every fiscal year within 1% of the SEC figure
+RDDT,1713445,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+REGN,872589,7,compared,0,0,0,,7,7,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+RF,1281761,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+RJF,720005,40,compared,9,9,9,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+RKLB,1819994,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+RL,1037038,36,compared,9,8,8,0.0000,33,33,CONFIRMED: every fiscal year within 1% of the SEC figure
+RMD,943819,39,compared,10,9,9,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+ROK,1024478,39,compared,9,9,9,0.0000,29,20,CONFIRMED: every fiscal year within 1% of the SEC figure
+ROL,84839,40,compared,9,9,6,0.0007,30,30,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+ROP,882835,40,compared,9,9,9,0.0011,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+ROST,745732,37,compared,10,9,9,0.0000,34,34,CONFIRMED: every fiscal year within 1% of the SEC figure
+RSG,1060391,40,compared,9,9,9,0.0000,34,34,CONFIRMED: every fiscal year within 1% of the SEC figure
+RTX,101829,40,compared,9,9,9,0.0000,26,21,CONFIRMED: every fiscal year within 1% of the SEC figure
+RVTY,31791,40,compared,9,8,8,0.0000,40,40,CONFIRMED: every fiscal year within 1% of the SEC figure
+SBAC,1034054,29,no dividend-per-share fact in the SEC frames,,,,,,
+SBUX,829224,40,compared,9,9,7,0.0000,34,33,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+SCHW,316709,39,compared,9,9,9,0.0000,34,34,CONFIRMED: every fiscal year within 1% of the SEC figure
+SHOP,1594805,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+SHW,89800,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+SJM,91419,39,compared,10,9,9,0.0000,32,32,CONFIRMED: every fiscal year within 1% of the SEC figure
+SKYD,2041610,40,compared,2,2,2,0.0000,7,7,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+SLB,87347,40,no dividend-per-share fact in the SEC frames,,,,,,
+SMCI,1375365,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+SNA,91440,40,compared,9,9,9,0.0000,34,34,CONFIRMED: every fiscal year within 1% of the SEC figure
+SNDK,2023554,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+SNPS,883241,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+SO,92122,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+SOLV,1964738,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+SPCX,1181412,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+SPGI,64040,40,compared,9,9,9,0.0000,33,33,CONFIRMED: every fiscal year within 1% of the SEC figure
+SRE,1032208,40,compared,9,9,9,0.0000,28,26,CONFIRMED: every fiscal year within 1% of the SEC figure
+STE,1757898,39,compared,10,9,8,0.0000,26,26,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+STLD,1022671,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+STT,93751,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+STX,1137789,40,compared,8,8,7,0.0000,29,29,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+STZ,16918,40,no dividend-per-share fact in the SEC frames,,,,,,
+SW,2005951,22,compared,4,4,2,0.0148,8,7,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+SWK,93556,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+SWKS,4127,39,compared,10,10,10,0.0000,38,33,CONFIRMED: every fiscal year within 1% of the SEC figure
+SYF,1601712,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+SYK,310764,40,compared,0,0,0,,39,39,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+SYY,96021,40,compared,8,7,7,0.0000,36,35,CONFIRMED: every fiscal year within 1% of the SEC figure
+T,732717,40,compared,9,9,9,0.0000,35,35,CONFIRMED: every fiscal year within 1% of the SEC figure
+TDG,1260221,7,compared,4,3,3,0.0000,2,2,CONFIRMED: every fiscal year within 1% of the SEC figure
+TDY,1094285,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+TECH,842023,39,compared,10,9,9,0.0000,29,24,CONFIRMED: every fiscal year within 1% of the SEC figure
+TEL,1385157,39,compared,14,14,13,0.0000,30,30,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+TER,97210,40,compared,9,9,9,0.0000,37,37,CONFIRMED: every fiscal year within 1% of the SEC figure
+TFC,92230,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+TGT,27419,41,compared,10,9,9,0.0000,36,35,CONFIRMED: every fiscal year within 1% of the SEC figure
+TJX,109198,36,compared,10,9,9,0.0000,27,27,CONFIRMED: every fiscal year within 1% of the SEC figure
+TKO,1973266,35,compared,1,1,0,0.0311,0,0,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+TMO,97745,40,compared,9,9,9,0.0000,32,32,CONFIRMED: every fiscal year within 1% of the SEC figure
+TMUS,1283699,12,compared,3,3,1,0.0368,10,8,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+TPL,1811074,29,compared,5,5,3,0.0016,20,18,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+TPR,1116132,35,compared,7,6,6,0.0000,26,26,CONFIRMED: every fiscal year within 1% of the SEC figure
+TRGP,1389170,40,compared,9,9,9,0.0000,31,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+TRI,1075124,40,no dividend-per-share fact in the SEC frames,,,,,,
+TRMB,864749,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+TROW,1113169,41,compared,9,9,8,0.0000,30,30,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+TRV,86312,40,compared,1,1,1,0.0000,30,30,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+TSCO,916365,39,compared,9,9,9,0.0000,33,33,CONFIRMED: every fiscal year within 1% of the SEC figure
+TSLA,1318605,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+TSN,100493,40,no dividend-per-share fact in the SEC frames,,,,,,
+TT,1466258,39,compared,9,9,8,0.0000,21,12,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+TTWO,946581,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+TWLO,1447669,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+TXN,97476,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+TXT,217346,40,compared,9,9,9,0.0000,31,31,CONFIRMED: every fiscal year within 1% of the SEC figure
+TYL,860731,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+UAL,100517,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+UBER,1543151,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+UDR,74208,42,compared,9,9,9,0.0003,30,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+UHS,352915,37,compared,7,7,7,0.0000,28,28,CONFIRMED: every fiscal year within 1% of the SEC figure
+ULTA,1403568,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+UNH,731766,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+UNP,100885,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+UPS,1090727,39,compared,5,5,5,0.0000,28,27,CONFIRMED: every fiscal year within 1% of the SEC figure
+URI,1067701,16,compared,3,3,3,0.0000,11,11,CONFIRMED: every fiscal year within 1% of the SEC figure
+USB,36104,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+V,1403161,41,compared,9,8,0,2.9688,27,27,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+VEEV,1393052,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+VLO,1035002,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+VLTO,1967680,12,compared,0,0,0,,2,2,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+VMC,1396009,41,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+VMRK,906107,40,compared,6,6,6,0.0002,15,15,CONFIRMED: every fiscal year within 1% of the SEC figure
+VRSK,1442145,31,compared,0,0,0,,14,14,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+VRSN,1014473,6,compared,1,1,1,0.0000,6,6,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+VRT,1674101,15,no dividend-per-share fact in the SEC frames,,,,,,
+VRTX,875320,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+VST,1692819,32,compared,5,5,4,0.0006,13,13,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+VTRS,1792044,22,compared,5,5,5,0.0000,21,21,CONFIRMED: every fiscal year within 1% of the SEC figure
+VYLR,2128626,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+VZ,732712,40,compared,9,9,9,0.0004,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+WAB,943452,39,compared,9,9,9,0.0000,28,28,CONFIRMED: every fiscal year within 1% of the SEC figure
+WAT,1000697,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+WDAY,1327811,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+WDC,106040,20,compared,5,5,5,0.0000,14,14,CONFIRMED: every fiscal year within 1% of the SEC figure
+WEC,783325,39,compared,9,9,9,0.0006,36,36,CONFIRMED: every fiscal year within 1% of the SEC figure
+WFC,72971,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+WM,823768,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+WMB,107263,40,compared,9,9,9,0.0000,29,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+WMT,104169,40,compared,10,9,9,0.0000,10,0,CONFIRMED: every fiscal year within 1% of the SEC figure
+WRB,11544,42,compared,9,9,8,0.0024,27,25,CLOSE: every fiscal year within 5%
+WSM,719955,40,compared,11,10,9,0.0000,32,32,NOT CONFIRMED: at least one fiscal year differs by more than 5% (see the fiscal-years file)
+WST,105770,40,compared,9,9,9,0.0000,24,24,CONFIRMED: every fiscal year within 1% of the SEC figure
+WTW,1140536,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+WY,106535,41,compared,9,9,9,0.0000,31,28,CONFIRMED: every fiscal year within 1% of the SEC figure
+WYNN,1174922,28,compared,3,3,3,0.0000,30,29,CONFIRMED: every fiscal year within 1% of the SEC figure
+XEL,72903,40,compared,7,7,7,0.0000,30,27,CONFIRMED: every fiscal year within 1% of the SEC figure
+XOM,2115436,39,compared,0,0,0,,4,4,"CONFIRMED BY QUARTERS: fewer than 3 annual SEC figures, 90%+ of quarterly figures matched"
+XYL,1524472,39,compared,9,9,9,0.0000,35,32,CONFIRMED: every fiscal year within 1% of the SEC figure
+XYZ,1512673,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+YUM,1041061,39,compared,9,9,9,0.0000,33,33,CONFIRMED: every fiscal year within 1% of the SEC figure
+ZBH,1136869,40,compared,9,9,9,0.0000,30,30,CONFIRMED: every fiscal year within 1% of the SEC figure
+ZBRA,877212,0,no SEC fact and no Yahoo dividend (non-payer on both),,,,,,
+ZTS,1555280,40,compared,9,9,9,0.0000,20,20,CONFIRMED: every fiscal year within 1% of the SEC figure

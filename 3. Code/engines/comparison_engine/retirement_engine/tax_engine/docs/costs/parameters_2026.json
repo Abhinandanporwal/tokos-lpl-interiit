@@ -1,0 +1,14 @@
+{
+  "law_year": 2026,
+  "data_date": "2026-11-13",
+  "sam_small_account_threshold": "100000",
+  "sam_small_account_alternative_threshold": "50000",
+  "brokerage_commission_minimum": "30",
+  "brokerage_commission_principal_cap": "0.05",
+  "sources": {
+    "sam_small_account_threshold": "COSTS_V2 O005: below $100,000; base user decision in C02",
+    "sam_small_account_alternative_threshold": "COSTS_V2 O062: below $50,000; alternative in C02",
+    "brokerage_commission_minimum": "COSTS_V2 O015",
+    "brokerage_commission_principal_cap": "COSTS_V2 O015: never above 5% of principal"
+  }
+}

@@ -1,0 +1,1193 @@
+[
+ {
+  "id": "CI00",
+  "family": "retain",
+  "label": "Keep the current portfolio",
+  "feasible": true,
+  "risk_rule": "pass",
+  "cost_to_switch": {
+   "value": "0.00",
+   "basis": "usd_nominal",
+   "tier": 1,
+   "caveat": null,
+   "source_ref": null
+  },
+  "net_benefit": {
+   "value": "0.00",
+   "basis": "usd_nominal",
+   "tier": 1,
+   "caveat": null,
+   "source_ref": null
+  },
+  "p_success": null,
+  "delta_pts": null,
+  "volatility": null,
+  "is_chosen": false,
+  "is_proposal": false,
+  "allocation": {
+   "Cash": 0.2369,
+   "Equity": 0.7034,
+   "Bonds": 0.0598
+  },
+  "metrics": {
+   "portfolio_value": {
+    "value": "939638.00",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "advantage_5y": {
+    "value": "0.00",
+    "basis": "usd_nominal",
+    "tier": 1,
+    "caveat": null,
+    "source_ref": null
+   },
+   "advantage_10y": {
+    "value": "0.00",
+    "basis": "usd_nominal",
+    "tier": 1,
+    "caveat": null,
+    "source_ref": null
+   },
+   "advantage_20y": {
+    "value": "0.00",
+    "basis": "usd_nominal",
+    "tier": 1,
+    "caveat": null,
+    "source_ref": null
+   },
+   "cvar95_loss_1y": {
+    "value": "0.145893",
+    "basis": "fraction",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "expected_return_net_1y": {
+    "value": "0.054633",
+    "basis": "fraction",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  "reasons": []
+ },
+ {
+  "id": "C00",
+  "family": "benchmark",
+  "label": "Benchmark 60/40",
+  "feasible": false,
+  "risk_rule": "fail",
+  "cost_to_switch": {
+   "value": "29271.63",
+   "basis": "usd_nominal",
+   "tier": 3,
+   "caveat": null,
+   "source_ref": null
+  },
+  "net_benefit": {
+   "value": "-88282.43",
+   "basis": "usd_nominal",
+   "tier": 6,
+   "caveat": null,
+   "source_ref": null
+  },
+  "p_success": null,
+  "delta_pts": null,
+  "volatility": null,
+  "is_chosen": false,
+  "is_proposal": false,
+  "allocation": {
+   "Cash": 0.2409,
+   "Equity": 0.7043,
+   "Bonds": 0.0548
+  },
+  "metrics": {
+   "advantage_5y": {
+    "value": "-53020.56",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "advantage_10y": {
+    "value": "-88282.43",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "advantage_20y": {
+    "value": "-214110.51",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "break_even_years": {
+    "value": null,
+    "basis": null,
+    "tier": 9,
+    "caveat": "break_even.never",
+    "source_ref": null
+   },
+   "cvar95_loss_1y": {
+    "value": "0.169914",
+    "basis": "fraction",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "expected_return_net_1y": {
+    "value": "0.051986",
+    "basis": "fraction",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "tax_total": {
+    "value": "29072.56",
+    "basis": "usd_nominal",
+    "tier": 3,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  "reasons": [
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "pi_not_faithful"
+    }
+   },
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "plans_kept_unchanged"
+    }
+   },
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "weights_rescaled"
+    }
+   }
+  ]
+ },
+ {
+  "id": "C01",
+  "family": "benchmark",
+  "label": "Benchmark target-date",
+  "feasible": true,
+  "risk_rule": "pass",
+  "cost_to_switch": {
+   "value": "29307.01",
+   "basis": "usd_nominal",
+   "tier": 3,
+   "caveat": null,
+   "source_ref": null
+  },
+  "net_benefit": {
+   "value": "-114141.92",
+   "basis": "usd_nominal",
+   "tier": 6,
+   "caveat": null,
+   "source_ref": null
+  },
+  "p_success": null,
+  "delta_pts": null,
+  "volatility": null,
+  "is_chosen": false,
+  "is_proposal": false,
+  "allocation": {
+   "Cash": 0.2409,
+   "Equity": 0.7042,
+   "Bonds": 0.0548
+  },
+  "metrics": {
+   "advantage_5y": {
+    "value": "-63122.00",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "advantage_10y": {
+    "value": "-114141.92",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "advantage_20y": {
+    "value": "-299133.34",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "break_even_years": {
+    "value": null,
+    "basis": null,
+    "tier": 9,
+    "caveat": "break_even.never",
+    "source_ref": null
+   },
+   "cvar95_loss_1y": {
+    "value": "0.167594",
+    "basis": "fraction",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "expected_return_net_1y": {
+    "value": "0.050176",
+    "basis": "fraction",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "tax_total": {
+    "value": "29072.56",
+    "basis": "usd_nominal",
+    "tier": 3,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  "reasons": [
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "pi_not_faithful"
+    }
+   },
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "plans_kept_unchanged"
+    }
+   },
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "weights_rescaled"
+    }
+   }
+  ]
+ },
+ {
+  "id": "C02",
+  "family": "benchmark",
+  "label": "Benchmark 1/N",
+  "feasible": true,
+  "risk_rule": "pass",
+  "cost_to_switch": {
+   "value": "29293.23",
+   "basis": "usd_nominal",
+   "tier": 3,
+   "caveat": null,
+   "source_ref": null
+  },
+  "net_benefit": {
+   "value": "-71848.09",
+   "basis": "usd_nominal",
+   "tier": 6,
+   "caveat": null,
+   "source_ref": null
+  },
+  "p_success": null,
+  "delta_pts": null,
+  "volatility": null,
+  "is_chosen": false,
+  "is_proposal": false,
+  "allocation": {
+   "Cash": 0.2409,
+   "Equity": 0.6626,
+   "Alternatives": 0.0417,
+   "Bonds": 0.0548
+  },
+  "metrics": {
+   "advantage_5y": {
+    "value": "-46673.96",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "advantage_10y": {
+    "value": "-71848.09",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "advantage_20y": {
+    "value": "-159192.22",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "break_even_years": {
+    "value": null,
+    "basis": null,
+    "tier": 9,
+    "caveat": "break_even.never",
+    "source_ref": null
+   },
+   "cvar95_loss_1y": {
+    "value": "0.173560",
+    "basis": "fraction",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "expected_return_net_1y": {
+    "value": "0.053127",
+    "basis": "fraction",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "tax_total": {
+    "value": "29072.56",
+    "basis": "usd_nominal",
+    "tier": 3,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  "reasons": [
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "pi_not_faithful"
+    }
+   },
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "plans_kept_unchanged"
+    }
+   },
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "weights_rescaled"
+    }
+   }
+  ]
+ },
+ {
+  "id": "C03",
+  "family": "diversify",
+  "label": "A3 HRP (\u03bb5)",
+  "feasible": true,
+  "risk_rule": "pass",
+  "cost_to_switch": {
+   "value": "29449.68",
+   "basis": "usd_nominal",
+   "tier": 3,
+   "caveat": null,
+   "source_ref": null
+  },
+  "net_benefit": {
+   "value": "-289753.12",
+   "basis": "usd_nominal",
+   "tier": 6,
+   "caveat": null,
+   "source_ref": null
+  },
+  "p_success": null,
+  "delta_pts": null,
+  "volatility": null,
+  "is_chosen": false,
+  "is_proposal": false,
+  "allocation": {
+   "Cash": 0.4074,
+   "Equity": 0.4284,
+   "Bonds": 0.1639,
+   "Alternatives": 0.0004
+  },
+  "metrics": {
+   "advantage_5y": {
+    "value": "-134109.69",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "advantage_10y": {
+    "value": "-289753.12",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "advantage_20y": {
+    "value": "-838022.54",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "break_even_years": {
+    "value": null,
+    "basis": null,
+    "tier": 9,
+    "caveat": "break_even.never",
+    "source_ref": null
+   },
+   "cvar95_loss_1y": {
+    "value": "0.104824",
+    "basis": "fraction",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "expected_return_net_1y": {
+    "value": "0.037061",
+    "basis": "fraction",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "tax_total": {
+    "value": "29072.56",
+    "basis": "usd_nominal",
+    "tier": 3,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  "reasons": [
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "pi_not_faithful"
+    }
+   },
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "plans_kept_unchanged"
+    }
+   },
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "weights_rescaled"
+    }
+   },
+   {
+    "code": "cost.time_limited",
+    "params": {}
+   }
+  ]
+ },
+ {
+  "id": "C04",
+  "family": "diversify",
+  "label": "A3 HRP (\u03bb25)",
+  "feasible": true,
+  "risk_rule": "pass",
+  "cost_to_switch": {
+   "value": "336.14",
+   "basis": "usd_nominal",
+   "tier": 3,
+   "caveat": null,
+   "source_ref": null
+  },
+  "net_benefit": {
+   "value": "-107621.65",
+   "basis": "usd_nominal",
+   "tier": 6,
+   "caveat": null,
+   "source_ref": null
+  },
+  "p_success": null,
+  "delta_pts": null,
+  "volatility": null,
+  "is_chosen": false,
+  "is_proposal": false,
+  "allocation": {
+   "Cash": 0.2804,
+   "Equity": 0.5659,
+   "Bonds": 0.1534,
+   "Alternatives": 0.0004
+  },
+  "metrics": {
+   "advantage_5y": {
+    "value": "-42174.24",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "advantage_10y": {
+    "value": "-107621.65",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "advantage_20y": {
+    "value": "-353214.15",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "break_even_years": {
+    "value": null,
+    "basis": null,
+    "tier": 9,
+    "caveat": "break_even.never",
+    "source_ref": null
+   },
+   "cvar95_loss_1y": {
+    "value": "0.121856",
+    "basis": "fraction",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "expected_return_net_1y": {
+    "value": "0.047349",
+    "basis": "fraction",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "tax_total": {
+    "value": "-48.85",
+    "basis": "usd_nominal",
+    "tier": 3,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  "reasons": [
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "plans_kept_unchanged"
+    }
+   },
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "weights_rescaled"
+    }
+   },
+   {
+    "code": "cost.time_limited",
+    "params": {}
+   }
+  ]
+ },
+ {
+  "id": "C05",
+  "family": "diversify",
+  "label": "A3 ERC (\u03bb5)",
+  "feasible": true,
+  "risk_rule": "pass",
+  "cost_to_switch": {
+   "value": "29463.99",
+   "basis": "usd_nominal",
+   "tier": 3,
+   "caveat": null,
+   "source_ref": null
+  },
+  "net_benefit": {
+   "value": "-209632.65",
+   "basis": "usd_nominal",
+   "tier": 6,
+   "caveat": null,
+   "source_ref": null
+  },
+  "p_success": null,
+  "delta_pts": null,
+  "volatility": null,
+  "is_chosen": false,
+  "is_proposal": false,
+  "allocation": {
+   "Cash": 0.2409,
+   "Equity": 0.5129,
+   "Bonds": 0.2415,
+   "Alternatives": 0.0047
+  },
+  "metrics": {
+   "advantage_5y": {
+    "value": "-101218.36",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "advantage_10y": {
+    "value": "-209632.65",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "advantage_20y": {
+    "value": "-600359.93",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "break_even_years": {
+    "value": null,
+    "basis": null,
+    "tier": 9,
+    "caveat": "break_even.never",
+    "source_ref": null
+   },
+   "cvar95_loss_1y": {
+    "value": "0.135491",
+    "basis": "fraction",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "expected_return_net_1y": {
+    "value": "0.043238",
+    "basis": "fraction",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "tax_total": {
+    "value": "29072.56",
+    "basis": "usd_nominal",
+    "tier": 3,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  "reasons": [
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "pi_not_faithful"
+    }
+   },
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "plans_kept_unchanged"
+    }
+   },
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "weights_rescaled"
+    }
+   },
+   {
+    "code": "cost.time_limited",
+    "params": {}
+   }
+  ]
+ },
+ {
+  "id": "C06",
+  "family": "diversify",
+  "label": "A3 ERC (\u03bb25)",
+  "feasible": true,
+  "risk_rule": "pass",
+  "cost_to_switch": {
+   "value": "294.55",
+   "basis": "usd_nominal",
+   "tier": 3,
+   "caveat": null,
+   "source_ref": null
+  },
+  "net_benefit": {
+   "value": "-57375.30",
+   "basis": "usd_nominal",
+   "tier": 6,
+   "caveat": null,
+   "source_ref": null
+  },
+  "p_success": null,
+  "delta_pts": null,
+  "volatility": null,
+  "is_chosen": false,
+  "is_proposal": false,
+  "allocation": {
+   "Cash": 0.237,
+   "Equity": 0.6166,
+   "Bonds": 0.1418,
+   "Alternatives": 0.0047
+  },
+  "metrics": {
+   "advantage_5y": {
+    "value": "-22377.66",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "advantage_10y": {
+    "value": "-57375.30",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "advantage_20y": {
+    "value": "-191032.07",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "break_even_years": {
+    "value": null,
+    "basis": null,
+    "tier": 9,
+    "caveat": "break_even.never",
+    "source_ref": null
+   },
+   "cvar95_loss_1y": {
+    "value": "0.136761",
+    "basis": "fraction",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "expected_return_net_1y": {
+    "value": "0.050820",
+    "basis": "fraction",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "tax_total": {
+    "value": "-53.95",
+    "basis": "usd_nominal",
+    "tier": 3,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  "reasons": [
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "plans_kept_unchanged"
+    }
+   },
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "weights_rescaled"
+    }
+   },
+   {
+    "code": "cost.time_limited",
+    "params": {}
+   }
+  ]
+ },
+ {
+  "id": "C07",
+  "family": "diversify",
+  "label": "A3 ERC (\u03bb100)",
+  "feasible": true,
+  "risk_rule": "pass",
+  "cost_to_switch": {
+   "value": "305.71",
+   "basis": "usd_nominal",
+   "tier": 3,
+   "caveat": null,
+   "source_ref": null
+  },
+  "net_benefit": {
+   "value": "-61535.12",
+   "basis": "usd_nominal",
+   "tier": 6,
+   "caveat": null,
+   "source_ref": null
+  },
+  "p_success": null,
+  "delta_pts": null,
+  "volatility": null,
+  "is_chosen": false,
+  "is_proposal": false,
+  "allocation": {
+   "Cash": 0.237,
+   "Equity": 0.6166,
+   "Bonds": 0.1464
+  },
+  "metrics": {
+   "advantage_5y": {
+    "value": "-24009.21",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "advantage_10y": {
+    "value": "-61535.12",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "advantage_20y": {
+    "value": "-204641.74",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "break_even_years": {
+    "value": null,
+    "basis": null,
+    "tier": 9,
+    "caveat": "break_even.never",
+    "source_ref": null
+   },
+   "cvar95_loss_1y": {
+    "value": "0.135831",
+    "basis": "fraction",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "expected_return_net_1y": {
+    "value": "0.050537",
+    "basis": "fraction",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "tax_total": {
+    "value": "-51.29",
+    "basis": "usd_nominal",
+    "tier": 3,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  "reasons": [
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "plans_kept_unchanged"
+    }
+   },
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "weights_rescaled"
+    }
+   },
+   {
+    "code": "cost.time_limited",
+    "params": {}
+   }
+  ]
+ },
+ {
+  "id": "C08",
+  "family": "glide",
+  "label": "A5 glide S25 to 30%",
+  "feasible": true,
+  "risk_rule": "pass",
+  "cost_to_switch": {
+   "value": "169.25",
+   "basis": "usd_nominal",
+   "tier": 3,
+   "caveat": null,
+   "source_ref": null
+  },
+  "net_benefit": {
+   "value": "-1124.35",
+   "basis": "usd_nominal",
+   "tier": 6,
+   "caveat": null,
+   "source_ref": null
+  },
+  "p_success": null,
+  "delta_pts": null,
+  "volatility": null,
+  "is_chosen": false,
+  "is_proposal": false,
+  "allocation": {
+   "Cash": 0.237,
+   "Equity": 0.7012,
+   "Bonds": 0.0618
+  },
+  "metrics": {
+   "advantage_5y": {
+    "value": "-541.34",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "advantage_10y": {
+    "value": "-1124.35",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "advantage_20y": {
+    "value": "-3336.60",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "break_even_years": {
+    "value": null,
+    "basis": null,
+    "tier": 9,
+    "caveat": "break_even.never",
+    "source_ref": null
+   },
+   "cvar95_loss_1y": {
+    "value": "0.151988",
+    "basis": "fraction",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "expected_return_net_1y": {
+    "value": "0.054577",
+    "basis": "fraction",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "tax_total": {
+    "value": "-44.93",
+    "basis": "usd_nominal",
+    "tier": 3,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  "reasons": [
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "plans_kept_unchanged"
+    }
+   },
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "weights_rescaled"
+    }
+   },
+   {
+    "code": "cost.time_limited",
+    "params": {}
+   }
+  ]
+ },
+ {
+  "id": "C09",
+  "family": "glide",
+  "label": "A5 glide S15 to 30%",
+  "feasible": true,
+  "risk_rule": "pass",
+  "cost_to_switch": {
+   "value": "142.77",
+   "basis": "usd_nominal",
+   "tier": 3,
+   "caveat": null,
+   "source_ref": null
+  },
+  "net_benefit": {
+   "value": "1382.77",
+   "basis": "usd_nominal",
+   "tier": 6,
+   "caveat": null,
+   "source_ref": null
+  },
+  "p_success": null,
+  "delta_pts": null,
+  "volatility": null,
+  "is_chosen": true,
+  "is_proposal": false,
+  "allocation": {
+   "Cash": 0.2369,
+   "Equity": 0.7062,
+   "Bonds": 0.0568
+  },
+  "metrics": {
+   "advantage_5y": {
+    "value": "436.63",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "advantage_10y": {
+    "value": "1382.77",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "advantage_20y": {
+    "value": "5123.99",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "break_even_years": {
+    "value": "1.50",
+    "basis": "years",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "cvar95_loss_1y": {
+    "value": "0.152654",
+    "basis": "fraction",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "expected_return_net_1y": {
+    "value": "0.054740",
+    "basis": "fraction",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "tax_total": {
+    "value": "-44.93",
+    "basis": "usd_nominal",
+    "tier": 3,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  "reasons": [
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "plans_kept_unchanged"
+    }
+   },
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "weights_rescaled"
+    }
+   }
+  ]
+ },
+ {
+  "id": "C10",
+  "family": "goal_driven",
+  "label": "A6 goals-DP",
+  "feasible": true,
+  "risk_rule": "pass",
+  "cost_to_switch": {
+   "value": "0.00",
+   "basis": "usd_nominal",
+   "tier": 3,
+   "caveat": null,
+   "source_ref": null
+  },
+  "net_benefit": {
+   "value": "0.00",
+   "basis": "usd_nominal",
+   "tier": 6,
+   "caveat": null,
+   "source_ref": null
+  },
+  "p_success": null,
+  "delta_pts": null,
+  "volatility": null,
+  "is_chosen": false,
+  "is_proposal": false,
+  "allocation": {
+   "Cash": 0.2369,
+   "Equity": 0.7034,
+   "Bonds": 0.0598
+  },
+  "metrics": {
+   "advantage_5y": {
+    "value": "0.00",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "advantage_10y": {
+    "value": "0.00",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "advantage_20y": {
+    "value": "0.00",
+    "basis": "usd_nominal",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "break_even_years": {
+    "value": "0.00",
+    "basis": "years",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "cvar95_loss_1y": {
+    "value": "0.145893",
+    "basis": "fraction",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "expected_return_net_1y": {
+    "value": "0.054633",
+    "basis": "fraction",
+    "tier": 6,
+    "caveat": null,
+    "source_ref": null
+   },
+   "tax_total": {
+    "value": "0.00",
+    "basis": "usd_nominal",
+    "tier": 3,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  "reasons": [
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "plans_kept_unchanged"
+    }
+   },
+   {
+    "code": "candidate.warning",
+    "params": {
+     "code": "weights_rescaled"
+    }
+   }
+  ]
+ }
+]

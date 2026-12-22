@@ -1,0 +1,4 @@
+product_id,date,ratio_from,ratio_to,split_ratio_as_published,source_file,source_row,data_status,fill_id
+ICF,2020-12-07,1,2,2:1,pending_fills\yahoo_2026-11-12\raw\ICF.json,events.splits key 1607351400,collected_yahoo_split_not_confirmed,YH-SPLITS-NOT-CONFIRMED
+O,2021-11-15,1000,1032,1032:1000,pending_fills\yahoo_2026-11-12\raw\O.json,events.splits key 1636986600,collected_yahoo_split_not_confirmed,YH-SPLITS-NOT-CONFIRMED
+SCHH,2022-03-11,1,2,2:1,pending_fills\yahoo_2026-11-12\raw\SCHH.json,events.splits key 1647009000,collected_yahoo_split_confirmed,YH-SPLITS-CONFIRMED

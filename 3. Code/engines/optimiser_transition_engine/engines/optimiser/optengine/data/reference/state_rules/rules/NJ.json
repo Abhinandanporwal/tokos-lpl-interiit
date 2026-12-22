@@ -1,0 +1,251 @@
+{
+ "year_basis": 2025,
+ "std": {
+  "single": 0,
+  "mfj": 0,
+  "hoh": 0
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 1000,
+  "mfj": 2000,
+  "dependent": 1500
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 1000
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "exclusion",
+  "ira": "exclusion",
+  "tiers": [
+   {
+    "min_age": 62,
+    "per_person": 0
+   }
+  ],
+  "covers": [
+   "pension",
+   "ira"
+  ],
+  "agi_limit": null,
+  "shares_cap_with_ss": false,
+  "income_bands": [
+   {
+    "income_upto": 100000,
+    "cap": {
+     "single": 75000,
+     "mfj": 100000
+    }
+   },
+   {
+    "income_upto": 125000,
+    "pct": {
+     "single": 0.375,
+     "mfj": 0.5
+    }
+   },
+   {
+    "income_upto": 150000,
+    "pct": {
+     "single": 0.1875,
+     "mfj": 0.25
+    }
+   }
+  ]
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-NJ-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "retirement": [
+   "https://www.nj.gov/treasury/taxation/njit7.shtml (62+; pensions, annuities, IRA withdrawals; <= $100,000: $100,000 joint / $75,000 single; $100,001-$125,000: 50% / 37.5%; $125,001-$150,000: 25% / 18.75%)"
+  ],
+  "personal": [
+   "https://www.nj.gov/treasury/taxation/njit2.shtml ($1,000 regular exemption each)",
+   "data ST-02 2025 loop: $1,000 personal, $1,000 age 65+, $1,500 per dependent child"
+  ],
+  "ss": [
+   "https://www.nj.gov/treasury/taxation/njit12.shtml (Social Security benefits not taxable)"
+  ]
+ },
+ "unverified": [
+  "unclaimed-exclusion (ORIE) not modelled"
+ ],
+ "notes": [
+  "NJ total income includes interest, dividends and gains; the band test uses state gross income."
+ ],
+ "state": "NJ",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.013999999999999999
+   ],
+   [
+    20000.0,
+    0.0175
+   ],
+   [
+    35000.0,
+    0.035
+   ],
+   [
+    40000.0,
+    0.0553
+   ],
+   [
+    75000.0,
+    0.0637
+   ],
+   [
+    500000.0,
+    0.0897
+   ],
+   [
+    1000000.0,
+    0.1075
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.013999999999999999
+   ],
+   [
+    20000.0,
+    0.0175
+   ],
+   [
+    50000.0,
+    0.0245
+   ],
+   [
+    70000.0,
+    0.035
+   ],
+   [
+    80000.0,
+    0.0553
+   ],
+   [
+    150000.0,
+    0.0637
+   ],
+   [
+    500000.0,
+    0.0897
+   ],
+   [
+    1000000.0,
+    0.1075
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.013999999999999999
+   ],
+   [
+    20000.0,
+    0.0175
+   ],
+   [
+    35000.0,
+    0.035
+   ],
+   [
+    40000.0,
+    0.0553
+   ],
+   [
+    75000.0,
+    0.0637
+   ],
+   [
+    500000.0,
+    0.0897
+   ],
+   [
+    1000000.0,
+    0.1075
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-NJ-2026-ordinary_income-single-01-bracket_rate",
+    "T-brackets-BR-NJ-2026-ordinary_income-single-01-bracket_lower",
+    "T-brackets-BR-NJ-2026-ordinary_income-single-02-bracket_rate",
+    "T-brackets-BR-NJ-2026-ordinary_income-single-02-bracket_lower",
+    "T-brackets-BR-NJ-2026-ordinary_income-single-03-bracket_rate",
+    "T-brackets-BR-NJ-2026-ordinary_income-single-03-bracket_lower",
+    "T-brackets-BR-NJ-2026-ordinary_income-single-04-bracket_rate",
+    "T-brackets-BR-NJ-2026-ordinary_income-single-04-bracket_lower",
+    "T-brackets-BR-NJ-2026-ordinary_income-single-05-bracket_rate",
+    "T-brackets-BR-NJ-2026-ordinary_income-single-05-bracket_lower",
+    "T-brackets-BR-NJ-2026-ordinary_income-single-06-bracket_rate",
+    "T-brackets-BR-NJ-2026-ordinary_income-single-06-bracket_lower",
+    "T-brackets-BR-NJ-2026-ordinary_income-single-07-bracket_rate",
+    "T-brackets-BR-NJ-2026-ordinary_income-single-07-bracket_lower"
+   ],
+   "notes": []
+  },
+  "mfj": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+    "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+    "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+    "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+    "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+    "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+    "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+    "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-04-bracket_lower",
+    "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-05-bracket_rate",
+    "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-05-bracket_lower",
+    "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-06-bracket_rate",
+    "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-06-bracket_lower",
+    "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-07-bracket_rate",
+    "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-07-bracket_lower",
+    "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-08-bracket_rate",
+    "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-08-bracket_lower"
+   ],
+   "notes": []
+  },
+  "hoh": {
+   "source": "no hoh schedule in data: single schedule used (conservative)"
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": [
+  {
+   "state": "NJ",
+   "fs": "hoh",
+   "check": "hoh brackets",
+   "result": "FALLBACK",
+   "detail": "no hoh schedule in data: single schedule used (conservative)"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "_note": "Parameter uncertainty of the equity premium (retirement_engine_V18). Each value carries its reason.",
+ "history_years": {"value": 153, "reason": "The US market average of RE-36a is the mean of the 153 calendar years 1871-2023: the precision of that mean is the market's yearly swing / sqrt(153), about 1.3% a year. Treating it as known exactly overstates how sure a long projection is (Pastor and Stambaugh 2012, 'Are stocks really less volatile in the long run?')."},
+ "market_class": {"value": "us_total_mid_small", "reason": "The class the equilibrium betas are measured against (fixed_rates.json _equilibrium.market_class)."},
+ "exclude": {"value": ["gold_and_commodities", "crypto", "cash_and_t_bills", "bank_deposit_cd"], "reason": "Gold and crypto take their averages from path generator V4 (not from the market premium); cash and deposits have no market premium."},
+ "_how": "Each simulated path draws ONE shift of the market's yearly log premium, N(0, se), from its own stream (seed, path); every class moves by its equilibrium beta x the shift. Typical (median) outcomes are unchanged; the spread of long projections widens as it should, so a proposal that only adds equity needs stronger evidence to win. Off for a seedless or volatility-free (hand-checkable) set and when the caller gives its own returns."
+}

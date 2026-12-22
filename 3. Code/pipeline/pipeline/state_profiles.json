@@ -1,0 +1,2549 @@
+{
+ "schema": "lpl_state_profiles",
+ "version": "1",
+ "law_year": 2026,
+ "built_from": {
+  "income": {
+   "file": "state_income_tax_2026.json",
+   "sha256": "64bfc02974e53078ce6d080292ec0fd108f002432b55f9d6e17f00ce9730c861"
+  },
+  "retirement": {
+   "file": "state_retirement_rules_2026.json",
+   "sha256": "9a7b1a6215f9a8dcdb6737395403285170e1de5fa01bfe6c56ee84b61caa7119"
+  },
+  "senior": {
+   "file": "state_senior_rules_2026.json",
+   "sha256": "528385894421b67c2a458904179d87f19b9d3987bcdfb483b7c717c992e54cca"
+  },
+  "social_security": {
+   "file": "state_social_security_rules_2026.json",
+   "sha256": "ddc011b88a112ba9760065cf0301a93be65ba432065e6194bf4ef26ac06beac4"
+  }
+ },
+ "states": {
+  "AK": {
+   "state": "AK",
+   "tax_year": 2026,
+   "has_individual_income_tax": false,
+   "structure": "none",
+   "starting_point": null,
+   "evidence_status": "verified_primary",
+   "local_income_tax_applies": false,
+   "unverified": [
+    "Exact 1980 session law citation (chapter number / SLA 1980) for the repeal act - the akleg.gov 'History of Alaska Individual Income Tax' document returned HTTP 403 to automated fetch; the repeal year, retroactive date and mechanism are confirmed from multiple sources but the pinpoint chapter cite is not."
+   ],
+   "notes": "No Alaska statute imposes a tax on individual income; AS 43.20 is corporate-only. The individual income tax was repealed in 1980. The Permanent Fund Dividend is income received, not a tax. Alaska has no state-level sales tax and no estate or inheritance tax; boroughs and municipalities levy sales and property taxes only.",
+   "retirement_income_rule": {
+    "status": "no_income_tax",
+    "layers": []
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "no_tax",
+    "data_codes": [
+     "no_state_individual_income_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "AL": {
+   "state": "AL",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "own_tax_base",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: qss",
+    "2026 standard deduction missing for: mfs, hoh, qss",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "2026 personal exemption missing for: mfs, hoh, qss",
+    "2026 personal exemption is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for other_state_credit",
+    "personal_exemption hoh: filled from TAX_DATA_FINAL with the official value 3000 of tax year 2025 (tier 3, B0037-V00004). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption mfs: filled from TAX_DATA_FINAL with the official value 1500 of tax year 2025 (tier 3, B0037-V00002). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result."
+   ],
+   "notes": "Starting point \"own_tax_base\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "al_db_pension",
+      "covers": [
+       "private_pension",
+       "government_pension",
+       "military_pension"
+      ],
+      "amount": {
+       "kind": "unlimited"
+      },
+      "pct": 1.0,
+      "min_age": null
+     },
+     {
+      "id": "al_65_retirement",
+      "covers": [
+       "ira",
+       "annuity",
+       "employer_plan"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 6000
+      },
+      "pct": 1.0,
+      "min_age": 65
+     }
+    ]
+   },
+   "senior_rule": {
+    "effect": "none",
+    "kind": "none_by_law",
+    "reading": "the state income tax grants no additional allowance, deduction, exemption or credit for age 65 or older or for blindness (the official instructions of tax year 2025)"
+   },
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "social_security_exempt_from_state_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "AR": {
+   "state": "AR",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "own_tax_base",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: mfs, hoh, qss",
+    "2026 standard deduction missing for: mfs, hoh, qss",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no 2026 personal exemption in the tables",
+    "2026 personal credit missing for: mfs, hoh, qss",
+    "2026 personal credit is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for part_year_tax_method, starting_point",
+    "standard_deduction mfs: filled from TAX_DATA_FINAL with the official value 2470 of tax year 2025 (tier 3, L-B0038-V00005;L-B0038-V00006). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "standard_deduction hoh: filled from TAX_DATA_FINAL with the official value 2470 of tax year 2025 (tier 3, L-B0038-V00004). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "standard_deduction qss: filled from TAX_DATA_FINAL with the official value 2470 of tax year 2025 (tier 3, L-B0038-V00007). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result."
+   ],
+   "notes": "Starting point \"own_tax_base\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (ASSUMED: the state's own document for this cell was not read, tier 11). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "ar_retirement",
+      "covers": [
+       "private_pension",
+       "government_pension",
+       "ira",
+       "annuity",
+       "employer_plan"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 6000
+      },
+      "pct": 1.0,
+      "min_age": 59.5
+     }
+    ]
+   },
+   "senior_rule": {
+    "effect": "credit",
+    "kind": "credit_per_person",
+    "reading": "a personal tax credit of 29 per taxpayer or spouse aged 65 or older (Form AR1000F line 7A box); the extra credit is not available when the retirement income exemption is claimed on line 18; blindness has the same 29 but is not passed"
+   },
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "social_security_exempt_from_state_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "AZ": {
+   "state": "AZ",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "flat",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "the tables record a personal exemption for this state in another year but not for 2026; none is applied, which overstates tax if it still exists",
+    "2026 standard deduction missing for: mfs, hoh, qss",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no 2026 personal exemption in the tables",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for other_state_credit, part_year_income_scope, part_year_tax_method",
+    "standard_deduction mfj: the project tables carried 16700, which TAX_DATA_FINAL withdraws (tier 7, superseded by L-B0454-V00003); replaced with the recommended official value 31500 of tax year 2025 (tier 3, B0454-V00003)",
+    "standard_deduction single: the project tables carried 8350, which TAX_DATA_FINAL withdraws (tier 7, superseded by L-B0454-V00002); replaced with the recommended official value 15750 of tax year 2025 (tier 3, B0454-V00002)",
+    "standard_deduction hoh: filled from TAX_DATA_FINAL with the official value 23625 of tax year 2025 (tier 3, B0454-V00005). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "standard_deduction mfs: filled from TAX_DATA_FINAL with the official value 15750 of tax year 2025 (tier 3, B0454-V00004). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "age or blindness addition: not applied: single: the data states a amount, the record's exemptions are an credit; mfj: the data states a amount, the record's exemptions are an credit; mfs: the data states a amount, the record's exemptions are an credit; hoh: the data states a amount, the record's exemptions are an credit; qss: the data states a amount, the record's exemptions are an credit (TAX_DATA_FINAL )."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "az_government",
+      "covers": [
+       "government_pension"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 2500
+      },
+      "pct": 1.0,
+      "min_age": null
+     },
+     {
+      "id": "az_military",
+      "covers": [
+       "military_pension"
+      ],
+      "amount": {
+       "kind": "unlimited"
+      },
+      "pct": 1.0,
+      "min_age": null
+     }
+    ]
+   },
+   "senior_rule": {
+    "effect": "base_reduction",
+    "kind": "separate_amounts",
+    "reading": "Form 140 lines 38 and 39: an exemption from Arizona AGI of the age-65 amount for each person aged 65 and the blind amount for each blind person (a person who is both gets both)"
+   },
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "social_security_exempt_from_state_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "CA": {
+   "state": "CA",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: qss",
+    "the tables record a personal exemption for this state in another year but not for 2026; none is applied, which overstates tax if it still exists",
+    "the tables record a personal credit for this state in another year but not for 2026; none is applied, which overstates tax if it still exists",
+    "2026 standard deduction missing for: mfs, hoh, qss",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no 2026 personal exemption in the tables",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "standard_deduction mfs: filled from TAX_DATA_FINAL with the official value 5706 of tax year 2025 (tier 3, L-B0040-V00130). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "standard_deduction hoh: filled from TAX_DATA_FINAL with the official value 11412 of tax year 2025 (tier 3, L-B0040-V00131). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "standard_deduction qss: filled from TAX_DATA_FINAL with the official value 11412 of tax year 2025 (tier 3, L-B0040-V00132). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "rate schedule qss: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 1, B0901).",
+    "age or blindness addition: filled from TAX_DATA_FINAL (tax year 2024, tier 3, L-B0142-V00408) on the exemption side, per age or blindness box checked: hoh 149, mfj 149, mfs 149, qss 149, single 149. A status with no figure states none, and a claim there is refused. No 2026 figure was found, so an answer that uses it is not 2026 law; the year travels with the result."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "ca_military",
+      "covers": [
+       "military_pension"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 20000
+      },
+      "pct": 1.0,
+      "min_age": null
+     }
+    ]
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "exempt_in_2025"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "CO": {
+   "state": "CO",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "flat",
+   "starting_point": "federal_taxable_income",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "2026 standard deduction missing for: mfs, hoh, qss",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no 2026 personal exemption in the tables",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax"
+   ],
+   "notes": "Starting point \"federal_taxable_income\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "co_55_64",
+      "covers": [
+       "private_pension",
+       "government_pension",
+       "ira",
+       "annuity",
+       "employer_plan"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 20000
+      },
+      "pct": 1.0,
+      "min_age": 55
+     },
+     {
+      "id": "co_65",
+      "covers": [
+       "private_pension",
+       "government_pension",
+       "ira",
+       "annuity",
+       "employer_plan"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 24000
+      },
+      "pct": 1.0,
+      "min_age": 65
+     },
+     {
+      "id": "co_military",
+      "covers": [
+       "military_pension"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 15000
+      },
+      "pct": 1.0,
+      "min_age": null
+     }
+    ]
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "colorado_age_rule",
+    "data_codes": [
+     "social_security_exempt_if_all_filers_at_or_above_age"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "CT": {
+   "state": "CT",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: mfs, hoh, qss",
+    "no 2026 standard deduction in the tables",
+    "2026 personal exemption missing for: mfs, hoh, qss",
+    "2026 personal exemption is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for part_year_income_scope, part_year_tax_method",
+    "personal_exemption hoh: filled from TAX_DATA_FINAL with the official value 19000 of tax year 2025 (tier 3, B0042-V00270). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption mfs: filled from TAX_DATA_FINAL with the official value 12000 of tax year 2025 (tier 3, B0042-V00269). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption qss: filled from TAX_DATA_FINAL with the official value 24000 of tax year 2025 (tier 3, B0042-V00268). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "rate schedule mfs: filled from TAX_DATA_FINAL, official schedule of tax year 2025 (tier 3, L-B0042); no 2026 schedule was found, so an answer that uses it is not 2026 law; the year travels with the result.",
+    "rate schedule hoh: filled from TAX_DATA_FINAL, official schedule of tax year 2025 (tier 3, L-B0042); no 2026 schedule was found, so an answer that uses it is not 2026 law; the year travels with the result.",
+    "rate schedule qss: filled from TAX_DATA_FINAL, official schedule of tax year 2025 (tier 3, L-B0042); no 2026 schedule was found, so an answer that uses it is not 2026 law; the year travels with the result."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "ct_pension",
+      "covers": [
+       "private_pension",
+       "government_pension",
+       "annuity",
+       "employer_plan"
+      ],
+      "amount": {
+       "kind": "unlimited"
+      },
+      "pct": 1.0,
+      "min_age": null
+     },
+     {
+      "id": "ct_ira",
+      "covers": [
+       "ira",
+       "employer_plan"
+      ],
+      "amount": {
+       "kind": "unlimited"
+      },
+      "pct": 0.75,
+      "min_age": null
+     }
+    ]
+   },
+   "senior_rule": {
+    "effect": "none",
+    "kind": "none_by_law",
+    "reading": "the state income tax grants no additional allowance, deduction, exemption or credit for age 65 or older or for blindness (the official instructions of tax year 2025)"
+   },
+   "social_security_rule": {
+    "action": "worksheet_ct",
+    "data_codes": [
+     "social_security_conditional_not_modelled"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "DC": {
+   "state": "DC",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: mfs, hoh, qss",
+    "2026 standard deduction missing for: mfs",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no 2026 personal exemption in the tables",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for other_state_credit, part_year_income_scope",
+    "standard_deduction mfs: filled from TAX_DATA_FINAL with the official value 16100 of tax year 2026 (tier 1, L-B0458-V00016).",
+    "age or blindness addition: filled from TAX_DATA_FINAL (tax year 2026, tier 1, L-B0458-V00001;L-B0458-V00002;L-B0458-V00003;L-B0458-V00004;L-B0458-V00005) on the deduction side, per age or blindness box checked: hoh 2050, mfj 1650, mfs 1650, qss 1650, single 2050. A status with no figure states none, and a claim there is refused."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "none",
+    "layers": []
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "subtract_federally_taxed_social_security"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "DE": {
+   "state": "DE",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: mfs, hoh, qss",
+    "2026 standard deduction missing for: qss",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no 2026 personal exemption in the tables",
+    "2026 personal credit missing for: mfs, hoh, qss",
+    "2026 personal credit is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for part_year_tax_method",
+    "age or blindness addition: filled from TAX_DATA_FINAL (tax year 2026, tier 1, L-B0459-V00031) on the deduction side, per age or blindness box checked: hoh 2500, mfj 2500, qss 2500, single 2500. A status with no figure states none, and a claim there is refused.",
+    "age or blindness addition: not applied: mfs: depends on who the filer is (spouse age 65, no joint return made, spouse has no); the wording of a row is not a per-box schedule (spouse age 65, no joint return made, spouse has no gross inc) (TAX_DATA_FINAL )."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "de_under_60",
+      "covers": [
+       "private_pension",
+       "government_pension"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 2000
+      },
+      "pct": 1.0,
+      "min_age": null
+     },
+     {
+      "id": "de_60_plus",
+      "covers": [
+       "private_pension",
+       "government_pension",
+       "ira",
+       "annuity",
+       "investment",
+       "employer_plan"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 12500
+      },
+      "pct": 1.0,
+      "min_age": 60
+     }
+    ]
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "social_security_exempt_from_state_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "FL": {
+   "state": "FL",
+   "tax_year": 2026,
+   "has_individual_income_tax": false,
+   "structure": "none",
+   "starting_point": null,
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": false,
+   "unverified": [
+    "The verbatim text of Fla. Const. art. VII, sec. 5 was confirmed from FindLaw and fl.elaws.us mirrors; the official flsenate.gov constitution page is a single ~420KB document that could not be paged to Article VII within the fetch limit, so the official-site transcription itself is secondary-confirmed."
+   ],
+   "notes": "Fla. Const. art. VII sec. 5(a) forbids a tax on the income of natural persons levied by the state or under its authority, which reaches localities as well. The former annual intangible personal property tax on stocks and bonds was repealed effective 2007-01-01 and must not be applied. Documentary stamp tax and corporate income tax are not individual income taxes.",
+   "retirement_income_rule": {
+    "status": "no_income_tax",
+    "layers": []
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "no_tax",
+    "data_codes": [
+     "no_state_individual_income_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "GA": {
+   "state": "GA",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "flat",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "the tables record a personal exemption for this state in another year but not for 2026; none is applied, which overstates tax if it still exists",
+    "2026 standard deduction missing for: qss",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no 2026 personal exemption in the tables",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "standard_deduction qss: filled from TAX_DATA_FINAL with the official value 12000 of tax year 2025 (tier 3, L-B0046-V00008). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "age or blindness addition: filled from TAX_DATA_FINAL (tax year 2023, tier 3, L-B0154-V00159) on the deduction side, per age or blindness box checked: hoh 1300, mfj 1300, mfs 1300, qss 1300, single 1300. A status with no figure states none, and a claim there is refused. No 2026 figure was found, so an answer that uses it is not 2026 law; the year travels with the result."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "ga_62_64",
+      "covers": [
+       "private_pension",
+       "government_pension",
+       "military_pension",
+       "ira",
+       "annuity",
+       "investment",
+       "employer_plan"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 35000
+      },
+      "pct": 1.0,
+      "min_age": 62
+     },
+     {
+      "id": "ga_65",
+      "covers": [
+       "private_pension",
+       "government_pension",
+       "military_pension",
+       "ira",
+       "annuity",
+       "investment",
+       "employer_plan"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 65000
+      },
+      "pct": 1.0,
+      "min_age": 65
+     }
+    ]
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "subtract_federally_taxed_social_security"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "HI": {
+   "state": "HI",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: mfs, hoh, qss",
+    "2026 standard deduction missing for: mfs, hoh, qss",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "2026 personal exemption missing for: mfs, hoh, qss",
+    "2026 personal exemption is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for part_year_income_scope, part_year_tax_method",
+    "standard_deduction mfs: filled from TAX_DATA_FINAL with the official value 4400 of tax year 2025 (tier 3, L-B0471-V00229). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "standard_deduction hoh: filled from TAX_DATA_FINAL with the official value 6424 of tax year 2025 (tier 3, L-B0471-V00230). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "standard_deduction qss: filled from TAX_DATA_FINAL with the official value 8800 of tax year 2025 (tier 3, L-B0471-V00231). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption mfs: filled from TAX_DATA_FINAL with the official value 1144 of tax year 2025 (tier 3, L-B0471-V00233). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption hoh: filled from TAX_DATA_FINAL with the official value 1144 of tax year 2025 (tier 3, L-B0471-V00233). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption qss: filled from TAX_DATA_FINAL with the official value 1144 of tax year 2025 (tier 3, L-B0471-V00233). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "rate schedule mfs: filled from TAX_DATA_FINAL, official schedule of tax year 2025 (tier 3, L-B0471); no 2026 schedule was found, so an answer that uses it is not 2026 law; the year travels with the result.",
+    "rate schedule hoh: filled from TAX_DATA_FINAL, official schedule of tax year 2025 (tier 3, L-B0471); no 2026 schedule was found, so an answer that uses it is not 2026 law; the year travels with the result.",
+    "rate schedule qss: filled from TAX_DATA_FINAL, official schedule of tax year 2025 (tier 3, L-B0471); no 2026 schedule was found, so an answer that uses it is not 2026 law; the year travels with the result."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "hi_employer_pension",
+      "covers": [
+       "private_pension",
+       "government_pension",
+       "military_pension"
+      ],
+      "amount": {
+       "kind": "unlimited"
+      },
+      "pct": 1.0,
+      "min_age": null
+     }
+    ]
+   },
+   "senior_rule": {
+    "effect": "base_reduction",
+    "kind": "age_amount",
+    "reading": "an additional exemption of 1,144 for each taxpayer or spouse aged 65 or over (Form N-11 line 6a and 6b ovals); a blind, deaf or totally disabled person may take the 7,000 disability exemption instead: not modelled"
+   },
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "social_security_exempt_from_state_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "IA": {
+   "state": "IA",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "flat",
+   "starting_point": "federal_taxable_income",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "the tables record a personal exemption for this state in another year but not for 2026; none is applied, which overstates tax if it still exists",
+    "2026 standard deduction missing for: mfs, hoh, qss",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no 2026 personal exemption in the tables",
+    "2026 personal credit missing for: mfs, hoh, qss",
+    "2026 personal credit is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for other_state_credit, part_year_tax_method",
+    "personal_exemption mfs: filled from TAX_DATA_FINAL with the official value 40 of tax year 2025 (tier 3, L-B0048-V00027). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption hoh: filled from TAX_DATA_FINAL with the official value 40 of tax year 2025 (tier 3, L-B0048-V00027). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption qss: filled from TAX_DATA_FINAL with the official value 40 of tax year 2025 (tier 3, L-B0048-V00027). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result."
+   ],
+   "notes": "Starting point \"federal_taxable_income\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "ia_55",
+      "covers": [
+       "private_pension",
+       "government_pension",
+       "ira",
+       "annuity",
+       "military_pension",
+       "employer_plan"
+      ],
+      "amount": {
+       "kind": "unlimited"
+      },
+      "pct": 1.0,
+      "min_age": 55
+     }
+    ]
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "social_security_exempt_from_state_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "ID": {
+   "state": "ID",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "flat",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: mfs, hoh, qss",
+    "the tables record a personal exemption for this state in another year but not for 2026; none is applied, which overstates tax if it still exists",
+    "2026 standard deduction missing for: mfs, hoh, qss",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no 2026 personal exemption in the tables",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for part_year_income_scope, part_year_tax_method",
+    "standard_deduction mfs: filled from TAX_DATA_FINAL with the official value 15750 of tax year 2025 (tier 3, L-B0049-V00019). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "standard_deduction hoh: filled from TAX_DATA_FINAL with the official value 23625 of tax year 2025 (tier 3, L-B0049-V00022). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "standard_deduction qss: filled from TAX_DATA_FINAL with the official value 31500 of tax year 2025 (tier 3, L-B0049-V00021). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "age or blindness addition: filled from TAX_DATA_FINAL (tax year 2025, tier 3, L-B0049-V00023;L-B0049-V00024;L-B0049-V00025;L-B0049-V00026;L-B0049-V00027) on the deduction side, per age or blindness box checked: hoh 2000, mfj 1600, mfs 1600, qss 1600, single 2000. A status with no figure states none, and a claim there is refused. No 2026 figure was found, so an answer that uses it is not 2026 law; the year travels with the result."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "id_65",
+      "covers": [
+       "government_pension",
+       "military_pension"
+      ],
+      "amount": {
+       "by_status": {
+        "hoh": 48216,
+        "mfj": 72324,
+        "mfs": 48216,
+        "qss": 48216,
+        "single": 48216
+       },
+       "kind": "per_return"
+      },
+      "pct": 1.0,
+      "min_age": 65
+     }
+    ]
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "subtract_federally_taxed_social_security"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "IL": {
+   "state": "IL",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "flat",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_primary",
+   "local_income_tax_applies": false,
+   "unverified": [
+    "2026 Form IL-1040 and its instructions are not yet published (TY2026 returns are filed in 2027). The 2026 exemption amount ($2,925) and the 4.95% rate come from Informational Bulletin FY 2026-15 (Dec. 2025) and the 2026 Booklet IL-700-T, both of which state them explicitly for tax year 2026; the $1,000 age-65/blind additions and the $250,000/$500,000 AGI cliff were read from the current (2025) IL-1040 Step 4 instructions and restated in the 2026 IL-700-T. Bulletin FY 2026-15 does not restate the AGI cliff thresholds for 2026 specifically, but they are fixed statutory amounts that are not indexed.",
+    "Could not re-confirm 35 ILCS 5/201(b)(5.4) directly on ilga.gov (web search budget exhausted); the 4.95% rate for 2026 rests on the 2026 IL-700-T title and formula, which is a primary IDOR publication for tax year 2026."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Tax is 4.95% of Illinois base income less the exemption allowance. Illinois treats single, head of household, qualifying surviving spouse and married filing separately identically for the exemption chart; only a joint return gets the doubled $5,850. The $250,000/$500,000 cliff is tested against federal AGI, not against Illinois base income, and is not indexed. Not represented here: the separate rule that a taxpayer claimed as a dependent on another return gets the $2,925 allowance only if Illinois base income is $2,925 or less, and the Illinois Property Tax Credit and K-12 Education Expense Credit, which the same cliff also eliminates and which the caller supplies as established credits.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "il_all",
+      "covers": [
+       "private_pension",
+       "government_pension",
+       "ira",
+       "annuity",
+       "military_pension",
+       "roth_conversion",
+       "employer_plan"
+      ],
+      "amount": {
+       "kind": "unlimited"
+      },
+      "pct": 1.0,
+      "min_age": null
+     }
+    ]
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "federally_taxed_portion_subtracted"
+    ],
+    "engine_record_fully_exempt": true
+   }
+  },
+  "IN": {
+   "state": "IN",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "flat",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_primary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "The full 92-county LIT rate table could not be enumerated: in.gov and secure.in.gov refuse connections from this environment, so Departmental Notice #1 could not be downloaded. The range (0.5% Porter to 3.0% Randolph), the nine counties already in the repo baseline, and the six Jan-1-2026 increases were confirmed from official DOR material read via search extraction, but an implementer must pull dn01.pdf for the complete table.",
+    "Mid-year county rate changes: Boone County goes from 0.0170 to 0.0171 effective Oct. 1, 2026 for WITHHOLDING. It was not verified which single rate the annual IT-40/Schedule CT-40 uses for a county whose rate changed on Oct. 1 of the tax year. Verify against the 2026 IT-40 instructions before hardcoding Boone.",
+    "2026 Form IT-40 booklet is not yet published (2025 is the latest posted). 2026-only item flagged by DOR: a deduction for qualified overtime compensation applies for taxable year 2026 only, and a new deduction for qualified passenger vehicle loan interest (capped at the federally allowable amount) applies - dollar mechanics not verified.",
+    "Did not verify 2026 dollar amounts for the civil service annuity deduction or the military retirement/survivor benefit deduction.",
+    "DOR warns that if the 2026 General Assembly does not conform to the latest IRC changes, 2026 returns may need amending - IRC conformity date for 2026 not verified.",
+    "base rule (ST-13): assumed, the state's own document was not read, for other_state_credit, part_year_income_scope, part_year_tax_method"
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Indiana has no standard deduction. The basic $1,000 personal exemption ($2,000 on a joint return) and the $1,000 age-65 and blindness exemptions have no income limit. Additional dependent-child and adopted-child exemptions exist and are supplied by the caller.",
+   "retirement_income_rule": {
+    "status": "partial",
+    "layers": [
+     {
+      "id": "in_civil_service",
+      "covers": [
+       "government_pension"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 16000
+      },
+      "pct": 1.0,
+      "min_age": 62
+     }
+    ]
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "social_security_exempt_from_state_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "KS": {
+   "state": "KS",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_primary",
+   "local_income_tax_applies": false,
+   "unverified": [
+    "The 2026 K-40 booklet and the 2026 K-40ES tax computation schedules could not be opened directly: ksrevenue.gov refuses connections from this environment. The 2026 bracket/deduction/exemption values rest on the statutes as they read in the 2026 Kansas Statutes (79-32,110; 79-32,119; 79-32,121), which are expressly written as 'tax year 2024/2025 and all tax years thereafter' and carry no indexing, plus KDOR Notice 25-06 confirming no SB 269 rate reduction for 2026. The $4,120 MFS standard deduction was confirmed from the 2025 KDOR income tax booklet (ip25.pdf) chart; the statute itself states only the combined 'married' figure of $8,240.",
+    "The Revisor's notes on 79-32,110 and 79-32,121 flag that both sections 'were amended multiple times in the 2025 session' (see 79-32,110b and 79-32,121b). The parallel b-versions were not reviewed. Pending bills HB 2629 (standard deduction increase) and SB 283 (rate decrease) were not enacted for 2026 but should be re-checked after the 2026 session.",
+    "Kansas local intangibles tax: existence is certain (Form 200, county/city/township levy on interest and dividend income) but the 2026 rate ceiling and the list of levying jurisdictions were NOT verified - the web search budget was exhausted before this could be confirmed. Do not hardcode a rate.",
+    "The exemptions for KPERS/Kansas public pensions, federal civil service and military retirement were not re-verified against a 2026 source in this pass; only the Social Security exemption was verified primary.",
+    "base rule (ST-13): assumed, the state's own document was not read, for other_state_credit"
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). K.S.A. 79-32,121: the Kansas personal exemption allowance is a flat amount per return for each filing status, not a per-person amount, so it is claimed once. K.S.A. 79-32,119(b) allows $850 per qualifying person for single and head-of-household filers and $700 for married filers, whether joint or separate. Kansas maps a federal qualifying surviving spouse to head of household. The 5.2%/5.58% rates and the $23,000/$46,000 threshold are unchanged for 2026: the SB 269 rate-reduction trigger failed its 15 August 2025 test (KDOR Notice 25-06). Kansas brackets are not indexed.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "ks_government",
+      "covers": [
+       "government_pension",
+       "military_pension"
+      ],
+      "amount": {
+       "kind": "unlimited"
+      },
+      "pct": 1.0,
+      "min_age": null
+     }
+    ]
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [],
+    "engine_record_fully_exempt": true
+   }
+  },
+  "KY": {
+   "state": "KY",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "flat",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_primary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "2026 Form 740 and its instruction packet are not yet published (2025 is the latest). The 3.5% rate and the $3,360 standard deduction are both stated for tax year 2026 in primary DOR publications (2026 Withholding Tax Formula, 2026 Form K-4, and the DOR news release of Sept. 4, 2025), so they are solid; the per-status mechanics of the standard deduction were read from the 2025 Form 740 instructions and are unchanged in structure.",
+    "2026 Family Size Tax Credit table (federal-poverty-level threshold amounts by family size) is not published - set to null rather than carried forward from 2025.",
+    "Whether 2025 RS HB 192 (full exclusion of military pension distributions for taxable years beginning on or after January 1, 2026, in addition to the $31,110 exclusion) was enacted could NOT be confirmed - only the introduced bill text was located. If enacted this materially changes military retiree results for 2026.",
+    "Pending 2026 session bills HB 13 and HB 152 would further change the individual income tax rate; they affect 2027 and later, not 2026, but the 2026 session outcome was not fully checked.",
+    "2026 local occupational license tax rates were not verified.",
+    "DOR's general Individual Income Tax web page still displayed a 4% rate at the time of research - it reflects tax year 2025 and has not been updated for 2026. Do not use it as a 2026 source.",
+    "Kentucky's IRC conformity date is the Internal Revenue Code in effect as of December 31, 2024 per DOR guidance; whether the 2026 session advanced it was not verified. This matters because Kentucky's starting point is federal AGI."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Kentucky has no personal exemption; the standard deduction is the whole basic allowance. Kentucky has no head-of-household and no qualifying-surviving-spouse filing status: such filers use the single schedule and single standard deduction, which is what this record states for those statuses. Kentucky also has a 'married filing separately on a combined return' status with no federal equivalent, under which the deduction is allowed to each spouse on one form; that status is not represented. The 3.5% rate for taxable years beginning on or after 1 January 2026 comes from 2025 HB 1.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "ky_pension",
+      "covers": [
+       "private_pension",
+       "government_pension",
+       "ira",
+       "annuity",
+       "employer_plan"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 31110
+      },
+      "pct": 1.0,
+      "min_age": null
+     }
+    ]
+   },
+   "senior_rule": {
+    "effect": "credit",
+    "kind": "credit_per_person",
+    "reading": "a credit per individual aged 65 or older reported on the return; the page is undated (captured 2025)"
+   },
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "social_security_exempt_from_state_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "LA": {
+   "state": "LA",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "flat",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_primary",
+   "local_income_tax_applies": false,
+   "unverified": [
+    "2026 Form IT-540 and its instructions are not yet published. All 2026 figures come from RIB 26-019 (September 28, 2026), which is LDR's official inflation-adjustment bulletin for tax year 2026, and RIB 25-012 for the structural rules. Note the RIB disclaimer that a RIB 'does not have the force and effect of law'; the underlying authority is La. R.S. 47:294 and 47:44.1.",
+    "Louisiana's 'excess federal itemized personal deductions' deduction is limited by Act 395 (2021) to the amount by which federal itemized MEDICAL expense deductions exceed the FEDERAL STANDARD DEDUCTION. Because OBBBA made the larger federal standard deduction permanent ($16,100 single / $32,200 MFJ / $24,150 HOH / $16,100 MFS for 2026), this deduction is effectively unavailable to almost all filers for 2026. The exact 2026 computation worksheet was not verified.",
+    "Louisiana's exclusion for net capital gains from the sale of an equity interest in or substantially all the assets of a non-publicly-traded Louisiana business (La. R.S. 47:293(9)(a)(xvii)) was not verified for 2026 and is not reflected in capital_gains_treatment. Verify before modelling business-sale gains.",
+    "Act 11's bonus depreciation / bonus amortization full-expensing provisions reference IRC 168(k), 168(e)(6) and 174 'as in effect on January 1, 2024' - relevant only to business income, not modelled here.",
+    "base rule (ST-13): assumed, the state's own document was not read, for part_year_income_scope, part_year_tax_method"
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Act 11 of the 2024 Third Extraordinary Session repealed Louisiana's personal, dependent, blindness and age exemptions; the combined standard deduction is the whole allowance and is not income-tested. The 2026 figures used here ($12,838 single and married filing separately, $25,676 joint, head of household and qualifying surviving spouse) are the final amounts in Revenue Information Bulletin 26-019 of 28 September 2026, not the provisional $12,875/$25,750 withholding figures published earlier from December 2025 CPI data. Not represented: the retirement income exemption of $12,324 and the Louisiana-business capital gains exclusion under R.S. 47:293(9)(a)(xvii), both supplied by the caller as established subtractions.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "la_65",
+      "covers": [
+       "private_pension",
+       "government_pension",
+       "ira",
+       "annuity",
+       "employer_plan"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 12324
+      },
+      "pct": 1.0,
+      "min_age": 65
+     }
+    ]
+   },
+   "senior_rule": {
+    "effect": "none",
+    "kind": "none_by_law",
+    "reading": "the state income tax grants no additional allowance, deduction, exemption or credit for age 65 or older or for blindness (the official instructions of tax year 2025)"
+   },
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "subtract_federally_taxed_social_security"
+    ],
+    "engine_record_fully_exempt": true
+   }
+  },
+  "MA": {
+   "state": "MA",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "own_tax_base",
+   "evidence_status": "verified_primary",
+   "local_income_tax_applies": false,
+   "unverified": [
+    "2026 Form 1 and its instructions exist only as DRAFTS dated September 25, 2026 and are marked 'subject to change, do not file'. The $1,107,750 surtax threshold is firm - it is stated for tax year 2026 on DOR's surtax page, DOR's tax rates page and the final 2026 Form 1-ES and 2-ES instructions. The $4,400/$8,800/$6,800 personal exemptions come from the draft 2026 Form 1-NR/PY and match the final 2025 form; these amounts are fixed in statute and not indexed, so carry-forward is appropriate here.",
+    "The head-of-household NTS base threshold could not be confirmed for 2026 - the extracted text of the draft 2026 Schedule NTS-L-NR/PY was truncated at that line. It has historically been $14,400 plus $1,000 per dependent, but it is set to null rather than guessed. Single NTS $8,000, MFJ NTS $16,400 + $1,000/dependent, and all three LIC thresholds were confirmed.",
+    "One search extraction of the 2025 Form 1 appeared to show Line 2c as 'Total x $1,700' for the age-65 exemption. This was checked against three other official sources - the mass.gov Personal Income Tax Exemptions page, the mass.gov Seniors and Retirees page, and item 1.403 of the Governor's FY26 tax expenditure budget citing M.G.L. c. 62 ss. 3B(b)(1)(C), (1A)(C), (2)(C) - all of which state $700 per person ($1,400 for a joint return where both spouses are 65+). The $1,700 reading is treated as a parsing error and $700 is used. Worth a one-line confirmation against the final 2026 Form 1 when published.",
+    "Massachusetts' IRC conformity date for the personal income tax (G.L. c. 62 s. 1(c)) was not verified for 2026. This matters because Massachusetts starts from federal GROSS income, and OBBBA changed several federal gross-income provisions.",
+    "The 2026 maximum Senior Circuit Breaker credit and its 2026 income/assessed-value limits were not verified ($2,820 maximum and $75,000 single income limit are the 2025 figures).",
+    "mass.gov refuses direct fetches from this environment (HTTP 403), so all Massachusetts figures were read from the official mass.gov pages and PDFs via search extraction rather than direct download.",
+    "age or blindness addition: not applied: single: a separate blindness amount (additional_exemption_blind) differs from the age amount; mfj: a separate blindness amount (additional_exemption_blind) differs from the age amount; mfs: a separate blindness amount (additional_exemption_blind) differs from the age amount; hoh: a separate blindness amount (additional_exemption_blind) differs from the age amount; qss: a separate blindness amount (additional_exemption_blind) differs from the age amount; single: tax year 2025 is older than 2026: applied as the latest available figure, flagged (the year travels with the result); mfj: tax year 2025 is older than 2026: applied as the latest available figure, flagged (the year travels with the result); mfs: tax year 2025 is older than 2026: applied as the latest available figure, flagged (the year travels with the result); hoh: tax year 2025 is older than 2026: applied as the latest available figure, flagged (the year travels with the result); qss: tax year 2025 is older than 2026: applied as the latest available figure, flagged (the year travels with the result) (TAX_DATA_FINAL L-B0055-V00010)."
+   ],
+   "notes": "Starting point \"own_tax_base\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Massachusetts starts from federal GROSS income under the Internal Revenue Code as of a fixed conformity date, with Massachusetts modifications, then splits it into Parts A, B and C. It is neither federal AGI nor federal taxable income, which is why the starting point is recorded as state gross income. The record models Part B ordinary income only: 5% up to $1,107,750 and 9% above it, being the 5% rate plus the 4% surtax. Massachusetts has no standard deduction and allows no itemized deductions; the personal exemption is the basic allowance ($4,400 single and married filing separately, $8,800 joint, $6,800 head of household, and $6,800 for a federal qualifying surviving spouse, whom Massachusetts maps to head of household). Age 65 and blindness exemptions of $700 and $2,200 and the $440 refundable Child and Family credit are supplied by the caller. The surtax threshold is the 2026 figure; the repository tables carried the 2025 figure of $1,083,150.",
+   "retirement_income_rule": {
+    "status": "none",
+    "layers": []
+   },
+   "senior_rule": {
+    "effect": "base_reduction",
+    "kind": "separate_amounts",
+    "reading": "Form 1 lines 2c and 2d: an exemption of 1,700 for each person aged 65 or older before 1 January 2026 and of 2,200 for each legally blind taxpayer or spouse (a person who is both gets both)"
+   },
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "social_security_exempt_from_state_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "MD": {
+   "state": "MD",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: mfs, hoh, qss",
+    "2026 standard deduction missing for: mfs, hoh, qss",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "2026 personal exemption missing for: mfs, hoh, qss",
+    "2026 personal exemption is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for part_year_income_scope",
+    "standard_deduction mfs: filled from TAX_DATA_FINAL with the official value 3350 of tax year 2025 (tier 3, L-B0056-V00292). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "standard_deduction hoh: filled from TAX_DATA_FINAL with the official value 6700 of tax year 2025 (tier 3, L-B0056-V00294). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "standard_deduction qss: filled from TAX_DATA_FINAL with the official value 6700 of tax year 2025 (tier 3, L-B0056-V00295). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption mfs: filled from TAX_DATA_FINAL with the official value 3200 of tax year undated (tier 3, L-B0164-V00006). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption hoh: filled from TAX_DATA_FINAL with the official value 3200 of tax year undated (tier 3, L-B0164-V00006). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption qss: filled from TAX_DATA_FINAL with the official value 3200 of tax year undated (tier 3, L-B0164-V00006). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "rate schedule mfs: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 2, B0911).",
+    "rate schedule hoh: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 2, B0911).",
+    "rate schedule qss: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 2, B0911).",
+    "age or blindness addition: filled from TAX_DATA_FINAL (tax year undated, tier 3, L-B0164-V00010) on the exemption side, per age or blindness box checked: hoh 1000, mfj 1000, mfs 1000, qss 1000, single 1000. A status with no figure states none, and a claim there is refused. No 2026 figure was found, so an answer that uses it is not 2026 law; the year travels with the result."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "md_65",
+      "covers": [
+       "private_pension",
+       "government_pension"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 41200
+      },
+      "pct": 1.0,
+      "min_age": 65
+     },
+     {
+      "id": "md_military_55",
+      "covers": [
+       "military_pension"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 20000
+      },
+      "pct": 1.0,
+      "min_age": 55
+     },
+     {
+      "id": "md_military_under_55",
+      "covers": [
+       "military_pension"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 12500
+      },
+      "pct": 1.0,
+      "min_age": null
+     }
+    ]
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "social_security_exempt_from_state_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "ME": {
+   "state": "ME",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: qss",
+    "2026 standard deduction missing for: qss",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "2026 personal exemption missing for: qss",
+    "2026 personal exemption is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for part_year_income_scope",
+    "personal_exemption qss: filled from TAX_DATA_FINAL with the official value 5000 of tax year 2024 (tier 3, L-B0165-V00126). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "age or blindness addition: filled from TAX_DATA_FINAL (tax year 2026, tier 1, L-B0057-V00095;L-B0057-V00096;L-B0057-V00097;L-B0057-V00098;L-B0057-V00111;L-B0057-V00112;L-B0057-V00113;L-B0057-V00114) on the deduction side, per age or blindness box checked: hoh 2050, mfj 1650, single 2050. A status with no figure states none, and a claim there is refused.",
+    "age or blindness addition: not applied: mfs: depends on who the filer is (married; both spouses 65 or over (printed without ); the wording of a row is not a per-box schedule (married; both spouses 65 or over (printed without blindness)) (TAX_DATA_FINAL )."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "me_pension",
+      "covers": [
+       "private_pension",
+       "government_pension",
+       "ira",
+       "annuity",
+       "employer_plan"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 49824
+      },
+      "pct": 1.0,
+      "min_age": null
+     }
+    ]
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "subtract_federally_taxed_social_security"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "MI": {
+   "state": "MI",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "flat",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "the tables record a standard deduction for this state in another year but not for 2026; the 2026 figure is refused rather than treated as nil",
+    "no 2026 standard deduction in the tables",
+    "2026 personal exemption missing for: mfs, hoh, qss",
+    "2026 personal exemption is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for part_year_income_scope, part_year_tax_method",
+    "personal_exemption mfs: filled from TAX_DATA_FINAL with the official value 5800 of tax year 2025 (tier 3, L-B0481-V00002). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption hoh: filled from TAX_DATA_FINAL with the official value 5800 of tax year 2025 (tier 3, L-B0481-V00002). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption qss: filled from TAX_DATA_FINAL with the official value 5800 of tax year 2025 (tier 3, L-B0481-V00002). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "standard_deduction single: not applied: TAX_DATA_FINAL holds a figure (tax year 2021, tier 3, L-B0325-V00075;L-B0325-V00078) that is not applied because the figure depends on who the filer is: Tier 2 Michigan Standard Deduction: older of filer or spouse born Janu; Tier 3 Michigan Standard Deduction (up to): older of filer or spouse b.",
+    "standard_deduction mfj: not applied: TAX_DATA_FINAL holds a figure (tax year 2021, tier 3, L-B0325-V00077;L-B0325-V00080) that is not applied because the figure depends on who the filer is: Tier 2 Michigan Standard Deduction: older of filer or spouse born Janu; Tier 3 Michigan Standard Deduction (up to): joint return.",
+    "standard_deduction mfs: not applied: TAX_DATA_FINAL holds a figure (tax year 2021, tier 3, L-B0325-V00076;L-B0325-V00079) that is not applied because the figure depends on who the filer is: Tier 2 Michigan Standard Deduction: older of filer or spouse born Janu; Tier 3 Michigan Standard Deduction (up to): married filing separately."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "mi_military",
+      "covers": [
+       "military_pension"
+      ],
+      "amount": {
+       "kind": "unlimited"
+      },
+      "pct": 1.0,
+      "min_age": null
+     },
+     {
+      "id": "mi_retirement",
+      "covers": [
+       "private_pension",
+       "ira",
+       "annuity",
+       "government_pension",
+       "employer_plan"
+      ],
+      "amount": {
+       "by_status": {
+        "hoh": 65897,
+        "mfj": 131794,
+        "mfs": 65897,
+        "qss": 65897,
+        "single": 65897
+       },
+       "kind": "per_return"
+      },
+      "pct": 1.0,
+      "min_age": null
+     }
+    ]
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "subtract_federally_taxed_social_security"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "MN": {
+   "state": "MN",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: mfs, hoh, qss",
+    "the tables record a personal exemption for this state in another year but not for 2026; none is applied, which overstates tax if it still exists",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no 2026 personal exemption in the tables",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for part_year_tax_method",
+    "rate schedule mfs: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 1, B0912).",
+    "rate schedule hoh: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 1, B0912).",
+    "age or blindness addition: filled from TAX_DATA_FINAL (tax year 2025|2026, tier 1|3, L-B0069-V00092;L-B0069-V00103;L-B0069-V00104;L-B0069-V00105) on the deduction side, per age or blindness box checked: mfj 1600, mfs 1550, qss 1600, single 2000. A status with no figure states none, and a claim there is refused."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "partial",
+    "layers": [
+     {
+      "id": "mn_public",
+      "covers": [
+       "government_pension"
+      ],
+      "amount": {
+       "by_status": {
+        "hoh": 13850,
+        "mfj": 27690,
+        "mfs": 13850,
+        "qss": 27690,
+        "single": 13850
+       },
+       "kind": "per_return"
+      },
+      "pct": 1.0,
+      "min_age": null
+     }
+    ]
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "worksheet_mn",
+    "data_codes": [
+     "social_security_conditional_not_modelled"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "MO": {
+   "state": "MO",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: mfs, hoh, qss",
+    "the tables record a personal exemption for this state in another year but not for 2026; none is applied, which overstates tax if it still exists",
+    "2026 standard deduction missing for: mfs, hoh, qss",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no 2026 personal exemption in the tables",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for part_year_income_scope",
+    "standard_deduction mfj: conformity to the federal amount: the state's own booklet says the two are the same (\"standard deduction are the same amounts\"), so the figure applied here is the federal 32200 of the engine's 2026 bundle. TAX_DATA_FINAL read that booklet for tax year 2025 and carries 31500.0. If the state decoupled for 2026 this overstates the deduction.",
+    "standard_deduction single: conformity to the federal amount: the state's own booklet says the two are the same (\"standard deduction are the same amounts\"), so the figure applied here is the federal 16100 of the engine's 2026 bundle. TAX_DATA_FINAL read that booklet for tax year 2025 and carries 15750.0. If the state decoupled for 2026 this overstates the deduction.",
+    "standard_deduction mfs: filled from TAX_DATA_FINAL with the official value 15750 of tax year 2025 (tier 3, L-B0070-V00008;L-B0070-V00009;L-B0070-V00010). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result. The age or blindness addition per box checked is 1600 (the constant step of the published per-box amounts).",
+    "standard_deduction hoh: filled from TAX_DATA_FINAL with the official value 23625 of tax year 2025 (tier 3, L-B0070-V00005;L-B0070-V00006;L-B0070-V00007). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result. The age or blindness addition per box checked is 2000 (the constant step of the published per-box amounts).",
+    "standard_deduction qss: filled from TAX_DATA_FINAL with the official value 31500 of tax year 2025 (tier 3, L-B0070-V00012;L-B0070-V00014;L-B0070-V00016;L-B0070-V00018;L-B0070-V00020). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result. The age or blindness addition per box checked is 1600 (the constant step of the published per-box amounts)."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "mo_public",
+      "covers": [
+       "government_pension"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 48967
+      },
+      "pct": 1.0,
+      "min_age": null
+     },
+     {
+      "id": "mo_private",
+      "covers": [
+       "private_pension"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 6000
+      },
+      "pct": 1.0,
+      "min_age": null
+     },
+     {
+      "id": "mo_military",
+      "covers": [
+       "military_pension"
+      ],
+      "amount": {
+       "kind": "unlimited"
+      },
+      "pct": 1.0,
+      "min_age": null
+     }
+    ]
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "social_security_exempt_from_state_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "MS": {
+   "state": "MS",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "flat",
+   "starting_point": "own_tax_base",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: mfs, hoh, qss",
+    "2026 standard deduction missing for: mfs, hoh, qss",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "2026 personal exemption missing for: mfs, hoh, qss",
+    "2026 personal exemption is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for other_state_credit",
+    "personal_exemption hoh: filled from TAX_DATA_FINAL with the official value 8000 of tax year 2025 (tier 3, B0071-V00010). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption mfs: filled from TAX_DATA_FINAL with the official value 6000 of tax year 2025 (tier 3, B0071-V00012). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "standard_deduction mfs: filled from TAX_DATA_FINAL with the official value 2300 of tax year 2025 (tier 3, L-B0071-V00008). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "standard_deduction hoh: filled from TAX_DATA_FINAL with the official value 3400 of tax year 2025 (tier 3, L-B0071-V00006). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "age or blindness addition: filled from TAX_DATA_FINAL (tax year 2025, tier 3, L-B0071-V00014) on the exemption side, per age or blindness box checked: hoh 1500, mfj 1500, mfs 1500, qss 1500, single 1500. A status with no figure states none, and a claim there is refused. No 2026 figure was found, so an answer that uses it is not 2026 law; the year travels with the result."
+   ],
+   "notes": "Starting point \"own_tax_base\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "ms_pension",
+      "covers": [
+       "private_pension",
+       "government_pension",
+       "military_pension"
+      ],
+      "amount": {
+       "kind": "unlimited"
+      },
+      "pct": 1.0,
+      "min_age": null
+     },
+     {
+      "id": "ms_ira",
+      "covers": [
+       "ira",
+       "annuity",
+       "roth_conversion",
+       "employer_plan"
+      ],
+      "amount": {
+       "kind": "unlimited"
+      },
+      "pct": 1.0,
+      "min_age": 59.5
+     }
+    ]
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "social_security_exempt_from_state_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "MT": {
+   "state": "MT",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "federal_agi_then_federal_standard_or_itemized_deduction",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: mfs, hoh, qss",
+    "2026 standard deduction missing for: mfs, hoh, qss",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no 2026 personal exemption in the tables",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for other_state_credit, part_year_tax_method",
+    "rate schedule mfs: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 1, L-B0062).",
+    "rate schedule hoh: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 1, L-B0062).",
+    "rate schedule qss: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 1, L-B0062)."
+   ],
+   "notes": "Starting point \"federal_agi_then_federal_standard_or_itemized_deduction\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "none",
+    "layers": []
+   },
+   "senior_rule": {
+    "effect": "base_reduction",
+    "kind": "age_amount",
+    "reading": "a subtraction per taxpayer aged 65 or older (the table label is \"65 and over exemption\"); the data holds no blindness amount"
+   },
+   "social_security_rule": {
+    "action": "taxed_as_federal",
+    "data_codes": [
+     "social_security_taxed_as_federal"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "NC": {
+   "state": "NC",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "flat",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "2026 standard deduction missing for: mfs, hoh, qss",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no 2026 personal exemption in the tables",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "standard_deduction hoh: filled from TAX_DATA_FINAL with the official value 19125 of tax year 2025 (tier 3, L-B0486-V00005). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "standard_deduction qss: filled from TAX_DATA_FINAL with the official value 25500 of tax year 2024 (tier 3, L-B0171-V00210). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "standard_deduction mfs: not applied: TAX_DATA_FINAL holds a figure (tax year 2025, tier 3, L-B0486-V00003;L-B0486-V00004) that is not applied because the figure depends on who the filer is: spouse claims NC itemized deductions (separate return): standard deduc; spouse does not claim NC itemized deductions (separate return)."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "none",
+    "layers": []
+   },
+   "senior_rule": {
+    "effect": "none",
+    "kind": "none_by_law",
+    "reading": "the state income tax grants no additional allowance, deduction, exemption or credit for age 65 or older or for blindness (the official instructions of tax year 2025)"
+   },
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "social_security_exempt_from_state_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "ND": {
+   "state": "ND",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "federal_taxable_income",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: mfs, hoh, qss",
+    "2026 standard deduction missing for: mfs, hoh, qss",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no 2026 personal exemption in the tables",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "rate schedule mfs: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 1, L-B0487).",
+    "rate schedule hoh: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 1, L-B0487).",
+    "rate schedule single: replaced with the official 2026 schedule of TAX_DATA_FINAL (tier 1, L-B0487); the record held [[\"0\", \"48475\", \"0\"], [\"48475\", \"244825\", \"0.0195\"], [\"244825\", null, \"0.025\"]], which came from the project tax tables and is older or unverified.",
+    "rate schedule mfj: replaced with the official 2026 schedule of TAX_DATA_FINAL (tier 1, L-B0487); the record held [[\"0\", \"80975\", \"0\"], [\"80975\", \"298075\", \"0.0195\"], [\"298075\", null, \"0.025\"]], which came from the project tax tables and is older or unverified.",
+    "rate schedule qss: filled from TAX_DATA_FINAL, the package's own rows for this status say the surviving-spouse schedule is printed under the married-filing-jointly schedule (an older tax year, source L-B0342), so the state's 2026 joint schedule is applied."
+   ],
+   "notes": "Starting point \"federal_taxable_income\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "none",
+    "layers": []
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "social_security_exempt_from_state_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "NE": {
+   "state": "NE",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: mfs, hoh, qss",
+    "the tables record a personal exemption for this state in another year but not for 2026; none is applied, which overstates tax if it still exists",
+    "2026 standard deduction missing for: mfs, hoh, qss",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no 2026 personal exemption in the tables",
+    "2026 personal credit missing for: mfs, hoh, qss",
+    "2026 personal credit is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for other_state_credit, part_year_income_scope, part_year_tax_method",
+    "standard_deduction mfs: filled from TAX_DATA_FINAL with the official value 8600 of tax year 2025 (tier 3, L-B0074-V00068;L-B0074-V00069;L-B0074-V00070;L-B0074-V00071;L-B0074-V00072). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result. The age or blindness addition per box checked is 1650 (the constant step of the published per-box amounts).",
+    "standard_deduction hoh: filled from TAX_DATA_FINAL with the official value 12600 of tax year 2025 (tier 3, L-B0074-V00073;L-B0074-V00074;L-B0074-V00075). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result. The age or blindness addition per box checked is 2000 (the constant step of the published per-box amounts).",
+    "personal_exemption mfs: filled from TAX_DATA_FINAL with the official value 171 of tax year 2025 (tier 3, L-B0074-V00076). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption hoh: filled from TAX_DATA_FINAL with the official value 171 of tax year 2025 (tier 3, L-B0074-V00076). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption qss: filled from TAX_DATA_FINAL with the official value 171 of tax year 2025 (tier 3, L-B0074-V00076). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "rate schedule mfs: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 2, B0919).",
+    "rate schedule hoh: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 2, B0919).",
+    "age or blindness addition: filled from TAX_DATA_FINAL (tax year 2018, tier 3, L-B0343-V00342;L-B0343-V00344) on the deduction side, per age or blindness box checked: mfj 1300, single 1600. A status with no figure states none, and a claim there is refused. No 2026 figure was found, so an answer that uses it is not 2026 law; the year travels with the result.",
+    "standard_deduction qss: not applied: TAX_DATA_FINAL holds a figure (tax year 2025, tier 3, L-B0074-V00066;L-B0074-V00067) that is not applied because a per-box schedule whose zero-box amount is not stated."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "ne_military",
+      "covers": [
+       "military_pension"
+      ],
+      "amount": {
+       "kind": "unlimited"
+      },
+      "pct": 1.0,
+      "min_age": null
+     }
+    ]
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "social_security_exempt_from_state_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "NH": {
+   "state": "NH",
+   "tax_year": 2026,
+   "has_individual_income_tax": false,
+   "structure": "none",
+   "starting_point": null,
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": false,
+   "unverified": [
+    "revenue.nh.gov returns HTTP 403 to automated fetch, so NHDRA page text (including TIR 2025-001) was confirmed via indexed search extracts of those official pages rather than by direct retrieval. Facts are consistent across NHDRA news pages, TIR 2025-001, TIR 2023-003 and the 2026 NH-1040-ES instructions.",
+    "A reported proposal to lower the BET rate to 0.50% for periods ending on or after Dec 31, 2026 was NOT confirmed as enacted - treat BET as 0.55% for 2026."
+   ],
+   "notes": "New Hampshire has never taxed wages. The Interest and Dividends Tax was repealed for taxable periods beginning after 2024-12-31 (last tax year 2024, final rate 3%); there is no individual interest and dividends tax for 2026. The Business Profits Tax (7.5% above the filing threshold) and Business Enterprise Tax (0.55%) are entity-level taxes that can reach a sole proprietorship, including rental activity; they are not individual income taxes and are outside this engine.",
+   "retirement_income_rule": {
+    "status": "no_income_tax",
+    "layers": []
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "no_tax",
+    "data_codes": [
+     "no_state_individual_income_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "NJ": {
+   "state": "NJ",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "own_tax_base",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: mfs, hoh, qss",
+    "no 2026 standard deduction in the tables",
+    "2026 personal exemption missing for: mfs, hoh, qss",
+    "2026 personal exemption is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for additions, starting_point, subtractions",
+    "personal_exemption mfs: filled from TAX_DATA_FINAL with the official value 1000 of tax year 2025 (tier 3, L-B0076-V00110). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption hoh: filled from TAX_DATA_FINAL with the official value 1000 of tax year 2025 (tier 3, L-B0076-V00110). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption qss: filled from TAX_DATA_FINAL with the official value 1000 of tax year 2025 (tier 3, L-B0076-V00110). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "age or blindness addition: filled from TAX_DATA_FINAL (tax year 2025, tier 3, L-B0076-V00111) on the exemption side, per age or blindness box checked: hoh 1000, mfj 1000, mfs 1000, qss 1000, single 1000. A status with no figure states none, and a claim there is refused. No 2026 figure was found, so an answer that uses it is not 2026 law; the year travels with the result."
+   ],
+   "notes": "Starting point \"own_tax_base\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (ASSUMED: the state's own document for this cell was not read, tier 11). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "nj_62",
+      "covers": [
+       "private_pension",
+       "government_pension",
+       "ira",
+       "annuity",
+       "employer_plan"
+      ],
+      "amount": {
+       "by_status": {
+        "hoh": 75000,
+        "mfj": 100000,
+        "mfs": 50000,
+        "qss": 75000,
+        "single": 75000
+       },
+       "kind": "per_return"
+      },
+      "pct": 1.0,
+      "min_age": 62
+     }
+    ]
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "social_security_exempt_from_state_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "NM": {
+   "state": "NM",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: mfs, hoh, qss",
+    "2026 standard deduction missing for: mfs, hoh, qss",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no 2026 personal exemption in the tables",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for part_year_tax_method",
+    "rate schedule mfs: filled from TAX_DATA_FINAL, official schedule of tax year 2025 (tier 3, B0920); no 2026 schedule was found, so an answer that uses it is not 2026 law; the year travels with the result.",
+    "rate schedule hoh: filled from TAX_DATA_FINAL, official schedule of tax year 2025 (tier 3, B0920); no 2026 schedule was found, so an answer that uses it is not 2026 law; the year travels with the result.",
+    "rate schedule qss: filled from TAX_DATA_FINAL, official schedule of tax year 2025 (tier 3, B0920); no 2026 schedule was found, so an answer that uses it is not 2026 law; the year travels with the result.",
+    "age or blindness addition: not applied: single: several different amounts; mfj: several different amounts; mfs: several different amounts; hoh: several different amounts; qss: several different amounts; single: tax year 2025 is older than 2026: applied as the latest available figure, flagged (the year travels with the result); mfj: tax year 2025 is older than 2026: applied as the latest available figure, flagged (the year travels with the result); mfs: tax year 2025 is older than 2026: applied as the latest available figure, flagged (the year travels with the result); hoh: tax year 2025 is older than 2026: applied as the latest available figure, flagged (the year travels with the result); qss: tax year 2025 is older than 2026: applied as the latest available figure, flagged (the year travels with the result) (TAX_DATA_FINAL )."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "nm_military",
+      "covers": [
+       "military_pension"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 30000
+      },
+      "pct": 1.0,
+      "min_age": null
+     }
+    ]
+   },
+   "senior_rule": {
+    "effect": "base_reduction",
+    "kind": "banded_by_federal_agi",
+    "reading": "one deduction per person aged 65 or older OR blind (a person who is both still gets one), by federal AGI band and filing-status column; above the last band nothing"
+   },
+   "social_security_rule": {
+    "action": "subtract_if_agi_at_or_below_limit",
+    "data_codes": [
+     "social_security_exempt_if_federal_agi_at_or_below_limit"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "NV": {
+   "state": "NV",
+   "tax_year": 2026,
+   "has_individual_income_tax": false,
+   "structure": "none",
+   "starting_point": null,
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": false,
+   "unverified": [
+    "leg.state.nv.us returns HTTP 403 to automated fetch; the verbatim text of Nev. Const. art. 10, sec. 1(9) was confirmed from FindLaw's reproduction of the official text rather than by direct retrieval from the Legislature's site.",
+    "The precise ratification history of subsec. 9 (initiative approved 1988 and 1990 vs. a 1989 special election amendment) - sources conflict; the operative text is not in doubt."
+   ],
+   "notes": "Nev. Const. art. 10 sec. 1(9) forbids an income tax on the wages or personal income of natural persons. The Commerce Tax reaches entities with Nevada gross revenue above its threshold, including sole proprietorships, and the Modified Business Tax is a payroll tax on employers; neither is an individual income tax.",
+   "retirement_income_rule": {
+    "status": "no_income_tax",
+    "layers": []
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "no_tax",
+    "data_codes": [
+     "no_state_individual_income_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "NY": {
+   "state": "NY",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: mfs, hoh, qss",
+    "2026 standard deduction missing for: mfs, hoh, qss",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no 2026 personal exemption in the tables",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for other_state_credit",
+    "standard_deduction hoh: filled from TAX_DATA_FINAL with the official value 11200 of tax year 2026 (tier 1, https://www.tax.ny.gov/pdf/2026/inc/it2105i_2026.pdf).",
+    "standard_deduction mfs: filled from TAX_DATA_FINAL with the official value 8000 of tax year 2026 (tier 1, https://www.tax.ny.gov/pdf/2026/inc/it2105i_2026.pdf).",
+    "standard_deduction qss: filled from TAX_DATA_FINAL with the official value 16050 of tax year 2026 (tier 1, https://www.tax.ny.gov/pdf/2026/inc/it2105i_2026.pdf).",
+    "rate schedule mfs: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 1, B0902).",
+    "rate schedule hoh: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 1, B0902).",
+    "rate schedule qss: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 1, B0902)."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "ny_government",
+      "covers": [
+       "government_pension",
+       "military_pension"
+      ],
+      "amount": {
+       "kind": "unlimited"
+      },
+      "pct": 1.0,
+      "min_age": null
+     },
+     {
+      "id": "ny_private",
+      "covers": [
+       "private_pension",
+       "ira",
+       "annuity",
+       "employer_plan"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 20000
+      },
+      "pct": 1.0,
+      "min_age": 59.5
+     }
+    ]
+   },
+   "senior_rule": {
+    "effect": "none",
+    "kind": "none_by_law",
+    "reading": "the state income tax grants no additional allowance, deduction, exemption or credit for age 65 or older or for blindness (the official instructions of tax year 2025)"
+   },
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "federally_taxed_portion_subtracted"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "OH": {
+   "state": "OH",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "flat",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: mfs, hoh, qss",
+    "no 2026 standard deduction in the tables",
+    "2026 personal exemption missing for: mfs, hoh, qss",
+    "2026 personal exemption is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for part_year_tax_method",
+    "personal_exemption mfs: not applied: TAX_DATA_FINAL holds a figure (tax year 2021, tier 3, L-B0349-V00267;L-B0349-V00269;L-B0349-V00271) that is not applied because several amounts with no box count to choose by.",
+    "personal_exemption hoh: not applied: TAX_DATA_FINAL holds a figure (tax year 2021, tier 3, L-B0349-V00267;L-B0349-V00269;L-B0349-V00271) that is not applied because several amounts with no box count to choose by.",
+    "personal_exemption qss: not applied: TAX_DATA_FINAL holds a figure (tax year 2021, tier 3, L-B0349-V00267;L-B0349-V00269;L-B0349-V00271) that is not applied because several amounts with no box count to choose by."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "partial",
+    "layers": []
+   },
+   "senior_rule": {
+    "effect": "credit",
+    "kind": "credit_per_return_with_limit",
+    "reading": "a credit per return when a filer is 65 or older at year end and modified AGI less exemptions is not over the limit; modified AGI is taken as the state income base (the engine holds no other)"
+   },
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "subtract_federally_taxed_social_security"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "OK": {
+   "state": "OK",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: mfs, hoh, qss",
+    "2026 standard deduction missing for: qss",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "2026 personal exemption missing for: mfs, hoh, qss",
+    "2026 personal exemption is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for other_state_credit, part_year_tax_method",
+    "standard_deduction qss: filled from TAX_DATA_FINAL with the official value 12700 of tax year 2023 (tier 3, L-B0187-V00005). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption mfs: filled from TAX_DATA_FINAL with the official value 1000 of tax year 2025 (tier 3, L-B0080-V00020). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption hoh: filled from TAX_DATA_FINAL with the official value 1000 of tax year 2025 (tier 3, L-B0080-V00020). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption qss: filled from TAX_DATA_FINAL with the official value 1000 of tax year 2025 (tier 3, L-B0080-V00020). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "rate schedule mfs: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 1, B0902).",
+    "rate schedule hoh: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 1, B0902).",
+    "rate schedule qss: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 1, B0902).",
+    "age or blindness addition: filled from TAX_DATA_FINAL (tax year undated, tier 3, L-B0080-V00003) on the exemption side, per age or blindness box checked: hoh 1000, mfj 1000, mfs 1000, qss 1000, single 1000. A status with no figure states none, and a claim there is refused. No 2026 figure was found, so an answer that uses it is not 2026 law; the year travels with the result."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "ok_pension",
+      "covers": [
+       "private_pension",
+       "government_pension",
+       "ira",
+       "annuity",
+       "employer_plan"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 10000
+      },
+      "pct": 1.0,
+      "min_age": null
+     },
+     {
+      "id": "ok_military",
+      "covers": [
+       "military_pension"
+      ],
+      "amount": {
+       "kind": "unlimited"
+      },
+      "pct": 1.0,
+      "min_age": null
+     }
+    ]
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "subtract_federally_taxed_social_security"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "OR": {
+   "state": "OR",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: mfs, hoh, qss",
+    "2026 standard deduction missing for: mfs, hoh, qss",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no 2026 personal exemption in the tables",
+    "2026 personal credit missing for: mfs, hoh, qss",
+    "2026 personal credit is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for other_state_credit",
+    "standard_deduction mfs: filled from TAX_DATA_FINAL with the official value 2900 of tax year 2026 (tier 2, B0902-V00323).",
+    "standard_deduction hoh: filled from TAX_DATA_FINAL with the official value 4650 of tax year 2026 (tier 2, B0902-V00324).",
+    "standard_deduction qss: filled from TAX_DATA_FINAL with the official value 5800 of tax year 2026 (tier 2, B0902-V00326).",
+    "rate schedule mfs: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 2, B0902).",
+    "rate schedule hoh: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 2, B0902).",
+    "rate schedule qss: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 2, B0902).",
+    "age or blindness addition: filled from TAX_DATA_FINAL (tax year 2024, tier 3, L-B0188-V00279;L-B0188-V00280;L-B0188-V00281;L-B0188-V00282;L-B0188-V00283) on the deduction side, per age or blindness box checked: hoh 1200, mfj 1000, mfs 1000, qss 1000, single 1200. A status with no figure states none, and a claim there is refused. No 2026 figure was found, so an answer that uses it is not 2026 law; the year travels with the result."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "partial",
+    "layers": []
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "social_security_exempt_from_state_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "PA": {
+   "state": "PA",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "flat",
+   "starting_point": "own_tax_base",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 standard deduction in the tables",
+    "no 2026 personal exemption in the tables",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax"
+   ],
+   "notes": "Starting point \"own_tax_base\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "pa_retirement",
+      "covers": [
+       "private_pension",
+       "government_pension",
+       "military_pension",
+       "ira",
+       "annuity",
+       "roth_conversion",
+       "employer_plan"
+      ],
+      "amount": {
+       "kind": "unlimited"
+      },
+      "pct": 1.0,
+      "min_age": 59.5
+     }
+    ]
+   },
+   "senior_rule": {
+    "effect": "none",
+    "kind": "none_by_law",
+    "reading": "the state income tax grants no additional allowance, deduction, exemption or credit for age 65 or older or for blindness (the official instructions of tax year 2025)"
+   },
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "social_security_exempt_from_state_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "RI": {
+   "state": "RI",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: mfs, hoh, qss",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "2026 personal exemption is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax"
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "ri_fra",
+      "covers": [
+       "private_pension",
+       "government_pension",
+       "annuity",
+       "employer_plan"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 50000
+      },
+      "pct": 1.0,
+      "min_age": 67
+     }
+    ]
+   },
+   "senior_rule": {
+    "effect": "none",
+    "kind": "none_by_law",
+    "reading": "the state income tax grants no additional allowance, deduction, exemption or credit for age 65 or older or for blindness (the official instructions of tax year 2025)"
+   },
+   "social_security_rule": {
+    "action": "ri_fra_cliff",
+    "data_codes": [],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "SC": {
+   "state": "SC",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "federal_taxable_income",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: mfs, hoh, qss",
+    "the tables record a personal exemption for this state in another year but not for 2026; none is applied, which overstates tax if it still exists",
+    "no 2026 personal exemption in the tables",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax"
+   ],
+   "notes": "Starting point \"federal_taxable_income\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "sc_under_65",
+      "covers": [
+       "private_pension",
+       "government_pension",
+       "ira",
+       "annuity",
+       "employer_plan"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 3000
+      },
+      "pct": 1.0,
+      "min_age": null
+     },
+     {
+      "id": "sc_65",
+      "covers": [
+       "private_pension",
+       "government_pension",
+       "ira",
+       "annuity",
+       "employer_plan"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 10000
+      },
+      "pct": 1.0,
+      "min_age": 65
+     }
+    ]
+   },
+   "senior_rule": {
+    "effect": "base_reduction",
+    "kind": "age_amount_reduced_by_retirement_deduction",
+    "reading": "a deduction per taxpayer aged 65 or older, REDUCED by the retirement-income deductions the same taxpayer claims (IRA, military): the two together never exceed the amount"
+   },
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "social_security_exempt_from_state_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "SD": {
+   "state": "SD",
+   "tax_year": 2026,
+   "has_individual_income_tax": false,
+   "structure": "none",
+   "starting_point": null,
+   "evidence_status": "verified_primary",
+   "local_income_tax_applies": false,
+   "unverified": [
+    "The exact citation for the two-thirds-vote requirement on new taxes (cited by some secondary sources as S.D. Const. art. XI, sec. 13 or sec. 14) was not confirmed against the constitution text; it does not affect the 2026 conclusion."
+   ],
+   "notes": "No South Dakota statute imposes an individual income tax; SDCL Title 10 contains no individual income tax chapter. The inheritance tax was repealed effective 2001-07-01. The bank franchise tax is entity-level.",
+   "retirement_income_rule": {
+    "status": "no_income_tax",
+    "layers": []
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "no_tax",
+    "data_codes": [
+     "no_state_individual_income_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "TN": {
+   "state": "TN",
+   "tax_year": 2026,
+   "has_individual_income_tax": false,
+   "structure": "none",
+   "starting_point": null,
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": false,
+   "unverified": [
+    "tn.gov and revenue.support.tn.gov return HTTP 403 to automated fetch; TN DOR guidance (HIT-3, HIT-4) content was confirmed via indexed search extracts of those official pages rather than direct retrieval.",
+    "The exact public chapter numbers for the Hall tax phase-out are not pinned down here: the 2016 act is commonly cited as 2016 Public Chapter 1057 but that chapter number is also associated with the 2012 inheritance tax repeal, and the 2017 rate schedule/full repeal came via the IMPROVE Act (2017 Public Chapter 181). The repeal DATES (last tax year 2020; repealed for tax years beginning on or after Jan 1, 2021) are firmly confirmed by TN DOR.",
+    "Resolutions adopted in 2024 and 2025 proposed amending Tenn. Const. art. II, sec. 28 for the November 2026 general election ballot; the content and outcome of any such measure could not be verified (web search budget exhausted). It would not affect tax year 2026 liability in any event."
+   ],
+   "notes": "The Hall income tax on interest and dividends was repealed for tax years beginning on or after 2021-01-01 (last tax year 2020, final rate 1%). Tenn. Const. art. II sec. 28 forbids any state or local tax on payroll or earned personal income. Franchise and excise tax and the professional privilege tax are not individual income taxes.",
+   "retirement_income_rule": {
+    "status": "no_income_tax",
+    "layers": []
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "no_tax",
+    "data_codes": [
+     "no_state_individual_income_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "TX": {
+   "state": "TX",
+   "tax_year": 2026,
+   "has_individual_income_tax": false,
+   "structure": "none",
+   "starting_point": null,
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": false,
+   "unverified": [
+    "statutes.capitol.texas.gov served its index page rather than the CN.8 article text to automated fetch; the verbatim text of art. VIII, sec. 24-a was confirmed from H.J.R. 38 as filed (capitol.texas.gov) and FindLaw's reproduction.",
+    "Exact section numbers for the three November 2025 amendments (24-b capital gains, 26 death taxes, 30 securities transactions) come from the Texas Legislative Council analyses and Ballotpedia; the substance and approval are confirmed, the section numbering for sec. 30 is the lower-confidence item."
+   ],
+   "notes": "Tex. Const. art. VIII sec. 24-a forbids a tax on the net incomes of natural persons. Amendments approved in November 2025 additionally bar taxes on realized or unrealized capital gains of individuals, families, estates and trusts, and bar securities transaction taxes. The franchise (margin) tax is entity-level.",
+   "retirement_income_rule": {
+    "status": "no_income_tax",
+    "layers": []
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "no_tax",
+    "data_codes": [
+     "no_state_individual_income_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "UT": {
+   "state": "UT",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "flat",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "the tables record a standard deduction for this state in another year but not for 2026; the 2026 figure is refused rather than treated as nil",
+    "the tables record a personal exemption for this state in another year but not for 2026; none is applied, which overstates tax if it still exists",
+    "no 2026 standard deduction in the tables",
+    "no 2026 personal exemption in the tables",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for other_state_credit, part_year_income_scope, part_year_tax_method",
+    "standard_deduction single: not applied: TAX_DATA_FINAL holds a figure (tax year 2025, tier 3, L-B0088-V00011) that is not applied because the figure depends on who the filer is: Federal standard deduction amount entered in the Utah qualified exempt.",
+    "standard_deduction mfj: not applied: TAX_DATA_FINAL holds a figure (tax year 2025, tier 3, L-B0088-V00013) that is not applied because the figure depends on who the filer is: Federal standard deduction amount entered in the Utah qualified exempt.",
+    "standard_deduction mfs: not applied: TAX_DATA_FINAL holds a figure (tax year 2025, tier 3, L-B0088-V00014) that is not applied because the figure depends on who the filer is: Federal standard deduction amount entered in the Utah qualified exempt.",
+    "standard_deduction hoh: not applied: TAX_DATA_FINAL holds a figure (tax year 2025, tier 3, L-B0088-V00012) that is not applied because the figure depends on who the filer is: Federal standard deduction amount entered in the Utah qualified exempt.",
+    "standard_deduction qss: not applied: TAX_DATA_FINAL holds a figure (tax year 2025, tier 3, L-B0088-V00015) that is not applied because the figure depends on who the filer is: Federal standard deduction amount entered in the Utah qualified exempt."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": []
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "credit_in_state_calculator",
+    "data_codes": [
+     "social_security_conditional_not_modelled"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "VA": {
+   "state": "VA",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: mfs, hoh, qss",
+    "2026 standard deduction missing for: mfs, hoh, qss",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "2026 personal exemption missing for: mfs, hoh, qss",
+    "2026 personal exemption is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for part_year_income_scope",
+    "standard_deduction mfs: filled from TAX_DATA_FINAL with the official value 8750 of tax year 2025 (tier 3, L-B0089-V00017). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "standard_deduction hoh: filled from TAX_DATA_FINAL with the official value 8500 of tax year 2024 (tier 3, L-B0196-V00049). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption mfs: filled from TAX_DATA_FINAL with the official value 930 of tax year 2025 (tier 3, L-B0089-V00021). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption hoh: filled from TAX_DATA_FINAL with the official value 930 of tax year 2025 (tier 3, L-B0089-V00021). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption qss: filled from TAX_DATA_FINAL with the official value 930 of tax year 2025 (tier 3, L-B0089-V00021). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "age or blindness addition: filled from TAX_DATA_FINAL (tax year 2024, tier 3, L-B0196-V00062) on the exemption side, per age or blindness box checked: hoh 800, mfj 800, mfs 800, qss 800, single 800. A status with no figure states none, and a claim there is refused. No 2026 figure was found, so an answer that uses it is not 2026 law; the year travels with the result."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "va_military",
+      "covers": [
+       "military_pension"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 40000
+      },
+      "pct": 1.0,
+      "min_age": 55
+     }
+    ]
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "subtract_federally_taxed_social_security"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "VT": {
+   "state": "VT",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: mfs, hoh, qss",
+    "the tables record a standard deduction for this state in another year but not for 2026; the 2026 figure is refused rather than treated as nil",
+    "the tables record a personal exemption for this state in another year but not for 2026; none is applied, which overstates tax if it still exists",
+    "no 2026 standard deduction in the tables",
+    "no 2026 personal exemption in the tables",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for other_state_credit, part_year_income_scope, part_year_tax_method",
+    "standard_deduction hoh: filled from TAX_DATA_FINAL with the official value 11450 of tax year 2025 (tier 3, B0090-V00101). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "standard_deduction mfj: filled from TAX_DATA_FINAL with the official value 15300 of tax year 2025 (tier 3, B0090-V00098). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "standard_deduction mfs: filled from TAX_DATA_FINAL with the official value 7650 of tax year 2025 (tier 3, B0090-V00100). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "standard_deduction qss: filled from TAX_DATA_FINAL with the official value 15300 of tax year 2025 (tier 3, B0090-V00099). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "standard_deduction single: filled from TAX_DATA_FINAL with the official value 7650 of tax year 2025 (tier 3, B0090-V00097). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "rate schedule mfs: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 2, B0902).",
+    "rate schedule hoh: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 2, B0902).",
+    "rate schedule qss: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 2, B0902).",
+    "rate schedule single: replaced with the official 2026 schedule of TAX_DATA_FINAL (tier 2, B0902); the record held [[\"0\", \"49400\", \"0.0335\"], [\"49400\", \"119700\", \"0.066\"], [\"119700\", \"249700\", \"0.076\"], [\"249700\", null, \"0.0875\"]], which came from the project tax tables and is older or unverified.",
+    "rate schedule mfj: replaced with the official 2026 schedule of TAX_DATA_FINAL (tier 2, B0902); the record held [[\"0\", \"82500\", \"0.0335\"], [\"82500\", \"199450\", \"0.066\"], [\"199450\", \"304000\", \"0.076\"], [\"304000\", null, \"0.0875\"]], which came from the project tax tables and is older or unverified.",
+    "age or blindness addition: filled from TAX_DATA_FINAL (tax year 2025, tier 3, L-B0090-V00102) on the deduction side, per age or blindness box checked: hoh 1250, mfj 1250, mfs 1250, qss 1250, single 1250. A status with no figure states none, and a claim there is refused. No 2026 figure was found, so an answer that uses it is not 2026 law; the year travels with the result."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "vt_military",
+      "covers": [
+       "military_pension"
+      ],
+      "amount": {
+       "kind": "unlimited"
+      },
+      "pct": 1.0,
+      "min_age": null
+     },
+     {
+      "id": "vt_government",
+      "covers": [
+       "government_pension"
+      ],
+      "amount": {
+       "by_status": {
+        "hoh": 10000,
+        "mfj": 10000,
+        "mfs": 10000,
+        "qss": 10000,
+        "single": 10000
+       },
+       "kind": "per_return"
+      },
+      "pct": 1.0,
+      "min_age": null
+     }
+    ]
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "worksheet_vt",
+    "data_codes": [
+     "social_security_conditional_not_modelled"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "WA": {
+   "state": "WA",
+   "tax_year": 2026,
+   "has_individual_income_tax": false,
+   "structure": "none",
+   "starting_point": null,
+   "evidence_status": "verified_primary",
+   "local_income_tax_applies": false,
+   "unverified": [
+    "The exact certified vote percentages for Initiative 2109 (approximately 64% rejected / 36% approved) come from the SOS results portal and Ballotpedia summaries; the official certified canvass PDF was not retrieved directly. The OUTCOME (rejected) is not in doubt.",
+    "ESB 6347 (ch. 209, Laws of 2026): WA DOR's 2026 legislation page confirms it 'modifies the estate tax exclusion amount and rates' but does not state the figures; the specific rollback (top rate back to 20%, $3,000,000 non-indexed, deaths on/after July 1, 2026) is confirmed only from secondary practitioner sources.",
+    "Whether DOR will publish an additional capital gains inflation adjustment covering any mid-2026 re-measurement - the $290,000 figure is DOR's published 2026 Updated Amounts value and is the operative number."
+   ],
+   "notes": "Washington has no general individual income tax for tax year 2026 and RCW 36.65.030 forbids a county, city or city-county from levying a tax on net income. Washington does tax long-term capital gains of individuals by excise tax; see the provision on this record. Reported but outside 2026: ESSB 6346 (ch. 238, Laws of 2026) is reported to establish a Washington individual income tax of 9.9% on taxable income above a $1,000,000 standard deduction under a new Title 82A RCW, first applying to tax year 2028 with first returns in 2029. It has no effect on tax year 2026, and this record must not be read as a finding that Washington has no individual income tax in any future year.",
+   "retirement_income_rule": {
+    "status": "no_income_tax",
+    "layers": []
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "no_tax",
+    "data_codes": [
+     "no_state_individual_income_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "WI": {
+   "state": "WI",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: mfs, hoh, qss",
+    "2026 standard deduction missing for: mfs, hoh, qss",
+    "2026 standard deduction is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "2026 personal exemption missing for: mfs, hoh, qss",
+    "2026 personal exemption is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "base rule (ST-13): assumed, the state's own document was not read, for other_state_credit, part_year_income_scope, part_year_tax_method",
+    "standard_deduction mfs: filled from TAX_DATA_FINAL with the official value 11930 of tax year 2025 (tier 3, L-B0092-V00047). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "standard_deduction hoh: filled from TAX_DATA_FINAL with the official value 17520 of tax year 2025 (tier 3, L-B0092-V00048). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption mfs: filled from TAX_DATA_FINAL with the official value 700 of tax year 2025 (tier 3, L-B0092-V00049). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption hoh: filled from TAX_DATA_FINAL with the official value 700 of tax year 2025 (tier 3, L-B0092-V00049). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption qss: filled from TAX_DATA_FINAL with the official value 700 of tax year 2025 (tier 3, L-B0092-V00049). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "rate schedule mfs: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 1, B0902).",
+    "rate schedule hoh: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 1, B0902).",
+    "age or blindness addition: filled from TAX_DATA_FINAL (tax year 2025, tier 3, L-B0092-V00051;L-B0092-V00052) on the exemption side, per age or blindness box checked: hoh 250, mfj 250, mfs 250, qss 250, single 250. A status with no figure states none, and a claim there is refused. No 2026 figure was found, so an answer that uses it is not 2026 law; the year travels with the result."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "wi_67",
+      "covers": [
+       "private_pension",
+       "government_pension",
+       "ira",
+       "annuity",
+       "military_pension",
+       "employer_plan"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 24000
+      },
+      "pct": 1.0,
+      "min_age": 67
+     },
+     {
+      "id": "wi_65_66",
+      "covers": [
+       "private_pension",
+       "government_pension",
+       "ira",
+       "annuity",
+       "military_pension",
+       "employer_plan"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 5000
+      },
+      "pct": 1.0,
+      "min_age": 65
+     }
+    ]
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "subtract_federally_taxed_social_security"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "WV": {
+   "state": "WV",
+   "tax_year": 2026,
+   "has_individual_income_tax": true,
+   "structure": "graduated",
+   "starting_point": "federal_agi",
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": true,
+   "unverified": [
+    "no 2026 rate schedule in the tables for: mfs, hoh, qss",
+    "no 2026 standard deduction in the tables",
+    "2026 personal exemption missing for: mfs, hoh, qss",
+    "2026 personal exemption is flagged eligibility=conditional in the tables and the condition is not stated; no income-based limitation or withdrawal is applied, which understates tax wherever one exists",
+    "no federal income tax deduction established from the tables; where a state allows one it is not subtracted here, which overstates tax",
+    "personal_exemption mfs: filled from TAX_DATA_FINAL with the official value 2000 of tax year 2024 (tier 3, L-B0200-V00098). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption hoh: filled from TAX_DATA_FINAL with the official value 2000 of tax year 2024 (tier 3, L-B0200-V00098). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "personal_exemption qss: filled from TAX_DATA_FINAL with the official value 2000 of tax year 2024 (tier 3, L-B0200-V00098). No 2026 figure was found, so an answer that uses this allowance is not 2026 law; the year travels with the result.",
+    "rate schedule qss: filled from TAX_DATA_FINAL, official schedule of tax year 2025 (tier 3, L-B0505); no 2026 schedule was found, so an answer that uses it is not 2026 law; the year travels with the result.",
+    "rate schedule single: replaced with the official 2026 schedule of TAX_DATA_FINAL (tier 1, L-B0093); the record held [[\"0\", \"10000\", \"0.0222\"], [\"10000\", \"25000\", \"0.0296\"], [\"25000\", \"40000\", \"0.0333\"], [\"40000\", \"60000\", \"0.0444\"], [\"60000\", null, \"0.0482\"]], which came from the project tax tables and is older or unverified.",
+    "rate schedule mfj: replaced with the official 2026 schedule of TAX_DATA_FINAL (tier 1, L-B0093); the record held [[\"0\", \"10000\", \"0.0222\"], [\"10000\", \"25000\", \"0.0296\"], [\"25000\", \"40000\", \"0.0333\"], [\"40000\", \"60000\", \"0.0444\"], [\"60000\", null, \"0.0482\"]], which came from the project tax tables and is older or unverified.",
+    "rate schedule mfs: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 1, L-B0093).",
+    "rate schedule hoh: filled from TAX_DATA_FINAL, official schedule of tax year 2026 (tier 1, L-B0093)."
+   ],
+   "notes": "Starting point \"federal_agi\" comes from topic ST-13 of TAX_DATA_FINAL 2026-11-15 (read from the state's own document, tier 4). Bands come from the 2026 T-brackets ordinary-income records. A zero-rate band below the lowest published bracket is stated explicitly. Derived from the project 2026 tax tables, not from a fresh reading of the state authority. Parameters the tables do not state are null and are refused rather than substituted.",
+   "retirement_income_rule": {
+    "status": "modelled",
+    "layers": [
+     {
+      "id": "wv_government",
+      "covers": [
+       "government_pension"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 2000
+      },
+      "pct": 1.0,
+      "min_age": null
+     },
+     {
+      "id": "wv_military",
+      "covers": [
+       "military_pension"
+      ],
+      "amount": {
+       "kind": "per_person",
+       "value": 20000
+      },
+      "pct": 1.0,
+      "min_age": null
+     }
+    ]
+   },
+   "senior_rule": {
+    "effect": "base_reduction",
+    "kind": "age_amount_capped_by_income",
+    "reading": "a deduction of up to the cap per taxpayer aged 65 or older (or certified disabled), never more than the income there is to deduct from; the cap year is 2024"
+   },
+   "social_security_rule": {
+    "action": "subtract",
+    "data_codes": [
+     "social_security_exempt_from_state_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  },
+  "WY": {
+   "state": "WY",
+   "tax_year": 2026,
+   "has_individual_income_tax": false,
+   "structure": "none",
+   "starting_point": null,
+   "evidence_status": "verified_secondary",
+   "local_income_tax_applies": false,
+   "unverified": [
+    "The verbatim text of Wyo. Const. art. 15, sec. 18 was not retrieved directly from the Wyoming Secretary of State PDF; its substance (full credit for sales, use and ad valorem taxes against any income tax) is consistent across sources but is marked secondary.",
+    "One secondary source asserted a 'Title 39 Chapter 12 - Income Tax' exists in Wyoming statutes; this could not be confirmed and should not be relied on. No Wyoming income tax is imposed regardless."
+   ],
+   "notes": "No Wyoming statute imposes a tax on individual income. Wyo. Const. art. 15 sec. 18 requires that any income tax give full credit for sales, use and ad valorem taxes paid. Severance and gross products taxes are not individual income taxes.",
+   "retirement_income_rule": {
+    "status": "no_income_tax",
+    "layers": []
+   },
+   "senior_rule": null,
+   "social_security_rule": {
+    "action": "no_tax",
+    "data_codes": [
+     "no_state_individual_income_tax"
+    ],
+    "engine_record_fully_exempt": false
+   }
+  }
+ }
+}

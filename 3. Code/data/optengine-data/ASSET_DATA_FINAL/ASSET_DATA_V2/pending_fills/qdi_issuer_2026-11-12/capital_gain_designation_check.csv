@@ -1,0 +1,29 @@
+product_id,fiscal_year_end,result,amount_usd,section_chars
+FUTY,2017-07-31,no capital gain dividend sentence in own section,,312808
+FUTY,2018-07-31,no capital gain dividend sentence in own section,,328587
+FXAIX,2019-02-28,capital gain dividend designated,"713,509,734,",137861
+FXAIX,2020-02-29,no capital gain dividend sentence in own section,,142198
+FXAIX,2021-02-28,no capital gain dividend sentence in own section,,118259
+FXAIX,2022-02-28,no capital gain dividend sentence in own section,,113616
+FXAIX,2023-02-28,no capital gain dividend sentence in own section,,116724
+FXAIX,2024-02-29,no capital gain dividend sentence in own section,,124680
+FXAIX,2025-02-28,no capital gain dividend sentence in own section,,81175
+FXAIX,2026-02-28,no capital gain dividend sentence in own section,,75801
+ONEQ,2016-11-30,no capital gain dividend sentence in own section,,183971
+ONEQ,2017-11-30,no capital gain dividend sentence in own section,,134485
+ONEQ,2018-11-30,no capital gain dividend sentence in own section,,141357
+ONEQ,2019-11-30,capital gain dividend designated,"18,885,674,",145729
+ONEQ,2022-11-30,no capital gain dividend sentence in own section,,142917
+ONEQ,2023-11-30,no capital gain dividend sentence in own section,,161272
+ONEQ,2024-11-30,no capital gain dividend sentence in own section,,99600
+ONEQ,2025-11-30,no capital gain dividend sentence in own section,,104487
+FBGRX,2017-07-31,capital gain dividend designated,"926,129,484,",223844
+FBGRX,2018-07-31,capital gain dividend designated,"1,594,041,568,",240593
+FBGRX,2019-07-31,capital gain dividend designated,"1,456,204,981,",115029
+FBGRX,2020-07-31,capital gain dividend designated,"1,842,261,506,",128150
+FBGRX,2021-07-31,capital gain dividend designated,"4,905,516,130,",167219
+FBGRX,2022-07-31,capital gain dividend designated,"1,185,772,125,",153399
+FBGRX,2023-07-31,capital gain dividend designated,"361,225,332,",274859
+FBGRX,2024-07-31,capital gain dividend designated,"3,773,622,946,",120588
+FBGRX,2025-07-31,capital gain dividend designated,"2,366,653,990,",150540
+FBGRX,2026-07-31,capital gain dividend designated,"6,919,667,144",146828

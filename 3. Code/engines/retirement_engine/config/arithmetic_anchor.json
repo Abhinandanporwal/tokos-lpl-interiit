@@ -1,0 +1,44 @@
+{
+ "_note": "Measured by tools/derive_arithmetic_anchor.py on the generator itself: ln E[exp(yearly sum of 12 monthly log shocks)] per class, for the calibration and settings below. Not a forecast.",
+ "built_for_calibration_sha256": "6e2488a63bd922d7bac5cccf3a8e316d76c65e7160377c601837f1081bc52267",
+ "classes_order": [
+  "us_large_cap",
+  "us_growth_nasdaq",
+  "us_total_mid_small",
+  "international_equity",
+  "balanced_target_date",
+  "bonds_nominal",
+  "tips",
+  "cash_and_t_bills",
+  "real_estate_listed",
+  "gold_and_commodities",
+  "crypto"
+ ],
+ "settings_fingerprint": "d171f7dbc7603e749e1676c1ff1fd64fa151d5a7675de036e8da57e81ff5851e",
+ "settings": {
+  "copula": "gaussian",
+  "copula_df": 8.0,
+  "volatility_scale": 1.0,
+  "shock_cap": 10.0,
+  "monthly_cap_factor": 1.5,
+  "yearly_cap_sd": 5.0,
+  "variance_ceiling": true,
+  "monthly_adjustment": true,
+  "slow_component": true,
+  "dependence_weight": 0.5,
+  "volatility_regime": true
+ },
+ "paths": 24000,
+ "chunk_paths": 4000,
+ "years": 34,
+ "seed": 91,
+ "built_on": "2026-11-30",
+ "corrections": {
+  "crypto": {
+   "log_mean_exp": 0.2387600615172819,
+   "mean_exp": 1.2696738564143946,
+   "se_mean_exp": 0.0012348433017098392,
+   "chunks": 6
+  }
+ }
+}

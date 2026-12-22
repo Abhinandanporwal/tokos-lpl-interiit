@@ -1,0 +1,2 @@
+kind,jurisdiction,filing_status,idx,lower,upper,rate,value,param,tax_year,source,is_fallback,fact_ids,note
+fed_const,,all,,,,,210000.0,qlac_premium_limit,2026,final_bundle_30nov,0,E033506,"Copied from our final tax data (TAX_DATA_FINAL/tax/ENGINE/current_values.csv) row E033506 (RET-01 qlac_premium_limit, IRS Notice 2025-67, tier 1, indexed by law): the QLAC premium limit for 2026. Added 30 Nov 2026 as a SEPARATE file (the other reference files keep their checksums) for the new QLAC purchase (transition V13, T6)."

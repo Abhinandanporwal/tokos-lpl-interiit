@@ -1,0 +1,65 @@
+{
+  "_about": "Market sizes (USD trillions) for the Black-Litterman equilibrium portfolio, by broad asset class. Every number is from a cited public source (retrieved 2026-11-12). Derived values show their formula. Sleeves not listed here (US style and sector sleeves, single stocks, TIPS, cash, silver, broad commodities, currency) have zero separate weight: they are parts of a listed class, the risk-free asset, or not in the cited global market portfolio; their equilibrium returns come from their covariance with the market portfolio.",
+  "classes": {
+    "us_equity": {
+      "value_tn": 67.732,
+      "formula": "US equity market cap 68.9 (SIFMA 2025) - US listed REITs 1.168 (EPRA Dec-2025, counted under us_real_estate)",
+      "proxy_sleeve": "us_total_market"
+    },
+    "intl_developed_equity": {
+      "value_tn": 58.277,
+      "formula": "(global equity 157.8 - US 68.9) x 25.0/37.3 (MSCI ACWI IMI developed ex-US vs EM weights, 30-Jun-2026) - ex-US listed real estate 1.302",
+      "proxy_sleeve": "intl_developed"
+    },
+    "intl_emerging_equity": {
+      "value_tn": 29.321,
+      "formula": "(157.8 - 68.9) x 12.3/37.3",
+      "proxy_sleeve": "intl_emerging"
+    },
+    "us_taxable_bonds": {
+      "value_tn": 56.7,
+      "formula": "US fixed income outstanding 61.2 (SIFMA 2025) - municipal 4.5 (SIFMA 2Q26); includes Treasuries, TIPS, agencies, MBS, corporates",
+      "proxy_sleeve": "us_aggregate"
+    },
+    "us_municipal_bonds": {
+      "value_tn": 4.5,
+      "formula": "SIFMA municipal bonds outstanding, 2Q26",
+      "proxy_sleeve": "muni_bonds"
+    },
+    "intl_bonds": {
+      "value_tn": 99.5,
+      "formula": "global fixed income 160.7 - US 61.2 (SIFMA 2025)",
+      "proxy_sleeve": "intl_bonds"
+    },
+    "us_real_estate": {
+      "value_tn": 1.168,
+      "formula": "FTSE EPRA Nareit index full market cap, United States, Dec-2025",
+      "proxy_sleeve": "us_real_estate"
+    },
+    "intl_real_estate": {
+      "value_tn": 1.302,
+      "formula": "FTSE EPRA Nareit index global 2.470 - United States 1.168, Dec-2025",
+      "proxy_sleeve": "intl_real_estate"
+    },
+    "gold": {
+      "value_tn": 7.007,
+      "formula": "private investment gold 52,400 t / above-ground stock 224,200 t x US$30.0tn (World Gold Council, end-Q3 2026)",
+      "proxy_sleeve": "gold"
+    },
+    "bitcoin": {
+      "value_tn": 1.51,
+      "formula": "bitcoin market capitalisation, 9-Nov-2026 (Katadata Databoks)",
+      "proxy_sleeve": "bitcoin"
+    }
+  },
+  "sources": [
+    {"name": "SIFMA 2026 Capital Markets Fact Book - key findings (data as of 2025)", "url": "https://www.sifma.org/news/blog/2026-capital-markets-fact-book-key-findings"},
+    {"name": "SIFMA US Municipal Bonds Statistics (2Q26)", "url": "https://www.sifma.org/research/statistics/us-municipal-bonds-statistics"},
+    {"name": "MSCI - A Complete Geographic Breakdown of the MSCI ACWI IMI (as of 30-Jun-2026)", "url": "https://www.msci.com/downloads/web/msci-com/research-and-insights/video/acwi-imi-complete-geographic-breakdown/oct-2026/A Complete Geographic Breakdown of the MSCI ACWI IMI.pdf"},
+    {"name": "EPRA Total Markets Table Q4 2025", "url": "https://prodapp.epra.com/media/EPRA_Total_Markets_Table_-_Q4-2025_1769179926439.pdf"},
+    {"name": "World Gold Council - above-ground stocks (end-Q3 2026)", "url": "https://www.gold.org/goldhub/data/above-ground-stocks"},
+    {"name": "Katadata Databoks - bitcoin market cap 9-Nov-2026", "url": "https://databoks.katadata.co.id/pasar/statistik/6c00fb11c602032/kapitalisasi-pasar-bitcoin-hari-ini-us-1510-miliar"},
+    {"name": "SSGA - The changing makeup of the global market portfolio (Jul-2026): gold is the only commodity in the GMP", "url": "https://www.ssga.com/us/en/intermediary/insights/the-changing-makeup-of-the-global-market-portfolio"}
+  ],
+  "not_found": ["TIPS outstanding amount (kept inside us_taxable_bonds)"]
+}

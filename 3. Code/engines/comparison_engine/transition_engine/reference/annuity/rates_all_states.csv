@@ -1,0 +1,1069 @@
+state,issuerProduct,guaranteePeriod,baseRate,jumboRate
+AL,Western Southern SmartSelect,6,4.65,4.90
+AL,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+AL,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+AL,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+AL,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+AL,Western Southern SmartSelect,3,4.90,5.15
+AL,USAA Protected Deferred Annuity,4,4.80,5.30
+AL,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+AL,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+AL,Western Southern SmartSelect,4,4.95,5.20
+AL,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+AL,Western Southern SmartSelect,5,4.95,5.20
+AL,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+AL,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+AL,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+AL,USAA Protected Deferred Annuity,3,4.75,5.15
+AL,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+AL,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+AL,USAA Protected Deferred Annuity,10,5.35,5.70
+AL,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+AL,USAA Protected Deferred Annuity,5,4.85,5.40
+AK,Western Southern SmartSelect,3,4.90,5.15
+AK,USAA Protected Deferred Annuity,4,4.80,5.30
+AK,Western Southern SmartSelect,6,4.65,4.90
+AK,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+AK,Western Southern SmartSelect,4,4.95,5.20
+AK,USAA Protected Deferred Annuity,3,4.75,5.15
+AK,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+AK,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+AK,USAA Protected Deferred Annuity,5,4.85,5.40
+AK,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+AK,USAA Protected Deferred Annuity,10,5.35,5.70
+AK,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+AK,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+AK,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+AK,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+AK,Western Southern SmartSelect,5,4.95,5.20
+AK,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+AK,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+AK,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+AK,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+AK,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+AZ,USAA Protected Deferred Annuity,10,5.35,5.70
+AZ,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+AZ,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+AZ,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+AZ,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+AZ,Western Southern SmartSelect,3,4.90,5.15
+AZ,Western Southern SmartSelect,5,4.95,5.20
+AZ,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+AZ,USAA Protected Deferred Annuity,4,4.80,5.30
+AZ,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+AZ,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+AZ,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+AZ,Western Southern SmartSelect,4,4.95,5.20
+AZ,USAA Protected Deferred Annuity,3,4.75,5.15
+AZ,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+AZ,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+AZ,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+AZ,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+AZ,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+AZ,USAA Protected Deferred Annuity,5,4.85,5.40
+AZ,Western Southern SmartSelect,6,4.65,4.90
+AR,Western Southern SmartSelect,6,4.65,4.90
+AR,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+AR,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+AR,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+AR,USAA Protected Deferred Annuity,4,4.80,5.30
+AR,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+AR,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+AR,Western Southern SmartSelect,5,4.95,5.20
+AR,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+AR,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+AR,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+AR,Western Southern SmartSelect,3,4.90,5.15
+AR,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+AR,USAA Protected Deferred Annuity,10,5.35,5.70
+AR,USAA Protected Deferred Annuity,3,4.75,5.15
+AR,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+AR,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+AR,Western Southern SmartSelect,4,4.95,5.20
+AR,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+AR,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+AR,USAA Protected Deferred Annuity,5,4.85,5.40
+CA,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+CA,Western Southern SmartSelect,5,4.95,5.20
+CA,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+CA,USAA Protected Deferred Annuity,10,5.35,5.70
+CA,Western Southern SmartSelect,4,4.95,5.20
+CA,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+CA,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+CA,Western Southern SmartSelect,3,4.90,5.15
+CA,USAA Protected Deferred Annuity,5,4.85,5.40
+CA,USAA Protected Deferred Annuity,4,4.80,5.30
+CA,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+CA,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+CA,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+CA,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+CA,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+CA,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+CA,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+CA,USAA Protected Deferred Annuity,3,4.75,5.15
+CA,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+CA,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+CA,Western Southern SmartSelect,6,4.65,4.90
+CO,Western Southern SmartSelect,3,4.90,5.15
+CO,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+CO,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+CO,USAA Protected Deferred Annuity,4,4.80,5.30
+CO,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+CO,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+CO,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+CO,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+CO,USAA Protected Deferred Annuity,10,5.35,5.70
+CO,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+CO,USAA Protected Deferred Annuity,5,4.85,5.40
+CO,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+CO,Western Southern SmartSelect,5,4.95,5.20
+CO,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+CO,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+CO,Western Southern SmartSelect,6,4.65,4.90
+CO,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+CO,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+CO,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+CO,Western Southern SmartSelect,4,4.95,5.20
+CO,USAA Protected Deferred Annuity,3,4.75,5.15
+CT,Western Southern SmartSelect,3,4.90,5.15
+CT,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+CT,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+CT,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+CT,Western Southern SmartSelect,5,4.95,5.20
+CT,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+CT,USAA Protected Deferred Annuity,10,5.35,5.70
+CT,USAA Protected Deferred Annuity,4,4.80,5.30
+CT,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+CT,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+CT,Western Southern SmartSelect,6,4.65,4.90
+CT,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+CT,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+CT,USAA Protected Deferred Annuity,3,4.75,5.15
+CT,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+CT,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+CT,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+CT,USAA Protected Deferred Annuity,5,4.85,5.40
+CT,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+CT,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+CT,Western Southern SmartSelect,4,4.95,5.20
+DE,Western Southern SmartSelect,4,4.95,5.20
+DE,USAA Protected Deferred Annuity,3,4.75,5.15
+DE,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+DE,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+DE,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+DE,USAA Protected Deferred Annuity,10,5.35,5.70
+DE,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+DE,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+DE,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+DE,USAA Protected Deferred Annuity,4,4.80,5.30
+DE,Western Southern SmartSelect,3,4.90,5.15
+DE,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+DE,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+DE,Western Southern SmartSelect,6,4.65,4.90
+DE,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+DE,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+DE,Western Southern SmartSelect,5,4.95,5.20
+DE,USAA Protected Deferred Annuity,5,4.85,5.40
+DE,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+DE,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+DE,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+DC,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+DC,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+DC,USAA Protected Deferred Annuity,5,4.85,5.40
+DC,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+DC,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+DC,USAA Protected Deferred Annuity,4,4.80,5.30
+DC,USAA Protected Deferred Annuity,10,5.35,5.70
+DC,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+DC,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+DC,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+DC,Western Southern SmartSelect,4,4.95,5.20
+DC,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+DC,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+DC,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+DC,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+DC,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+DC,USAA Protected Deferred Annuity,3,4.75,5.15
+DC,Western Southern SmartSelect,5,4.95,5.20
+DC,Western Southern SmartSelect,6,4.65,4.90
+DC,Western Southern SmartSelect,3,4.90,5.15
+DC,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+FL,USAA Protected Deferred Annuity,4,4.80,5.30
+FL,Western Southern SmartSelect,3,4.90,5.15
+FL,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+FL,USAA Protected Deferred Annuity,10,5.35,5.70
+FL,Western Southern SmartSelect,6,4.65,4.90
+FL,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+FL,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+FL,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+FL,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+FL,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+FL,Western Southern SmartSelect,4,4.95,5.20
+FL,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+FL,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+FL,USAA Protected Deferred Annuity,5,4.85,5.40
+FL,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+FL,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+FL,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+FL,Western Southern SmartSelect,5,4.95,5.20
+FL,USAA Protected Deferred Annuity,3,4.75,5.15
+FL,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+FL,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+GA,Western Southern SmartSelect,6,4.65,4.90
+GA,Western Southern SmartSelect,4,4.95,5.20
+GA,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+GA,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+GA,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+GA,USAA Protected Deferred Annuity,3,4.75,5.15
+GA,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+GA,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+GA,USAA Protected Deferred Annuity,5,4.85,5.40
+GA,Western Southern SmartSelect,5,4.95,5.20
+GA,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+GA,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+GA,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+GA,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+GA,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+GA,USAA Protected Deferred Annuity,10,5.35,5.70
+GA,USAA Protected Deferred Annuity,4,4.80,5.30
+GA,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+GA,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+GA,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+GA,Western Southern SmartSelect,3,4.90,5.15
+HI,Western Southern SmartSelect,3,4.90,5.15
+HI,USAA Protected Deferred Annuity,3,4.75,5.15
+HI,USAA Protected Deferred Annuity,5,4.85,5.40
+HI,USAA Protected Deferred Annuity,10,5.35,5.70
+HI,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+HI,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+HI,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+HI,USAA Protected Deferred Annuity,4,4.80,5.30
+HI,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+HI,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+HI,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+HI,Western Southern SmartSelect,5,4.95,5.20
+HI,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+HI,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+HI,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+HI,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+HI,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+HI,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+HI,Western Southern SmartSelect,6,4.65,4.90
+HI,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+HI,Western Southern SmartSelect,4,4.95,5.20
+ID,USAA Protected Deferred Annuity,10,5.35,5.70
+ID,Western Southern SmartSelect,4,4.95,5.20
+ID,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+ID,USAA Protected Deferred Annuity,3,4.75,5.15
+ID,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+ID,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+ID,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+ID,Western Southern SmartSelect,5,4.95,5.20
+ID,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+ID,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+ID,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+ID,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+ID,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+ID,Western Southern SmartSelect,6,4.65,4.90
+ID,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+ID,USAA Protected Deferred Annuity,5,4.85,5.40
+ID,USAA Protected Deferred Annuity,4,4.80,5.30
+ID,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+ID,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+ID,Western Southern SmartSelect,3,4.90,5.15
+ID,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+IL,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+IL,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+IL,USAA Protected Deferred Annuity,10,5.35,5.70
+IL,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+IL,USAA Protected Deferred Annuity,5,4.85,5.40
+IL,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+IL,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+IL,USAA Protected Deferred Annuity,4,4.80,5.30
+IL,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+IL,Western Southern SmartSelect,5,4.95,5.20
+IL,USAA Protected Deferred Annuity,3,4.75,5.15
+IL,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+IL,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+IL,Western Southern SmartSelect,6,4.65,4.90
+IL,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+IL,Western Southern SmartSelect,3,4.90,5.15
+IL,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+IL,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+IL,Western Southern SmartSelect,4,4.95,5.20
+IL,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+IL,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+IN,Western Southern SmartSelect,3,4.90,5.15
+IN,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+IN,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+IN,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+IN,USAA Protected Deferred Annuity,5,4.85,5.40
+IN,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+IN,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+IN,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+IN,USAA Protected Deferred Annuity,10,5.35,5.70
+IN,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+IN,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+IN,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+IN,USAA Protected Deferred Annuity,4,4.80,5.30
+IN,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+IN,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+IN,Western Southern SmartSelect,4,4.95,5.20
+IN,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+IN,Western Southern SmartSelect,6,4.65,4.90
+IN,USAA Protected Deferred Annuity,3,4.75,5.15
+IN,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+IN,Western Southern SmartSelect,5,4.95,5.20
+IA,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+IA,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+IA,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+IA,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+IA,Western Southern SmartSelect,4,4.95,5.20
+IA,USAA Protected Deferred Annuity,4,4.80,5.30
+IA,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+IA,Western Southern SmartSelect,6,4.65,4.90
+IA,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+IA,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+IA,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+IA,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+IA,USAA Protected Deferred Annuity,3,4.75,5.15
+IA,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+IA,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+IA,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+IA,USAA Protected Deferred Annuity,10,5.35,5.70
+IA,Western Southern SmartSelect,3,4.90,5.15
+IA,Western Southern SmartSelect,5,4.95,5.20
+IA,USAA Protected Deferred Annuity,5,4.85,5.40
+IA,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+KS,Western Southern SmartSelect,4,4.95,5.20
+KS,USAA Protected Deferred Annuity,3,4.75,5.15
+KS,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+KS,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+KS,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+KS,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+KS,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+KS,USAA Protected Deferred Annuity,5,4.85,5.40
+KS,Western Southern SmartSelect,3,4.90,5.15
+KS,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+KS,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+KS,USAA Protected Deferred Annuity,10,5.35,5.70
+KS,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+KS,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+KS,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+KS,USAA Protected Deferred Annuity,4,4.80,5.30
+KS,Western Southern SmartSelect,5,4.95,5.20
+KS,Western Southern SmartSelect,6,4.65,4.90
+KS,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+KS,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+KS,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+KY,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+KY,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+KY,Western Southern SmartSelect,6,4.65,4.90
+KY,Western Southern SmartSelect,4,4.95,5.20
+KY,USAA Protected Deferred Annuity,10,5.35,5.70
+KY,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+KY,USAA Protected Deferred Annuity,3,4.75,5.15
+KY,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+KY,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+KY,Western Southern SmartSelect,5,4.95,5.20
+KY,Western Southern SmartSelect,3,4.90,5.15
+KY,USAA Protected Deferred Annuity,5,4.85,5.40
+KY,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+KY,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+KY,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+KY,USAA Protected Deferred Annuity,4,4.80,5.30
+KY,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+KY,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+KY,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+KY,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+KY,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+LA,Western Southern SmartSelect,3,4.90,5.15
+LA,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+LA,Western Southern SmartSelect,5,4.95,5.20
+LA,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+LA,USAA Protected Deferred Annuity,3,4.75,5.15
+LA,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+LA,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+LA,Western Southern SmartSelect,6,4.65,4.90
+LA,USAA Protected Deferred Annuity,5,4.85,5.40
+LA,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+LA,USAA Protected Deferred Annuity,4,4.80,5.30
+LA,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+LA,USAA Protected Deferred Annuity,10,5.35,5.70
+LA,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+LA,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+LA,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+LA,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+LA,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+LA,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+LA,Western Southern SmartSelect,4,4.95,5.20
+LA,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+ME,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+ME,Western Southern SmartSelect,3,4.90,5.15
+ME,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+ME,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+ME,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+ME,Western Southern SmartSelect,5,4.95,5.20
+ME,USAA Protected Deferred Annuity,10,5.35,5.70
+ME,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+ME,Western Southern SmartSelect,4,4.95,5.20
+ME,USAA Protected Deferred Annuity,3,4.75,5.15
+ME,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+ME,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+ME,USAA Protected Deferred Annuity,4,4.80,5.30
+ME,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+ME,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+ME,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+ME,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+ME,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+ME,USAA Protected Deferred Annuity,5,4.85,5.40
+ME,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+ME,Western Southern SmartSelect,6,4.65,4.90
+MD,Western Southern SmartSelect,3,4.90,5.15
+MD,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+MD,Western Southern SmartSelect,5,4.95,5.20
+MD,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+MD,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+MD,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+MD,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+MD,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+MD,Western Southern SmartSelect,4,4.95,5.20
+MD,USAA Protected Deferred Annuity,5,4.85,5.40
+MD,Western Southern SmartSelect,6,4.65,4.90
+MD,USAA Protected Deferred Annuity,4,4.80,5.30
+MD,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+MD,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+MD,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+MD,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+MD,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+MD,USAA Protected Deferred Annuity,3,4.75,5.15
+MD,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+MD,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+MD,USAA Protected Deferred Annuity,10,5.35,5.70
+MA,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+MA,Western Southern SmartSelect,4,4.95,5.20
+MA,Western Southern SmartSelect,6,4.65,4.90
+MA,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+MA,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+MA,Western Southern SmartSelect,5,4.95,5.20
+MA,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+MA,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+MA,USAA Protected Deferred Annuity,3,4.75,5.15
+MA,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+MA,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+MA,USAA Protected Deferred Annuity,5,4.85,5.40
+MA,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+MA,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+MA,Western Southern SmartSelect,3,4.90,5.15
+MA,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+MA,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+MA,USAA Protected Deferred Annuity,10,5.35,5.70
+MA,USAA Protected Deferred Annuity,4,4.80,5.30
+MA,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+MA,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+MI,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+MI,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+MI,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+MI,USAA Protected Deferred Annuity,10,5.35,5.70
+MI,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+MI,Western Southern SmartSelect,6,4.65,4.90
+MI,Western Southern SmartSelect,4,4.95,5.20
+MI,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+MI,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+MI,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+MI,Western Southern SmartSelect,3,4.90,5.15
+MI,USAA Protected Deferred Annuity,4,4.80,5.30
+MI,USAA Protected Deferred Annuity,3,4.75,5.15
+MI,Western Southern SmartSelect,5,4.95,5.20
+MI,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+MI,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+MI,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+MI,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+MI,USAA Protected Deferred Annuity,5,4.85,5.40
+MI,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+MI,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+MN,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+MN,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+MN,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+MN,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+MN,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+MN,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+MN,Western Southern SmartSelect,5,4.95,5.20
+MN,Western Southern SmartSelect,6,4.65,4.90
+MN,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+MN,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+MN,USAA Protected Deferred Annuity,4,4.80,5.30
+MN,Western Southern SmartSelect,4,4.95,5.20
+MN,USAA Protected Deferred Annuity,5,4.85,5.40
+MN,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+MN,USAA Protected Deferred Annuity,10,5.35,5.70
+MN,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+MN,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+MN,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+MN,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+MN,USAA Protected Deferred Annuity,3,4.75,5.15
+MN,Western Southern SmartSelect,3,4.90,5.15
+MS,Western Southern SmartSelect,6,4.65,4.90
+MS,USAA Protected Deferred Annuity,5,4.85,5.40
+MS,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+MS,Western Southern SmartSelect,3,4.90,5.15
+MS,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+MS,Western Southern SmartSelect,4,4.95,5.20
+MS,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+MS,USAA Protected Deferred Annuity,4,4.80,5.30
+MS,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+MS,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+MS,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+MS,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+MS,USAA Protected Deferred Annuity,10,5.35,5.70
+MS,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+MS,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+MS,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+MS,USAA Protected Deferred Annuity,3,4.75,5.15
+MS,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+MS,Western Southern SmartSelect,5,4.95,5.20
+MS,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+MS,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+MO,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+MO,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+MO,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+MO,Western Southern SmartSelect,6,4.65,4.90
+MO,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+MO,Western Southern SmartSelect,4,4.95,5.20
+MO,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+MO,USAA Protected Deferred Annuity,4,4.80,5.30
+MO,USAA Protected Deferred Annuity,3,4.75,5.15
+MO,Western Southern SmartSelect,5,4.95,5.20
+MO,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+MO,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+MO,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+MO,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+MO,USAA Protected Deferred Annuity,5,4.85,5.40
+MO,Western Southern SmartSelect,3,4.90,5.15
+MO,USAA Protected Deferred Annuity,10,5.35,5.70
+MO,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+MO,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+MO,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+MO,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+MT,USAA Protected Deferred Annuity,4,4.80,5.30
+MT,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+MT,USAA Protected Deferred Annuity,5,4.85,5.40
+MT,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+MT,Western Southern SmartSelect,6,4.65,4.90
+MT,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+MT,USAA Protected Deferred Annuity,10,5.35,5.70
+MT,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+MT,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+MT,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+MT,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+MT,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+MT,USAA Protected Deferred Annuity,3,4.75,5.15
+MT,Western Southern SmartSelect,3,4.90,5.15
+MT,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+MT,Western Southern SmartSelect,4,4.95,5.20
+MT,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+MT,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+MT,Western Southern SmartSelect,5,4.95,5.20
+MT,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+MT,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+NE,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+NE,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+NE,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+NE,USAA Protected Deferred Annuity,5,4.85,5.40
+NE,USAA Protected Deferred Annuity,3,4.75,5.15
+NE,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+NE,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+NE,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+NE,USAA Protected Deferred Annuity,4,4.80,5.30
+NE,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+NE,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+NE,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+NE,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+NE,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+NE,Western Southern SmartSelect,5,4.95,5.20
+NE,USAA Protected Deferred Annuity,10,5.35,5.70
+NE,Western Southern SmartSelect,6,4.65,4.90
+NE,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+NE,Western Southern SmartSelect,3,4.90,5.15
+NE,Western Southern SmartSelect,4,4.95,5.20
+NE,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+NV,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+NV,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+NV,USAA Protected Deferred Annuity,10,5.35,5.70
+NV,Western Southern SmartSelect,4,4.95,5.20
+NV,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+NV,Western Southern SmartSelect,6,4.65,4.90
+NV,USAA Protected Deferred Annuity,3,4.75,5.15
+NV,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+NV,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+NV,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+NV,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+NV,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+NV,USAA Protected Deferred Annuity,5,4.85,5.40
+NV,Western Southern SmartSelect,3,4.90,5.15
+NV,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+NV,USAA Protected Deferred Annuity,4,4.80,5.30
+NV,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+NV,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+NV,Western Southern SmartSelect,5,4.95,5.20
+NV,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+NV,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+NH,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+NH,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+NH,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+NH,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+NH,Western Southern SmartSelect,6,4.65,4.90
+NH,USAA Protected Deferred Annuity,4,4.80,5.30
+NH,USAA Protected Deferred Annuity,5,4.85,5.40
+NH,Western Southern SmartSelect,3,4.90,5.15
+NH,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+NH,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+NH,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+NH,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+NH,Western Southern SmartSelect,4,4.95,5.20
+NH,USAA Protected Deferred Annuity,10,5.35,5.70
+NH,Western Southern SmartSelect,5,4.95,5.20
+NH,USAA Protected Deferred Annuity,3,4.75,5.15
+NH,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+NH,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+NH,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+NH,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+NH,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+NJ,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+NJ,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+NJ,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+NJ,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+NJ,Western Southern SmartSelect,3,4.90,5.15
+NJ,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+NJ,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+NJ,Western Southern SmartSelect,5,4.95,5.20
+NJ,USAA Protected Deferred Annuity,3,4.75,5.15
+NJ,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+NJ,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+NJ,Western Southern SmartSelect,6,4.65,4.90
+NJ,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+NJ,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+NJ,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+NJ,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+NJ,USAA Protected Deferred Annuity,10,5.35,5.70
+NJ,Western Southern SmartSelect,4,4.95,5.20
+NJ,USAA Protected Deferred Annuity,4,4.80,5.30
+NJ,USAA Protected Deferred Annuity,5,4.85,5.40
+NJ,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+NM,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+NM,Western Southern SmartSelect,4,4.95,5.20
+NM,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+NM,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+NM,USAA Protected Deferred Annuity,10,5.35,5.70
+NM,Western Southern SmartSelect,3,4.90,5.15
+NM,Western Southern SmartSelect,6,4.65,4.90
+NM,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+NM,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+NM,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+NM,USAA Protected Deferred Annuity,4,4.80,5.30
+NM,USAA Protected Deferred Annuity,3,4.75,5.15
+NM,USAA Protected Deferred Annuity,5,4.85,5.40
+NM,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+NM,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+NM,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+NM,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+NM,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+NM,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+NM,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+NM,Western Southern SmartSelect,5,4.95,5.20
+NY,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+NY,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+NY,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+NY,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+NY,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+NY,USAA Protected Deferred Annuity,3,4.95,5.20
+NY,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+NY,National Integrity Life SmartSelect,4,4.95,5.20
+NY,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+NY,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+NY,USAA Protected Deferred Annuity,5,4.85,5.40
+NY,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+NY,USAA Protected Deferred Annuity,4,4.80,5.40
+NY,National Integrity Life SmartSelect,6,4.65,4.90
+NY,National Integrity Life SmartSelect,3,4.90,5.15
+NY,National Integrity Life SmartSelect,5,4.95,5.20
+NY,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+NY,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+NC,Western Southern SmartSelect,3,4.90,5.15
+NC,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+NC,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+NC,USAA Protected Deferred Annuity,4,4.80,5.30
+NC,USAA Protected Deferred Annuity,3,4.75,5.15
+NC,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+NC,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+NC,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+NC,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+NC,Western Southern SmartSelect,6,4.65,4.90
+NC,USAA Protected Deferred Annuity,5,4.85,5.40
+NC,Western Southern SmartSelect,4,4.95,5.20
+NC,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+NC,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+NC,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+NC,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+NC,USAA Protected Deferred Annuity,10,5.35,5.70
+NC,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+NC,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+NC,Western Southern SmartSelect,5,4.95,5.20
+NC,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+ND,Western Southern SmartSelect,6,4.65,4.90
+ND,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+ND,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+ND,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+ND,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+ND,USAA Protected Deferred Annuity,10,5.35,5.70
+ND,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+ND,USAA Protected Deferred Annuity,4,4.80,5.30
+ND,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+ND,USAA Protected Deferred Annuity,5,4.85,5.40
+ND,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+ND,Western Southern SmartSelect,3,4.90,5.15
+ND,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+ND,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+ND,USAA Protected Deferred Annuity,3,4.75,5.15
+ND,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+ND,Western Southern SmartSelect,5,4.95,5.20
+ND,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+ND,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+ND,Western Southern SmartSelect,4,4.95,5.20
+ND,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+OH,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+OH,Western Southern SmartSelect,3,4.90,5.15
+OH,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+OH,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+OH,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+OH,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+OH,USAA Protected Deferred Annuity,3,4.75,5.15
+OH,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+OH,Western Southern SmartSelect,6,4.65,4.90
+OH,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+OH,USAA Protected Deferred Annuity,10,5.35,5.70
+OH,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+OH,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+OH,USAA Protected Deferred Annuity,4,4.80,5.30
+OH,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+OH,USAA Protected Deferred Annuity,5,4.85,5.40
+OH,Western Southern SmartSelect,4,4.95,5.20
+OH,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+OH,Western Southern SmartSelect,5,4.95,5.20
+OH,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+OH,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+OK,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+OK,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+OK,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+OK,Western Southern SmartSelect,5,4.95,5.20
+OK,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+OK,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+OK,USAA Protected Deferred Annuity,10,5.35,5.70
+OK,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+OK,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+OK,Western Southern SmartSelect,3,4.90,5.15
+OK,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+OK,Western Southern SmartSelect,4,4.95,5.20
+OK,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+OK,Western Southern SmartSelect,6,4.65,4.90
+OK,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+OK,USAA Protected Deferred Annuity,3,4.75,5.15
+OK,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+OK,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+OK,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+OK,USAA Protected Deferred Annuity,5,4.85,5.40
+OK,USAA Protected Deferred Annuity,4,4.80,5.30
+OR,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+OR,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+OR,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+OR,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+OR,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+OR,USAA Protected Deferred Annuity,3,4.75,5.15
+OR,Western Southern SmartSelect,6,4.65,4.90
+OR,Western Southern SmartSelect,4,4.95,5.20
+OR,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+OR,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+OR,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+OR,Western Southern SmartSelect,3,4.90,5.15
+OR,USAA Protected Deferred Annuity,4,4.80,5.30
+OR,Western Southern SmartSelect,5,4.95,5.20
+OR,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+OR,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+OR,USAA Protected Deferred Annuity,10,5.35,5.70
+OR,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+OR,USAA Protected Deferred Annuity,5,4.85,5.40
+OR,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+OR,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+PA,USAA Protected Deferred Annuity,3,4.75,5.15
+PA,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+PA,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+PA,Western Southern SmartSelect,4,4.95,5.20
+PA,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+PA,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+PA,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+PA,USAA Protected Deferred Annuity,10,5.35,5.70
+PA,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+PA,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+PA,Western Southern SmartSelect,3,4.90,5.15
+PA,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+PA,USAA Protected Deferred Annuity,5,4.85,5.40
+PA,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+PA,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+PA,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+PA,Western Southern SmartSelect,6,4.65,4.90
+PA,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+PA,Western Southern SmartSelect,5,4.95,5.20
+PA,USAA Protected Deferred Annuity,4,4.80,5.30
+PA,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+RI,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+RI,USAA Protected Deferred Annuity,5,4.85,5.40
+RI,Western Southern SmartSelect,6,4.65,4.90
+RI,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+RI,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+RI,USAA Protected Deferred Annuity,10,5.35,5.70
+RI,USAA Protected Deferred Annuity,3,4.75,5.15
+RI,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+RI,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+RI,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+RI,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+RI,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+RI,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+RI,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+RI,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+RI,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+RI,Western Southern SmartSelect,3,4.90,5.15
+RI,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+RI,Western Southern SmartSelect,4,4.95,5.20
+RI,Western Southern SmartSelect,5,4.95,5.20
+RI,USAA Protected Deferred Annuity,4,4.80,5.30
+SC,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+SC,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+SC,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+SC,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+SC,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+SC,Western Southern SmartSelect,3,4.90,5.15
+SC,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+SC,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+SC,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+SC,USAA Protected Deferred Annuity,3,4.75,5.15
+SC,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+SC,Western Southern SmartSelect,4,4.95,5.20
+SC,Western Southern SmartSelect,6,4.65,4.90
+SC,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+SC,USAA Protected Deferred Annuity,4,4.80,5.30
+SC,USAA Protected Deferred Annuity,5,4.85,5.40
+SC,Western Southern SmartSelect,5,4.95,5.20
+SC,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+SC,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+SC,USAA Protected Deferred Annuity,10,5.35,5.70
+SC,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+SD,USAA Protected Deferred Annuity,4,4.80,5.30
+SD,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+SD,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+SD,Western Southern SmartSelect,6,4.65,4.90
+SD,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+SD,USAA Protected Deferred Annuity,10,5.35,5.70
+SD,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+SD,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+SD,USAA Protected Deferred Annuity,3,4.75,5.15
+SD,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+SD,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+SD,Western Southern SmartSelect,3,4.90,5.15
+SD,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+SD,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+SD,USAA Protected Deferred Annuity,5,4.85,5.40
+SD,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+SD,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+SD,Western Southern SmartSelect,5,4.95,5.20
+SD,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+SD,Western Southern SmartSelect,4,4.95,5.20
+SD,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+TN,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+TN,USAA Protected Deferred Annuity,4,4.80,5.30
+TN,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+TN,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+TN,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+TN,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+TN,USAA Protected Deferred Annuity,3,4.75,5.15
+TN,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+TN,Western Southern SmartSelect,4,4.95,5.20
+TN,Western Southern SmartSelect,5,4.95,5.20
+TN,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+TN,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+TN,Western Southern SmartSelect,3,4.90,5.15
+TN,Western Southern SmartSelect,6,4.65,4.90
+TN,USAA Protected Deferred Annuity,10,5.35,5.70
+TN,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+TN,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+TN,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+TN,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+TN,USAA Protected Deferred Annuity,5,4.85,5.40
+TN,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+TX,USAA Protected Deferred Annuity,10,5.35,5.70
+TX,Western Southern SmartSelect,5,4.95,5.20
+TX,Western Southern SmartSelect,3,4.90,5.15
+TX,USAA Protected Deferred Annuity,5,4.85,5.40
+TX,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+TX,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+TX,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+TX,USAA Protected Deferred Annuity,3,4.75,5.15
+TX,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+TX,USAA Protected Deferred Annuity,4,4.80,5.30
+TX,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+TX,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+TX,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+TX,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+TX,Western Southern SmartSelect,6,4.65,4.90
+TX,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+TX,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+TX,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+TX,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+TX,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+TX,Western Southern SmartSelect,4,4.95,5.20
+UT,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+UT,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+UT,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+UT,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+UT,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+UT,Western Southern SmartSelect,5,4.95,5.20
+UT,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+UT,USAA Protected Deferred Annuity,3,4.75,5.15
+UT,Western Southern SmartSelect,3,4.90,5.15
+UT,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+UT,USAA Protected Deferred Annuity,10,5.35,5.70
+UT,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+UT,Western Southern SmartSelect,4,4.95,5.20
+UT,USAA Protected Deferred Annuity,4,4.80,5.30
+UT,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+UT,USAA Protected Deferred Annuity,5,4.85,5.40
+UT,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+UT,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+UT,Western Southern SmartSelect,6,4.65,4.90
+UT,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+UT,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+VT,Western Southern SmartSelect,4,4.95,5.20
+VT,USAA Protected Deferred Annuity,5,4.85,5.40
+VT,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+VT,Western Southern SmartSelect,6,4.65,4.90
+VT,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+VT,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+VT,Western Southern SmartSelect,3,4.90,5.15
+VT,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+VT,USAA Protected Deferred Annuity,10,5.35,5.70
+VT,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+VT,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+VT,USAA Protected Deferred Annuity,3,4.75,5.15
+VT,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+VT,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+VT,Western Southern SmartSelect,5,4.95,5.20
+VT,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+VT,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+VT,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+VT,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+VT,USAA Protected Deferred Annuity,4,4.80,5.30
+VT,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+VA,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+VA,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+VA,USAA Protected Deferred Annuity,3,4.75,5.15
+VA,Western Southern SmartSelect,5,4.95,5.20
+VA,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+VA,Western Southern SmartSelect,6,4.65,4.90
+VA,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+VA,USAA Protected Deferred Annuity,4,4.80,5.30
+VA,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+VA,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+VA,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+VA,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+VA,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+VA,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+VA,USAA Protected Deferred Annuity,10,5.35,5.70
+VA,Western Southern SmartSelect,4,4.95,5.20
+VA,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+VA,Western Southern SmartSelect,3,4.90,5.15
+VA,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+VA,USAA Protected Deferred Annuity,5,4.85,5.40
+VA,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+WA,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+WA,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+WA,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+WA,USAA Protected Deferred Annuity,5,4.85,5.40
+WA,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+WA,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+WA,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+WA,Western Southern SmartSelect,4,4.95,5.20
+WA,Western Southern SmartSelect,3,4.90,5.15
+WA,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+WA,Western Southern SmartSelect,5,4.95,5.20
+WA,USAA Protected Deferred Annuity,3,4.75,5.15
+WA,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+WA,USAA Protected Deferred Annuity,10,5.35,5.70
+WA,Western Southern SmartSelect,6,4.65,4.90
+WA,USAA Protected Deferred Annuity,4,4.80,5.30
+WA,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+WA,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+WA,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+WA,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+WA,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+WV,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+WV,USAA Protected Deferred Annuity,10,5.35,5.70
+WV,Western Southern SmartSelect,6,4.65,4.90
+WV,USAA Protected Deferred Annuity,5,4.85,5.40
+WV,Western Southern SmartSelect,5,4.95,5.20
+WV,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+WV,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+WV,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+WV,Western Southern SmartSelect,3,4.90,5.15
+WV,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+WV,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+WV,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+WV,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+WV,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+WV,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+WV,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+WV,Western Southern SmartSelect,4,4.95,5.20
+WV,USAA Protected Deferred Annuity,4,4.80,5.30
+WV,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+WV,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+WV,USAA Protected Deferred Annuity,3,4.75,5.15
+WI,Western Southern SmartSelect,3,4.90,5.15
+WI,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+WI,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+WI,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25
+WI,Western Southern SmartSelect,6,4.65,4.90
+WI,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+WI,USAA Protected Deferred Annuity,3,4.75,5.15
+WI,Western Southern SmartSelect,5,4.95,5.20
+WI,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+WI,USAA Protected Deferred Annuity,4,4.80,5.30
+WI,USAA Protected Deferred Annuity,5,4.85,5.40
+WI,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+WI,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+WI,USAA Protected Deferred Annuity,10,5.35,5.70
+WI,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+WI,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+WI,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+WI,Western Southern SmartSelect,4,4.95,5.20
+WI,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+WI,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+WI,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+WY,New York Life Secure Term MVA Fixed IV,3,5.00,5.25
+WY,Guardian Fixed Target Annuity<sup>SM</sup>,5,4.95,5.30
+WY,Guardian Fixed Target Annuity<sup>SM</sup>,6,4.95,5.30
+WY,New York Life Secure Term MVA Fixed IV,4,5.00,5.25
+WY,USAA Protected Deferred Annuity,10,5.35,5.70
+WY,Western Southern SmartSelect,4,4.95,5.20
+WY,USAA Protected Deferred Annuity,5,4.85,5.40
+WY,Western Southern SmartSelect,3,4.90,5.15
+WY,USAA Protected Deferred Annuity,4,4.80,5.30
+WY,Fidelity Fixed Deferred Retirement Annuity,5,5.35,5.55
+WY,MassMutual Stable Voyage<sup>SM</sup>,4,5.05,5.30
+WY,MassMutual Stable Voyage<sup>SM</sup>,3,4.90,5.15
+WY,New York Life Secure Term MVA Fixed IV,5,5.05,5.30
+WY,Western Southern SmartSelect,6,4.65,4.90
+WY,New York Life Secure Term MVA Fixed IV,6,5.05,5.30
+WY,Guardian Fixed Target Annuity<sup>SM</sup>,4,4.85,5.20
+WY,MassMutual Stable Voyage<sup>SM</sup>,5,5.15,5.40
+WY,USAA Protected Deferred Annuity,3,4.75,5.15
+WY,Western Southern SmartSelect,5,4.95,5.20
+WY,Guardian Fixed Target Annuity<sup>SM</sup>,3,4.80,5.15
+WY,Fidelity Fixed Deferred Retirement Annuity,3,5.05,5.25

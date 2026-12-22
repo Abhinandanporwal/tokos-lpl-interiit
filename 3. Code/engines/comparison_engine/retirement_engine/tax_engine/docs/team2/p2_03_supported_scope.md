@@ -1,0 +1,15 @@
+# P2-03 bounded federal calculation scope
+
+This is a planned internal calculation seam, not a public schema or a complete Form 1040. Public Persona/CI snapshots do not establish complete annual transactions, AGI, deductions, credits, NIIT-specific bases, AMT or all additional taxes. No complete annual liability may be inferred from them.
+
+| Dependency | Supported bounded input | Unresolved or outside scope |
+|---|---|---|
+| Annual income | Explicitly established AGI after adjustments and capital-loss deduction; separately established eligible qualified dividends/general preferential income. | Source-by-source AGI assembly, wash adjustments, special-rate gains, foreign earned income, and incomplete household/event coverage. |
+| Deduction | Basic standard deduction selected from policy only after caller establishes eligibility and no applicable additions; or an already established eligible itemized amount. | Dependent/age/blind additions, MFS restrictions, QBI, Schedule 1-A and elections unless separately established. No automatic maximum or eligibility decision. |
+| Regular income tax | Source-checked selected policy schedules and preferential thresholds, for established taxable bases and a caller-confirmed rate-schedule/worksheet eligibility. | Actual IRS tax-table rows, special-rate worksheets, and cases requiring other forms. The 2026 IRS Publication 1040 tax table was available as a draft when checked; do not silently promote a draft into a filed-return oracle. |
+| NIIT | Separate established NIIT-specific MAGI and net investment income, with confirmed individual applicability, or explicit established nonapplicability. | MAGI/NII construction, Form 8960 eligibility, expense allocation and unresolved applicability. |
+| Credits | Established total eligible nonrefundable credits that may offset the pre-credit regular-plus-other tax. | Computing eligibility or credit-specific ordering and limitations. Refundable credits and payments are not tax liability and are not folded into it. |
+| Additional taxes | Established Part I addition before credits (for example AMT, if applicable), and established other taxes after credits, excluding separately computed NIIT. | Computing AMT, additional Medicare, payroll, recapture, tax on retirement accounts and all other taxes. Unknown is not zero. |
+| Finality | A bounded liability only when all inputs and relevant eligibility/completeness assertions are explicit. | This does not establish independent source coverage or certify a full return; public totals remain unavailable until upstream facts can establish it. |
+
+Government authorities: [2026 IRS Revenue Procedure 2025-32, section 4](https://www.irs.gov/irb/2025-45_IRB); [IRS Publication 505 (2026), Worksheet 2-7 and NIIT](https://www.irs.gov/publications/p505); [IRS Form 1040 instructions](https://www.irs.gov/instructions/i1040gi); [IRS 2026 draft tax tables](https://www.irs.gov/pub/irs-dft/p1040--dft.pdf) (draft, not used as final data). The policy source-year and scenario/event-year are separate; the public engine still selects its existing 2026 law bundle.

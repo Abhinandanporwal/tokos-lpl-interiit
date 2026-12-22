@@ -1,0 +1,253 @@
+jurisdiction,element,param,value,tier,basis,audited_cell_status,note
+AL,START,state_taxable_income_starting_point,own_tax_base,4,verified,COMPLETE (audited 15 Nov: Form 40 builds income from its own lines 5-7),"Form 40 builds income from its own lines 5-7 (round 51, audited 15 Nov); the booklet says all income is subject to tax unless exempt by state law; Form 40 has no federal AGI line"
+AL,ADD,state_additions_to_starting_point,not_applicable_own_tax_base,4,verified,NOT APPLICABLE (own tax base),the state's own tax base has no federal starting point
+AL,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+AL,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,11,assumed,RULE,ASSUMED (Decision 42): no row of this state states both limbs of the cap; the cap form or sentence was not read
+AL,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,RULE,stated in a quoted row of the state's own instructions (evidence rows)
+AL,PART,part_year_nonresident_tax_method,separate_part_year_and_nonresident_returns_by_period_and_source,4,verified,RULE,"ratio, proration or separate-return rule read in the state's own form (evidence rows)"
+AR,START,state_taxable_income_starting_point,own_tax_base,11,assumed,RULE,"ASSUMED: classified from the AR1000F income lines, not from a start quote"
+AR,ADD,state_additions_to_starting_point,not_applicable_own_tax_base,4,verified,NOT APPLICABLE (own tax base),the state's own tax base has no federal starting point
+AR,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+AR,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,RULE,a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+AR,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,RULE,stated in a quoted row of the state's own instructions (evidence rows)
+AR,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,11,assumed,RULE,ASSUMED (Decision 42): no PART row states the computation
+AZ,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+AZ,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+AZ,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+AZ,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,11,assumed,PARTIAL: Form 309 (cap) not read,ASSUMED (Decision 42): no row of this state states both limbs of the cap; the cap form or sentence was not read
+AZ,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,11,assumed,RULE,ASSUMED (Decision 42): no PART row of this state states the income scope
+AZ,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,11,assumed,RULE,ASSUMED (Decision 42): no PART row states the computation
+CA,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+CA,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows_PARTIAL,4,verified,PARTIAL: investor items covered (other-state bond interest); other Schedule CA a,"see the evidence rows of this state and element (ST-13, evidence_only); list not complete: PARTIAL: investor items covered (other-state bond interest); other Schedule CA a"
+CA,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows_PARTIAL,4,verified,PARTIAL: investor items covered (U.S. interest,"see the evidence rows of this state and element (ST-13, evidence_only); list not complete: PARTIAL: investor items covered (U.S. interest"
+CA,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,RULE,a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+CA,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,RULE,stated in a quoted row of the state's own instructions (evidence rows)
+CA,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,4,verified,RULE,"ratio, proration or separate-return rule read in the state's own form (evidence rows)"
+CO,START,state_taxable_income_starting_point,federal_taxable_income,4,verified,RULE,
+CO,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+CO,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+CO,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,COMPLETE (audited 14 Nov),a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+CO,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,RULE,stated in a quoted row of the state's own instructions (evidence rows)
+CO,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,4,verified,RULE,"ratio, proration or separate-return rule read in the state's own form (evidence rows)"
+CT,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+CT,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+CT,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+CT,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,RULE,a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+CT,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,11,assumed,RULE,ASSUMED (Decision 42): no PART row of this state states the income scope
+CT,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,11,assumed,RULE,ASSUMED (Decision 42): no PART row states the computation
+DC,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+DC,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,RULE,"see the evidence rows of this state and element (ST-13, evidence_only)"
+DC,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+DC,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,11,assumed,RULE (PARTIAL),ASSUMED (Decision 42): no row of this state states both limbs of the cap; the DC booklet quotes only a limit to the DC rate of tax
+DC,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,11,assumed,RULE,ASSUMED (Decision 42): no PART row of this state states the income scope
+DC,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,4,verified,RULE,"ratio, proration or separate-return rule read in the state's own form (evidence rows)"
+DE,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+DE,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+DE,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+DE,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,RULE,a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+DE,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,RULE,stated in a quoted row of the state's own instructions (evidence rows)
+DE,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,11,assumed,RULE,ASSUMED (Decision 42): no PART row states the computation
+GA,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+GA,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,COMPLETE (audited 14 Nov),"see the evidence rows of this state and element (ST-13, evidence_only)"
+GA,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,COMPLETE (audited 14 Nov),"see the evidence rows of this state and element (ST-13, evidence_only)"
+GA,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,COMPLETE (audited 14 Nov),a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+GA,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,COMPLETE (audited 14 Nov),stated in a quoted row of the state's own instructions (evidence rows)
+GA,PART,part_year_nonresident_tax_method,state_taxable_income_with_deductions_prorated_by_ratio,4,verified,COMPLETE (audited 14 Nov),"ratio, proration or separate-return rule read in the state's own form (evidence rows)"
+HI,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+HI,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,COMPLETE (audited 14 Nov),"see the evidence rows of this state and element (ST-13, evidence_only)"
+HI,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,COMPLETE (audited 14 Nov),"see the evidence rows of this state and element (ST-13, evidence_only)"
+HI,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,COMPLETE (audited 14 Nov),a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+HI,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,11,assumed,PARTIAL: the 2025 Form N-15 instructions are not on disk (the file on disk is th,ASSUMED (Decision 42): no PART row of this state states the income scope; the 2025 Hawaii Form N-15 instructions are not on disk (the file on disk is the 2024 edition)
+HI,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,11,assumed,PARTIAL: the 2025 Form N-15 instructions are not on disk (the file on disk is th,ASSUMED (Decision 42): no PART row states the computation
+IA,START,state_taxable_income_starting_point,federal_taxable_income,4,verified,RULE,consistent with the 14 Nov record of Iowa 1040 line 2 (federal taxable income)
+IA,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+IA,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+IA,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,11,assumed,RULE,ASSUMED (Decision 42): no row of this state states both limbs of the cap; the cap form or sentence was not read
+IA,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,RULE,stated in a quoted row of the state's own instructions (evidence rows)
+IA,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,11,assumed,RULE,ASSUMED (Decision 42): no PART row states the computation
+ID,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+ID,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+ID,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+ID,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,RULE (PARTIAL),a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+ID,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,11,assumed,PARTIAL: Form 43 line 38 Idaho percentage read; the line that applies it to the ,ASSUMED (Decision 42): no PART row of this state states the income scope
+ID,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,11,assumed,PARTIAL: Form 43 line 38 Idaho percentage read; the line that applies it to the ,ASSUMED (Decision 42): no PART row states the computation
+IL,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+IL,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,COMPLETE (audited 14 Nov),"see the evidence rows of this state and element (ST-13, evidence_only)"
+IL,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,COMPLETE (audited 14 Nov),"see the evidence rows of this state and element (ST-13, evidence_only)"
+IL,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,COMPLETE (audited 14 Nov),a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+IL,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,COMPLETE (audited 14 Nov),stated in a quoted row of the state's own instructions (evidence rows)
+IL,PART,part_year_nonresident_tax_method,flat_rate_on_illinois_net_income_with_exemption_prorated_by_ratio,4,verified,COMPLETE (audited 14 Nov),"ratio, proration or separate-return rule read in the state's own form (evidence rows)"
+IN,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+IN,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+IN,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+IN,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,11,assumed,PARTIAL: IT-40PNR / Schedule IN credit not available (in.gov blocked),ASSUMED (Decision 42): no row of this state states both limbs of the cap; the cap form or sentence was not read
+IN,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,11,assumed,NOTFOUND: IT-40PNR blocked (assumption recorded),"ASSUMED (Decision 42): no PART row of this state states the income scope; Indiana IT-40PNR not available (in.gov blocked), search summary only"
+IN,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,11,assumed,NOTFOUND: IT-40PNR blocked (assumption recorded),ASSUMED (Decision 42): no PART row states the computation
+KS,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+KS,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+KS,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+KS,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,11,assumed,RULE (PARTIAL),ASSUMED (Decision 42): no row of this state states both limbs of the cap; the Kansas booklet quotes only the limit to the other state tax
+KS,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,COMPLETE (audited 14 Nov),stated in a quoted row of the state's own instructions (evidence rows)
+KS,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,4,verified,COMPLETE (audited 14 Nov),"ratio, proration or separate-return rule read in the state's own form (evidence rows)"
+KY,START,state_taxable_income_starting_point,federal_agi,4,verified,COMPLETE (audited 14 Nov),Form 740 lines 6-9 additions and subtractions from federal AGI
+KY,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+KY,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+KY,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,RULE,a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+KY,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,COMPLETE (audited 14 Nov),stated in a quoted row of the state's own instructions (evidence rows)
+KY,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,4,verified,COMPLETE (audited 14 Nov),"ratio, proration or separate-return rule read in the state's own form (evidence rows)"
+LA,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+LA,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,COMPLETE (audited 14 Nov),"see the evidence rows of this state and element (ST-13, evidence_only)"
+LA,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows_PARTIAL,4,verified,LIST (PARTIAL),"see the evidence rows of this state and element (ST-13, evidence_only); list not complete: LIST (PARTIAL)"
+LA,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,RULE,a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+LA,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,11,assumed,PARTIAL: NPR worksheet lines 1-17 not quoted (lines 18-21 read),ASSUMED (Decision 42): no PART row of this state states the income scope; Louisiana: the IT-540B rows say only that a part-year resident with Louisiana-source income must file and give the Louisiana AGI / federal AGI ratio; the NPR worksheet that sets the scope was not read
+LA,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,11,assumed,PARTIAL: NPR worksheet lines 1-17 not quoted (lines 18-21 read),ASSUMED (Decision 42): no PART row states the computation
+MA,START,state_taxable_income_starting_point,own_tax_base,4,verified,LIST,
+MA,ADD,state_additions_to_starting_point,not_applicable_own_tax_base,4,verified,NOT APPLICABLE (own tax base),the state's own tax base has no federal starting point
+MA,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+MA,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,RULE,a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+MA,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,RULE,stated in a quoted row of the state's own instructions (evidence rows)
+MA,PART,part_year_nonresident_tax_method,state_taxable_income_with_exemptions_prorated_by_days_ratio,4,verified,RULE,"ratio, proration or separate-return rule read in the state's own form (evidence rows)"
+MD,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+MD,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+MD,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+MD,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,RULE,a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+MD,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,11,assumed,RULE,ASSUMED (Decision 42): no PART row of this state states the income scope
+MD,PART,part_year_nonresident_tax_method,nonresident_period_income_subtracted_from_federal_agi,4,verified,RULE,"ratio, proration or separate-return rule read in the state's own form (evidence rows)"
+ME,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+ME,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+ME,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+ME,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,COMPLETE (audited 14 Nov),a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+ME,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,11,assumed,RULE,ASSUMED (Decision 42): no PART row of this state states the income scope
+ME,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,4,verified,RULE,"ratio, proration or separate-return rule read in the state's own form (evidence rows)"
+MI,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+MI,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+MI,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows_PARTIAL,4,verified,PARTIAL: Schedule 1 subtraction list not quoted,"see the evidence rows of this state and element (ST-13, evidence_only); list not complete: PARTIAL: Schedule 1 subtraction list not quoted"
+MI,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,COMPLETE (audited 14 Nov),a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+MI,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,11,assumed,RULE,ASSUMED (Decision 42): no PART row of this state states the income scope
+MI,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,11,assumed,RULE,ASSUMED (Decision 42): no PART row states the computation
+MN,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+MN,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+MN,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+MN,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,LIST,a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+MN,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,RULE,stated in a quoted row of the state's own instructions (evidence rows)
+MN,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,11,assumed,RULE,ASSUMED (Decision 42): no PART row states the computation
+MO,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+MO,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+MO,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+MO,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,COMPLETE (audited 14 Nov),a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+MO,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,11,assumed,RULE,ASSUMED (Decision 42): no PART row of this state states the income scope
+MO,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,4,verified,RULE,"ratio, proration or separate-return rule read in the state's own form (evidence rows)"
+MS,START,state_taxable_income_starting_point,own_tax_base,4,verified,LIST,
+MS,ADD,state_additions_to_starting_point,not_applicable_own_tax_base,4,verified,NOT APPLICABLE (own tax base),the state's own tax base has no federal starting point
+MS,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,COMPLETE (audited 14 Nov),"see the evidence rows of this state and element (ST-13, evidence_only)"
+MS,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,11,assumed,RULE,ASSUMED (Decision 42): no row of this state states both limbs of the cap; the cap form or sentence was not read
+MS,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,RULE,stated in a quoted row of the state's own instructions (evidence rows)
+MS,PART,part_year_nonresident_tax_method,state_taxable_income_with_adjustments_prorated_by_ratio,4,verified,RULE,"ratio, proration or separate-return rule read in the state's own form (evidence rows)"
+MT,START,state_taxable_income_starting_point,federal_agi_then_federal_standard_or_itemized_deduction,4,verified,RULE,income begins with federal AGI (line 1) then the federal standard or itemized deduction (line 2)
+MT,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+MT,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+MT,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,11,assumed,RULE,ASSUMED (Decision 42): no row of this state states both limbs of the cap; the cap form or sentence was not read
+MT,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,RULE,stated in a quoted row of the state's own instructions (evidence rows)
+MT,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,11,assumed,RULE,ASSUMED (Decision 42): no PART row states the computation
+NC,START,state_taxable_income_starting_point,federal_agi,4,verified,COMPLETE (audited 15 Nov),NC D-400 starts from federal AGI increased by additions (quote at the start row)
+NC,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+NC,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+NC,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,COMPLETE (audited 14 Nov),a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+NC,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,RULE,stated in a quoted row of the state's own instructions (evidence rows)
+NC,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,4,verified,RULE,"ratio, proration or separate-return rule read in the state's own form (evidence rows)"
+ND,START,state_taxable_income_starting_point,federal_taxable_income,4,verified,RULE,
+ND,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+ND,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+ND,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,COMPLETE (audited 14 Nov),a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+ND,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,COMPLETE (audited 14 Nov),stated in a quoted row of the state's own instructions (evidence rows)
+ND,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,4,verified,COMPLETE (audited 14 Nov),"ratio, proration or separate-return rule read in the state's own form (evidence rows)"
+NE,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+NE,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+NE,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+NE,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,11,assumed,RULE,ASSUMED (Decision 42): no row of this state states both limbs of the cap; the cap form or sentence was not read
+NE,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,11,assumed,RULE,ASSUMED (Decision 42): no PART row of this state states the income scope
+NE,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,11,assumed,RULE,ASSUMED (Decision 42): no PART row states the computation
+NJ,START,state_taxable_income_starting_point,own_tax_base,11,assumed,NOT APPLICABLE (own tax base),ASSUMED: NJ's income-class return; no START row was read
+NJ,ADD,state_additions_to_starting_point,not_applicable_own_tax_base,11,assumed,NOT APPLICABLE (own tax base),ASSUMED: NJ's own tax base; no NJ additions or subtractions rows were read
+NJ,SUB,state_subtractions_from_starting_point,not_applicable_own_tax_base,11,assumed,NOT APPLICABLE (own tax base),ASSUMED: NJ's own tax base; no NJ additions or subtractions rows were read
+NJ,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,RULE,a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+NJ,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,RULE,stated in a quoted row of the state's own instructions (evidence rows)
+NJ,PART,part_year_nonresident_tax_method,separate_resident_and_nonresident_returns,4,verified,RULE,"ratio, proration or separate-return rule read in the state's own form (evidence rows)"
+NM,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+NM,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+NM,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+NM,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,COMPLETE (audited 14 Nov),a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+NM,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,PARTIAL: PIT-B allocation rules by income type read; the PIT-B computation lines,stated in a quoted row of the state's own instructions (evidence rows)
+NM,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,11,assumed,PARTIAL: PIT-B allocation rules by income type read; the PIT-B computation lines,ASSUMED (Decision 42): no PART row states the computation
+NY,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+NY,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,COMPLETE (audited 14 Nov),"see the evidence rows of this state and element (ST-13, evidence_only)"
+NY,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows_PARTIAL,4,verified,PARTIAL: codes S-201 and later not quoted,"see the evidence rows of this state and element (ST-13, evidence_only); list not complete: PARTIAL: codes S-201 and later not quoted"
+NY,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,11,assumed,PARTIAL: IT-112-R text quotes only the limit that the credit may not take NY tax,ASSUMED (Decision 42): no row of this state states both limbs of the cap; the IT-112-R text quotes only the limit that the credit may not take NY tax below the tax without that income
+NY,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,COMPLETE (audited 14 Nov),stated in a quoted row of the state's own instructions (evidence rows)
+NY,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,4,verified,COMPLETE (audited 14 Nov),"ratio, proration or separate-return rule read in the state's own form (evidence rows)"
+OH,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+OH,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+OH,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+OH,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,RULE,a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+OH,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,PARTIAL: IT NRC Part C credit formula not found,stated in a quoted row of the state's own instructions (evidence rows)
+OH,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,11,assumed,PARTIAL: IT NRC Part C credit formula not found,"ASSUMED (Decision 42): no PART row states the computation; Ohio: credit = Ohio tax before the credit x (income not earned or received in Ohio / Ohio AGI), UNVERIFIED"
+OK,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+OK,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+OK,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+OK,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,11,assumed,RULE,ASSUMED (Decision 42): no row of this state states both limbs of the cap; the cap form or sentence was not read
+OK,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,RULE,stated in a quoted row of the state's own instructions (evidence rows)
+OK,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,11,assumed,RULE,ASSUMED (Decision 42): no PART row states the computation
+OR,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+OR,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows_PARTIAL,4,verified,PARTIAL: Publication OR-17 addition code list not quoted,"see the evidence rows of this state and element (ST-13, evidence_only); list not complete: PARTIAL: Publication OR-17 addition code list not quoted"
+OR,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows_PARTIAL,4,verified,RULE (PARTIAL),"see the evidence rows of this state and element (ST-13, evidence_only); list not complete: RULE (PARTIAL)"
+OR,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,11,assumed,RULE,ASSUMED (Decision 42): no row of this state states both limbs of the cap; the cap form or sentence was not read
+OR,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,COMPLETE (audited 14 Nov),stated in a quoted row of the state's own instructions (evidence rows)
+OR,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,4,verified,COMPLETE (audited 14 Nov),"ratio, proration or separate-return rule read in the state's own form (evidence rows)"
+PA,START,state_taxable_income_starting_point,own_tax_base,4,verified,RULE,
+PA,ADD,state_additions_to_starting_point,not_applicable_own_tax_base,4,verified,NOT APPLICABLE (own tax base),the state's own tax base has no federal starting point
+PA,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,RULE,"see the evidence rows of this state and element (ST-13, evidence_only)"
+PA,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,RULE,a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+PA,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,RULE,stated in a quoted row of the state's own instructions (evidence rows)
+PA,PART,part_year_nonresident_tax_method,flat_rate_on_pa_taxable_income,4,verified,RULE,"ratio, proration or separate-return rule read in the state's own form (evidence rows)"
+RI,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+RI,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+RI,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+RI,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,COMPLETE (audited 14 Nov),a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+RI,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,COMPLETE (audited 14 Nov),stated in a quoted row of the state's own instructions (evidence rows)
+RI,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,4,verified,COMPLETE (audited 14 Nov),"ratio, proration or separate-return rule read in the state's own form (evidence rows)"
+SC,START,state_taxable_income_starting_point,federal_taxable_income,4,verified,RULE,
+SC,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+SC,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+SC,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,RULE,a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+SC,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,RULE,stated in a quoted row of the state's own instructions (evidence rows)
+SC,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,4,verified,RULE,"ratio, proration or separate-return rule read in the state's own form (evidence rows)"
+UT,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+UT,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,COMPLETE (audited 14 Nov),"see the evidence rows of this state and element (ST-13, evidence_only)"
+UT,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,COMPLETE (audited 14 Nov),"see the evidence rows of this state and element (ST-13, evidence_only)"
+UT,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,11,assumed,RULE,ASSUMED (Decision 42): no row of this state states both limbs of the cap; the cap form or sentence was not read
+UT,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,11,assumed,RULE,ASSUMED (Decision 42): no PART row of this state states the income scope
+UT,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,11,assumed,RULE,ASSUMED (Decision 42): no PART row states the computation
+VA,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+VA,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows_PARTIAL,4,verified,PARTIAL: Schedule ADJ line 2b onward not quoted,"see the evidence rows of this state and element (ST-13, evidence_only); list not complete: PARTIAL: Schedule ADJ line 2b onward not quoted"
+VA,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows_PARTIAL,4,verified,PARTIAL: Schedule ADJ lines 6b to 6d not quoted,"see the evidence rows of this state and element (ST-13, evidence_only); list not complete: PARTIAL: Schedule ADJ lines 6b to 6d not quoted"
+VA,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,RULE,a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+VA,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,11,assumed,RULE,ASSUMED (Decision 42): no PART row of this state states the income scope
+VA,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,4,verified,RULE,"ratio, proration or separate-return rule read in the state's own form (evidence rows)"
+VT,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+VT,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+VT,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+VT,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,11,assumed,PARTIAL: the booklet lists Schedule IN-117 but does not contain it (pages 5 and ,ASSUMED (Decision 42): no row of this state states both limbs of the cap; the cap form or sentence was not read
+VT,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,11,assumed,RULE,ASSUMED (Decision 42): no PART row of this state states the income scope
+VT,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,11,assumed,RULE,ASSUMED (Decision 42): no PART row states the computation
+WI,START,state_taxable_income_starting_point,federal_agi,4,verified,RULE,
+WI,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+WI,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+WI,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,11,assumed,PARTIAL: Schedule OS instructions quote only the home-state limb (credit cannot ,ASSUMED (Decision 42): no row of this state states both limbs of the cap; the Schedule OS instructions quote only the limit to the Wisconsin tax on the double-taxed income
+WI,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,11,assumed,RULE,ASSUMED (Decision 42): no PART row of this state states the income scope
+WI,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,11,assumed,RULE,ASSUMED (Decision 42): no PART row states the computation
+WV,START,state_taxable_income_starting_point,federal_agi,4,verified,LIST,
+WV,ADD,state_additions_to_starting_point,modification_list_in_evidence_rows,4,verified,LIST,"see the evidence rows of this state and element (ST-13, evidence_only)"
+WV,SUB,state_subtractions_from_starting_point,modification_list_in_evidence_rows,4,verified,COMPLETE (audited 14 Nov),"see the evidence rows of this state and element (ST-13, evidence_only)"
+WV,CREDIT,other_state_credit_method,credit_capped_at_lesser_of_tax_paid_and_home_tax_on_double_taxed_income,4,verified,LIST,a quoted row states the cap; the state's own rule and any variant are in the evidence rows (ST-13)
+WV,PART,part_year_nonresident_income_scope,taxed_on_resident_period_income_plus_state_source_income,4,verified,LIST,stated in a quoted row of the state's own instructions (evidence rows)
+WV,PART,part_year_nonresident_tax_method,tax_on_full_year_base_times_state_income_ratio,4,verified,LIST,"ratio, proration or separate-return rule read in the state's own form (evidence rows)"

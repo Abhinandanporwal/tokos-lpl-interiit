@@ -1,0 +1,231 @@
+{
+ "api_version": "1.0",
+ "request_id": "example-minimal",
+ "status": "ok",
+ "error": null,
+ "client": {
+  "ci_id": "CI-HAND",
+  "persona_id": "P17",
+  "persona_source": "reference",
+  "valuation_date": "2026-11-07",
+  "tax_year": 2026,
+  "total_value": 187000.0,
+  "state": "VA",
+  "filing_status": "single",
+  "n_accounts": 1
+ },
+ "n_proposals": 1,
+ "n_priced": 1,
+ "prepared_from_cache": false,
+ "results": [
+  {
+   "index": 0,
+   "label": null,
+   "status": "ok",
+   "error": null,
+   "warnings": [],
+   "summary": {
+    "status": "ok",
+    "grand_total_cost": 1428.1662999999999,
+    "weights_cost": 1428.1662999999999,
+    "moves_cost": 0.0,
+    "grand_cost_fraction_of_base": 0.00763725294117647,
+    "weights_cost_fraction_of_base": 0.00763725294117647,
+    "base_value": 187000.0,
+    "net_value_after_costs": 185571.83371587005,
+    "kept_annuity_value": 0,
+    "value_incl_kept_annuities": 185571.83371587005,
+    "tax_total": 1400.76,
+    "cost_by_category": {
+     "spread": 9.41,
+     "tax_federal_capital_gain": 1012.6,
+     "tax_state": 388.16,
+     "trade_charge": 18.0
+    },
+    "non_tax_cost_by_product": {
+     "(account or contract level)": 23.55,
+     "VTI": 2.9,
+     "AGG": 0.96
+    },
+    "sold_total": 38442.55,
+    "bought_total": 37014.39,
+    "dollars_by_product": {
+     "VTI": 92885.9,
+     "AGG": 55671.55,
+     "VXUS": 37014.39
+    },
+    "n_flags": 4,
+    "time_limited": false,
+    "annuity_branch": {
+     "surrender": [],
+     "keep": [],
+     "fractions": {}
+    },
+    "irmaa_info": {
+     "included_in_total": false,
+     "owner": "the later-year projection (the annual tax engine): the surcharge of year 2026 is billed in year 2028 and must not be added to the transition cost",
+     "applies_in_year": 2028,
+     "persons_on_medicare": 0,
+     "magi_before": 93000.0,
+     "magi_after": 99750.65,
+     "source": "reference/irmaa_2026.csv (HLT-01, 2026 tables, tier 1); the 2028 tables are not published, the 2026 ones are used",
+     "extra_annual_premium_usd": 0.0,
+     "note": "nobody on the return is 63 or older: no IRMAA follows from this income"
+    },
+    "value_given_up": []
+   },
+   "verification": {
+    "ok": true,
+    "n_ok": 8,
+    "n_total": 8,
+    "failed": [],
+    "failed_rows": [],
+    "seconds": 0.015,
+    "what": "a second, independent implementation re-derives surrender, fees, tax, cash identity and wealth from the raw data and the plan (`verify.py`, decision D123)"
+   },
+   "trusted": true,
+   "result": {
+    "status": "ok",
+    "grand_total_cost": 1428.1662999999999,
+    "total_one_off_cost": 1428.1662999999999,
+    "moves_cost": 0.0,
+    "by_category": {
+     "spread": 9.4057,
+     "trade_charge": 18.0,
+     "tax_federal_capital_gain": 1012.598,
+     "tax_state": 388.1626
+    },
+    "dollars_by_product": {
+     "VTI": 92885.89685793502,
+     "AGG": 55671.55011476102,
+     "VXUS": 37014.38674317401
+    },
+    "plan": {
+     "sells": {
+      "A1H0L0": 19314.1031,
+      "A1H1L0": 19128.4499
+     },
+     "buys": {
+      "A1/VXUS": 37014.3867
+     },
+     "annuity_exit": {},
+     "funding": {
+      "outside_cash": 0.0,
+      "accounts": {
+       "A1": 1400.7605881528943
+      }
+     },
+     "fee_paid_from": {},
+     "pretax_distribution": 0.0,
+     "pretax_taxable": 0.0,
+     "tax_residual": 0.0,
+     "candidate": "milp1f",
+     "fixed_point_trace": [
+      [
+       1400.7606,
+       1400.7606
+      ]
+     ],
+     "solver_stats": {
+      "milp_calls": 13,
+      "milp_seconds": 0.0633,
+      "stage1_calls": 4,
+      "stage1_seconds": 0.0283,
+      "stage2_calls": 9,
+      "stage2_seconds": 0.035,
+      "time_limit_hits": 0,
+      "presolve_retries": 0,
+      "budget_limited_solves": 0,
+      "pattern_hits": 4,
+      "pattern_misses": 0,
+      "stage1_objectives": [
+       [
+        "milp",
+        0,
+        1674.6814
+       ],
+       [
+        "milp",
+        1,
+        1428.4888
+       ],
+       [
+        "milp",
+        0,
+        1674.3024
+       ],
+       [
+        "milp",
+        1,
+        1428.1663
+       ]
+      ],
+      "fp_lp_failed": "iteration 0 at assumed tax 0.00: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_s",
+      "deep_search_tried": 2,
+      "deep_search_improved": 0,
+      "descent_search_tried": 12,
+      "descent_search_improved": 0
+     },
+     "n_binaries": 5,
+     "polished": true,
+     "funding_source_closed": null,
+     "polish_error": null
+    },
+    "flags": [
+     "assumed_spread:P02 VTI",
+     "assumed_spread:P02 VXUS",
+     "baseline includes the income of the moves (conversion / annuity events)",
+     "baseline_excludes_portfolio_withdrawals_and_pretax_income_of_the_retirement_plan"
+    ],
+    "checks": {
+     "conservation_gap_usd": 0.0,
+     "conservation_ok": true,
+     "outside_cash_within_tax_paid": true,
+     "max_weight_error": 0.0005387671070442892,
+     "max_weight_deviation_usd": 99.9800000000032,
+     "pi_reached": true,
+     "min_holding_usd": 37014.38674317401,
+     "no_negative_holdings": true,
+     "no_loss_sale_with_rebuy": true,
+     "tax_withheld_excess_usd": -0.0,
+     "tax_funded_by_the_portfolio": true
+    }
+   },
+   "input_weights": {
+    "VTI": 0.5,
+    "AGG": 0.3,
+    "VXUS": 0.2
+   },
+   "received_weight_sum": 1.0
+  }
+ ],
+ "warnings": [
+  {
+   "code": "persona_from_reference",
+   "message": "no persona was sent: P17 was taken from the reference personas (reference/personas/records/all_personas.json)"
+  }
+ ],
+ "versions": {
+  "api": "1.0",
+  "engine": "transition-engine round 15 (16 Nov 2026)",
+  "data": {
+   "costs_sha256": "445c70f0f4a76158",
+   "annuity_sha256": "649fd6d9a780c66e",
+   "state_sha256": "647350ca220adf78",
+   "personas_records_sha256": "a1becda5a1e8c9ce",
+   "ci_schema_sha256": "f8cb68fd24f276bc",
+   "tax_params_2026_sha256": "f7978dea551e5122",
+   "tax_params_2026_mfs_lived_apart_sha256": "eacfa5aa96379a4e",
+   "tax_params_2026_collectibles_sha256": "eed196138a4a2681",
+   "tax_params_2026_deferral_limits_sha256": "153e84d19152ef9a",
+   "tax_params_2026_selfemp_sha256": "a43a8c9169256cf9",
+   "collectibles_tags_sha256": "fb33102bcc6785d8",
+   "local_tax_2026_sha256": "63b721e5866d7841",
+   "rmd_single_life_sha256": "eece2d1e624016db",
+   "rmd_joint_life_sha256": "69587f7cd5e47ea8",
+   "product_catalogue_sha256": "fdd944de89f9c0d2",
+   "rmd_uniform_lifetime_sha256": "588b4d8a7a878b02"
+  }
+ },
+ "seconds": 0.379
+}

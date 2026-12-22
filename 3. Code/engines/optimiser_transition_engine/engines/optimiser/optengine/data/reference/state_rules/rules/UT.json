@@ -1,0 +1,157 @@
+{
+ "year_basis": 2025,
+ "std": {
+  "single": 0,
+  "mfj": 0,
+  "hoh": 23625.0
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 0,
+  "mfj": 0,
+  "dependent": 0
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 0
+ },
+ "credits": [
+  {
+   "kind": "pct_of_federal_std",
+   "pct": 0.06,
+   "phase_rate": 0.013,
+   "start": {
+    "single": 18213,
+    "mfj": 36426
+   }
+  }
+ ],
+ "ss": {
+  "mode": "credit",
+  "rate": 0.045,
+  "phase_rate": 0.025,
+  "start": {
+   "single": 54000,
+   "mfj": 90000
+  }
+ },
+ "retirement": {
+  "pension": "taxable",
+  "ira": "taxable",
+  "tiers": [],
+  "covers": [],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-UT-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "rate": [
+   "https://incometax.utah.gov/general-instructions/ (HB 106: 4.5% from 2025)"
+  ],
+  "credits": [
+   "https://files.tax.utah.gov/tax/train/webinars/2026-01-15-presentation.pdf (taxpayer credit phase-out 1.3% over $18,213 single / $36,426 joint, 2025; SB 71: SS credit phase-out $54,000 single / $90,000 joint)",
+   "https://files.tax.utah.gov/tax/forms/current/tc-41inst.pdf (initial credit 6%)"
+  ],
+  "std_hoh": [
+   "data L-B0088-V00012 (2025)"
+  ],
+  "updates": [
+   "TAX_DATA_FINAL tax/ENGINE/current_values.csv (rows listed in notes)"
+  ]
+ },
+ "unverified": [
+  "taxpayer credit base modelled as 6% of the federal standard deduction (personal exemption part for dependents omitted)",
+  "SS credit phase rate 2.5%",
+  "retirement credit ($450, 65+) not modelled"
+ ],
+ "notes": [
+  "Data shows $15,750 / $31,500 'standard deduction' = federal amount used as the taxpayer-credit base; Utah has no deduction of its own.",
+  "V1.1 update (S5, owner 15 Nov 2026): brackets/single = [[0.0, 0.0445]] from TAX_DATA_FINAL rows E017057 (tier 1)",
+  "V1.1 update (S5, owner 15 Nov 2026): brackets/mfj = [[0.0, 0.0445]] from TAX_DATA_FINAL rows E017057 (tier 1)",
+  "V1.1 update (S5, owner 15 Nov 2026): brackets/hoh = [[0.0, 0.0445]] from TAX_DATA_FINAL rows E017057 (tier 1)"
+ ],
+ "state": "UT",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.0445
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.0445
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.0445
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.045
+    ]
+   ]
+  },
+  "mfj": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.045
+    ]
+   ]
+  },
+  "hoh": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.045
+    ]
+   ],
+   "note": "hoh uses the single override"
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": [
+  {
+   "state": "UT",
+   "fs": "single",
+   "check": "std vs data",
+   "result": "DIFFERS",
+   "detail": "curated 0 vs data 15750.0 (L-B0088-V00011, 2025)"
+  },
+  {
+   "state": "UT",
+   "fs": "mfj",
+   "check": "std vs data",
+   "result": "DIFFERS",
+   "detail": "curated 0 vs data 31500.0 (L-B0088-V00013, 2025)"
+  }
+ ]
+}

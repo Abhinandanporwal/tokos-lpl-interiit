@@ -1,0 +1,10 @@
+# One folder per run: regenerable, sometimes large, and they hold a client's
+# real portfolio. `jobs-e2e/` is the same thing for the pipeline backend --
+# a second server instance is a second JOBS_DIR, so match the prefix.
+jobs/
+jobs-e2e/
+jobs-*/
+.venv*/
+__pycache__/
+*.pyc
+web/

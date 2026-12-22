@@ -1,0 +1,181 @@
+{
+ "year_basis": 2025,
+ "std": {
+  "single": 15700.0,
+  "mfj": 31400.0,
+  "hoh": 23550.0
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 5300,
+  "mfj": 10600,
+  "dependent": 0
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 0
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "exclusion",
+  "ira": "exclusion",
+  "tiers": [
+   {
+    "min_age": 0,
+    "per_person": 48216
+   }
+  ],
+  "covers": [
+   "pension",
+   "ira"
+  ],
+  "agi_limit": null,
+  "shares_cap_with_ss": true,
+  "cap_reduced_by_gross_ss": true
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-ME-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [
+  {
+   "over": {
+    "hoh": 1500000.0,
+    "mfj": 1500000.0,
+    "mfs": 750000.0,
+    "single": 1000000.0
+   },
+   "rate": 0.02,
+   "base": "taxable"
+  }
+ ],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "std": [
+   "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/ind_tax_rate_sched_2025.pdf (2025: personal exemption $5,150; standard deduction $15,000 / $30,000)"
+  ],
+  "retirement": [
+   "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/25_1040me_gen_instr_w_cover_pg.pdf (each spouse up to $48,216 of pension/401(k)/IRA income, reduced by SS received)"
+  ],
+  "personal": [
+   "data ST-02 2026 loop: $5,300 per taxpayer ($10,600 joint)"
+  ],
+  "ss": [
+   "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/tax_expenditure_19.pdf (36 M.R.S. 5122(2)(C): SS included in federal AGI subtracted)"
+  ],
+  "std_hoh": [
+   "data L-B0057-V00081 (2026)"
+  ],
+  "updates": [
+   "TAX_DATA_FINAL tax/ENGINE/current_values.csv (rows listed in notes)"
+  ]
+ },
+ "unverified": [
+  "deduction/exemption phase-outs above $100,000 single income not modelled",
+  "2026 standard deduction (2025 value $15,000 / $30,000 used)"
+ ],
+ "notes": [
+  "Dependent exemption is a credit ($300) in Maine; not modelled.",
+  "V1.1 update (S2 (std) / S5 (surcharge), owner 15 Nov 2026): std/mfj = 31400.0 from TAX_DATA_FINAL rows E004767 (tier 1)",
+  "V1.1 update (S2 (std) / S5 (surcharge), owner 15 Nov 2026): std/single = 15700.0 from TAX_DATA_FINAL rows E004769 (tier 1)",
+  "V1.1 update (S5, owner 15 Nov 2026): surtax = [{'over': {'hoh': 1500000.0, 'mfj': 1500000.0, 'mfs': 750000.0, 'single': 1000000.0}, 'rate': 0.02, 'base': 'taxable'}] from TAX_DATA_FINAL rows E004682,E004683,E004684,E004685,E004686 (tier 1); new 2% surcharge on Maine taxable income above the threshold, tax years from 1 Jan 2026"
+ ],
+ "state": "ME",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.058
+   ],
+   [
+    27400.0,
+    0.0675
+   ],
+   [
+    64850.0,
+    0.0715
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.058
+   ],
+   [
+    54850.0,
+    0.0675
+   ],
+   [
+    129750.0,
+    0.0715
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.058
+   ],
+   [
+    41100.0,
+    0.0675
+   ],
+   [
+    97300.0,
+    0.0715
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "loop",
+   "tax_year": 2026,
+   "fact_ids": [
+    "L-B0057-V00005",
+    "L-B0057-V00003",
+    "L-B0057-V00008",
+    "L-B0057-V00007",
+    "L-B0057-V00002"
+   ],
+   "notes": []
+  },
+  "mfj": {
+   "source": "loop",
+   "tax_year": 2026,
+   "fact_ids": [
+    "L-B0057-V00032",
+    "L-B0057-V00030",
+    "L-B0057-V00035",
+    "L-B0057-V00034",
+    "L-B0057-V00029"
+   ],
+   "notes": []
+  },
+  "hoh": {
+   "source": "loop",
+   "tax_year": 2026,
+   "fact_ids": [
+    "L-B0057-V00023",
+    "L-B0057-V00021",
+    "L-B0057-V00026",
+    "L-B0057-V00025",
+    "L-B0057-V00020"
+   ],
+   "notes": []
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": []
+}

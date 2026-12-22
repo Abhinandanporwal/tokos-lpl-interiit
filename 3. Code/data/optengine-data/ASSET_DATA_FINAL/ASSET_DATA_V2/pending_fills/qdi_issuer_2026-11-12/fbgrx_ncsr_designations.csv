@@ -1,0 +1,7 @@
+label,fiscal_year_end,fund,period,qdi_percent,form,source_file
+FIDSEC,2017-07-31,Fidelity Blue Chip Growth Fund,fiscal_year,100,own_section_single,FIDSEC_2017-07-31_0001379491-17-006211_filing989.htm
+FIDSEC,2018-07-31,Fidelity Blue Chip Growth Fund,fiscal_year,100,own_section_single,FIDSEC_2018-07-31_0001379491-18-005016_filing989.htm
+FIDSEC,2019-07-31,Fidelity Blue Chip Growth Fund,fiscal_year,100,own_section_single,FIDSEC_2019-07-31_0001379491-19-004148_filing989.htm
+FIDSEC,2021-07-31,Fidelity Blue Chip Growth Fund,December,72,own_section_per_month,FIDSEC_2021-07-31_0001379491-21-003985_filing989.htm
+FIDSEC,2022-07-31,Fidelity Blue Chip Growth Fund,September,22,own_section_per_month,FIDSEC_2022-07-31_0001379491-22-003435_filing989.htm
+FIDSEC,2025-07-31,Fidelity Blue Chip Growth Fund,fiscal_year,100,own_section_single,FIDSEC_2025-07-31_0000754510-25-000146_filing9871.htm

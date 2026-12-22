@@ -1,0 +1,203 @@
+{
+ "year_basis": 2025,
+ "std": "federal",
+ "personal": {
+  "kind": "deduction",
+  "single": 0,
+  "mfj": 0,
+  "dependent": 0
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 8000,
+  "agi_max": {
+   "single": 28500,
+   "mfj": 51000
+  }
+ },
+ "ss": {
+  "mode": "agi_test",
+  "agi_below": {
+   "single": 100000,
+   "mfj": 150000
+  },
+  "above": "federal"
+ },
+ "retirement": {
+  "pension": "taxable",
+  "ira": "taxable",
+  "tiers": [],
+  "covers": [],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "flat_deduction",
+  "amount": 2500
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-NM-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "ss": [
+   "https://www.tax.newmexico.gov/social-security-income-tax-exemption/ (exempt below $100,000 single, $150,000 joint)"
+  ],
+  "age65": [
+   "https://www.tax.newmexico.gov/individuals/personal-income-tax-information-overview/ (65+: up to $8,000 each, depending on income)"
+  ],
+  "std": [
+   "same page: starts with federal AGI; PIT-1 uses the federal standard deduction"
+  ]
+ },
+ "unverified": [
+  "65+ exemption income bands (modelled as all-or-nothing at $28,500 / $51,000 AGI)",
+  "capital gains deduction after the 2025 change (modelled as $2,500 flat)",
+  "low/middle-income exemption not modelled"
+ ],
+ "notes": [],
+ "state": "NM",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.015
+   ],
+   [
+    5500.0,
+    0.032
+   ],
+   [
+    16500.0,
+    0.043
+   ],
+   [
+    33500.0,
+    0.047
+   ],
+   [
+    66500.0,
+    0.049
+   ],
+   [
+    210000.0,
+    0.059000000000000004
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.015
+   ],
+   [
+    8000.0,
+    0.032
+   ],
+   [
+    25000.0,
+    0.043
+   ],
+   [
+    50000.0,
+    0.047
+   ],
+   [
+    100000.0,
+    0.049
+   ],
+   [
+    315000.0,
+    0.059000000000000004
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.015
+   ],
+   [
+    5500.0,
+    0.032
+   ],
+   [
+    16500.0,
+    0.043
+   ],
+   [
+    33500.0,
+    0.047
+   ],
+   [
+    66500.0,
+    0.049
+   ],
+   [
+    210000.0,
+    0.059000000000000004
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-NM-2026-ordinary_income-single-01-bracket_rate",
+    "T-brackets-BR-NM-2026-ordinary_income-single-01-bracket_lower",
+    "T-brackets-BR-NM-2026-ordinary_income-single-02-bracket_rate",
+    "T-brackets-BR-NM-2026-ordinary_income-single-02-bracket_lower",
+    "T-brackets-BR-NM-2026-ordinary_income-single-03-bracket_rate",
+    "T-brackets-BR-NM-2026-ordinary_income-single-03-bracket_lower",
+    "T-brackets-BR-NM-2026-ordinary_income-single-04-bracket_rate",
+    "T-brackets-BR-NM-2026-ordinary_income-single-04-bracket_lower",
+    "T-brackets-BR-NM-2026-ordinary_income-single-05-bracket_rate",
+    "T-brackets-BR-NM-2026-ordinary_income-single-05-bracket_lower",
+    "T-brackets-BR-NM-2026-ordinary_income-single-06-bracket_rate",
+    "T-brackets-BR-NM-2026-ordinary_income-single-06-bracket_lower"
+   ],
+   "notes": []
+  },
+  "mfj": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+    "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+    "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+    "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+    "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+    "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+    "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+    "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-04-bracket_lower",
+    "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-05-bracket_rate",
+    "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-05-bracket_lower",
+    "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-06-bracket_rate",
+    "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-06-bracket_lower"
+   ],
+   "notes": []
+  },
+  "hoh": {
+   "source": "hoh schedule in data is 2021: single schedule of a newer year used"
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": [
+  {
+   "state": "NM",
+   "fs": "hoh",
+   "check": "hoh brackets",
+   "result": "FALLBACK",
+   "detail": "hoh schedule in data is 2021: single schedule of a newer year used"
+  }
+ ]
+}

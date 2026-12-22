@@ -1,0 +1,143 @@
+{
+ "year_basis": 2025,
+ "std": "federal",
+ "personal": {
+  "kind": "deduction",
+  "single": 0,
+  "mfj": 0,
+  "dependent": 0
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 0
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "taxable",
+  "ira": "taxable",
+  "tiers": [],
+  "covers": [],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "exclude_pct",
+  "pct": 0.4
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-ND-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "std": [
+   "https://www.tax.nd.gov/sites/www/files/documents/forms/individual/2025-iit/2025-individual-income-tax-booklet.pdf (starts from federal taxable income; line 6: 40% of net LTCG excluded; line 15: taxable SS excluded)"
+  ],
+  "rate": [
+   "https://www.tax.nd.gov/individual-income-tax (2025: 0% to $48,475, 1.95% to $244,825, 2.5% above, single)"
+  ]
+ },
+ "unverified": [
+  "2026 bracket indexing (compiled schedule used)"
+ ],
+ "notes": [],
+ "state": "ND",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    49575.0,
+    0.0195
+   ],
+   [
+    250400.0,
+    0.025
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    82800.0,
+    0.0195
+   ],
+   [
+    304850.0,
+    0.025
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    66400.0,
+    0.0195
+   ],
+   [
+    277600.0,
+    0.025
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "loop",
+   "tax_year": 2026,
+   "fact_ids": [
+    "L-B0487-V00003",
+    "L-B0487-V00001",
+    "L-B0487-V00007",
+    "L-B0487-V00005",
+    "L-B0487-V00010",
+    "L-B0487-V00009"
+   ],
+   "notes": []
+  },
+  "mfj": {
+   "source": "loop",
+   "tax_year": 2026,
+   "fact_ids": [
+    "L-B0487-V00014",
+    "L-B0487-V00012",
+    "L-B0487-V00018",
+    "L-B0487-V00016",
+    "L-B0487-V00021",
+    "L-B0487-V00020"
+   ],
+   "notes": []
+  },
+  "hoh": {
+   "source": "loop",
+   "tax_year": 2026,
+   "fact_ids": [
+    "L-B0487-V00036",
+    "L-B0487-V00034",
+    "L-B0487-V00040",
+    "L-B0487-V00038",
+    "L-B0487-V00043",
+    "L-B0487-V00042"
+   ],
+   "notes": []
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": []
+}

@@ -1,0 +1,130 @@
+{
+ "year_basis": 2026,
+ "std": {
+  "single": 0,
+  "mfj": 0,
+  "hoh": 0
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 2925,
+  "mfj": 5850,
+  "dependent": 2925,
+  "phaseout": {
+   "start": {
+    "single": 250000,
+    "mfj": 500000
+   },
+   "end": {
+    "single": 250000.01,
+    "mfj": 500000.01
+   }
+  }
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 1000
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "exempt",
+  "ira": "exempt",
+  "tiers": [],
+  "covers": [
+   "pension",
+   "ira"
+  ],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": true,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-IL-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "personal": [
+   "https://tax.illinois.gov/questionsandanswers/answer.851.html (2026: $2,925 per exemption; +$1,000 if 65+; none if federal AGI > $500,000 joint / $250,000 other)"
+  ],
+  "retirement": [
+   "https://tax.illinois.gov/content/dam/soi/en/web/tax/forms/incometax/documents/currentyear/individual/il-1040-instr.pdf (line 5: SS and qualified plans, IRAs subtracted)"
+  ]
+ },
+ "unverified": [
+  "muni (Illinois taxes most municipal interest, incl. most Illinois issuers; only specific issues exempt)"
+ ],
+ "notes": [],
+ "state": "IL",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.0495
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.0495
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.0495
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-IL-2026-ordinary_income-single-01-bracket_rate",
+    "T-brackets-BR-IL-2026-ordinary_income-single-01-bracket_lower"
+   ],
+   "notes": []
+  },
+  "mfj": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-IL-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+    "T-brackets-BR-IL-2026-ordinary_income-married_filing_jointly-01-bracket_lower"
+   ],
+   "notes": []
+  },
+  "hoh": {
+   "source": "loop",
+   "tax_year": 2025,
+   "fact_ids": [
+    "L-B0050-V00001"
+   ],
+   "notes": []
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": [
+  {
+   "state": "IL",
+   "fs": "hoh",
+   "check": "bracket year",
+   "result": "OLDER",
+   "detail": "newest valid schedule is 2025 (loop)"
+  }
+ ]
+}

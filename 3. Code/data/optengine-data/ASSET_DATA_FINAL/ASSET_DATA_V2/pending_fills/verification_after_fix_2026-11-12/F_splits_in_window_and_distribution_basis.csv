@@ -1,0 +1,215 @@
+product_id,domain,split_date_yahoo,ratio_yahoo,our_close_ratio_across_split_day,our_distribution_source_file,our_payments_before_split_also_in_yahoo,median_ours_over_yahoo_before,payments_after,median_ours_over_yahoo_after,basis_of_our_file
+AAPL,01 Equities & indices,2020-08-31,4,1.034,,0,,0,,
+ACGL,01 Equities & indices,2018-06-21,3,0.976,,0,,0,,
+AFL,01 Equities & indices,2018-03-19,2,0.988,,0,,0,,
+AMCR,01 Equities & indices,2026-01-15,0.2,1.001,,0,,0,,
+AMZN,01 Equities & indices,2022-06-06,20,1.020,,0,,0,,
+ANET,01 Equities & indices,2021-11-18,4,1.004,,0,,0,,
+ANET,01 Equities & indices,2024-12-04,4,1.018,,0,,0,,
+APH,01 Equities & indices,2021-03-05,2,1.025,,0,,0,,
+APH,01 Equities & indices,2024-06-12,2,1.022,,0,,0,,
+APH,01 Equities & indices,2026-09-03,2,1.025,,0,,0,,
+APTV,01 Equities & indices,2017-12-05,1.193,0.999,,0,,0,,
+AVGO,01 Equities & indices,2024-07-15,10,1.008,,0,,0,,
+BALL,01 Equities & indices,2017-05-17,2,0.989,,0,,0,,
+BAR,06 Gold & commodities,2019-03-11,10,0.995,,0,,0,,
+BDX,01 Equities & indices,2022-04-01,1.025,1.007,,0,,0,,
+BDX,01 Equities & indices,2026-02-10,1.272,1.034,,0,,0,,
+BIL,05 Cash & T-bills,2017-11-30,0.5,1.000,05_Cash_and_T-bills\distributions\loop_verified_laptop2\B0020__T-BIL__BIL_distributions.csv,12,0.9993,85,1.0004,already split-adjusted
+BKLC,02 ETFs & mutual funds,2026-07-20,3,0.998,02_ETFs_and_mutual_funds\distributions\teammates_dataset\BNY_Mellon_BKLC_Dividends_Distributions.xlsx,25,1.0003,0,,already split-adjusted
+BKNG,01 Equities & indices,2026-04-06,25,1.050,,0,,0,,
+BRO,01 Equities & indices,2018-03-29,2,0.997,,0,,0,,
+CMCSA,01 Equities & indices,2017-02-21,2,1.006,,0,,0,,
+CMCSA,01 Equities & indices,2026-01-05,1.067,1.014,,0,,0,,
+CMG,01 Equities & indices,2024-06-26,50,1.003,,0,,0,,
+CNC,01 Equities & indices,2019-02-07,2,1.013,,0,,0,,
+COO,01 Equities & indices,2024-02-20,4,1.029,,0,,0,,
+CPRT,01 Equities & indices,2017-04-11,2,1.002,,0,,0,,
+CPRT,01 Equities & indices,2022-11-04,2,1.012,,0,,0,,
+CPRT,01 Equities & indices,2023-08-22,2,1.007,,0,,0,,
+CRWD,01 Equities & indices,2026-07-02,4,1.004,,0,,0,,
+CSGP,01 Equities & indices,2021-06-28,10,0.962,,0,,0,,
+CSX,01 Equities & indices,2021-06-29,3,0.993,,0,,0,,
+CTAS,01 Equities & indices,2024-09-12,4,1.005,,0,,0,,
+CVNA,01 Equities & indices,2026-05-08,5,0.974,,0,,0,,
+DD,01 Equities & indices,2019-04-02,1.487,0.999,,0,,0,,
+DD,01 Equities & indices,2019-06-03,0.4725,0.831,,0,,0,,
+DD,01 Equities & indices,2025-11-03,2.39,1.030,,0,,0,,
+DD,01 Equities & indices,2026-06-24,0.333333,0.984,,0,,0,,
+DECK,01 Equities & indices,2024-09-17,6,0.992,,0,,0,,
+DELL,01 Equities & indices,2018-12-28,1.806,1.019,,0,,0,,
+DELL,01 Equities & indices,2021-11-02,1.973,0.964,,0,,0,,
+DHR,01 Equities & indices,2023-10-02,1.128,0.976,,0,,0,,
+DOV,01 Equities & indices,2018-05-09,1.238,1.012,,0,,0,,
+DTE,01 Equities & indices,2021-07-01,1.175,1.005,,0,,0,,
+DXCM,01 Equities & indices,2022-06-13,4,0.926,,0,,0,,
+ECHO,01 Equities & indices,2019-09-11,1.234,0.824,,0,,0,,
+EQT,01 Equities & indices,2018-11-13,1.837,0.983,,0,,0,,
+ETR,01 Equities & indices,2024-12-13,2,1.001,,0,,0,,
+EW,01 Equities & indices,2020-06-01,3,0.992,,0,,0,,
+EXC,01 Equities & indices,2022-02-02,1.402,1.044,,0,,0,,
+FAST,01 Equities & indices,2019-05-23,2,0.975,,0,,0,,
+FAST,01 Equities & indices,2025-05-22,2,1.000,,0,,0,,
+FDX,01 Equities & indices,2026-06-01,1.241,1.041,,0,,0,,
+FERG,01 Equities & indices,2018-06-11,0.947,,,0,,0,,
+FISV,01 Equities & indices,2018-03-20,2,0.998,,0,,0,,
+FLEX,01 Equities & indices,2024-01-03,1.327,1.116,,0,,0,,
+FSPHX,02 ETFs & mutual funds,2018-08-10,10,0.997,02_ETFs_and_mutual_funds\distributions\teammates_dataset\fidelity_distributions_34_funds.csv.xlsx,3,1.0000,12,1.0000,already split-adjusted
+FSPTX,02 ETFs & mutual funds,2018-08-10,10,0.993,02_ETFs_and_mutual_funds\distributions\teammates_dataset\fidelity_distributions_34_funds.csv.xlsx,4,1.0000,13,1.0000,already split-adjusted
+FTNT,01 Equities & indices,2022-06-23,5,1.020,,0,,0,,
+FTV,01 Equities & indices,2020-10-09,1.195,0.997,,0,,0,,
+FTV,01 Equities & indices,2025-06-30,1.327,1.002,,0,,0,,
+GE,01 Equities & indices,2019-02-26,1.04,0.988,,0,,0,,
+GE,01 Equities & indices,2021-08-02,0.125,0.971,,0,,0,,
+GE,01 Equities & indices,2023-01-04,1.281,1.026,,0,,0,,
+GE,01 Equities & indices,2024-04-02,1.253,0.971,,0,,0,,
+GLDM,06 Gold & commodities,2022-02-23,0.5,1.005,,0,,0,,
+GOOG,01 Equities & indices,2022-07-18,20,0.975,,0,,0,,
+GOOGL,01 Equities & indices,2022-07-18,20,0.975,,0,,0,,
+HDV,02 ETFs & mutual funds,2026-04-29,5,1.005,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ishares_merged_ETFs_dividends.csv,38,1.0001,5,1.0003,already split-adjusted
+HLT,01 Equities & indices,2017-01-04,0.487329,,,0,,0,,
+HON,01 Equities & indices,2018-10-01,1.011,1.000,,0,,0,,
+HON,01 Equities & indices,2018-10-29,1.032,0.972,,0,,0,,
+HON,01 Equities & indices,2025-10-30,1.061,0.992,,0,,0,,
+HON,01 Equities & indices,2026-06-29,0.9535,0.491,,0,,0,,
+HPE,01 Equities & indices,2017-04-03,1.3348,0.976,,0,,0,,
+HPE,01 Equities & indices,2017-09-01,1.289,1.013,,0,,0,,
+HSIC,01 Equities & indices,2017-09-15,2,1.029,,0,,0,,
+HSIC,01 Equities & indices,2019-02-08,1.275,0.957,,0,,0,,
+IAU,06 Gold & commodities,2021-05-24,0.5,1.001,,0,,0,,
+IBKR,01 Equities & indices,2025-06-18,4,1.011,,0,,0,,
+IBM,01 Equities & indices,2021-11-04,1.046,0.982,,0,,0,,
+ICF,08 Real estate (listed REIT / fund),2020-12-07,2,0.992,,0,,0,,
+IDU,02 ETFs & mutual funds,2020-12-07,2,1.006,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ishares_merged_ETFs_dividends.csv,16,1.0000,24,1.0001,already split-adjusted
+IJH,02 ETFs & mutual funds,2024-02-22,5,1.016,02_ETFs_and_mutual_funds\distributions\loop_verified_laptop1\B0026__T-IJH__IJH_distributions.csv,29,1.0001,11,0.9999,already split-adjusted
+IJH,02 ETFs & mutual funds,2024-02-22,5,1.016,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ishares_merged_ETFs_dividends.csv,29,1.0001,11,0.9999,already split-adjusted
+IJJ,02 ETFs & mutual funds,2020-10-19,2,0.988,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ishares_merged_ETFs_dividends.csv,16,0.9999,24,0.9996,already split-adjusted
+IJK,02 ETFs & mutual funds,2020-10-19,4,0.989,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ishares_merged_ETFs_dividends.csv,16,0.9999,24,0.9998,already split-adjusted
+IJR,02 ETFs & mutual funds,2017-01-19,2,0.990,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ishares_merged_ETFs_dividends.csv,1,1.0001,39,1.0004,already split-adjusted
+IJS,02 ETFs & mutual funds,2020-10-19,2,0.989,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ishares_merged_ETFs_dividends.csv,16,1.0001,23,0.9999,already split-adjusted
+IJT,02 ETFs & mutual funds,2020-10-19,2,0.988,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ishares_merged_ETFs_dividends.csv,16,1.0003,24,0.9999,already split-adjusted
+ILMN,01 Equities & indices,2024-06-25,1.028,1.015,,0,,0,,
+IMCG,02 ETFs & mutual funds,2021-04-19,6,0.989,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ishares_merged_ETFs_dividends.csv,18,1.0013,22,1.0013,already split-adjusted
+IMCV,02 ETFs & mutual funds,2021-04-19,3,0.994,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ishares_merged_ETFs_dividends.csv,18,1.0002,22,1.0003,already split-adjusted
+IP,01 Equities & indices,2021-10-01,1.056,0.999,,0,,0,,
+ISRG,01 Equities & indices,2017-10-06,3,0.995,,0,,0,,
+ISRG,01 Equities & indices,2021-10-05,3,1.020,,0,,0,,
+IVW,02 ETFs & mutual funds,2020-10-19,4,0.984,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ishares_merged_ETFs_dividends.csv,16,1.0002,24,1.0009,already split-adjusted
+IWF,02 ETFs & mutual funds,2026-04-29,4,0.998,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ishares_merged_ETFs_dividends.csv,39,0.9997,2,0.9987,already split-adjusted
+IWP,02 ETFs & mutual funds,2020-12-07,2,1.001,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ishares_merged_ETFs_dividends.csv,16,0.9991,25,1.0007,already split-adjusted
+IWR,02 ETFs & mutual funds,2018-10-26,4,0.984,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ishares_merged_ETFs_dividends.csv,8,1.0002,32,0.9999,already split-adjusted
+IYC,02 ETFs & mutual funds,2020-12-07,4,1.000,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ishares_merged_ETFs_dividends.csv,16,0.9999,24,0.9985,already split-adjusted
+IYF,02 ETFs & mutual funds,2020-12-07,2,0.993,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ishares_merged_ETFs_dividends.csv,16,1.0001,24,0.9999,already split-adjusted
+IYH,02 ETFs & mutual funds,2024-03-07,5,1.005,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ishares_merged_ETFs_dividends.csv,30,1.0000,11,0.9991,already split-adjusted
+IYJ,02 ETFs & mutual funds,2020-12-07,2,0.997,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ishares_merged_ETFs_dividends.csv,16,1.0003,24,0.9995,already split-adjusted
+IYK,02 ETFs & mutual funds,2024-03-07,3,1.005,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ishares_merged_ETFs_dividends.csv,29,0.9998,11,1.0006,already split-adjusted
+IYW,02 ETFs & mutual funds,2020-12-07,4,1.004,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ishares_merged_ETFs_dividends.csv,16,1.0005,24,0.9980,already split-adjusted
+J,01 Equities & indices,2024-09-30,1.197,0.998,,0,,0,,
+J,01 Equities & indices,2025-05-16,1.01,1.006,,0,,0,,
+KLAC,01 Equities & indices,2026-06-12,10,1.055,,0,,0,,
+LEN,01 Equities & indices,2017-11-09,1.017,1.006,,0,,0,,
+LEN,01 Equities & indices,2025-01-21,1.033,0.979,,0,,0,,
+LH,01 Equities & indices,2023-07-03,1.164,1.013,,0,,0,,
+LRCX,01 Equities & indices,2024-10-03,10,0.996,,0,,0,,
+MCHP,01 Equities & indices,2021-10-13,2,0.997,,0,,0,,
+MDYG,02 ETFs & mutual funds,2018-06-13,3,0.993,02_ETFs_and_mutual_funds\distributions\teammates_dataset\spdr_ETFs_dividends.csv,6,0.9997,33,1.0001,already split-adjusted
+MDYV,02 ETFs & mutual funds,2018-06-13,2,0.995,02_ETFs_and_mutual_funds\distributions\teammates_dataset\spdr_ETFs_dividends.csv,6,0.9995,33,0.9998,already split-adjusted
+MET,01 Equities & indices,2017-08-07,1.122,1.007,,0,,0,,
+MKC,01 Equities & indices,2020-12-01,2,1.002,,0,,0,,
+MMM,01 Equities & indices,2024-04-01,1.196,1.033,,0,,0,,
+MNST,01 Equities & indices,2016-11-10,3,,,0,,0,,
+MNST,01 Equities & indices,2023-03-28,2,0.986,,0,,0,,
+MNST,01 Equities & indices,2026-08-11,2,0.996,,0,,0,,
+MRK,01 Equities & indices,2021-06-03,1.048,1.009,,0,,0,,
+MSTR,01 Equities & indices,2024-08-08,10,1.091,,0,,0,,
+MTUM,02 ETFs & mutual funds,2026-11-05,4,0.918,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ishares_merged_ETFs_dividends.csv,40,1.0000,0,,already split-adjusted
+NDAQ,01 Equities & indices,2022-08-29,3,0.984,,0,,0,,
+NEE,01 Equities & indices,2020-10-27,4,1.002,,0,,0,,
+NFLX,01 Equities & indices,2025-11-17,10,0.992,,0,,0,,
+NOBL,02 ETFs & mutual funds,2026-05-28,2,1.001,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ProShares_NOBL_Dividends_Distributions.xlsx,33,1.0004,2,0.9987,already split-adjusted
+NOW,01 Equities & indices,2025-12-18,5,0.980,,0,,0,,
+NVDA,01 Equities & indices,2021-07-20,4,0.991,,0,,0,,
+NVDA,01 Equities & indices,2024-06-10,10,1.007,,0,,0,,
+O,08 Real estate (listed REIT / fund),2021-11-15,1.032,0.997,02_ETFs_and_mutual_funds\distributions\yahoo_dividend_history__source_Yahoo_accepted_by_user\O.csv,60,1.0000,60,1.0000,already split-adjusted
+ODFL,01 Equities & indices,2020-03-25,1.5,1.082,,0,,0,,
+ODFL,01 Equities & indices,2024-03-28,2,1.025,,0,,0,,
+ONEQ,02 ETFs & mutual funds,2021-04-08,10,1.011,,0,,0,,
+ORLY,01 Equities & indices,2025-06-10,15,1.020,,0,,0,,
+PANW,01 Equities & indices,2022-09-14,3,0.995,,0,,0,,
+PANW,01 Equities & indices,2024-12-16,2,1.030,,0,,0,,
+PCAR,01 Equities & indices,2023-02-08,1.5,0.979,,0,,0,,
+PFE,01 Equities & indices,2020-11-17,1.054,0.988,,0,,0,,
+PNR,01 Equities & indices,2018-05-01,1.489,0.991,,0,,0,,
+QQQE,02 ETFs & mutual funds,2017-05-01,2,1.005,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Direxion_QQQE_Dividends_Distributions.xlsx,2,1.0016,40,1.0007,already split-adjusted
+QUAL,02 ETFs & mutual funds,2026-11-05,4,0.965,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ishares_merged_ETFs_dividends.csv,41,0.9999,0,,already split-adjusted
+RJF,01 Equities & indices,2021-09-22,1.5,1.012,,0,,0,,
+ROL,01 Equities & indices,2018-12-11,1.5,1.000,,0,,0,,
+ROL,01 Equities & indices,2020-12-11,1.5,1.016,,0,,0,,
+RTX,01 Equities & indices,2020-04-03,1.589,0.979,,0,,0,,
+SCHA,02 ETFs & mutual funds,2022-03-11,2,0.986,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Schwab_ETF_Dividend_Distributions_10_Years.xlsx,22,1.0000,8,1.0022,already split-adjusted
+SCHA,02 ETFs & mutual funds,2024-10-11,2,1.020,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Schwab_ETF_Dividend_Distributions_10_Years.xlsx,11,1.0000,8,1.0022,already split-adjusted
+SCHB,02 ETFs & mutual funds,2022-03-11,2,0.985,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Schwab_ETF_Dividend_Distributions_10_Years.xlsx,23,0.9998,8,1.0021,already split-adjusted
+SCHB,02 ETFs & mutual funds,2024-10-11,3,1.007,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Schwab_ETF_Dividend_Distributions_10_Years.xlsx,11,0.9986,8,1.0021,already split-adjusted
+SCHD,02 ETFs & mutual funds,2024-10-11,3,1.012,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Schwab_ETF_Dividend_Distributions_10_Years.xlsx,32,0.9996,8,0.9994,already split-adjusted
+SCHG,02 ETFs & mutual funds,2022-03-11,2,0.978,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Schwab_ETF_Dividend_Distributions_10_Years.xlsx,23,0.9988,8,0.9982,already split-adjusted
+SCHG,02 ETFs & mutual funds,2024-10-11,4,1.003,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Schwab_ETF_Dividend_Distributions_10_Years.xlsx,12,0.9966,8,0.9982,already split-adjusted
+SCHH,08 Real estate (listed REIT / fund),2022-03-11,2,0.992,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Schwab_ETF_Dividend_Distributions_10_Years.xlsx,23,0.9994,19,0.9995,already split-adjusted
+SCHM,02 ETFs & mutual funds,2024-10-11,3,1.014,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Schwab_ETF_Dividend_Distributions_10_Years.xlsx,34,0.9989,8,0.9980,already split-adjusted
+SCHP,04 TIPS,2024-10-11,2,1.000,04_TIPS\distributions\old_loop_clean\SCHP_distributions.csv,75,0.9996,22,1.0000,already split-adjusted
+SCHP,04 TIPS,2024-10-11,2,1.000,04_TIPS\distributions\yahoo_dividend_history__source_Yahoo_accepted_by_user\SCHP.csv,75,1.0000,21,1.0000,already split-adjusted
+SCHP,04 TIPS,2024-10-11,2,1.000,04_TIPS\price_nav\teammates_manual_market_close\fullhistory_yahooformat__SCHP_market_close.csv,75,1.0000,21,1.0000,already split-adjusted
+SCHV,02 ETFs & mutual funds,2024-10-11,3,1.011,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Schwab_ETF_Dividend_Distributions_10_Years.xlsx,33,0.9998,8,1.0013,already split-adjusted
+SCHX,02 ETFs & mutual funds,2022-03-11,2,0.986,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Schwab_ETF_Dividend_Distributions_10_Years.xlsx,23,1.0000,8,1.0025,already split-adjusted
+SCHX,02 ETFs & mutual funds,2024-10-11,3,1.007,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Schwab_ETF_Dividend_Distributions_10_Years.xlsx,11,0.9990,8,1.0025,already split-adjusted
+SGOL,06 Gold & commodities,2019-11-04,10,0.997,,0,,0,,
+SHOP,01 Equities & indices,2022-06-29,10,0.944,,0,,0,,
+SHW,01 Equities & indices,2021-04-01,3,1.015,,0,,0,,
+SLYG,02 ETFs & mutual funds,2018-06-13,4,0.997,02_ETFs_and_mutual_funds\distributions\teammates_dataset\spdr_ETFs_dividends.csv,6,0.9999,33,1.0002,already split-adjusted
+SLYV,02 ETFs & mutual funds,2018-06-13,2,0.994,02_ETFs_and_mutual_funds\distributions\teammates_dataset\spdr_ETFs_dividends.csv,6,1.0001,33,0.9998,already split-adjusted
+SMCI,01 Equities & indices,2024-10-01,10,0.974,,0,,0,,
+SMH,02 ETFs & mutual funds,2023-05-05,2,1.021,,0,,0,,
+SOXX,02 ETFs & mutual funds,2024-03-07,3,1.034,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ishares_merged_ETFs_dividends.csv,30,0.9999,0,,already split-adjusted
+SOXX,02 ETFs & mutual funds,2026-11-05,3,0.879,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ishares_merged_ETFs_dividends.csv,11,1.0001,0,,already split-adjusted
+SPGI,01 Equities & indices,2026-07-01,1.057,1.039,,0,,0,,
+SPMD,02 ETFs & mutual funds,2017-10-16,3,0.997,02_ETFs_and_mutual_funds\distributions\teammates_dataset\spdr_ETFs_dividends.csv,4,1.0003,36,0.9998,already split-adjusted
+SPSM,02 ETFs & mutual funds,2017-10-16,3,0.998,02_ETFs_and_mutual_funds\distributions\teammates_dataset\spdr_ETFs_dividends.csv,4,0.9994,37,0.9999,already split-adjusted
+SPTM,02 ETFs & mutual funds,2017-10-16,6,1.001,02_ETFs_and_mutual_funds\distributions\teammates_dataset\spdr_ETFs_dividends.csv,4,0.9996,36,1.0002,already split-adjusted
+SPYG,02 ETFs & mutual funds,2017-10-16,4,1.002,02_ETFs_and_mutual_funds\distributions\teammates_dataset\spdr_ETFs_dividends.csv,4,1.0002,36,1.0000,already split-adjusted
+SPYM,02 ETFs & mutual funds,2017-10-16,4,1.001,02_ETFs_and_mutual_funds\distributions\teammates_dataset\spdr_ETFs_dividends.csv,4,1.0003,36,1.0003,already split-adjusted
+SPYV,02 ETFs & mutual funds,2017-10-16,4,1.001,02_ETFs_and_mutual_funds\distributions\teammates_dataset\spdr_ETFs_dividends.csv,4,0.9999,36,0.9999,already split-adjusted
+SRE,01 Equities & indices,2023-08-22,2,1.003,,0,,0,,
+SWLVX,02 ETFs & mutual funds,2025-08-15,4,0.998,02_ETFs_and_mutual_funds\distributions\yahoo_dividend_history__source_Yahoo_accepted_by_user\SWLVX.csv,8,1.0000,1,1.0000,already split-adjusted
+SWMCX,02 ETFs & mutual funds,2025-08-15,5,0.997,02_ETFs_and_mutual_funds\distributions\yahoo_dividend_history__source_Yahoo_accepted_by_user\SWMCX.csv,8,1.0000,1,1.0000,already split-adjusted
+SWPPX,02 ETFs & mutual funds,2025-08-15,6,0.997,02_ETFs_and_mutual_funds\distributions\yahoo_dividend_history__source_Yahoo_accepted_by_user\SWPPX.csv,10,1.0000,1,1.0000,already split-adjusted
+T,01 Equities & indices,2022-04-11,1.324,1.039,,0,,0,,
+TECH,01 Equities & indices,2022-11-30,4,1.039,,0,,0,,
+TJX,01 Equities & indices,2018-11-07,2,1.012,,0,,0,,
+TPL,01 Equities & indices,2024-03-27,3,1.030,,0,,0,,
+TPL,01 Equities & indices,2025-12-23,3,0.982,,0,,0,,
+TRI,01 Equities & indices,2023-06-23,0.963,,,0,,0,,
+TSCO,01 Equities & indices,2024-12-20,5,1.021,,0,,0,,
+TSLA,01 Equities & indices,2020-08-31,5,1.126,,0,,0,,
+TSLA,01 Equities & indices,2022-08-25,3,0.997,,0,,0,,
+TT,01 Equities & indices,2020-03-02,1.289,1.000,,0,,0,,
+VGT,02 ETFs & mutual funds,2026-04-21,8,0.999,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Vanguard_ETF_Dividends_Distributions_Combined.xlsx,38,0.9999,2,0.9997,already split-adjusted
+VIOG,02 ETFs & mutual funds,2023-03-14,2,1.023,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Vanguard_ETF_Dividends_Distributions_Combined.xlsx,25,1.0000,15,0.9997,already split-adjusted
+VIOO,02 ETFs & mutual funds,2023-03-14,2,1.022,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Vanguard_ETF_Dividends_Distributions_Combined.xlsx,7,0.9999,3,1.0001,already split-adjusted
+VIOV,02 ETFs & mutual funds,2023-03-14,2,1.018,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Vanguard_ETF_Dividends_Distributions_Combined.xlsx,25,0.9998,15,1.0000,already split-adjusted
+VO,02 ETFs & mutual funds,2026-04-21,4,0.994,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Vanguard_ETF_Dividends_Distributions_Combined.xlsx,38,1.0000,2,1.0006,already split-adjusted
+VONG,02 ETFs & mutual funds,2021-04-20,4,0.994,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Vanguard_ETF_Dividends_Distributions_Combined.xlsx,18,0.9998,22,0.9990,already split-adjusted
+VONV,02 ETFs & mutual funds,2021-04-20,2,0.991,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Vanguard_ETF_Dividends_Distributions_Combined.xlsx,18,0.9997,22,0.9996,already split-adjusted
+VOOG,02 ETFs & mutual funds,2026-04-21,6,0.994,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Vanguard_ETF_Dividends_Distributions_Combined.xlsx,38,0.9997,2,1.0006,already split-adjusted
+VTWO,02 ETFs & mutual funds,2021-04-20,2,0.979,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Vanguard_ETF_Dividends_Distributions_Combined.xlsx,18,1.0000,22,0.9999,already split-adjusted
+VUG,02 ETFs & mutual funds,2026-04-21,6,0.993,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Vanguard_ETF_Dividends_Distributions_Combined.xlsx,38,1.0000,2,1.0016,already split-adjusted
+WDC,01 Equities & indices,2025-02-24,1.323,0.932,,0,,0,,
+WMT,01 Equities & indices,2024-02-26,3,1.018,,0,,0,,
+WRB,01 Equities & indices,2019-04-03,1.5,1.007,,0,,0,,
+WRB,01 Equities & indices,2022-03-24,1.5,1.001,,0,,0,,
+WRB,01 Equities & indices,2024-07-11,1.5,0.985,,0,,0,,
+WSM,01 Equities & indices,2024-07-09,2,0.997,,0,,0,,
+XLB,02 ETFs & mutual funds,2025-12-05,2,0.997,02_ETFs_and_mutual_funds\distributions\teammates_dataset\spdr_ETFs_dividends.csv,36,0.9997,4,1.0003,already split-adjusted
+XLE,02 ETFs & mutual funds,2025-12-05,2,0.996,02_ETFs_and_mutual_funds\distributions\teammates_dataset\spdr_ETFs_dividends.csv,37,1.0001,4,1.0003,already split-adjusted
+XLK,02 ETFs & mutual funds,2025-12-05,2,1.007,02_ETFs_and_mutual_funds\distributions\teammates_dataset\spdr_ETFs_dividends.csv,36,0.9999,4,0.9989,already split-adjusted
+XLU,02 ETFs & mutual funds,2025-12-05,2,0.991,02_ETFs_and_mutual_funds\distributions\teammates_dataset\spdr_ETFs_dividends.csv,36,1.0001,4,1.0010,already split-adjusted
+XLY,02 ETFs & mutual funds,2025-12-05,2,1.006,02_ETFs_and_mutual_funds\distributions\teammates_dataset\spdr_ETFs_dividends.csv,36,1.0001,4,0.9999,already split-adjusted
+ZBH,01 Equities & indices,2022-03-01,1.03,0.995,,0,,0,,

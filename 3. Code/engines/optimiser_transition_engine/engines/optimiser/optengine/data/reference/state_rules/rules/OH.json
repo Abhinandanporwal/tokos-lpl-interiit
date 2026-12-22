@@ -1,0 +1,188 @@
+{
+ "year_basis": 2026,
+ "std": {
+  "single": 0,
+  "mfj": 0,
+  "hoh": 0
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 2400,
+  "mfj": 4800,
+  "dependent": 2400,
+  "by_agi": [
+   [
+    40000,
+    2400
+   ],
+   [
+    80000,
+    2150
+   ],
+   [
+    500000,
+    1900
+   ],
+   [
+    1e+18,
+    0
+   ]
+  ]
+ },
+ "age65": {
+  "kind": "credit",
+  "per_person": 0,
+  "per_return": 50,
+  "agi_max": 100000
+ },
+ "retirement_credit": {
+  "agi_max": 100000,
+  "table": [
+   [
+    500,
+    0
+   ],
+   [
+    1500,
+    25
+   ],
+   [
+    3000,
+    50
+   ],
+   [
+    5000,
+    80
+   ],
+   [
+    8000,
+    130
+   ],
+   [
+    1e+18,
+    200
+   ]
+  ]
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "taxable",
+  "ira": "taxable",
+  "tiers": [],
+  "covers": [],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-OH-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "statewide_default",
+  "base": "wages"
+ },
+ "src": {
+  "rate": [
+   "https://tax.ohio.gov/individual/file-now/annual-tax-rates (2025: 0% to $26,050, 2.75% to $100,000, 3.125% above)",
+   "https://codes.ohio.gov/ohio-revised-code/section-5747.02 ((A)(3)(c): 2026 and after, $332.00 plus 2.75% of the amount above $26,050; none at or below $26,050)"
+  ],
+  "retirement": [
+   "https://tax.ohio.gov/help-center/faqs/income-retirement-income/income-retirement-income (retirement income taxed; retirement income credit and $50 senior credit if MAGI less exemptions < $100,000)",
+   "https://tax.ohio.gov/individual/file-now/senior-citizens-and-ohio-income-tax (SS not taxed; municipal tax on earned income; school district traditional base includes retirement income)"
+  ],
+  "personal": [
+   "data ST-02 2025 loop: $2,400 (MAGI <= $40,000), $2,150 ($40,001-$80,000); credits only if MAGI less exemptions < $100,000",
+   "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-tax-greenbook-as-enacted-136th-general-assembly.pdf (HB 96: 2026 exemptions only if MAGI <= $500,000; indexing suspended 2025-2026)"
+  ]
+ },
+ "unverified": [
+  "retirement income credit table",
+  "school district tax not applied by default (only some districts levy it)"
+ ],
+ "notes": [
+  "Municipal income tax applies to earned income only (default: average municipal rate on wages)."
+ ],
+ "bracket_cliff": {
+  "over": 26050,
+  "amount": 332
+ },
+ "state": "OH",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0,
+    0.0
+   ],
+   [
+    26050,
+    0.0275
+   ]
+  ],
+  "mfj": [
+   [
+    0,
+    0.0
+   ],
+   [
+    26050,
+    0.0275
+   ]
+  ],
+  "hoh": [
+   [
+    0,
+    0.0
+   ],
+   [
+    26050,
+    0.0275
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     26050.0,
+     0.0275
+    ]
+   ]
+  },
+  "mfj": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     26050.0,
+     0.0275
+    ]
+   ]
+  },
+  "hoh": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": null,
+   "note": "hoh uses the single override"
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": []
+}

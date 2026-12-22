@@ -1,0 +1,8 @@
+product_id,years_with_a_real_figure,years_without,why
+FBGRX,"2016 2017 2018 2020 2021 2024","2019 2022 2023 2025 2026: no ordinary dividend paid in those years (only long-term gains), so no share is needed; the table fills them from the nearest year","own annual reports, 10 read"
+SWISX,"2020 2021 2022","2016-2019 and 2023-2026 by nearest-year fill","Schwab reports before FY2021 and after FY2023 were not readable by the parser (older layout) or not yet checked"
+AMT,"2017 2018 2019 2020 2021 2022 2023 2025","2024 (and 2016, 2026 by nearest-year fill)","no link for the 2024 notice was ever listed: not searched for. All 8 listed American Tower links were saved"
+DLR,"2022 2024","2016-2021, 2023, 2025-2026 by nearest-year fill (2023 takes the 2022 value, 2025 the 2024 value)","only one search was made; the 2023 page came back as a script shell with no table and one 'year-unknown' link was not saved. Notices of other years were not searched for"
+SPG,"2019 2020","2016-2018 and 2021-2026 by nearest-year fill","the 2025 link and two 'year-unknown' links were not saved (the user reported 404 for links that could not be saved); notices of 2021-2024 were not searched for"
+EXR,"2024 2025","2016-2023 and 2026 by nearest-year fill","only the notices of 2024 and 2025 were listed and fetched; earlier years were not searched for"
+WELL,"2016 2017 2020 2023","other years by nearest-year fill","the 2025 notice has no qualified line (not treated as zero); the 2022 and 2024 links are on a test host that did not resolve (DNS), other years not searched for"

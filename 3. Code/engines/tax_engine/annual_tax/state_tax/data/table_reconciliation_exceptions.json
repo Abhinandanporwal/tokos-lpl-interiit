@@ -1,0 +1,332 @@
+{
+ "_about": [
+  "Places where the state rule dataset deliberately departs from",
+  "TAX_DATA_STANDARD/tables/state_facts.csv, each with the reason and the authority.",
+  "tools/verify_state_rules.py classifies a matching difference as a documented",
+  "correction; any OTHER difference is still reported as drift. An entry here is a",
+  "claim that the table value is wrong for the stated tax year, not permission to",
+  "ignore a mismatch."
+ ],
+ "exceptions": [
+  {
+   "state": "MA",
+   "filing_status": "single",
+   "field": "upper",
+   "band": 0,
+   "table_value": "1083150.0",
+   "dataset_value": "1107750",
+   "reason": "The tables carry the 2025 surtax threshold. The Massachusetts 4% surtax threshold under M.G.L. c. 62 s. 4(d) is adjusted for inflation annually; the tax year 2026 figure is $1,107,750. Carrying the 2025 figure forward understates the threshold and so overstates tax between the two amounts.",
+   "authority": "https://www.mass.gov/info-details/massachusetts-tax-rates"
+  },
+  {
+   "state": "MA",
+   "filing_status": "single",
+   "field": "lower",
+   "band": 1,
+   "table_value": "1083150.0",
+   "dataset_value": "1107750",
+   "reason": "Same correction as the band 0 upper bound; the two must stay contiguous.",
+   "authority": "https://www.mass.gov/info-details/massachusetts-tax-rates"
+  },
+  {
+   "state": "MA",
+   "filing_status": "mfj",
+   "field": "upper",
+   "band": 0,
+   "table_value": "1083150.0",
+   "dataset_value": "1107750",
+   "reason": "The Massachusetts surtax threshold is one per-return amount identical for every filing status; the 2026 figure is $1,107,750.",
+   "authority": "https://www.mass.gov/info-details/massachusetts-tax-rates"
+  },
+  {
+   "state": "MA",
+   "filing_status": "mfj",
+   "field": "lower",
+   "band": 1,
+   "table_value": "1083150.0",
+   "dataset_value": "1107750",
+   "reason": "Same correction as the band 0 upper bound; the two must stay contiguous.",
+   "authority": "https://www.mass.gov/info-details/massachusetts-tax-rates"
+  },
+  {
+   "state": "ND",
+   "filing_status": "mfj",
+   "field": "lower",
+   "band": 0,
+   "table_value": "80975.0",
+   "dataset_value": "82800",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: official 2026 North Dakota rate schedule (loop record batch B0487, tier 1). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source L-B0487"
+  },
+  {
+   "state": "ND",
+   "filing_status": "mfj",
+   "field": "upper",
+   "band": 0,
+   "table_value": "298075.0",
+   "dataset_value": "304850",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: official 2026 North Dakota rate schedule (loop record batch B0487, tier 1). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source L-B0487"
+  },
+  {
+   "state": "ND",
+   "filing_status": "mfj",
+   "field": "lower",
+   "band": 1,
+   "table_value": "298075.0",
+   "dataset_value": "304850",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: official 2026 North Dakota rate schedule (loop record batch B0487, tier 1). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source L-B0487"
+  },
+  {
+   "state": "ND",
+   "filing_status": "single",
+   "field": "lower",
+   "band": 0,
+   "table_value": "48475.0",
+   "dataset_value": "49575",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: official 2026 North Dakota rate schedule (loop record batch B0487, tier 1). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source L-B0487"
+  },
+  {
+   "state": "ND",
+   "filing_status": "single",
+   "field": "upper",
+   "band": 0,
+   "table_value": "244825.0",
+   "dataset_value": "250400",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: official 2026 North Dakota rate schedule (loop record batch B0487, tier 1). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source L-B0487"
+  },
+  {
+   "state": "ND",
+   "filing_status": "single",
+   "field": "lower",
+   "band": 1,
+   "table_value": "244825.0",
+   "dataset_value": "250400",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: official 2026 North Dakota rate schedule (loop record batch B0487, tier 1). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source L-B0487"
+  },
+  {
+   "state": "VT",
+   "filing_status": "mfj",
+   "field": "upper",
+   "band": 0,
+   "table_value": "82500.0",
+   "dataset_value": "84700",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: 2026 Vermont rate schedule (record batch B0902, tier 2, preliminary). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source B0902"
+  },
+  {
+   "state": "VT",
+   "filing_status": "mfj",
+   "field": "lower",
+   "band": 1,
+   "table_value": "82500.0",
+   "dataset_value": "84700",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: 2026 Vermont rate schedule (record batch B0902, tier 2, preliminary). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source B0902"
+  },
+  {
+   "state": "VT",
+   "filing_status": "mfj",
+   "field": "upper",
+   "band": 1,
+   "table_value": "199450.0",
+   "dataset_value": "204750",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: 2026 Vermont rate schedule (record batch B0902, tier 2, preliminary). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source B0902"
+  },
+  {
+   "state": "VT",
+   "filing_status": "mfj",
+   "field": "lower",
+   "band": 2,
+   "table_value": "199450.0",
+   "dataset_value": "204750",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: 2026 Vermont rate schedule (record batch B0902, tier 2, preliminary). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source B0902"
+  },
+  {
+   "state": "VT",
+   "filing_status": "mfj",
+   "field": "upper",
+   "band": 2,
+   "table_value": "304000.0",
+   "dataset_value": "312050",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: 2026 Vermont rate schedule (record batch B0902, tier 2, preliminary). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source B0902"
+  },
+  {
+   "state": "VT",
+   "filing_status": "mfj",
+   "field": "lower",
+   "band": 3,
+   "table_value": "304000.0",
+   "dataset_value": "312050",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: 2026 Vermont rate schedule (record batch B0902, tier 2, preliminary). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source B0902"
+  },
+  {
+   "state": "VT",
+   "filing_status": "single",
+   "field": "upper",
+   "band": 0,
+   "table_value": "49400.0",
+   "dataset_value": "50750",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: 2026 Vermont rate schedule (record batch B0902, tier 2, preliminary). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source B0902"
+  },
+  {
+   "state": "VT",
+   "filing_status": "single",
+   "field": "lower",
+   "band": 1,
+   "table_value": "49400.0",
+   "dataset_value": "50750",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: 2026 Vermont rate schedule (record batch B0902, tier 2, preliminary). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source B0902"
+  },
+  {
+   "state": "VT",
+   "filing_status": "single",
+   "field": "upper",
+   "band": 1,
+   "table_value": "119700.0",
+   "dataset_value": "122850",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: 2026 Vermont rate schedule (record batch B0902, tier 2, preliminary). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source B0902"
+  },
+  {
+   "state": "VT",
+   "filing_status": "single",
+   "field": "lower",
+   "band": 2,
+   "table_value": "119700.0",
+   "dataset_value": "122850",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: 2026 Vermont rate schedule (record batch B0902, tier 2, preliminary). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source B0902"
+  },
+  {
+   "state": "VT",
+   "filing_status": "single",
+   "field": "upper",
+   "band": 2,
+   "table_value": "249700.0",
+   "dataset_value": "256300",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: 2026 Vermont rate schedule (record batch B0902, tier 2, preliminary). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source B0902"
+  },
+  {
+   "state": "VT",
+   "filing_status": "single",
+   "field": "lower",
+   "band": 3,
+   "table_value": "249700.0",
+   "dataset_value": "256300",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: 2026 Vermont rate schedule (record batch B0902, tier 2, preliminary). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source B0902"
+  },
+  {
+   "state": "WV",
+   "filing_status": "mfj",
+   "field": "rate",
+   "band": 0,
+   "table_value": "0.0222",
+   "dataset_value": "0.0211",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: official 2026 West Virginia rate schedule (loop record batch B0093, tier 1). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source L-B0093"
+  },
+  {
+   "state": "WV",
+   "filing_status": "mfj",
+   "field": "rate",
+   "band": 1,
+   "table_value": "0.0296",
+   "dataset_value": "0.0281",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: official 2026 West Virginia rate schedule (loop record batch B0093, tier 1). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source L-B0093"
+  },
+  {
+   "state": "WV",
+   "filing_status": "mfj",
+   "field": "rate",
+   "band": 2,
+   "table_value": "0.0333",
+   "dataset_value": "0.0316",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: official 2026 West Virginia rate schedule (loop record batch B0093, tier 1). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source L-B0093"
+  },
+  {
+   "state": "WV",
+   "filing_status": "mfj",
+   "field": "rate",
+   "band": 3,
+   "table_value": "0.0444",
+   "dataset_value": "0.0422",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: official 2026 West Virginia rate schedule (loop record batch B0093, tier 1). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source L-B0093"
+  },
+  {
+   "state": "WV",
+   "filing_status": "mfj",
+   "field": "rate",
+   "band": 4,
+   "table_value": "0.0482",
+   "dataset_value": "0.0458",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: official 2026 West Virginia rate schedule (loop record batch B0093, tier 1). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source L-B0093"
+  },
+  {
+   "state": "WV",
+   "filing_status": "single",
+   "field": "rate",
+   "band": 0,
+   "table_value": "0.0222",
+   "dataset_value": "0.0211",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: official 2026 West Virginia rate schedule (loop record batch B0093, tier 1). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source L-B0093"
+  },
+  {
+   "state": "WV",
+   "filing_status": "single",
+   "field": "rate",
+   "band": 1,
+   "table_value": "0.0296",
+   "dataset_value": "0.0281",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: official 2026 West Virginia rate schedule (loop record batch B0093, tier 1). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source L-B0093"
+  },
+  {
+   "state": "WV",
+   "filing_status": "single",
+   "field": "rate",
+   "band": 2,
+   "table_value": "0.0333",
+   "dataset_value": "0.0316",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: official 2026 West Virginia rate schedule (loop record batch B0093, tier 1). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source L-B0093"
+  },
+  {
+   "state": "WV",
+   "filing_status": "single",
+   "field": "rate",
+   "band": 3,
+   "table_value": "0.0444",
+   "dataset_value": "0.0422",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: official 2026 West Virginia rate schedule (loop record batch B0093, tier 1). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source L-B0093"
+  },
+  {
+   "state": "WV",
+   "filing_status": "single",
+   "field": "rate",
+   "band": 4,
+   "table_value": "0.0482",
+   "dataset_value": "0.0458",
+   "reason": "TAX_DATA_FINAL (tier 1-2, tax year 2026) holds a different figure than the older project table: official 2026 West Virginia rate schedule (loop record batch B0093, tier 1). The project table carries the prior-year figure; loaded by tools/apply_final_state_data.py on 17 Nov 2026.",
+   "authority": "TAX_DATA_FINAL/tax/ENGINE/current_values.csv, source L-B0093"
+  }
+ ]
+}

@@ -1,0 +1,664 @@
+﻿jurisdiction,topic_id,title,status,loop_newest_year,loop_facts,taxteam_newest_year,taxteam_facts
+AK,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,10,2026,2
+AK,ST-02,"Deductions, exemptions and credits that depend on income or age",fallback_undated,undated,4,,0
+AK,ST-03,"Capital gains, dividends and interest",2026,undated,2,2026,23
+AK,ST-04,Municipal bond and U.S. obligation interest,2026,undated,2,2026,6
+AK,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",2026,undated,12,2026,22
+AK,ST-06,Social Security benefit taxation by state,2026,undated,1,2026,3
+AK,ST-07,"Estate, inheritance, gift and succession taxes",2026,undated,12,2026,4
+AK,ST-08,Property tax and real-estate transaction taxes,fallback_undated,undated,7,,0
+AK,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_undated,undated,11,,0
+AK,ST-10,Surtaxes and special taxes that hit investors,fallback_undated,undated,4,,0
+AK,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",none,,0,,0
+AK,ST-12,Enacted future changes and rate-change history 2016-2026,none,,0,,0
+AK,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+AL,ST-01,Individual income tax rate schedules (all filing statuses),2026,undated,24,2026,48
+AL,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2025,14,2026,10
+AL,ST-03,"Capital gains, dividends and interest",2026,2025,5,2026,4
+AL,ST-04,Municipal bond and U.S. obligation interest,2026,2025,8,2026,2
+AL,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,6,,0
+AL,ST-06,Social Security benefit taxation by state,fallback_2025,2025,2,,0
+AL,ST-07,"Estate, inheritance, gift and succession taxes",2026,2025,4,2026,4
+AL,ST-08,Property tax and real-estate transaction taxes,2026,2026,24,,0
+AL,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,9,,0
+AL,ST-10,Surtaxes and special taxes that hit investors,none,,0,,0
+AL,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2025,2025,5,,0
+AL,ST-12,Enacted future changes and rate-change history 2016-2026,none,,0,,0
+AL,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+AR,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,49,2026,18
+AR,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2025,48,2026,10
+AR,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,17,,0
+AR,ST-04,Municipal bond and U.S. obligation interest,2026,2025,4,2026,2
+AR,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,10,,0
+AR,ST-06,Social Security benefit taxation by state,fallback_2025,2025,1,,0
+AR,ST-07,"Estate, inheritance, gift and succession taxes",2026,2025,2,2026,4
+AR,ST-08,Property tax and real-estate transaction taxes,2026,2026,10,,0
+AR,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,9,,0
+AR,ST-10,Surtaxes and special taxes that hit investors,fallback_2025,2025,3,,0
+AR,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2025,2025,6,,0
+AR,ST-12,Enacted future changes and rate-change history 2016-2026,fallback_2016,2016,1,,0
+AR,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+AZ,ST-01,Individual income tax rate schedules (all filing statuses),2026,2025,36,2026,10
+AZ,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2026,98,2026,6
+AZ,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,5,,0
+AZ,ST-04,Municipal bond and U.S. obligation interest,2026,2025,5,2026,2
+AZ,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,8,,0
+AZ,ST-06,Social Security benefit taxation by state,fallback_2025,2025,2,,0
+AZ,ST-07,"Estate, inheritance, gift and succession taxes",2026,undated,8,2026,4
+AZ,ST-08,Property tax and real-estate transaction taxes,2026,2026,11,,0
+AZ,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,5,,0
+AZ,ST-10,Surtaxes and special taxes that hit investors,fallback_2022,2022,3,,0
+AZ,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_undated,undated,12,,0
+AZ,ST-12,Enacted future changes and rate-change history 2016-2026,none,,0,,0
+AZ,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+CA,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,160,2026,156
+CA,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2025,49,2026,11
+CA,ST-03,"Capital gains, dividends and interest",2026,2025,8,2026,5
+CA,ST-04,Municipal bond and U.S. obligation interest,2026,2025,10,2026,2
+CA,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",2026,2025,26,2026,16
+CA,ST-06,Social Security benefit taxation by state,2026,2025,2,2026,3
+CA,ST-07,"Estate, inheritance, gift and succession taxes",2026,2025,3,2026,4
+CA,ST-08,Property tax and real-estate transaction taxes,2026,2026,21,2026,3
+CA,ST-09,"Residency, domicile, part-year and cross-state rules",2026,2025,9,2026,6
+CA,ST-10,Surtaxes and special taxes that hit investors,fallback_2025,2025,20,,0
+CA,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2025,2025,4,,0
+CA,ST-12,Enacted future changes and rate-change history 2016-2026,fallback_2025,2025,4,,0
+CA,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+CO,ST-01,Individual income tax rate schedules (all filing statuses),2026,2025,2,2026,10
+CO,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2025,46,2026,4
+CO,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,5,,0
+CO,ST-04,Municipal bond and U.S. obligation interest,2026,2025,6,2026,2
+CO,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,12,,0
+CO,ST-06,Social Security benefit taxation by state,fallback_2025,2025,7,,0
+CO,ST-07,"Estate, inheritance, gift and succession taxes",2026,,0,2026,4
+CO,ST-08,Property tax and real-estate transaction taxes,2026,2026,10,,0
+CO,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,12,,0
+CO,ST-10,Surtaxes and special taxes that hit investors,2026,2026,5,,0
+CO,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",2026,2026,6,,0
+CO,ST-12,Enacted future changes and rate-change history 2016-2026,fallback_2025,2025,1,,0
+CO,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+CT,ST-01,Individual income tax rate schedules (all filing statuses),2026,2025,130,2026,58
+CT,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2025,2000,2026,7
+CT,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,11,,0
+CT,ST-04,Municipal bond and U.S. obligation interest,2026,2025,17,2026,2
+CT,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,14,,0
+CT,ST-06,Social Security benefit taxation by state,fallback_2025,2025,6,,0
+CT,ST-07,"Estate, inheritance, gift and succession taxes",2026,2026,13,2026,7
+CT,ST-08,Property tax and real-estate transaction taxes,fallback_2025,2025,4,,0
+CT,ST-09,"Residency, domicile, part-year and cross-state rules",2026,2026,17,,0
+CT,ST-10,Surtaxes and special taxes that hit investors,fallback_2025,2025,1,,0
+CT,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2025,2025,15,,0
+CT,ST-12,Enacted future changes and rate-change history 2016-2026,none,,0,,0
+CT,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+DC,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,25,2026,58
+DC,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2026,42,2026,5
+DC,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,6,,0
+DC,ST-04,Municipal bond and U.S. obligation interest,2026,2025,4,2026,2
+DC,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,2,,0
+DC,ST-06,Social Security benefit taxation by state,fallback_2021,2021,1,,0
+DC,ST-07,"Estate, inheritance, gift and succession taxes",2026,2026,30,2026,7
+DC,ST-08,Property tax and real-estate transaction taxes,2026,2026,25,,0
+DC,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,7,,0
+DC,ST-10,Surtaxes and special taxes that hit investors,2026,2026,5,,0
+DC,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2025,2025,1,,0
+DC,ST-12,Enacted future changes and rate-change history 2016-2026,fallback_2025,2025,22,,0
+DC,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+DE,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,51,2026,50
+DE,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2026,54,2026,10
+DE,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,2,,0
+DE,ST-04,Municipal bond and U.S. obligation interest,2026,2025,4,2026,2
+DE,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,9,,0
+DE,ST-06,Social Security benefit taxation by state,fallback_2025,2025,2,,0
+DE,ST-07,"Estate, inheritance, gift and succession taxes",2026,2018,8,2026,4
+DE,ST-08,Property tax and real-estate transaction taxes,fallback_undated,undated,24,,0
+DE,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,11,,0
+DE,ST-10,Surtaxes and special taxes that hit investors,none,,0,,0
+DE,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2025,2025,18,,0
+DE,ST-12,Enacted future changes and rate-change history 2016-2026,none,,0,,0
+DE,LOC-01,Local individual income taxes (resident and non-resident),fallback_undated,undated,2,,0
+FL,ST-01,Individual income tax rate schedules (all filing statuses),2026,2025,6,2026,2
+FL,ST-02,"Deductions, exemptions and credits that depend on income or age",fallback_2024,2024,2,,0
+FL,ST-03,"Capital gains, dividends and interest",2026,2025,2,2026,23
+FL,ST-04,Municipal bond and U.S. obligation interest,2026,2025,1,2026,6
+FL,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",2026,undated,3,2026,22
+FL,ST-06,Social Security benefit taxation by state,2026,,0,2026,3
+FL,ST-07,"Estate, inheritance, gift and succession taxes",2026,2026,5,2026,4
+FL,ST-08,Property tax and real-estate transaction taxes,2026,undated,29,2026,1
+FL,ST-09,"Residency, domicile, part-year and cross-state rules",2026,2026,2,,0
+FL,ST-10,Surtaxes and special taxes that hit investors,fallback_undated,undated,3,,0
+FL,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",2026,2026,12,,0
+FL,ST-12,Enacted future changes and rate-change history 2016-2026,none,,0,,0
+FL,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+GA,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,90,2026,10
+GA,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2026,40,2026,6
+GA,ST-03,"Capital gains, dividends and interest",none,,0,,0
+GA,ST-04,Municipal bond and U.S. obligation interest,2026,2025,3,2026,2
+GA,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,8,,0
+GA,ST-06,Social Security benefit taxation by state,fallback_2025,2025,1,,0
+GA,ST-07,"Estate, inheritance, gift and succession taxes",2026,undated,5,2026,4
+GA,ST-08,Property tax and real-estate transaction taxes,2026,2026,20,,0
+GA,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,8,,0
+GA,ST-10,Surtaxes and special taxes that hit investors,none,,0,,0
+GA,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",2026,2026,4,,0
+GA,ST-12,Enacted future changes and rate-change history 2016-2026,2026,2026,4,,0
+GA,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+HI,ST-01,Individual income tax rate schedules (all filing statuses),2026,2025,227,2026,98
+HI,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2025,47,2026,11
+HI,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,9,,0
+HI,ST-04,Municipal bond and U.S. obligation interest,2026,2025,6,2026,2
+HI,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,9,,0
+HI,ST-06,Social Security benefit taxation by state,fallback_2025,2025,1,,0
+HI,ST-07,"Estate, inheritance, gift and succession taxes",2026,2025,28,2026,7
+HI,ST-08,Property tax and real-estate transaction taxes,fallback_2025,2025,15,,0
+HI,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,13,,0
+HI,ST-10,Surtaxes and special taxes that hit investors,fallback_2025,2025,4,,0
+HI,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2025,2025,2,,0
+HI,ST-12,Enacted future changes and rate-change history 2016-2026,none,,0,,0
+HI,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+IA,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,22,2026,10
+IA,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2026,28,2026,10
+IA,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,3,,0
+IA,ST-04,Municipal bond and U.S. obligation interest,2026,2025,5,2026,2
+IA,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,23,,0
+IA,ST-06,Social Security benefit taxation by state,fallback_2025,2025,2,,0
+IA,ST-07,"Estate, inheritance, gift and succession taxes",2026,2025,67,2026,4
+IA,ST-08,Property tax and real-estate transaction taxes,2026,2026,21,,0
+IA,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,4,,0
+IA,ST-10,Surtaxes and special taxes that hit investors,fallback_2025,2025,8,,0
+IA,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",2026,2026,10,,0
+IA,ST-12,Enacted future changes and rate-change history 2016-2026,2026,2026,5,,0
+IA,LOC-01,Local individual income taxes (resident and non-resident),fallback_2025,2025,700,,0
+ID,ST-01,Individual income tax rate schedules (all filing statuses),2026,2025,57,2026,10
+ID,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2025,49,2026,4
+ID,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,14,,0
+ID,ST-04,Municipal bond and U.S. obligation interest,2026,2025,9,2026,2
+ID,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,12,,0
+ID,ST-06,Social Security benefit taxation by state,fallback_2025,2025,2,,0
+ID,ST-07,"Estate, inheritance, gift and succession taxes",2026,undated,1,2026,4
+ID,ST-08,Property tax and real-estate transaction taxes,2026,2026,20,,0
+ID,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,12,,0
+ID,ST-10,Surtaxes and special taxes that hit investors,fallback_2025,2025,2,,0
+ID,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",2026,2026,15,,0
+ID,ST-12,Enacted future changes and rate-change history 2016-2026,fallback_2025,2025,12,,0
+ID,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+IL,ST-01,Individual income tax rate schedules (all filing statuses),2026,2025,3,2026,10
+IL,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2025,23,2026,7
+IL,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,2,,0
+IL,ST-04,Municipal bond and U.S. obligation interest,2026,2025,9,2026,2
+IL,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",2026,2025,22,2026,17
+IL,ST-06,Social Security benefit taxation by state,2026,2025,2,2026,3
+IL,ST-07,"Estate, inheritance, gift and succession taxes",2026,2025,4,2026,7
+IL,ST-08,Property tax and real-estate transaction taxes,2026,2026,12,,0
+IL,ST-09,"Residency, domicile, part-year and cross-state rules",2026,2025,5,2026,6
+IL,ST-10,Surtaxes and special taxes that hit investors,2026,2026,2,,0
+IL,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2025,2025,4,,0
+IL,ST-12,Enacted future changes and rate-change history 2016-2026,fallback_2025,2025,1,,0
+IL,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+IN,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,3,2026,10
+IN,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2025,53,2026,6
+IN,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,3,,0
+IN,ST-04,Municipal bond and U.S. obligation interest,2026,2025,8,2026,2
+IN,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2024,2024,12,,0
+IN,ST-06,Social Security benefit taxation by state,fallback_2024,2024,3,,0
+IN,ST-07,"Estate, inheritance, gift and succession taxes",2026,undated,1,2026,4
+IN,ST-08,Property tax and real-estate transaction taxes,2026,2026,6,,0
+IN,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2024,2024,18,,0
+IN,ST-10,Surtaxes and special taxes that hit investors,fallback_2022,2022,1,,0
+IN,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",2026,2026,12,,0
+IN,ST-12,Enacted future changes and rate-change history 2016-2026,2026,2026,1,,0
+IN,LOC-01,Local individual income taxes (resident and non-resident),2026,2026,184,2026,9
+KS,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,34,2026,18
+KS,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2026,58,2026,10
+KS,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,7,,0
+KS,ST-04,Municipal bond and U.S. obligation interest,2026,2025,9,2026,2
+KS,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2020,2020,18,,0
+KS,ST-06,Social Security benefit taxation by state,2026,2026,2,,0
+KS,ST-07,"Estate, inheritance, gift and succession taxes",2026,,0,2026,4
+KS,ST-08,Property tax and real-estate transaction taxes,2026,2026,11,,0
+KS,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,7,,0
+KS,ST-10,Surtaxes and special taxes that hit investors,none,,0,,0
+KS,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",2026,2026,5,,0
+KS,ST-12,Enacted future changes and rate-change history 2016-2026,2026,2026,15,,0
+KS,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+KY,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,34,2026,10
+KY,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2026,10,2026,4
+KY,ST-03,"Capital gains, dividends and interest",fallback_2024,2024,3,,0
+KY,ST-04,Municipal bond and U.S. obligation interest,2026,2024,3,2026,2
+KY,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,9,,0
+KY,ST-06,Social Security benefit taxation by state,fallback_2025,2025,2,,0
+KY,ST-07,"Estate, inheritance, gift and succession taxes",2026,undated,16,2026,6
+KY,ST-08,Property tax and real-estate transaction taxes,2026,2026,11,,0
+KY,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_undated,undated,23,,0
+KY,ST-10,Surtaxes and special taxes that hit investors,fallback_2025,2025,1,,0
+KY,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_undated,undated,2,,0
+KY,ST-12,Enacted future changes and rate-change history 2016-2026,2026,2026,19,,0
+KY,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+LA,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,45,2026,10
+LA,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2026,51,2026,4
+LA,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,2,,0
+LA,ST-04,Municipal bond and U.S. obligation interest,2026,2023,6,2026,2
+LA,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",2026,2026,11,,0
+LA,ST-06,Social Security benefit taxation by state,fallback_2023,2023,2,,0
+LA,ST-07,"Estate, inheritance, gift and succession taxes",2026,,0,2026,4
+LA,ST-08,Property tax and real-estate transaction taxes,fallback_undated,undated,3,,0
+LA,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_undated,undated,4,,0
+LA,ST-10,Surtaxes and special taxes that hit investors,2026,2026,8,,0
+LA,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",none,,0,,0
+LA,ST-12,Enacted future changes and rate-change history 2016-2026,2026,2026,46,,0
+LA,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+MA,ST-01,Individual income tax rate schedules (all filing statuses),2026,2025,9,2026,18
+MA,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2025,49,2026,7
+MA,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,7,,0
+MA,ST-04,Municipal bond and U.S. obligation interest,2026,2025,6,2026,2
+MA,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,12,,0
+MA,ST-06,Social Security benefit taxation by state,fallback_2025,2025,2,,0
+MA,ST-07,"Estate, inheritance, gift and succession taxes",2026,2026,3,2026,7
+MA,ST-08,Property tax and real-estate transaction taxes,fallback_2025,2025,6,,0
+MA,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,10,,0
+MA,ST-10,Surtaxes and special taxes that hit investors,fallback_2025,2025,6,,0
+MA,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2025,2025,4,,0
+MA,ST-12,Enacted future changes and rate-change history 2016-2026,fallback_2022,2022,1,,0
+MA,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+MD,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,181,2026,82
+MD,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2026,71,2026,11
+MD,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,4,,0
+MD,ST-04,Municipal bond and U.S. obligation interest,2026,undated,4,2026,2
+MD,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2023,2023,2,,0
+MD,ST-06,Social Security benefit taxation by state,none,,0,,0
+MD,ST-07,"Estate, inheritance, gift and succession taxes",2026,2019,5,2026,9
+MD,ST-08,Property tax and real-estate transaction taxes,fallback_undated,undated,17,,0
+MD,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_undated,undated,9,,0
+MD,ST-10,Surtaxes and special taxes that hit investors,fallback_2025,2025,6,,0
+MD,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",none,,0,,0
+MD,ST-12,Enacted future changes and rate-change history 2016-2026,2026,2026,47,,0
+MD,LOC-01,Local individual income taxes (resident and non-resident),2026,2025,7,2026,46
+ME,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,45,2026,60
+ME,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2026,103,2026,11
+ME,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,7,,0
+ME,ST-04,Municipal bond and U.S. obligation interest,2026,2025,6,2026,2
+ME,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",2026,2026,15,,0
+ME,ST-06,Social Security benefit taxation by state,fallback_2025,2025,4,,0
+ME,ST-07,"Estate, inheritance, gift and succession taxes",2026,2026,27,2026,7
+ME,ST-08,Property tax and real-estate transaction taxes,2026,2026,17,,0
+ME,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,12,,0
+ME,ST-10,Surtaxes and special taxes that hit investors,2026,2026,6,,0
+ME,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2025,2025,10,,0
+ME,ST-12,Enacted future changes and rate-change history 2016-2026,none,,0,,0
+ME,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+MI,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,2,2026,10
+MI,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2025,33,2026,6
+MI,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,10,,0
+MI,ST-04,Municipal bond and U.S. obligation interest,2026,2025,5,2026,2
+MI,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",2026,2026,41,,0
+MI,ST-06,Social Security benefit taxation by state,2026,2026,5,,0
+MI,ST-07,"Estate, inheritance, gift and succession taxes",2026,,0,2026,4
+MI,ST-08,Property tax and real-estate transaction taxes,fallback_2025,2025,4,,0
+MI,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2021,2021,13,,0
+MI,ST-10,Surtaxes and special taxes that hit investors,fallback_2024,2024,1,,0
+MI,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2023,2023,2,,0
+MI,ST-12,Enacted future changes and rate-change history 2016-2026,none,,0,,0
+MI,LOC-01,Local individual income taxes (resident and non-resident),2026,2026,42,,0
+MN,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,44,2026,34
+MN,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2026,150,2026,7
+MN,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,3,,0
+MN,ST-04,Municipal bond and U.S. obligation interest,2026,2025,8,2026,2
+MN,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",2026,2026,28,,0
+MN,ST-06,Social Security benefit taxation by state,2026,2026,26,,0
+MN,ST-07,"Estate, inheritance, gift and succession taxes",2026,2026,19,2026,7
+MN,ST-08,Property tax and real-estate transaction taxes,2026,2026,14,,0
+MN,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,11,,0
+MN,ST-10,Surtaxes and special taxes that hit investors,2026,2026,7,,0
+MN,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_undated,undated,34,,0
+MN,ST-12,Enacted future changes and rate-change history 2016-2026,none,,0,,0
+MN,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+MO,ST-01,Individual income tax rate schedules (all filing statuses),2026,2025,65,2026,58
+MO,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2025,81,2026,4
+MO,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,3,,0
+MO,ST-04,Municipal bond and U.S. obligation interest,2026,2025,2,2026,2
+MO,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",2026,2026,19,,0
+MO,ST-06,Social Security benefit taxation by state,2026,2026,9,,0
+MO,ST-07,"Estate, inheritance, gift and succession taxes",2026,undated,1,2026,4
+MO,ST-08,Property tax and real-estate transaction taxes,fallback_2022,2022,7,,0
+MO,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,8,,0
+MO,ST-10,Surtaxes and special taxes that hit investors,fallback_2023,2023,2,,0
+MO,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2025,2025,2,,0
+MO,ST-12,Enacted future changes and rate-change history 2016-2026,fallback_2023,2023,22,,0
+MO,LOC-01,Local individual income taxes (resident and non-resident),fallback_undated,undated,8,,0
+MS,ST-01,Individual income tax rate schedules (all filing statuses),2026,2025,5,2026,10
+MS,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2025,16,2026,10
+MS,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,4,,0
+MS,ST-04,Municipal bond and U.S. obligation interest,2026,2025,6,2026,2
+MS,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,7,,0
+MS,ST-06,Social Security benefit taxation by state,fallback_2025,2025,2,,0
+MS,ST-07,"Estate, inheritance, gift and succession taxes",2026,,0,2026,4
+MS,ST-08,Property tax and real-estate transaction taxes,fallback_undated,undated,14,,0
+MS,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,8,,0
+MS,ST-10,Surtaxes and special taxes that hit investors,fallback_2025,2025,3,,0
+MS,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2025,2025,6,,0
+MS,ST-12,Enacted future changes and rate-change history 2016-2026,fallback_2022,2022,4,,0
+MS,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+MT,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,76,2026,18
+MT,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2026,52,2026,4
+MT,ST-03,"Capital gains, dividends and interest",2026,2026,30,,0
+MT,ST-04,Municipal bond and U.S. obligation interest,2026,2026,6,2026,2
+MT,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",2026,2026,19,,0
+MT,ST-06,Social Security benefit taxation by state,2026,2026,3,,0
+MT,ST-07,"Estate, inheritance, gift and succession taxes",2026,2026,2,2026,4
+MT,ST-08,Property tax and real-estate transaction taxes,2026,2026,33,,0
+MT,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,7,,0
+MT,ST-10,Surtaxes and special taxes that hit investors,fallback_2024,2024,10,,0
+MT,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",2026,2026,16,,0
+MT,ST-12,Enacted future changes and rate-change history 2016-2026,fallback_2024,2024,3,,0
+MT,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+NC,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,3,2026,10
+NC,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2026,167,2026,4
+NC,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,12,,0
+NC,ST-04,Municipal bond and U.S. obligation interest,2026,2025,14,2026,2
+NC,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,11,,0
+NC,ST-06,Social Security benefit taxation by state,fallback_2025,2025,6,,0
+NC,ST-07,"Estate, inheritance, gift and succession taxes",2026,undated,2,2026,4
+NC,ST-08,Property tax and real-estate transaction taxes,2026,2026,16,,0
+NC,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,13,,0
+NC,ST-10,Surtaxes and special taxes that hit investors,none,,0,,0
+NC,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2016,2016,2,,0
+NC,ST-12,Enacted future changes and rate-change history 2016-2026,2026,2026,2,,0
+NC,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+ND,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,64,2026,18
+ND,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2025,18,2026,4
+ND,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,11,,0
+ND,ST-04,Municipal bond and U.S. obligation interest,2026,2025,4,2026,2
+ND,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,6,,0
+ND,ST-06,Social Security benefit taxation by state,2026,2026,8,,0
+ND,ST-07,"Estate, inheritance, gift and succession taxes",2026,,0,2026,4
+ND,ST-08,Property tax and real-estate transaction taxes,2026,2026,16,,0
+ND,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,9,,0
+ND,ST-10,Surtaxes and special taxes that hit investors,fallback_2025,2025,3,,0
+ND,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2025,2025,13,,0
+ND,ST-12,Enacted future changes and rate-change history 2016-2026,fallback_2023,2023,1,,0
+ND,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+NE,ST-01,Individual income tax rate schedules (all filing statuses),2026,2025,125,2026,26
+NE,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2025,41,2026,10
+NE,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,6,,0
+NE,ST-04,Municipal bond and U.S. obligation interest,2026,2025,13,2026,2
+NE,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",2026,2026,5,,0
+NE,ST-06,Social Security benefit taxation by state,fallback_2025,2025,6,,0
+NE,ST-07,"Estate, inheritance, gift and succession taxes",2026,2025,10,2026,6
+NE,ST-08,Property tax and real-estate transaction taxes,2026,2026,112,,0
+NE,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,10,,0
+NE,ST-10,Surtaxes and special taxes that hit investors,fallback_2025,2025,6,,0
+NE,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",2026,2026,10,,0
+NE,ST-12,Enacted future changes and rate-change history 2016-2026,2026,2026,6,,0
+NE,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+NH,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,15,2026,2
+NH,ST-02,"Deductions, exemptions and credits that depend on income or age",fallback_2024,2024,13,,0
+NH,ST-03,"Capital gains, dividends and interest",2026,2025,13,2026,23
+NH,ST-04,Municipal bond and U.S. obligation interest,2026,2024,4,2026,6
+NH,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",2026,2026,6,2026,22
+NH,ST-06,Social Security benefit taxation by state,2026,undated,1,2026,3
+NH,ST-07,"Estate, inheritance, gift and succession taxes",2026,undated,3,2026,4
+NH,ST-08,Property tax and real-estate transaction taxes,fallback_undated,undated,5,,0
+NH,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2024,2024,2,,0
+NH,ST-10,Surtaxes and special taxes that hit investors,fallback_undated,undated,6,,0
+NH,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",none,,0,,0
+NH,ST-12,Enacted future changes and rate-change history 2016-2026,fallback_2025,2025,1,,0
+NH,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+NJ,ST-01,Individual income tax rate schedules (all filing statuses),2026,2025,185,2026,62
+NJ,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2025,48,2026,6
+NJ,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,9,,0
+NJ,ST-04,Municipal bond and U.S. obligation interest,2026,2025,13,2026,2
+NJ,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,14,,0
+NJ,ST-06,Social Security benefit taxation by state,fallback_2025,2025,1,,0
+NJ,ST-07,"Estate, inheritance, gift and succession taxes",2026,2018,19,2026,6
+NJ,ST-08,Property tax and real-estate transaction taxes,fallback_2025,2025,12,,0
+NJ,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,6,,0
+NJ,ST-10,Surtaxes and special taxes that hit investors,fallback_2025,2025,14,,0
+NJ,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",2026,2026,3,,0
+NJ,ST-12,Enacted future changes and rate-change history 2016-2026,fallback_2020,2020,1,,0
+NJ,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+NM,ST-01,Individual income tax rate schedules (all filing statuses),2026,2021,86,2026,50
+NM,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2025,101,2026,6
+NM,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,8,,0
+NM,ST-04,Municipal bond and U.S. obligation interest,2026,2025,4,2026,2
+NM,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,5,,0
+NM,ST-06,Social Security benefit taxation by state,fallback_2025,2025,6,,0
+NM,ST-07,"Estate, inheritance, gift and succession taxes",2026,,0,2026,4
+NM,ST-08,Property tax and real-estate transaction taxes,2026,2026,15,,0
+NM,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2022,2022,4,,0
+NM,ST-10,Surtaxes and special taxes that hit investors,fallback_2025,2025,5,,0
+NM,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2025,2025,1,,0
+NM,ST-12,Enacted future changes and rate-change history 2016-2026,none,,0,,0
+NM,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+NV,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,5,2026,2
+NV,ST-02,"Deductions, exemptions and credits that depend on income or age",none,,0,,0
+NV,ST-03,"Capital gains, dividends and interest",2026,2024,7,2026,23
+NV,ST-04,Municipal bond and U.S. obligation interest,2026,,0,2026,6
+NV,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",2026,undated,4,2026,22
+NV,ST-06,Social Security benefit taxation by state,2026,,0,2026,3
+NV,ST-07,"Estate, inheritance, gift and succession taxes",2026,undated,5,2026,4
+NV,ST-08,Property tax and real-estate transaction taxes,fallback_undated,undated,13,,0
+NV,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_undated,undated,5,,0
+NV,ST-10,Surtaxes and special taxes that hit investors,fallback_undated,undated,3,,0
+NV,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",none,,0,,0
+NV,ST-12,Enacted future changes and rate-change history 2016-2026,none,,0,,0
+NV,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+NY,ST-01,Individual income tax rate schedules (all filing statuses),2026,2025,170,2026,74
+NY,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2025,24,2026,7
+NY,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,2,2025,7
+NY,ST-04,Municipal bond and U.S. obligation interest,2026,2025,3,2026,2
+NY,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",2026,2025,10,2026,22
+NY,ST-06,Social Security benefit taxation by state,2026,,0,2026,3
+NY,ST-07,"Estate, inheritance, gift and succession taxes",2026,2025,62,2026,5
+NY,ST-08,Property tax and real-estate transaction taxes,2026,2026,29,,0
+NY,ST-09,"Residency, domicile, part-year and cross-state rules",2026,2025,4,2026,3
+NY,ST-10,Surtaxes and special taxes that hit investors,fallback_2024,2024,1,,0
+NY,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2025,2025,11,,0
+NY,ST-12,Enacted future changes and rate-change history 2016-2026,none,,0,,0
+NY,LOC-01,Local individual income taxes (resident and non-resident),fallback_2025,2025,73,2025,48
+OH,ST-01,Individual income tax rate schedules (all filing statuses),2026,2025,13,2026,10
+OH,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2026,60,2026,6
+OH,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,20,,0
+OH,ST-04,Municipal bond and U.S. obligation interest,2026,2025,6,2026,2
+OH,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,139,,0
+OH,ST-06,Social Security benefit taxation by state,fallback_2025,2025,3,,0
+OH,ST-07,"Estate, inheritance, gift and succession taxes",2026,,0,2026,4
+OH,ST-08,Property tax and real-estate transaction taxes,2026,2026,4,,0
+OH,ST-09,"Residency, domicile, part-year and cross-state rules",2026,2026,8,,0
+OH,ST-10,Surtaxes and special taxes that hit investors,none,,0,,0
+OH,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2025,2025,3,,0
+OH,ST-12,Enacted future changes and rate-change history 2016-2026,none,,0,,0
+OH,LOC-01,Local individual income taxes (resident and non-resident),2026,2025,813,2026,214
+OK,ST-01,Individual income tax rate schedules (all filing statuses),2026,2025,20,2026,26
+OK,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2026,29,2026,10
+OK,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,5,,0
+OK,ST-04,Municipal bond and U.S. obligation interest,2026,2025,6,2026,2
+OK,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,11,,0
+OK,ST-06,Social Security benefit taxation by state,fallback_2025,2025,1,,0
+OK,ST-07,"Estate, inheritance, gift and succession taxes",2026,undated,1,2026,4
+OK,ST-08,Property tax and real-estate transaction taxes,2026,2026,86,,0
+OK,ST-09,"Residency, domicile, part-year and cross-state rules",2026,2026,11,,0
+OK,ST-10,Surtaxes and special taxes that hit investors,fallback_2023,2023,2,,0
+OK,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2025,2025,11,,0
+OK,ST-12,Enacted future changes and rate-change history 2016-2026,2026,2026,56,,0
+OK,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+OR,ST-01,Individual income tax rate schedules (all filing statuses),2026,2025,35,2026,34
+OR,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2025,114,2026,11
+OR,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,4,,0
+OR,ST-04,Municipal bond and U.S. obligation interest,2026,2025,3,2026,2
+OR,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,16,,0
+OR,ST-06,Social Security benefit taxation by state,fallback_2025,2025,1,,0
+OR,ST-07,"Estate, inheritance, gift and succession taxes",2026,2026,40,2026,7
+OR,ST-08,Property tax and real-estate transaction taxes,2026,2026,11,,0
+OR,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,7,,0
+OR,ST-10,Surtaxes and special taxes that hit investors,fallback_undated,undated,2,,0
+OR,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2025,2025,17,,0
+OR,ST-12,Enacted future changes and rate-change history 2016-2026,none,,0,,0
+OR,LOC-01,Local individual income taxes (resident and non-resident),2026,2025,6,2026,34
+PA,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,5,2026,10
+PA,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2021,48,2026,1
+PA,ST-03,"Capital gains, dividends and interest",fallback_undated,undated,5,,0
+PA,ST-04,Municipal bond and U.S. obligation interest,2026,undated,11,2026,2
+PA,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",2026,2025,22,2026,16
+PA,ST-06,Social Security benefit taxation by state,fallback_2025,2025,2,,0
+PA,ST-07,"Estate, inheritance, gift and succession taxes",2026,2022,26,2026,15
+PA,ST-08,Property tax and real-estate transaction taxes,2026,2025,11,2026,1
+PA,ST-09,"Residency, domicile, part-year and cross-state rules",2026,undated,19,2026,7
+PA,ST-10,Surtaxes and special taxes that hit investors,none,,0,,0
+PA,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2025,2025,8,,0
+PA,ST-12,Enacted future changes and rate-change history 2016-2026,2026,2026,1,,0
+PA,LOC-01,Local individual income taxes (resident and non-resident),2026,,0,2026,24
+RI,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,14,2026,26
+RI,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2026,48,2026,11
+RI,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,1,,0
+RI,ST-04,Municipal bond and U.S. obligation interest,2026,2025,3,2026,2
+RI,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,25,,0
+RI,ST-06,Social Security benefit taxation by state,fallback_2025,2025,22,,0
+RI,ST-07,"Estate, inheritance, gift and succession taxes",2026,2026,7,2026,7
+RI,ST-08,Property tax and real-estate transaction taxes,2026,2026,14,,0
+RI,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,28,,0
+RI,ST-10,Surtaxes and special taxes that hit investors,fallback_2022,2022,1,,0
+RI,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2024,2024,9,,0
+RI,ST-12,Enacted future changes and rate-change history 2016-2026,none,,0,,0
+RI,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+SC,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,1081,2026,18
+SC,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2026,70,2026,2
+SC,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,3,,0
+SC,ST-04,Municipal bond and U.S. obligation interest,2026,2025,4,2026,2
+SC,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,8,,0
+SC,ST-06,Social Security benefit taxation by state,fallback_2025,2025,2,,0
+SC,ST-07,"Estate, inheritance, gift and succession taxes",2026,,0,2026,4
+SC,ST-08,Property tax and real-estate transaction taxes,2026,2026,6,,0
+SC,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,5,,0
+SC,ST-10,Surtaxes and special taxes that hit investors,fallback_2025,2025,2,,0
+SC,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2025,2025,6,,0
+SC,ST-12,Enacted future changes and rate-change history 2016-2026,2026,2026,9,,0
+SC,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+SD,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,3,2026,2
+SD,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2026,1,,0
+SD,ST-03,"Capital gains, dividends and interest",2026,2026,1,2026,23
+SD,ST-04,Municipal bond and U.S. obligation interest,2026,2026,1,2026,6
+SD,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",2026,undated,2,2026,22
+SD,ST-06,Social Security benefit taxation by state,2026,undated,1,2026,3
+SD,ST-07,"Estate, inheritance, gift and succession taxes",2026,undated,4,2026,4
+SD,ST-08,Property tax and real-estate transaction taxes,2026,2026,19,,0
+SD,ST-09,"Residency, domicile, part-year and cross-state rules",2026,2026,2,,0
+SD,ST-10,Surtaxes and special taxes that hit investors,fallback_undated,undated,4,,0
+SD,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",none,,0,,0
+SD,ST-12,Enacted future changes and rate-change history 2016-2026,2026,2026,2,,0
+SD,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+TN,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,6,2026,2
+TN,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2026,15,,0
+TN,ST-03,"Capital gains, dividends and interest",2026,2026,11,2026,23
+TN,ST-04,Municipal bond and U.S. obligation interest,2026,2026,5,2026,6
+TN,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",2026,2026,6,2026,22
+TN,ST-06,Social Security benefit taxation by state,2026,undated,2,2026,3
+TN,ST-07,"Estate, inheritance, gift and succession taxes",2026,2026,1,2026,4
+TN,ST-08,Property tax and real-estate transaction taxes,2026,2026,17,,0
+TN,ST-09,"Residency, domicile, part-year and cross-state rules",2026,2026,10,,0
+TN,ST-10,Surtaxes and special taxes that hit investors,fallback_2021,2021,14,,0
+TN,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",none,,0,,0
+TN,ST-12,Enacted future changes and rate-change history 2016-2026,fallback_2020,2020,2,,0
+TN,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+TX,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,2,2026,2
+TX,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2026,1,2026,3
+TX,ST-03,"Capital gains, dividends and interest",2026,2026,1,2026,23
+TX,ST-04,Municipal bond and U.S. obligation interest,2026,2026,1,2026,6
+TX,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",2026,2025,1,2026,22
+TX,ST-06,Social Security benefit taxation by state,2026,2025,1,2026,3
+TX,ST-07,"Estate, inheritance, gift and succession taxes",2026,2020,1,2026,4
+TX,ST-08,Property tax and real-estate transaction taxes,2026,2026,8,2026,4
+TX,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,2,,0
+TX,ST-10,Surtaxes and special taxes that hit investors,fallback_undated,undated,3,,0
+TX,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_undated,undated,5,,0
+TX,ST-12,Enacted future changes and rate-change history 2016-2026,none,,0,,0
+TX,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+UT,ST-01,Individual income tax rate schedules (all filing statuses),2026,2025,2,2026,10
+UT,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2025,48,2026,6
+UT,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,8,,0
+UT,ST-04,Municipal bond and U.S. obligation interest,2026,2025,16,2026,2
+UT,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,24,,0
+UT,ST-06,Social Security benefit taxation by state,fallback_2025,2025,11,,0
+UT,ST-07,"Estate, inheritance, gift and succession taxes",2026,,0,2026,4
+UT,ST-08,Property tax and real-estate transaction taxes,fallback_undated,undated,7,,0
+UT,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2024,2024,4,,0
+UT,ST-10,Surtaxes and special taxes that hit investors,fallback_2025,2025,11,,0
+UT,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2025,2025,6,,0
+UT,ST-12,Enacted future changes and rate-change history 2016-2026,fallback_2025,2025,4,,0
+UT,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+VA,ST-01,Individual income tax rate schedules (all filing statuses),2026,2025,18,2026,34
+VA,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2026,70,2026,10
+VA,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,4,,0
+VA,ST-04,Municipal bond and U.S. obligation interest,2026,2025,6,2026,2
+VA,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,8,,0
+VA,ST-06,Social Security benefit taxation by state,fallback_2025,2025,1,,0
+VA,ST-07,"Estate, inheritance, gift and succession taxes",2026,undated,6,2026,4
+VA,ST-08,Property tax and real-estate transaction taxes,fallback_undated,undated,7,,0
+VA,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,10,,0
+VA,ST-10,Surtaxes and special taxes that hit investors,fallback_2025,2025,1,,0
+VA,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2025,2025,2,,0
+VA,ST-12,Enacted future changes and rate-change history 2016-2026,fallback_2025,2025,10,,0
+VA,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+VT,ST-01,Individual income tax rate schedules (all filing statuses),2026,2025,102,2026,34
+VT,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2025,54,2026,11
+VT,ST-03,"Capital gains, dividends and interest",2026,2026,23,,0
+VT,ST-04,Municipal bond and U.S. obligation interest,2026,2025,8,2026,2
+VT,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,23,,0
+VT,ST-06,Social Security benefit taxation by state,fallback_2025,2025,34,,0
+VT,ST-07,"Estate, inheritance, gift and succession taxes",2026,2025,5,2026,7
+VT,ST-08,Property tax and real-estate transaction taxes,2026,2026,7,,0
+VT,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,6,,0
+VT,ST-10,Surtaxes and special taxes that hit investors,fallback_2025,2025,3,,0
+VT,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2022,2022,4,,0
+VT,ST-12,Enacted future changes and rate-change history 2016-2026,none,,0,,0
+VT,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+WA,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,5,2026,9
+WA,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2025,39,2026,2
+WA,ST-03,"Capital gains, dividends and interest",2026,2026,21,2026,7
+WA,ST-04,Municipal bond and U.S. obligation interest,2026,2026,1,2026,2
+WA,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",2026,2022,16,2026,11
+WA,ST-06,Social Security benefit taxation by state,none,,0,,0
+WA,ST-07,"Estate, inheritance, gift and succession taxes",2026,2026,100,2026,9
+WA,ST-08,Property tax and real-estate transaction taxes,2026,2026,189,,0
+WA,ST-09,"Residency, domicile, part-year and cross-state rules",2026,2022,5,2026,1
+WA,ST-10,Surtaxes and special taxes that hit investors,fallback_2025,2025,11,,0
+WA,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",none,,0,,0
+WA,ST-12,Enacted future changes and rate-change history 2016-2026,2026,2026,6,,0
+WA,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+WI,ST-01,Individual income tax rate schedules (all filing statuses),2026,2025,54,2026,34
+WI,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2025,38,2026,10
+WI,ST-03,"Capital gains, dividends and interest",fallback_2025,2025,7,,0
+WI,ST-04,Municipal bond and U.S. obligation interest,2026,2025,6,2026,2
+WI,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,16,,0
+WI,ST-06,Social Security benefit taxation by state,fallback_2025,2025,1,,0
+WI,ST-07,"Estate, inheritance, gift and succession taxes",2026,2025,2,2026,4
+WI,ST-08,Property tax and real-estate transaction taxes,2026,2026,13,,0
+WI,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,10,,0
+WI,ST-10,Surtaxes and special taxes that hit investors,fallback_2016,2016,3,,0
+WI,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",2026,2026,9,,0
+WI,ST-12,Enacted future changes and rate-change history 2016-2026,fallback_2025,2025,1,,0
+WI,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+WV,ST-01,Individual income tax rate schedules (all filing statuses),2026,2026,92,2026,42
+WV,ST-02,"Deductions, exemptions and credits that depend on income or age",2026,2024,38,2026,6
+WV,ST-03,"Capital gains, dividends and interest",fallback_undated,undated,3,,0
+WV,ST-04,Municipal bond and U.S. obligation interest,2026,2025,10,2026,2
+WV,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",fallback_2025,2025,17,,0
+WV,ST-06,Social Security benefit taxation by state,2026,2026,11,,0
+WV,ST-07,"Estate, inheritance, gift and succession taxes",2026,undated,11,2026,4
+WV,ST-08,Property tax and real-estate transaction taxes,2026,2026,24,,0
+WV,ST-09,"Residency, domicile, part-year and cross-state rules",fallback_2025,2025,13,,0
+WV,ST-10,Surtaxes and special taxes that hit investors,fallback_2025,2025,3,,0
+WV,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_2025,2025,11,,0
+WV,ST-12,Enacted future changes and rate-change history 2016-2026,none,,0,,0
+WV,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0
+WY,ST-01,Individual income tax rate schedules (all filing statuses),2026,2023,2,2026,2
+WY,ST-02,"Deductions, exemptions and credits that depend on income or age",none,,0,,0
+WY,ST-03,"Capital gains, dividends and interest",2026,,0,2026,23
+WY,ST-04,Municipal bond and U.S. obligation interest,2026,,0,2026,6
+WY,ST-05,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution t",2026,undated,4,2026,22
+WY,ST-06,Social Security benefit taxation by state,2026,undated,1,2026,3
+WY,ST-07,"Estate, inheritance, gift and succession taxes",2026,2025,5,2026,4
+WY,ST-08,Property tax and real-estate transaction taxes,fallback_undated,undated,23,,0
+WY,ST-09,"Residency, domicile, part-year and cross-state rules",2026,2026,2,,0
+WY,ST-10,Surtaxes and special taxes that hit investors,fallback_undated,undated,3,,0
+WY,ST-11,"State rules for 529, ABLE, HSA and annuity/insurance products",fallback_undated,undated,4,,0
+WY,ST-12,Enacted future changes and rate-change history 2016-2026,none,,0,,0
+WY,LOC-01,Local individual income taxes (resident and non-resident),none,,0,,0

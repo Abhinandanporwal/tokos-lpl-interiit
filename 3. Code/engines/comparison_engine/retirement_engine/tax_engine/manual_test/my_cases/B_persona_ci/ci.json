@@ -1,0 +1,205 @@
+{
+  "schema_version": "0.1.0",
+  "ci_id": "CI_SYNTH_NESTED_001",
+  "persona_id": "SYNTH_RANDOM_001",
+  "persona_schema_version": "0.12.0",
+  "variant_id": "synthetic_contract_test",
+  "origin": "boundary",
+  "generation": {
+    "tier": "hand_specified",
+    "seed": 20261112,
+    "generator_version": "test-fixture-only",
+    "plausibility_score": null,
+    "plausibility_percentile": null,
+    "coverage_cell": null
+  },
+  "valuation_date": "2026-11-07",
+  "tax_year": 2026,
+  "dollar_basis": "2026_usd",
+  "total_value": 150000,
+  "wealth_reconciliation": {
+    "persona_investable_wealth": 150000,
+    "excluded_value": 0,
+    "difference": 0,
+    "tolerance": 0,
+    "pass": true
+  },
+  "value_by_scope": {
+    "in_scope": 150000,
+    "held_away": 0,
+    "restricted": 0
+  },
+  "aggregates": {
+    "prior_year_end_traditional_balance": {
+      "primary": 0,
+      "spouse": null
+    }
+  },
+  "accounts": [
+    {
+      "account_id": "A_NEW",
+      "account_type": "taxable_brokerage",
+      "tax_bucket": "taxable",
+      "owner": "primary",
+      "registration": "individual",
+      "scope": "in_scope",
+      "custodian_other_firm": false,
+      "transferable_in_kind": true,
+      "advisory_fee": {
+        "rate": 0,
+        "paid_from_account_id": "A_NEW"
+      },
+      "value": 150000,
+      "account_facts": {
+        "retirement": null,
+        "roth": null,
+        "annuity": null,
+        "bank": null,
+        "hsa": null,
+        "education_or_custodial": null,
+        "inherited_ira": null,
+        "equity_compensation": null
+      },
+      "holdings": [
+        {
+          "holding_id": "A_NEW_H1",
+          "holding_name": "Authorized synthetic holding",
+          "product_type": "etf",
+          "exposure_class": "us_large_cap",
+          "data_domain": "etfs_and_mutual_funds",
+          "product_ref": {
+            "ticker": "AAA",
+            "cusip": null,
+            "catalog_id": null
+          },
+          "market_value": 150000,
+          "units": 150,
+          "performance_source": {
+            "kind": "labelled_proxy",
+            "series_ref": null,
+            "first_date": null,
+            "proxy_label": "SYNTHETIC_TEST_PROXY",
+            "proxy_reason": "Test-only placeholder; no market data or return calculation claimed.",
+            "distribution_data_tier": null,
+            "data_tier_label": "C"
+          },
+          "costs": {
+            "expense_ratio_gross": 0,
+            "expense_ratio_net": 0,
+            "fee_12b1": 0,
+            "front_load": 0,
+            "cost_to_sell_per_trade": 0,
+            "cost_to_sell_pct": 0,
+            "expense_source": "team_assumption"
+          },
+          "exit_terms": {
+            "kind": "none",
+            "applies_to": null,
+            "anchor_date": null,
+            "end_date": null,
+            "schedule": [],
+            "free_withdrawal_pct": null,
+            "market_value_adjustment": null
+          },
+          "income": {
+            "trailing_yield": 0,
+            "ordinary_interest": 0,
+            "ordinary_dividend": 0,
+            "qualified_dividend": 0,
+            "tax_exempt_interest": 0,
+            "tax_exempt_issuer_state": null,
+            "treasury_interest": 0,
+            "reit_dividend": 0,
+            "capital_gain_distribution": 0,
+            "return_of_capital": 0,
+            "character_source": "assumption"
+          },
+          "liquidity": {
+            "sellable": true,
+            "days_to_sell": 0,
+            "lockup_end_date": null,
+            "redemption_frequency": "daily"
+          },
+          "tax_flags": {
+            "qsbs": {
+              "flag": false,
+              "issue_date": null,
+              "issuer_gross_assets_at_issue": null
+            },
+            "k1_reporting": false,
+            "collectible": false,
+            "foreign_tax_paid": 0,
+            "purchased_within_30_days": false,
+            "qof": {
+              "flag": false,
+              "deferred_gain": null,
+              "investment_date": null
+            }
+          },
+          "lots": [
+            {
+              "lot_id": "A_NEW_H1_L1",
+              "acquisition_date": "2020-01-02",
+              "units": 100,
+              "market_value": 100000,
+              "basis_total": 100000,
+              "basis_status": "known",
+              "how_acquired": "purchase",
+              "donor_basis": null,
+              "gift_date_value": null,
+              "date_of_death_value": null
+            },
+            {
+              "lot_id": "A_NEW_H1_L2",
+              "acquisition_date": "2026-10-25",
+              "units": 50,
+              "market_value": 50000,
+              "basis_total": 50000,
+              "basis_status": "known",
+              "how_acquired": "purchase",
+              "donor_basis": null,
+              "gift_date_value": null,
+              "date_of_death_value": null
+            }
+          ]
+        }
+      ],
+      "plan_fee": {
+        "annual_amount": null,
+        "rate": null
+      }
+    }
+  ],
+  "derived": {
+    "after_tax_liquidation_value": null,
+    "embedded_gain_short_term": null,
+    "embedded_gain_long_term": null,
+    "exit_charges_total": null,
+    "max_position_share": null,
+    "blended_expense_ratio": null,
+    "effective_fee_drag": null,
+    "equity_share": null,
+    "income_yield": null,
+    "guaranteed_income_at_start_age": null,
+    "annualised_volatility": null,
+    "worst_backtest_fall": null,
+    "tax_bucket_shares": null
+  },
+  "provenance": [
+    {
+      "field": "/accounts",
+      "source_type": "synthetic",
+      "confidence": "low",
+      "source": "User-authorized synthetic CI contract test",
+      "note": "All account, holding, lot, cost and income facts are invented test choices; not actual client records."
+    },
+    {
+      "field": "/wealth_reconciliation",
+      "source_type": "synthetic",
+      "confidence": "low",
+      "source": "User-authorized synthetic CI contract test",
+      "note": "Test-only arithmetic values; no excluded assets asserted."
+    }
+  ],
+  "unknown_fields": []
+}

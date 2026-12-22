@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+out/
+external/
+results/baseline_v01/
+results/v02_step1/
+results/v02_final/
+skeleton_v0/

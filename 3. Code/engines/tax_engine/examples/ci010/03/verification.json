@@ -1,0 +1,10 @@
+{
+  "checks": {
+    "structural_valid": true,
+    "annual_total_not_invented": true,
+    "new_contract_selected": true,
+    "no_imputed_basis": true,
+    "status": true
+  },
+  "passed": true
+}

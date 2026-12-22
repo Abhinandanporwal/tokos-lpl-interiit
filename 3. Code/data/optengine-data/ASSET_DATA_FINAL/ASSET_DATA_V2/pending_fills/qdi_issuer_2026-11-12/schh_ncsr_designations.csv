@@ -1,0 +1,5 @@
+label,fiscal_year_end,fund,period,qdi_percent,form,source_file,qdi_dollars,ordinary_income_dollars
+SCHWSTRAT,2021-02-28,Schwab U.S. REIT ETF,fiscal_year,1.4651,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2021-02-28_0001193125-21-147964_d122544dncsr.htm,1964860,134110850
+SCHWSTRAT,2022-02-28,Schwab U.S. REIT ETF,fiscal_year,1.9121,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2022-02-28_0001193125-22-138626_d216169dncsr.htm,2019963,105641785
+SCHWSTRAT,2023-02-28,Schwab U.S. REIT ETF,fiscal_year,1.1244,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2023-02-28_0001193125-23-132298_d419425dncsr.htm,1563863,139086455
+SCHWSTRAT,2024-02-29,Schwab U.S. REIT ETF,fiscal_year,1.8591,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2024-02-29_0001193125-24-127502_d715085dncsr.htm,3786874,203691040

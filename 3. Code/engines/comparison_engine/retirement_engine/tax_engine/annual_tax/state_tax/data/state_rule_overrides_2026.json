@@ -1,0 +1,228 @@
+{
+ "_about": [
+  "Hand-encoded corrections and mechanics layered over the mechanical conversion in",
+  "tools/build_state_rules.py. Two kinds of entry live here:",
+  "(1) phase-out and deduction mechanics that research prose cannot express as data;",
+  "(2) curation of the 'provisions' list, so that a result discloses the separate taxes a",
+  "    reader could mistake for an individual income tax and stays silent about the ones",
+  "    that are entity-level or unrelated (corporate income tax, REET, severance, B&O).",
+  "Every entry must be traceable to the authority named in the same record."
+ ],
+ "IL": {
+  "exemptions": {
+   "model": "amount",
+   "per_return": true,
+   "dependent": "2925",
+   "age65_or_blind": "1000",
+   "phaseout": {
+    "type": "agi_cliff",
+    "basis": "federal_agi",
+    "floor": "0",
+    "thresholds": {
+     "single": "250000",
+     "mfj": "500000",
+     "mfs": "250000",
+     "hoh": "250000",
+     "qss": "250000"
+    },
+    "note": "35 ILCS 5/204(g): a cliff, not a taper. Where federal AGI exceeds the limit the whole exemption allowance - basic, age 65, blindness and dependents together - is zero; IL-1040 instructs the filer to enter zero on Line 10."
+   }
+  },
+  "notes": "Tax is 4.95% of Illinois base income less the exemption allowance. Illinois treats single, head of household, qualifying surviving spouse and married filing separately identically for the exemption chart; only a joint return gets the doubled $5,850. The $250,000/$500,000 cliff is tested against federal AGI, not against Illinois base income, and is not indexed. Not represented here: the separate rule that a taxpayer claimed as a dependent on another return gets the $2,925 allowance only if Illinois base income is $2,925 or less, and the Illinois Property Tax Credit and K-12 Education Expense Credit, which the same cliff also eliminates and which the caller supplies as established credits.",
+  "local_income_tax": {
+   "applies": false,
+   "description": "No Illinois municipality, county or school district imposes an individual income tax."
+  }
+ },
+ "IN": {
+  "exemptions": {
+   "model": "amount",
+   "per_return": true,
+   "dependent": "1000",
+   "age65_or_blind": "1000"
+  },
+  "provisions": [
+   {
+    "code": "county_local_income_tax",
+    "description": "All 92 Indiana counties levy a local income tax on the same Indiana taxable income, at 2026 rates ranging from 0.5% to 3.0%. It is not calculated here and is not zero.",
+    "authority": "https://www.in.gov/dor/i-am-a/individual/county-tax/",
+    "represented_in_calculation": false
+   },
+   {
+    "code": "income_tested_elderly_exemption",
+    "description": "An additional $500 exemption for a taxpayer aged 65 or over applies only where federal AGI is below $40,000 ($20,000 married filing separately). The income test is not applied here; the caller supplies the amount as an established subtraction if eligible.",
+    "authority": "https://www.in.gov/dor/files/ib118.pdf",
+    "represented_in_calculation": false
+   }
+  ],
+  "notes": "Indiana has no standard deduction. The basic $1,000 personal exemption ($2,000 on a joint return) and the $1,000 age-65 and blindness exemptions have no income limit. Additional dependent-child and adopted-child exemptions exist and are supplied by the caller.",
+  "local_income_tax": {
+   "applies": true,
+   "description": "All 92 Indiana counties impose a county local income tax on the same Indiana taxable income, at 2026 rates from 0.5% to 3.0%. It is not calculated here."
+  }
+ },
+ "KS": {
+  "exemptions": {
+   "model": "amount",
+   "per_return": true,
+   "dependent": "2320",
+   "age65_or_blind": {
+    "single": "850",
+    "mfj": "700",
+    "mfs": "700",
+    "hoh": "850",
+    "qss": "850"
+   }
+  },
+  "notes": "K.S.A. 79-32,121: the Kansas personal exemption allowance is a flat amount per return for each filing status, not a per-person amount, so it is claimed once. K.S.A. 79-32,119(b) allows $850 per qualifying person for single and head-of-household filers and $700 for married filers, whether joint or separate. Kansas maps a federal qualifying surviving spouse to head of household. The 5.2%/5.58% rates and the $23,000/$46,000 threshold are unchanged for 2026: the SB 269 rate-reduction trigger failed its 15 August 2025 test (KDOR Notice 25-06). Kansas brackets are not indexed.",
+  "local_income_tax": {
+   "applies": false,
+   "description": "No Kansas city, county or township imposes a local individual income tax. The separate local intangibles tax on interest and dividends is not an income tax on total income and is not calculated here."
+  }
+ },
+ "KY": {
+  "provisions": [
+   {
+    "code": "age_and_blindness_tax_credits",
+    "description": "Kentucky grants nonrefundable credits of $40 for a taxpayer aged 65 or over, $40 for blindness and $20 for Kentucky National Guard membership, claimed per qualifying individual on Schedule ITC. They are credits against tax, not exemptions, and the caller supplies them as established nonrefundable credits.",
+    "authority": "https://revenue.ky.gov/Individual/Individual-Income-Tax/Pages/default.aspx",
+    "represented_in_calculation": false
+   }
+  ],
+  "notes": "Kentucky has no personal exemption; the standard deduction is the whole basic allowance. Kentucky has no head-of-household and no qualifying-surviving-spouse filing status: such filers use the single schedule and single standard deduction, which is what this record states for those statuses. Kentucky also has a 'married filing separately on a combined return' status with no federal equivalent, under which the deduction is allowed to each spouse on one form; that status is not represented. The 3.5% rate for taxable years beginning on or after 1 January 2026 comes from 2025 HB 1.",
+  "local_income_tax": {
+   "applies": true,
+   "description": "Kentucky cities, counties and school districts levy occupational licence taxes on wages and net profits. They are not calculated here."
+  }
+ },
+ "LA": {
+  "notes": "Act 11 of the 2024 Third Extraordinary Session repealed Louisiana's personal, dependent, blindness and age exemptions; the combined standard deduction is the whole allowance and is not income-tested. The 2026 figures used here ($12,838 single and married filing separately, $25,676 joint, head of household and qualifying surviving spouse) are the final amounts in Revenue Information Bulletin 26-019 of 28 September 2026, not the provisional $12,875/$25,750 withholding figures published earlier from December 2025 CPI data. Not represented: the retirement income exemption of $12,324 and the Louisiana-business capital gains exclusion under R.S. 47:293(9)(a)(xvii), both supplied by the caller as established subtractions.",
+  "local_income_tax": {
+   "applies": false,
+   "description": "No Louisiana parish or municipality imposes an individual income tax."
+  }
+ },
+ "MA": {
+  "structure": "graduated",
+  "starting_point": "state_gross_income",
+  "provisions": [
+   {
+    "code": "capital_gains_treatment",
+    "description": "Massachusetts does not tax all income at one rate. Part A interest and dividends and Part C long-term capital gains are taxed at 5%, Part A short-term capital gains at 8.5%, and long-term gains on collectibles at 12% with a 50% deduction. The schedule in this record is the Part B ordinary-income rate plus the surtax; it does not compute the Part A or Part C classes, and there is no netting of losses across Parts.",
+    "authority": "https://www.mass.gov/info-details/massachusetts-tax-rates",
+    "represented_in_calculation": false
+   },
+   {
+    "code": "surtax_or_benefit_recapture",
+    "description": "The 4% surtax under M.G.L. c. 62 s. 4(d) applies to COMBINED taxable income across Parts A, B and C above $1,107,750 for 2026, as one per-return threshold identical for every filing status. The 5%/9% schedule in this record applies that surtax to Part B ordinary income only, so for a taxpayer with Part A or Part C income the surtax computed here is understated. The threshold is inflation-adjusted annually and must not be carried forward.",
+    "authority": "https://www.mass.gov/info-details/massachusetts-tax-rates",
+    "represented_in_calculation": false
+   },
+   {
+    "code": "social_security_treatment",
+    "description": "Massachusetts does not tax Social Security benefits.",
+    "authority": "https://www.mass.gov/info-details/massachusetts-tax-rates",
+    "represented_in_calculation": false
+   },
+   {
+    "code": "age_and_blindness_exemptions",
+    "description": "Massachusetts grants additional exemptions of $700 per person aged 65 or over and $2,200 per person who is blind. The two amounts differ, and this record carries one age-or-blindness figure per filing status, so neither is applied here; the caller supplies the total as an established subtraction. A result for a filer claiming one raises age65_or_blind_allowance_unavailable.",
+    "authority": "https://www.mass.gov/info-details/massachusetts-tax-rates",
+    "represented_in_calculation": false
+   },
+   {
+    "code": "child_and_family_credit",
+    "description": "Massachusetts grants a refundable Child and Family credit of $440 per qualifying dependent. It is refundable, so it falls outside this calculation's scope of tax before payments, and it is not applied here.",
+    "authority": "https://www.mass.gov/info-details/massachusetts-tax-rates",
+    "represented_in_calculation": false
+   }
+  ],
+  "notes": "Massachusetts starts from federal GROSS income under the Internal Revenue Code as of a fixed conformity date, with Massachusetts modifications, then splits it into Parts A, B and C. It is neither federal AGI nor federal taxable income, which is why the starting point is recorded as state gross income. The record models Part B ordinary income only: 5% up to $1,107,750 and 9% above it, being the 5% rate plus the 4% surtax. Massachusetts has no standard deduction and allows no itemized deductions; the personal exemption is the basic allowance ($4,400 single and married filing separately, $8,800 joint, $6,800 head of household, and $6,800 for a federal qualifying surviving spouse, whom Massachusetts maps to head of household). Age 65 and blindness exemptions of $700 and $2,200 and the $440 refundable Child and Family credit are supplied by the caller. The surtax threshold is the 2026 figure; the repository tables carried the 2025 figure of $1,083,150.",
+  "local_income_tax": {
+   "applies": false,
+   "description": "No Massachusetts city or town imposes a local individual income tax."
+  },
+  "exemptions": {
+   "dependent_credit": null
+  }
+ },
+ "AK": {
+  "provisions": [],
+  "notes": "No Alaska statute imposes a tax on individual income; AS 43.20 is corporate-only. The individual income tax was repealed in 1980. The Permanent Fund Dividend is income received, not a tax. Alaska has no state-level sales tax and no estate or inheritance tax; boroughs and municipalities levy sales and property taxes only.",
+  "local_income_tax": {
+   "applies": false,
+   "description": "Alaska boroughs and municipalities levy sales and property taxes only."
+  }
+ },
+ "FL": {
+  "provisions": [],
+  "notes": "Fla. Const. art. VII sec. 5(a) forbids a tax on the income of natural persons levied by the state or under its authority, which reaches localities as well. The former annual intangible personal property tax on stocks and bonds was repealed effective 2007-01-01 and must not be applied. Documentary stamp tax and corporate income tax are not individual income taxes.",
+  "local_income_tax": {
+   "applies": false,
+   "description": "Fla. Const. art. VII sec. 5(a) bars an income tax on natural persons levied by the state or under its authority, which reaches localities."
+  }
+ },
+ "NH": {
+  "provisions": [],
+  "notes": "New Hampshire has never taxed wages. The Interest and Dividends Tax was repealed for taxable periods beginning after 2024-12-31 (last tax year 2024, final rate 3%); there is no individual interest and dividends tax for 2026. The Business Profits Tax (7.5% above the filing threshold) and Business Enterprise Tax (0.55%) are entity-level taxes that can reach a sole proprietorship, including rental activity; they are not individual income taxes and are outside this engine.",
+  "local_income_tax": {
+   "applies": false,
+   "description": "New Hampshire municipalities are funded by property taxes; none imposes an individual income tax."
+  }
+ },
+ "NV": {
+  "provisions": [],
+  "notes": "Nev. Const. art. 10 sec. 1(9) forbids an income tax on the wages or personal income of natural persons. The Commerce Tax reaches entities with Nevada gross revenue above its threshold, including sole proprietorships, and the Modified Business Tax is a payroll tax on employers; neither is an individual income tax.",
+  "local_income_tax": {
+   "applies": false,
+   "description": "Nev. Const. art. 10 sec. 1(9) bars an income tax on the personal income of natural persons, including by localities."
+  }
+ },
+ "SD": {
+  "provisions": [],
+  "notes": "No South Dakota statute imposes an individual income tax; SDCL Title 10 contains no individual income tax chapter. The inheritance tax was repealed effective 2001-07-01. The bank franchise tax is entity-level.",
+  "local_income_tax": {
+   "applies": false,
+   "description": "South Dakota municipalities may impose gross receipts and sales taxes only; none imposes an individual income tax."
+  }
+ },
+ "TN": {
+  "provisions": [],
+  "notes": "The Hall income tax on interest and dividends was repealed for tax years beginning on or after 2021-01-01 (last tax year 2020, final rate 1%). Tenn. Const. art. II sec. 28 forbids any state or local tax on payroll or earned personal income. Franchise and excise tax and the professional privilege tax are not individual income taxes.",
+  "local_income_tax": {
+   "applies": false,
+   "description": "Tenn. Const. art. II sec. 28 expressly forbids any state or local tax upon payroll or earned personal income."
+  }
+ },
+ "TX": {
+  "provisions": [],
+  "notes": "Tex. Const. art. VIII sec. 24-a forbids a tax on the net incomes of natural persons. Amendments approved in November 2025 additionally bar taxes on realized or unrealized capital gains of individuals, families, estates and trusts, and bar securities transaction taxes. The franchise (margin) tax is entity-level.",
+  "local_income_tax": {
+   "applies": false,
+   "description": "Texas political subdivisions may levy only taxes the Legislature authorises, and no individual income tax is authorised."
+  }
+ },
+ "WA": {
+  "provisions": [
+   {
+    "code": "long_term_capital_gains_excise",
+    "description": "Washington imposes an excise tax on long-term capital gains of individuals (ch. 82.87 RCW), which is not a general individual income tax and is not calculated here. For 2026: 7% on Washington capital gains up to $1,000,000 and 9.9% on the portion above $1,000,000 (RCW 82.87.040, as amended by ESSB 5813, ch. 421 Laws of 2025; the $1,000,000 tier is not inflation-indexed). The 2026 standard deduction is $290,000, a single combined amount for spouses and registered domestic partners, so the 9.9% tier is reached near $1,290,000 of net long-term gain. Charitable deduction for 2026 applies to donations above $290,000 and is capped at $116,000; the qualified family-owned small business deduction uses a worldwide gross revenue cap of $11,578,000. Exemptions under RCW 82.87.050 include real estate, interests in privately held entities to the extent attributable to directly owned real estate, retirement accounts, condemnation, livestock, section 167(a)(1) and 179 property, timber and timberlands, commercial fishing privileges and auto dealership goodwill. A nonrefundable credit for tax paid to another jurisdiction is available under RCW 82.87.100(2) with no carryover, and a B&O credit under RCW 82.87.160 from tax year 2025. Initiative 2109, which would have repealed the tax, was rejected in November 2024.",
+    "authority": "https://dor.wa.gov/taxes-rates/other-taxes/capital-gains-tax",
+    "represented_in_calculation": false
+   }
+  ],
+  "notes": "Washington has no general individual income tax for tax year 2026 and RCW 36.65.030 forbids a county, city or city-county from levying a tax on net income. Washington does tax long-term capital gains of individuals by excise tax; see the provision on this record. Reported but outside 2026: ESSB 6346 (ch. 238, Laws of 2026) is reported to establish a Washington individual income tax of 9.9% on taxable income above a $1,000,000 standard deduction under a new Title 82A RCW, first applying to tax year 2028 with first returns in 2029. It has no effect on tax year 2026, and this record must not be read as a finding that Washington has no individual income tax in any future year.",
+  "local_income_tax": {
+   "applies": false,
+   "description": "RCW 36.65.030 provides that a county, city or city-county shall not levy a tax on net income."
+  }
+ },
+ "WY": {
+  "provisions": [],
+  "notes": "No Wyoming statute imposes a tax on individual income. Wyo. Const. art. 15 sec. 18 requires that any income tax give full credit for sales, use and ad valorem taxes paid. Severance and gross products taxes are not individual income taxes.",
+  "local_income_tax": {
+   "applies": false,
+   "description": "Wyoming counties and municipalities levy property, sales, use and lodging taxes only."
+  }
+ }
+}

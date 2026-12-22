@@ -1,0 +1,610 @@
+{
+  "schema_version": "0.1.0",
+  "ci_id": "CI-P24-case_3",
+  "persona_id": "P24",
+  "persona_schema_version": "0.12.0",
+  "variant_id": "case_3",
+  "origin": "curated",
+  "generation": {
+    "tier": "hand_specified",
+    "seed": null,
+    "generator_version": null,
+    "plausibility_score": null,
+    "plausibility_percentile": null,
+    "coverage_cell": null
+  },
+  "valuation_date": "2026-11-07",
+  "tax_year": 2026,
+  "dollar_basis": "2026_usd",
+  "total_value": 500000.0,
+  "wealth_reconciliation": {
+    "persona_investable_wealth": 538000.0,
+    "excluded_value": 38000.0,
+    "difference": 0.0,
+    "tolerance": 0.0,
+    "pass": true
+  },
+  "value_by_scope": {
+    "in_scope": 500000.0,
+    "held_away": 0,
+    "restricted": 0
+  },
+  "aggregates": {
+    "prior_year_end_traditional_balance": {
+      "primary": 238000.0,
+      "spouse": null
+    }
+  },
+  "accounts": [
+    {
+      "account_id": "A1",
+      "account_type": "rollover_ira",
+      "tax_bucket": "tax_deferred",
+      "owner": "primary",
+      "registration": "individual",
+      "scope": "in_scope",
+      "custodian_other_firm": null,
+      "transferable_in_kind": null,
+      "advisory_fee": {
+        "rate": null,
+        "paid_from_account_id": null
+      },
+      "plan_fee": {
+        "annual_amount": null,
+        "rate": null
+      },
+      "value": 250000.0,
+      "account_facts": {
+        "retirement": {
+          "after_tax_basis": 0.0,
+          "prior_year_end_balance": 238000.0,
+          "separation_date": null,
+          "simple_first_participation_date": null,
+          "employer_stock": null,
+          "amounts_rolled_into_457b": null,
+          "qlac_purchased": null,
+          "distributions_taken_this_year": 0.0,
+          "rmd_taken_this_year": null
+        },
+        "roth": null,
+        "annuity": null,
+        "hsa": null,
+        "bank": null,
+        "education_or_custodial": null,
+        "inherited_ira": null,
+        "equity_compensation": null
+      },
+      "holdings": [
+        {
+          "holding_id": "H1",
+          "holding_name": "Vanguard Balanced Index Fund Admiral",
+          "product_type": "mutual_fund",
+          "exposure_class": "balanced_target_date",
+          "data_domain": "etfs_and_mutual_funds",
+          "product_ref": {
+            "ticker": "VBIAX",
+            "cusip": null,
+            "catalog_id": null
+          },
+          "market_value": 250000.0,
+          "units": null,
+          "performance_source": {
+            "kind": "price_series",
+            "series_ref": "VBIAX",
+            "first_date": null,
+            "proxy_label": null,
+            "proxy_reason": null,
+            "distribution_data_tier": null,
+            "data_tier_label": null
+          },
+          "costs": {
+            "expense_ratio_gross": null,
+            "expense_ratio_net": null,
+            "fee_12b1": null,
+            "front_load": null,
+            "cost_to_sell_per_trade": null,
+            "cost_to_sell_pct": null,
+            "expense_source": "unknown"
+          },
+          "exit_terms": {
+            "kind": "none",
+            "applies_to": null,
+            "anchor_date": null,
+            "end_date": null,
+            "schedule": [],
+            "free_withdrawal_pct": null,
+            "market_value_adjustment": null
+          },
+          "income": {
+            "trailing_yield": null,
+            "ordinary_interest": null,
+            "ordinary_dividend": null,
+            "qualified_dividend": null,
+            "tax_exempt_interest": null,
+            "tax_exempt_issuer_state": null,
+            "treasury_interest": null,
+            "reit_dividend": null,
+            "capital_gain_distribution": null,
+            "return_of_capital": null,
+            "character_source": "unknown"
+          },
+          "liquidity": {
+            "sellable": true,
+            "days_to_sell": null,
+            "lockup_end_date": null,
+            "redemption_frequency": "daily"
+          },
+          "tax_flags": {
+            "qsbs": {
+              "flag": null,
+              "issue_date": null,
+              "issuer_gross_assets_at_issue": null
+            },
+            "qof": {
+              "flag": null,
+              "deferred_gain": null,
+              "investment_date": null
+            },
+            "k1_reporting": null,
+            "collectible": null,
+            "foreign_tax_paid": null,
+            "purchased_within_30_days": null
+          },
+          "lots": [
+            {
+              "lot_id": "L1",
+              "acquisition_date": null,
+              "units": null,
+              "market_value": 250000.0,
+              "basis_total": null,
+              "basis_status": "not_applicable",
+              "how_acquired": null,
+              "donor_basis": null,
+              "gift_date_value": null,
+              "date_of_death_value": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "account_id": "A2",
+      "account_type": "taxable_brokerage",
+      "tax_bucket": "taxable",
+      "owner": "joint",
+      "registration": "joint",
+      "scope": "in_scope",
+      "custodian_other_firm": null,
+      "transferable_in_kind": null,
+      "advisory_fee": {
+        "rate": null,
+        "paid_from_account_id": null
+      },
+      "plan_fee": {
+        "annual_amount": null,
+        "rate": null
+      },
+      "value": 150000.0,
+      "account_facts": {
+        "retirement": null,
+        "roth": null,
+        "annuity": null,
+        "hsa": null,
+        "bank": null,
+        "education_or_custodial": null,
+        "inherited_ira": null,
+        "equity_compensation": null
+      },
+      "holdings": [
+        {
+          "holding_id": "H2",
+          "holding_name": "Schwab U.S. Dividend Equity ETF",
+          "product_type": "etf",
+          "exposure_class": "us_large_cap",
+          "data_domain": "etfs_and_mutual_funds",
+          "product_ref": {
+            "ticker": "SCHD",
+            "cusip": null,
+            "catalog_id": null
+          },
+          "market_value": 90000.0,
+          "units": null,
+          "performance_source": {
+            "kind": "price_series",
+            "series_ref": "SCHD",
+            "first_date": null,
+            "proxy_label": null,
+            "proxy_reason": null,
+            "distribution_data_tier": null,
+            "data_tier_label": null
+          },
+          "costs": {
+            "expense_ratio_gross": null,
+            "expense_ratio_net": null,
+            "fee_12b1": null,
+            "front_load": null,
+            "cost_to_sell_per_trade": null,
+            "cost_to_sell_pct": null,
+            "expense_source": "unknown"
+          },
+          "exit_terms": {
+            "kind": "none",
+            "applies_to": null,
+            "anchor_date": null,
+            "end_date": null,
+            "schedule": [],
+            "free_withdrawal_pct": null,
+            "market_value_adjustment": null
+          },
+          "income": {
+            "trailing_yield": 0.02976,
+            "ordinary_interest": null,
+            "ordinary_dividend": 0.0,
+            "qualified_dividend": 1.0,
+            "tax_exempt_interest": null,
+            "tax_exempt_issuer_state": null,
+            "treasury_interest": null,
+            "reit_dividend": null,
+            "capital_gain_distribution": null,
+            "return_of_capital": null,
+            "character_source": "per_payment_data"
+          },
+          "liquidity": {
+            "sellable": true,
+            "days_to_sell": null,
+            "lockup_end_date": null,
+            "redemption_frequency": "daily"
+          },
+          "tax_flags": {
+            "qsbs": {
+              "flag": null,
+              "issue_date": null,
+              "issuer_gross_assets_at_issue": null
+            },
+            "qof": {
+              "flag": null,
+              "deferred_gain": null,
+              "investment_date": null
+            },
+            "k1_reporting": null,
+            "collectible": null,
+            "foreign_tax_paid": null,
+            "purchased_within_30_days": null
+          },
+          "lots": [
+            {
+              "lot_id": "L2",
+              "acquisition_date": "2016-12-01",
+              "units": null,
+              "market_value": 55000.0,
+              "basis_total": 31000.0,
+              "basis_status": "known",
+              "how_acquired": "purchase",
+              "donor_basis": null,
+              "gift_date_value": null,
+              "date_of_death_value": null
+            },
+            {
+              "lot_id": "L3",
+              "acquisition_date": "2024-02-12",
+              "units": null,
+              "market_value": 35000.0,
+              "basis_total": 33000.0,
+              "basis_status": "known",
+              "how_acquired": "purchase",
+              "donor_basis": null,
+              "gift_date_value": null,
+              "date_of_death_value": null
+            }
+          ]
+        },
+        {
+          "holding_id": "H3",
+          "holding_name": "iShares Core U.S. Aggregate Bond ETF",
+          "product_type": "etf",
+          "exposure_class": "bonds_nominal",
+          "data_domain": "bonds_nominal_treasuries",
+          "product_ref": {
+            "ticker": "AGG",
+            "cusip": null,
+            "catalog_id": null
+          },
+          "market_value": 60000.0,
+          "units": null,
+          "performance_source": {
+            "kind": "price_series",
+            "series_ref": "AGG",
+            "first_date": null,
+            "proxy_label": null,
+            "proxy_reason": null,
+            "distribution_data_tier": null,
+            "data_tier_label": null
+          },
+          "costs": {
+            "expense_ratio_gross": null,
+            "expense_ratio_net": null,
+            "fee_12b1": null,
+            "front_load": null,
+            "cost_to_sell_per_trade": null,
+            "cost_to_sell_pct": null,
+            "expense_source": "unknown"
+          },
+          "exit_terms": {
+            "kind": "none",
+            "applies_to": null,
+            "anchor_date": null,
+            "end_date": null,
+            "schedule": [],
+            "free_withdrawal_pct": null,
+            "market_value_adjustment": null
+          },
+          "income": {
+            "trailing_yield": 0.04122,
+            "ordinary_interest": 1.0,
+            "ordinary_dividend": null,
+            "qualified_dividend": null,
+            "tax_exempt_interest": null,
+            "tax_exempt_issuer_state": null,
+            "treasury_interest": null,
+            "reit_dividend": null,
+            "capital_gain_distribution": null,
+            "return_of_capital": null,
+            "character_source": "per_payment_data"
+          },
+          "liquidity": {
+            "sellable": true,
+            "days_to_sell": null,
+            "lockup_end_date": null,
+            "redemption_frequency": "daily"
+          },
+          "tax_flags": {
+            "qsbs": {
+              "flag": null,
+              "issue_date": null,
+              "issuer_gross_assets_at_issue": null
+            },
+            "qof": {
+              "flag": null,
+              "deferred_gain": null,
+              "investment_date": null
+            },
+            "k1_reporting": null,
+            "collectible": null,
+            "foreign_tax_paid": null,
+            "purchased_within_30_days": null
+          },
+          "lots": [
+            {
+              "lot_id": "L4",
+              "acquisition_date": "2021-01-20",
+              "units": null,
+              "market_value": 60000.0,
+              "basis_total": 63000.0,
+              "basis_status": "known",
+              "how_acquired": "purchase",
+              "donor_basis": null,
+              "gift_date_value": null,
+              "date_of_death_value": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "account_id": "A3",
+      "account_type": "annuity_nonqualified",
+      "tax_bucket": "after_tax_deferred_growth",
+      "owner": "primary",
+      "registration": "individual",
+      "scope": "in_scope",
+      "custodian_other_firm": null,
+      "transferable_in_kind": null,
+      "advisory_fee": {
+        "rate": null,
+        "paid_from_account_id": null
+      },
+      "plan_fee": {
+        "annual_amount": null,
+        "rate": null
+      },
+      "value": 100000.0,
+      "account_facts": {
+        "retirement": null,
+        "roth": null,
+        "annuity": {
+          "annuity_type": "fixed",
+          "qualified": false,
+          "investment_in_contract": 80000.0,
+          "issue_date": "2022-06-01",
+          "annuitised": false,
+          "income_start_date": null,
+          "exclusion_ratio_expected_return": null,
+          "guaranteed_payout_rate": null,
+          "income_rider_value": null,
+          "bonus_recapture": null,
+          "guarantee_period_years": 7,
+          "crediting_rate": 0.04,
+          "guaranteed_minimum_crediting_rate": 0.01,
+          "premium_bonus_rate": null,
+          "indexed_terms": null,
+          "annuitant": "primary",
+          "income_start_age": 65,
+          "annual_income_amount": 6000.0,
+          "payout_option": "life_only",
+          "period_certain_years": null,
+          "survivor_percent": null,
+          "income_cola": {
+            "kind": "none",
+            "fixed_rate": null
+          },
+          "rider_rollup_rate": null,
+          "rider_rollup_end_age": null,
+          "payout_rate_by_age": [],
+          "annual_charges": {
+            "mortality_and_expense": null,
+            "administrative": null,
+            "rider": null,
+            "subaccount": null
+          },
+          "owner_annuitant_beneficiary_differ": null,
+          "spousal_continuation": null,
+          "state_of_issue": null,
+          "earlier_1035_exchange_date": null,
+          "partial_1035_dates": [],
+          "death_benefit": null
+        },
+        "hsa": null,
+        "bank": null,
+        "education_or_custodial": null,
+        "inherited_ira": null,
+        "equity_compensation": null
+      },
+      "holdings": [
+        {
+          "holding_id": "H4",
+          "holding_name": "fixed deferred annuity (made-up contract)",
+          "product_type": "fixed_annuity",
+          "exposure_class": "annuity",
+          "data_domain": "annuities",
+          "product_ref": {
+            "ticker": null,
+            "cusip": null,
+            "catalog_id": null
+          },
+          "market_value": 100000.0,
+          "units": null,
+          "performance_source": {
+            "kind": "crediting_rate",
+            "series_ref": null,
+            "first_date": null,
+            "proxy_label": null,
+            "proxy_reason": null,
+            "distribution_data_tier": null,
+            "data_tier_label": null
+          },
+          "costs": {
+            "expense_ratio_gross": null,
+            "expense_ratio_net": null,
+            "fee_12b1": null,
+            "front_load": null,
+            "cost_to_sell_per_trade": null,
+            "cost_to_sell_pct": null,
+            "expense_source": "unknown"
+          },
+          "exit_terms": {
+            "kind": "surrender_charge",
+            "applies_to": "withdrawal",
+            "anchor_date": "2022-06-01",
+            "end_date": "2029-06-01",
+            "schedule": [
+              {
+                "from_year": 1,
+                "rate": 0.07
+              },
+              {
+                "from_year": 2,
+                "rate": 0.06
+              },
+              {
+                "from_year": 3,
+                "rate": 0.05
+              },
+              {
+                "from_year": 4,
+                "rate": 0.04
+              },
+              {
+                "from_year": 5,
+                "rate": 0.03
+              },
+              {
+                "from_year": 6,
+                "rate": 0.02
+              },
+              {
+                "from_year": 7,
+                "rate": 0.01
+              }
+            ],
+            "free_withdrawal_pct": 0.1,
+            "market_value_adjustment": false
+          },
+          "income": {
+            "trailing_yield": null,
+            "ordinary_interest": null,
+            "ordinary_dividend": null,
+            "qualified_dividend": null,
+            "tax_exempt_interest": null,
+            "tax_exempt_issuer_state": null,
+            "treasury_interest": null,
+            "reit_dividend": null,
+            "capital_gain_distribution": null,
+            "return_of_capital": null,
+            "character_source": "unknown"
+          },
+          "liquidity": {
+            "sellable": true,
+            "days_to_sell": null,
+            "lockup_end_date": null,
+            "redemption_frequency": null
+          },
+          "tax_flags": {
+            "qsbs": {
+              "flag": null,
+              "issue_date": null,
+              "issuer_gross_assets_at_issue": null
+            },
+            "qof": {
+              "flag": null,
+              "deferred_gain": null,
+              "investment_date": null
+            },
+            "k1_reporting": null,
+            "collectible": null,
+            "foreign_tax_paid": null,
+            "purchased_within_30_days": null
+          },
+          "lots": [
+            {
+              "lot_id": "L5",
+              "acquisition_date": null,
+              "units": null,
+              "market_value": 100000.0,
+              "basis_total": null,
+              "basis_status": "not_applicable",
+              "how_acquired": null,
+              "donor_basis": null,
+              "gift_date_value": null,
+              "date_of_death_value": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "derived": {
+    "after_tax_liquidation_value": null,
+    "embedded_gain_short_term": null,
+    "embedded_gain_long_term": null,
+    "exit_charges_total": null,
+    "max_position_share": null,
+    "blended_expense_ratio": null,
+    "effective_fee_drag": null,
+    "equity_share": null,
+    "income_yield": null,
+    "guaranteed_income_at_start_age": null,
+    "annualised_volatility": null,
+    "worst_backtest_fall": null,
+    "tax_bucket_shares": null
+  },
+  "provenance": [
+    {
+      "field": "/accounts",
+      "source_type": "synthetic",
+      "confidence": "low",
+      "source": "hand-specified test case for the retirement engine",
+      "note": "made-up balances, lots and dates; not a real client and not a generated CI"
+    }
+  ],
+  "unknown_fields": []
+}

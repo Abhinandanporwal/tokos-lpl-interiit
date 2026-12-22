@@ -1,0 +1,24 @@
+{
+  "_note": "CASE B: persona + CI snapshot + events. The snapshot (persona.json, ci.json) is dated 2026-11-07, so every event must be dated AFTER that. Safe to edit in ci.json: a lot's basis_total, acquisition_date, how_acquired, the ticker in product_ref. Safe to edit in persona.json: filing_status stays single unless you also add a spouse; household.primary.earned_income.annual_gross. If you change units or market values in ci.json, the sums (lots -> holding -> account -> total_value -> persona investable_wealth) must stay equal or validation refuses the file.",
+  "mode": "persona_ci",
+  "event_year": 2026,
+  "persona_file": "persona.json",
+  "ci_file": "ci.json",
+
+  "events": [
+    {"event_id": "B1", "event_type": "sale", "owner_id": "primary", "account_id": "A_NEW", "asset_id": "AAA", "effective_date": "2026-11-20", "units": "100", "gross_proceeds": "80000", "note": "loss sale of 100 AAA; FIFO takes lot A_NEW_H1_L1; the 50-unit lot bought 26 days earlier is a replacement (wash sale)"},
+    {"event_id": "B2", "event_type": "sale", "owner_id": "primary", "account_id": "A_NEW", "asset_id": "AAA", "effective_date": "2026-12-10", "units": "20", "gross_proceeds": "30000", "note": "sell 20 of the remaining lot A_NEW_H1_L2"},
+    {"event_id": "B3", "event_type": "distribution", "owner_id": "primary", "account_id": "A_NEW", "asset_id": "AAA", "effective_date": "2026-12-15", "tax_bucket": "taxable", "components": [{"character": "qualified_dividend", "amount": "1000"}, {"character": "ordinary_dividend", "amount": "250"}], "note": "cash dividend"}
+  ],
+
+  "attestations": {
+    "coverage": {"complete": true, "income_sources": ["earnings", "capital"], "source_id": "my-coverage"},
+    "wash_status": {"coverage_start": "2026-10-01", "coverage_end": "2027-01-31", "source_id": "my-wash-coverage"},
+    "income": {"scope_supported": true, "source_id": "my-income"},
+    "deduction": {"method": "basic_standard", "eligible": true, "itemized_amount": null, "source_id": "my-deduction"},
+    "tax_computation": {"rate_schedule_applicable": true, "worksheet_applicable": true, "source_id": "my-worksheet"},
+    "niit": {"applicability": "not_applicable", "magi": null, "investment_income": null, "source_id": "my-niit"},
+    "credits": {"nonrefundable_eligible": "0", "source_id": "my-credits"},
+    "other_taxes": {"pre_credit": "0", "post_credit_excluding_niit": "0", "complete": true, "source_id": "my-other-taxes"}
+  }
+}

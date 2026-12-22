@@ -1,0 +1,9 @@
+ticker,dataset_group,reason,in_sec_ticker_map
+DBC,group_A,"not found in the DERA series list (scn.tsv of 2025q4, 2026q1, 2026q2, 2026q3); also absent from the SEC mutual fund ticker map (company_tickers_mf.json)",no
+DIA,etf_zip,"not found in the DERA series list (scn.tsv of 2025q4, 2026q1, 2026q2, 2026q3); also absent from the SEC mutual fund ticker map (company_tickers_mf.json)",no
+FBTC,group_A,"not found in the DERA series list (scn.tsv of 2025q4, 2026q1, 2026q2, 2026q3); also absent from the SEC mutual fund ticker map (company_tickers_mf.json)",no
+GLD,group_A,"not found in the DERA series list (scn.tsv of 2025q4, 2026q1, 2026q2, 2026q3); also absent from the SEC mutual fund ticker map (company_tickers_mf.json)",no
+IAU,group_A,"not found in the DERA series list (scn.tsv of 2025q4, 2026q1, 2026q2, 2026q3); also absent from the SEC mutual fund ticker map (company_tickers_mf.json)",no
+IBIT,group_A,"not found in the DERA series list (scn.tsv of 2025q4, 2026q1, 2026q2, 2026q3); also absent from the SEC mutual fund ticker map (company_tickers_mf.json)",no
+MDY,etf_zip,"not found in the DERA series list (scn.tsv of 2025q4, 2026q1, 2026q2, 2026q3); also absent from the SEC mutual fund ticker map (company_tickers_mf.json)",no
+SPY,etf_zip,"not found in the DERA series list (scn.tsv of 2025q4, 2026q1, 2026q2, 2026q3); also absent from the SEC mutual fund ticker map (company_tickers_mf.json)",no

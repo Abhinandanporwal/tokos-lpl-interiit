@@ -1,0 +1,30 @@
+{
+  "account_id": null,
+  "account_type": null,
+  "tax_bucket": null,
+  "owner": null,
+  "registration": null,
+  "scope": null,
+  "custodian_other_firm": null,
+  "transferable_in_kind": null,
+  "advisory_fee": {
+    "rate": null,
+    "paid_from_account_id": null
+  },
+  "plan_fee": {
+    "annual_amount": null,
+    "rate": null
+  },
+  "value": null,
+  "account_facts": {
+    "retirement": null,
+    "roth": null,
+    "annuity": null,
+    "bank": null,
+    "hsa": null,
+    "education_or_custodial": null,
+    "inherited_ira": null,
+    "equity_compensation": null
+  },
+  "holdings": null
+}

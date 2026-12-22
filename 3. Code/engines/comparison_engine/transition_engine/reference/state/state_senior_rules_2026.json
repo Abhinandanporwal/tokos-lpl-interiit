@@ -1,0 +1,573 @@
+{
+ "dataset_id": "state_senior_rules_2026",
+ "format_version": 1,
+ "law_year": 2026,
+ "note": "Built by tools/apply_senior_rules.py from TAX_DATA_FINAL/tax/ENGINE/current_values.csv. Every figure is a data row (row_id, source_id, tax_year, tier). The year of each figure is NOT 2026 law where it says so.",
+ "states": {
+  "AL": {
+   "effect": "none",
+   "evidence": {
+    "condition": "resident; additional allowance for a taxpayer aged 65 or older or blind in the state income tax computation",
+    "row_id": "E034354",
+    "source_id": "GAP-AL-ST-02-age65_or_blind_allowance_in_income_tax",
+    "tax_year": "2025",
+    "tier": "5",
+    "unit": "text",
+    "value": "none_by_law"
+   },
+   "kind": "none_by_law",
+   "needs_split": false,
+   "reading": "the state income tax grants no additional allowance, deduction, exemption or credit for age 65 or older or for blindness (the official instructions of tax year 2025)"
+  },
+  "AR": {
+   "blindness": "no_amount_in_data",
+   "credit": {
+    "condition": "per personal tax credit on line 7A: each taxpayer and spouse, plus each box (head of household, age 65 or over, deaf, blind)",
+    "row_id": "E000131",
+    "source_id": "L-B0038-V00008",
+    "tax_year": "2025",
+    "tier": "3",
+    "unit": "usd",
+    "value": "29.0"
+   },
+   "effect": "credit",
+   "kind": "credit_per_person",
+   "needs_split": true,
+   "reading": "a personal tax credit of 29 per taxpayer or spouse aged 65 or older (Form AR1000F line 7A box); the extra credit is not available when the retirement income exemption is claimed on line 18; blindness has the same 29 but is not passed",
+   "unless_retirement_claimed": true
+  },
+  "AZ": {
+   "age65_amount": {
+    "condition": "Form 140 line 38 exemption (multiplied by number of age-65 persons in box 8); exemption from Arizona AGI, not a standard-deduction addition",
+    "row_id": "E000269",
+    "source_id": "L-B0454-V00007",
+    "tax_year": "2025",
+    "tier": "3",
+    "unit": "usd",
+    "value": "2100.0"
+   },
+   "blind_amount": {
+    "condition": "Form 140 line 39 exemption (multiplied by number of blind persons in box 9); exemption from Arizona AGI, not a standard-deduction addition",
+    "row_id": "E000271",
+    "source_id": "L-B0454-V00008",
+    "tax_year": "2025",
+    "tier": "3",
+    "unit": "usd",
+    "value": "1500.0"
+   },
+   "effect": "base_reduction",
+   "kind": "separate_amounts",
+   "needs_split": true,
+   "reading": "Form 140 lines 38 and 39: an exemption from Arizona AGI of the age-65 amount for each person aged 65 and the blind amount for each blind person (a person who is both gets both)"
+  },
+  "CT": {
+   "effect": "none",
+   "evidence": {
+    "condition": "resident; additional allowance for a taxpayer aged 65 or older or blind in the state income tax computation",
+    "row_id": "E034343",
+    "source_id": "GAP-CT-ST-02-age65_or_blind_allowance_in_income_tax",
+    "tax_year": "2025",
+    "tier": "5",
+    "unit": "text",
+    "value": "none_by_law"
+   },
+   "kind": "none_by_law",
+   "needs_split": false,
+   "reading": "the state income tax grants no additional allowance, deduction, exemption or credit for age 65 or older or for blindness (the official instructions of tax year 2025)"
+  },
+  "HI": {
+   "age65_amount": {
+    "condition": "resident; additional allowance for a taxpayer aged 65 or older or blind in the state income tax computation",
+    "row_id": "E034357",
+    "source_id": "GAP-HI-ST-02-age65_only_additional_exemption",
+    "tax_year": "2025",
+    "tier": "5",
+    "unit": "usd",
+    "value": "1144"
+   },
+   "blindness": "no_amount_in_data",
+   "effect": "base_reduction",
+   "kind": "age_amount",
+   "needs_split": true,
+   "reading": "an additional exemption of 1,144 for each taxpayer or spouse aged 65 or over (Form N-11 line 6a and 6b ovals); a blind, deaf or totally disabled person may take the 7,000 disability exemption instead: not modelled"
+  },
+  "KY": {
+   "blindness": "no_amount_in_data",
+   "credit": {
+    "condition": "per individual reported on the return; undated page captured 2025-02-04; same sentence on archive captures 2023-01-31 to 2024-09-17",
+    "row_id": "E004063",
+    "source_id": "L-B0161-V00004",
+    "tax_year": "undated",
+    "tier": "3",
+    "unit": "usd",
+    "value": "40.0"
+   },
+   "effect": "credit",
+   "kind": "credit_per_person",
+   "needs_split": true,
+   "reading": "a credit per individual aged 65 or older reported on the return; the page is undated (captured 2025)"
+  },
+  "LA": {
+   "effect": "none",
+   "evidence": {
+    "condition": "resident; additional allowance for a taxpayer aged 65 or older or blind in the state income tax computation",
+    "row_id": "E034355",
+    "source_id": "GAP-LA-ST-02-age65_or_blind_allowance_in_income_tax",
+    "tax_year": "2025",
+    "tier": "3",
+    "unit": "text",
+    "value": "none_by_law"
+   },
+   "kind": "none_by_law",
+   "needs_split": false,
+   "reading": "the state income tax grants no additional allowance, deduction, exemption or credit for age 65 or older or for blindness (the official instructions of tax year 2025)"
+  },
+  "MA": {
+   "age65_amount": {
+    "condition": "per person age 65 or over before January 1, 2026 (Form 1 line 2c)",
+    "row_id": "E004261",
+    "source_id": "L-B0055-V00010",
+    "tax_year": "2025",
+    "tier": "3",
+    "unit": "usd",
+    "value": "1700.0"
+   },
+   "blind_amount": {
+    "condition": "per legally blind taxpayer or spouse (Form 1 line 2d)",
+    "row_id": "E004263",
+    "source_id": "L-B0055-V00012",
+    "tax_year": "2025",
+    "tier": "3",
+    "unit": "usd",
+    "value": "2200.0"
+   },
+   "effect": "base_reduction",
+   "kind": "separate_amounts",
+   "needs_split": true,
+   "reading": "Form 1 lines 2c and 2d: an exemption of 1,700 for each person aged 65 or older before 1 January 2026 and of 2,200 for each legally blind taxpayer or spouse (a person who is both gets both)"
+  },
+  "MT": {
+   "age65_amount": {
+    "condition": "per taxpayer aged 65+ (table label '65 and over exemption'; hub calls it a subtraction)",
+    "row_id": "E005500",
+    "source_id": "L-B0062-V00049",
+    "tax_year": "2025",
+    "tier": "3",
+    "unit": "usd",
+    "value": "5660.0"
+   },
+   "blindness": "no_amount_in_data",
+   "effect": "base_reduction",
+   "kind": "age_amount",
+   "needs_split": true,
+   "reading": "a subtraction per taxpayer aged 65 or older (the table label is \"65 and over exemption\"); the data holds no blindness amount"
+  },
+  "NC": {
+   "effect": "none",
+   "evidence": {
+    "condition": "resident; additional allowance for a taxpayer aged 65 or older or blind in the state income tax computation",
+    "row_id": "E034342",
+    "source_id": "GAP-NC-ST-02-age65_or_blind_allowance_in_income_tax",
+    "tax_year": "2025",
+    "tier": "3",
+    "unit": "text",
+    "value": "none_by_law"
+   },
+   "kind": "none_by_law",
+   "needs_split": false,
+   "reading": "the state income tax grants no additional allowance, deduction, exemption or credit for age 65 or older or for blindness (the official instructions of tax year 2025)"
+  },
+  "NM": {
+   "bands": {
+    "hoh": [
+     {
+      "amount_per_person": "8000.0",
+      "federal_agi_not_over": "30000",
+      "row_id": "E006544",
+      "source_id": "L-B0077-V00087"
+     },
+     {
+      "amount_per_person": "7000.0",
+      "federal_agi_not_over": "33000",
+      "row_id": "E006545",
+      "source_id": "L-B0077-V00090"
+     },
+     {
+      "amount_per_person": "6000.0",
+      "federal_agi_not_over": "36000",
+      "row_id": "E006546",
+      "source_id": "L-B0077-V00093"
+     },
+     {
+      "amount_per_person": "5000.0",
+      "federal_agi_not_over": "39000",
+      "row_id": "E006547",
+      "source_id": "L-B0077-V00096"
+     },
+     {
+      "amount_per_person": "4000.0",
+      "federal_agi_not_over": "42000",
+      "row_id": "E006548",
+      "source_id": "L-B0077-V00099"
+     },
+     {
+      "amount_per_person": "3000.0",
+      "federal_agi_not_over": "45000",
+      "row_id": "E006549",
+      "source_id": "L-B0077-V00102"
+     },
+     {
+      "amount_per_person": "2000.0",
+      "federal_agi_not_over": "48000",
+      "row_id": "E006550",
+      "source_id": "L-B0077-V00105"
+     },
+     {
+      "amount_per_person": "1000.0",
+      "federal_agi_not_over": "51000",
+      "row_id": "E006551",
+      "source_id": "L-B0077-V00108"
+     },
+     {
+      "amount_per_person": "0.0",
+      "federal_agi_not_over": null,
+      "row_id": "E006552",
+      "source_id": "L-B0077-V00111"
+     }
+    ],
+    "mfj": [
+     {
+      "amount_per_person": "8000.0",
+      "federal_agi_not_over": "30000",
+      "row_id": "E006553",
+      "source_id": "L-B0077-V00086"
+     },
+     {
+      "amount_per_person": "7000.0",
+      "federal_agi_not_over": "33000",
+      "row_id": "E006554",
+      "source_id": "L-B0077-V00089"
+     },
+     {
+      "amount_per_person": "6000.0",
+      "federal_agi_not_over": "36000",
+      "row_id": "E006555",
+      "source_id": "L-B0077-V00092"
+     },
+     {
+      "amount_per_person": "5000.0",
+      "federal_agi_not_over": "39000",
+      "row_id": "E006556",
+      "source_id": "L-B0077-V00095"
+     },
+     {
+      "amount_per_person": "4000.0",
+      "federal_agi_not_over": "42000",
+      "row_id": "E006557",
+      "source_id": "L-B0077-V00098"
+     },
+     {
+      "amount_per_person": "3000.0",
+      "federal_agi_not_over": "45000",
+      "row_id": "E006558",
+      "source_id": "L-B0077-V00101"
+     },
+     {
+      "amount_per_person": "2000.0",
+      "federal_agi_not_over": "48000",
+      "row_id": "E006559",
+      "source_id": "L-B0077-V00104"
+     },
+     {
+      "amount_per_person": "1000.0",
+      "federal_agi_not_over": "51000",
+      "row_id": "E006560",
+      "source_id": "L-B0077-V00107"
+     },
+     {
+      "amount_per_person": "0.0",
+      "federal_agi_not_over": null,
+      "row_id": "E006561",
+      "source_id": "L-B0077-V00110"
+     }
+    ],
+    "mfs": [
+     {
+      "amount_per_person": "8000.0",
+      "federal_agi_not_over": "15000",
+      "row_id": "E006562",
+      "source_id": "L-B0077-V00122"
+     },
+     {
+      "amount_per_person": "7000.0",
+      "federal_agi_not_over": "16500",
+      "row_id": "E006563",
+      "source_id": "L-B0077-V00123"
+     },
+     {
+      "amount_per_person": "6000.0",
+      "federal_agi_not_over": "18000",
+      "row_id": "E006564",
+      "source_id": "L-B0077-V00124"
+     },
+     {
+      "amount_per_person": "5000.0",
+      "federal_agi_not_over": "19500",
+      "row_id": "E006565",
+      "source_id": "L-B0077-V00125"
+     },
+     {
+      "amount_per_person": "4000.0",
+      "federal_agi_not_over": "21000",
+      "row_id": "E006566",
+      "source_id": "L-B0077-V00126"
+     },
+     {
+      "amount_per_person": "3000.0",
+      "federal_agi_not_over": "22500",
+      "row_id": "E006567",
+      "source_id": "L-B0077-V00127"
+     },
+     {
+      "amount_per_person": "2000.0",
+      "federal_agi_not_over": "24000",
+      "row_id": "E006568",
+      "source_id": "L-B0077-V00128"
+     },
+     {
+      "amount_per_person": "1000.0",
+      "federal_agi_not_over": "25500",
+      "row_id": "E006569",
+      "source_id": "L-B0077-V00129"
+     },
+     {
+      "amount_per_person": "0.0",
+      "federal_agi_not_over": null,
+      "row_id": "E006570",
+      "source_id": "L-B0077-V00130"
+     }
+    ],
+    "qss": [
+     {
+      "amount_per_person": "8000.0",
+      "federal_agi_not_over": "30000",
+      "row_id": "E006571",
+      "source_id": "L-B0077-V00088"
+     },
+     {
+      "amount_per_person": "7000.0",
+      "federal_agi_not_over": "33000",
+      "row_id": "E006572",
+      "source_id": "L-B0077-V00091"
+     },
+     {
+      "amount_per_person": "6000.0",
+      "federal_agi_not_over": "36000",
+      "row_id": "E006573",
+      "source_id": "L-B0077-V00094"
+     },
+     {
+      "amount_per_person": "5000.0",
+      "federal_agi_not_over": "39000",
+      "row_id": "E006574",
+      "source_id": "L-B0077-V00097"
+     },
+     {
+      "amount_per_person": "4000.0",
+      "federal_agi_not_over": "42000",
+      "row_id": "E006575",
+      "source_id": "L-B0077-V00100"
+     },
+     {
+      "amount_per_person": "3000.0",
+      "federal_agi_not_over": "45000",
+      "row_id": "E006576",
+      "source_id": "L-B0077-V00103"
+     },
+     {
+      "amount_per_person": "2000.0",
+      "federal_agi_not_over": "48000",
+      "row_id": "E006577",
+      "source_id": "L-B0077-V00106"
+     },
+     {
+      "amount_per_person": "1000.0",
+      "federal_agi_not_over": "51000",
+      "row_id": "E006578",
+      "source_id": "L-B0077-V00109"
+     },
+     {
+      "amount_per_person": "0.0",
+      "federal_agi_not_over": null,
+      "row_id": "E006579",
+      "source_id": "L-B0077-V00112"
+     }
+    ],
+    "single": [
+     {
+      "amount_per_person": "8000.0",
+      "federal_agi_not_over": "18000",
+      "row_id": "E006580",
+      "source_id": "L-B0077-V00113"
+     },
+     {
+      "amount_per_person": "7000.0",
+      "federal_agi_not_over": "19500",
+      "row_id": "E006581",
+      "source_id": "L-B0077-V00114"
+     },
+     {
+      "amount_per_person": "6000.0",
+      "federal_agi_not_over": "21000",
+      "row_id": "E006582",
+      "source_id": "L-B0077-V00115"
+     },
+     {
+      "amount_per_person": "5000.0",
+      "federal_agi_not_over": "22500",
+      "row_id": "E006583",
+      "source_id": "L-B0077-V00116"
+     },
+     {
+      "amount_per_person": "4000.0",
+      "federal_agi_not_over": "24000",
+      "row_id": "E006584",
+      "source_id": "L-B0077-V00117"
+     },
+     {
+      "amount_per_person": "3000.0",
+      "federal_agi_not_over": "25500",
+      "row_id": "E006585",
+      "source_id": "L-B0077-V00118"
+     },
+     {
+      "amount_per_person": "2000.0",
+      "federal_agi_not_over": "27000",
+      "row_id": "E006586",
+      "source_id": "L-B0077-V00119"
+     },
+     {
+      "amount_per_person": "1000.0",
+      "federal_agi_not_over": "28500",
+      "row_id": "E006587",
+      "source_id": "L-B0077-V00120"
+     },
+     {
+      "amount_per_person": "0.0",
+      "federal_agi_not_over": null,
+      "row_id": "E006588",
+      "source_id": "L-B0077-V00121"
+     }
+    ]
+   },
+   "effect": "base_reduction",
+   "income_basis": "federal_agi",
+   "kind": "banded_by_federal_agi",
+   "needs_split": false,
+   "reading": "one deduction per person aged 65 or older OR blind (a person who is both still gets one), by federal AGI band and filing-status column; above the last band nothing"
+  },
+  "NY": {
+   "effect": "none",
+   "evidence": {
+    "condition": "resident; additional allowance for a taxpayer aged 65 or older or blind in the state income tax computation",
+    "row_id": "E034344",
+    "source_id": "GAP-NY-ST-02-age65_or_blind_allowance_in_income_tax",
+    "tax_year": "2025",
+    "tier": "5",
+    "unit": "text",
+    "value": "none_by_law"
+   },
+   "kind": "none_by_law",
+   "needs_split": false,
+   "reading": "the state income tax grants no additional allowance, deduction, exemption or credit for age 65 or older or for blindness (the official instructions of tax year 2025)"
+  },
+  "OH": {
+   "blindness": "no_amount_in_data",
+   "credit": {
+    "condition": "",
+    "row_id": "E007017",
+    "source_id": "L-B0002-V00016",
+    "tax_year": "2025",
+    "tier": "3",
+    "unit": "usd",
+    "value": "50.0"
+   },
+   "effect": "credit",
+   "income_basis": "state_agi_less_exemptions",
+   "kind": "credit_per_return_with_limit",
+   "magi_limit": {
+    "condition": "MAGI less exemptions",
+    "row_id": "E006991",
+    "source_id": "L-B0002-V00017",
+    "tax_year": "2025",
+    "tier": "3",
+    "unit": "usd",
+    "value": "100000.0"
+   },
+   "needs_split": true,
+   "reading": "a credit per return when a filer is 65 or older at year end and modified AGI less exemptions is not over the limit; modified AGI is taken as the state income base (the engine holds no other)"
+  },
+  "PA": {
+   "effect": "none",
+   "evidence": {
+    "condition": "resident; additional allowance for a taxpayer aged 65 or older or blind in the state income tax computation",
+    "row_id": "E034353",
+    "source_id": "GAP-PA-ST-02-age65_or_blind_allowance_in_income_tax",
+    "tax_year": "2025",
+    "tier": "5",
+    "unit": "text",
+    "value": "none_by_law"
+   },
+   "kind": "none_by_law",
+   "needs_split": false,
+   "reading": "the state income tax grants no additional allowance, deduction, exemption or credit for age 65 or older or for blindness (the official instructions of tax year 2025)"
+  },
+  "RI": {
+   "effect": "none",
+   "evidence": {
+    "condition": "resident; additional allowance for a taxpayer aged 65 or older or blind in the state income tax computation",
+    "row_id": "E034356",
+    "source_id": "GAP-RI-ST-02-age65_or_blind_allowance_in_income_tax",
+    "tax_year": "2025",
+    "tier": "5",
+    "unit": "text",
+    "value": "none_by_law"
+   },
+   "kind": "none_by_law",
+   "needs_split": false,
+   "reading": "the state income tax grants no additional allowance, deduction, exemption or credit for age 65 or older or for blindness (the official instructions of tax year 2025)"
+  },
+  "SC": {
+   "age65_amount": {
+    "condition": "per taxpayer age 65 or older (line q-1, q-2); reduced by IRA deduction (p-1, p-2) and military retirement deduction (p-4, p-5)",
+    "row_id": "E008835",
+    "source_id": "L-B0084-V00008",
+    "tax_year": "2025",
+    "tier": "3",
+    "unit": "usd",
+    "value": "15000.0"
+   },
+   "blindness": "no_amount_in_data",
+   "effect": "base_reduction",
+   "kind": "age_amount_reduced_by_retirement_deduction",
+   "needs_split": true,
+   "reading": "a deduction per taxpayer aged 65 or older, REDUCED by the retirement-income deductions the same taxpayer claims (IRA, military): the two together never exceed the amount"
+  },
+  "WV": {
+   "age65_amount": {
+    "condition": "taxpayers at least 65 or certified permanently and totally disabled; per taxpayer; Schedule M senior citizen deduction (quote is the 2024 age-65 modification pa",
+    "row_id": "E009923",
+    "source_id": "L-B0200-V00106",
+    "tax_year": "2024",
+    "tier": "3",
+    "unit": "usd",
+    "value": "8000.0"
+   },
+   "blindness": "no_amount_in_data",
+   "effect": "base_reduction",
+   "kind": "age_amount_capped_by_income",
+   "needs_split": true,
+   "reading": "a deduction of up to the cap per taxpayer aged 65 or older (or certified disabled), never more than the income there is to deduct from; the cap year is 2024"
+  }
+ }
+}

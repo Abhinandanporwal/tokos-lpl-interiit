@@ -1,0 +1,135 @@
+{
+ "year_basis": 2025,
+ "std": {
+  "single": 3605,
+  "mfj": 8240,
+  "hoh": 6180.0
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 9160,
+  "mfj": 18320,
+  "dependent": 2320
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 700,
+  "per_person_single": 850
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "taxable",
+  "ira": "taxable",
+  "tiers": [],
+  "covers": [],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-KS-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "std": [
+   "https://www.ksrevenue.gov/pdf/ip25.pdf (2025: $3,605 / $8,240; exemption $9,160 / $18,320; $2,320 per dependent; rates 5.2% / 5.58% over $23,000 / $46,000)"
+  ],
+  "ss": [
+   "https://www.ksrevenue.gov/taxnotices/notice24-08.pdf (SB 1: SS subtraction for all taxpayers from 2024)"
+  ],
+  "age65": [
+   "data ST-02 2026 loop: additional standard deduction 65+ $850 (single/hoh), $700 (married)"
+  ],
+  "std_hoh": [
+   "data L-B0475-V00006 (2026)"
+  ]
+ },
+ "unverified": [],
+ "notes": [
+  "KPERS and federal pensions are exempt; private pensions and IRAs are taxable."
+ ],
+ "state": "KS",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.052000000000000005
+   ],
+   [
+    23000.0,
+    0.0558
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.052000000000000005
+   ],
+   [
+    46000.0,
+    0.0558
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.052000000000000005
+   ],
+   [
+    23000.0,
+    0.0558
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-KS-2026-ordinary_income-single-01-bracket_rate",
+    "T-brackets-BR-KS-2026-ordinary_income-single-01-bracket_lower",
+    "T-brackets-BR-KS-2026-ordinary_income-single-02-bracket_rate",
+    "T-brackets-BR-KS-2026-ordinary_income-single-02-bracket_lower"
+   ],
+   "notes": []
+  },
+  "mfj": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-KS-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+    "T-brackets-BR-KS-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+    "T-brackets-BR-KS-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+    "T-brackets-BR-KS-2026-ordinary_income-married_filing_jointly-02-bracket_lower"
+   ],
+   "notes": []
+  },
+  "hoh": {
+   "source": "no hoh schedule in data: single schedule used (conservative)"
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": [
+  {
+   "state": "KS",
+   "fs": "hoh",
+   "check": "hoh brackets",
+   "result": "FALLBACK",
+   "detail": "no hoh schedule in data: single schedule used (conservative)"
+  }
+ ]
+}

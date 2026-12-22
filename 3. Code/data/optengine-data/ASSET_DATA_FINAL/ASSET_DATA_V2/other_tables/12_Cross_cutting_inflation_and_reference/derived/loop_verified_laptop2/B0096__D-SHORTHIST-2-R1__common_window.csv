@@ -1,0 +1,10 @@
+product_id,first_date_available,inception_date,note,source_sha256,source_class,tier,licence_url,redistribution,retrieved_on
+SGOV,2020-05-26,2020-05-26,"Fund Inception
+May 26, 2020",96f8c0952ab92af28b8b6032d59dc0de638eeda2b3f396dea0f2d2fb8b0ade17;d78ea8ef8e665ed38d45710621bdfcb87ddfb873c8743759f9ea1eeb4dc56f96,S2,B,unknown,no,2026-11-10
+IBIT,2024-01-05,2024-01-05,Fund Inception | 01/05/2024,215e063a098977e0b313b16251199615edfc34fc8db3ef58e6c010ed23391468;5f622b45c5ddfe5baac0cef86e1d8735d19bbf5d6532077c807b332767ad511e,S2,B,unknown,no,2026-11-10
+FNBGX,2017-10-10,,,d65475ac92f377accb23f6f585349fb4df13180a088c2a30b5b1e62da8eadbed,S3,B,unknown,unknown,2026-11-10
+FUAMX,2017-10-10,,,6f531ca5cef93f003559ceeb1a6ee4491ccf21cf8dee06ca38b122bd490849c3,S3,B,unknown,unknown,2026-11-10
+SWAGX,2017-02-23,,,507c039d151636a5b2232a22f47941ff37663b65831b4342d534d4ec6c633ca3,S3,B,unknown,unknown,2026-11-10
+BTCUSDT,2019-03-08,,,0dd4b607243f32de71ea5a82d5ae8fd54ba3b92922ebbd212f3f9e92a5815df9,S2,B,unknown,unknown,2026-11-10
+ETHUSDT,2019-03-08,,,0a7ed6634dd1e0d4e46b6da39f5f284c7ed68ba4ddc6555c9f7052783ab8bc43,S2,B,unknown,unknown,2026-11-10
+USDT,2019-03-08,,,3635001b4de20337a0d664d3e5dbe72447519e46c65758583d452c0817d66c95,S3,B,unknown,unknown,2026-11-10

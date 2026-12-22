@@ -1,0 +1,97 @@
+state,fs,check,result,detail
+AL,all,unverified fields,2,"std.phase (AGI band and minimum from the chart, not read); fed_tax_deduction"
+AK,all,unverified fields,0,
+AZ,hoh,bracket year,OLDER,newest valid schedule is 2025 (loop)
+AZ,all,unverified fields,1,std 2026 (2025 value used)
+AR,hoh,hoh brackets,FALLBACK,hoh schedule in data is 2021: single schedule of a newer year used
+AR,all,unverified fields,0,
+CA,all,unverified fields,1,exemption-credit AGI phase-out (not modelled)
+CO,hoh,bracket year,OLDER,newest valid schedule is 2025 (loop)
+CO,all,unverified fields,1,"high-income deduction add-back (AGI > $300,000) not modelled"
+CT,hoh,bracket year,OLDER,newest valid schedule is 2025 (loop)
+CT,hoh,golden base tax,pass,6 rows
+CT,all,unverified fields,2,"personal.phaseout band (Table A thresholds read from data labels, not the table); personal tax credit (Table E) and benefit recapture not modelled"
+DE,hoh,hoh brackets,FALLBACK,hoh schedule in data is 2021: single schedule of a newer year used
+DE,all,unverified fields,1,brackets: newest schedule in data is 2021 (rates unchanged since 2014 per data)
+DC,all,unverified fields,1,"2026 standard deduction (2025 value used; data shows 16,100/32,200 from a 2026 estimate worksheet that predates decoupling)"
+FL,all,unverified fields,0,
+GA,all,unverified fields,0,
+HI,hoh,bracket year,OLDER,newest valid schedule is 2025 (loop)
+HI,single,std vs data,DIFFERS,"curated 8000 vs data 4400.0 (T-allowances-ALW-HI-2026-single-standard_deduction-standard_deduction, 2026)"
+HI,mfj,std vs data,DIFFERS,"curated 16000 vs data 8800.0 (T-allowances-ALW-HI-2026-married_filing_jointly-standard_deduction-standard_deduction, 2026)"
+HI,all,unverified fields,1,ss
+ID,hoh,bracket year,OLDER,newest valid schedule is 2025 (loop)
+ID,all,unverified fields,0,
+IL,hoh,bracket year,OLDER,newest valid schedule is 2025 (loop)
+IL,all,unverified fields,1,"muni (Illinois taxes most municipal interest, incl. most Illinois issuers; only specific issues exempt)"
+IN,all,unverified fields,0,
+IA,all,unverified fields,1,2026 rate (from compiled brackets)
+KS,hoh,hoh brackets,FALLBACK,no hoh schedule in data: single schedule used (conservative)
+KS,all,unverified fields,0,
+KY,all,unverified fields,1,"local: occupational license taxes have no rate data (0 used, flagged)"
+LA,all,unverified fields,0,
+ME,single,golden base tax,pass,2 rows
+ME,mfj,golden base tax,pass,2 rows
+ME,hoh,golden base tax,pass,2 rows
+ME,all,unverified fields,2,"deduction/exemption phase-outs above $100,000 single income not modelled; 2026 standard deduction (2025 value $15,000 / $30,000 used)"
+MD,single,source conflict,INFO,"kept loop; other: [[0.0, 0.02], [1000.0, 0.03], [2000.0, 0.04], [3000.0, 0.0475], [100000.0, 0.05], [125000.0, 0.0525], [150000.0, 0.055], [250000.0, 0.0575], [500000.0, 0.0625], [1000000.0, 0.065]]"
+MD,mfj,source conflict,INFO,"kept loop; other: [[0.0, 0.02], [1000.0, 0.03], [2000.0, 0.04], [3000.0, 0.0475], [150000.0, 0.05], [175000.0, 0.0525], [225000.0, 0.055], [300000.0, 0.0575], [600000.0, 0.0625], [1200000.0, 0.065]]"
+MD,all,unverified fields,0,
+MA,single,override vs compiled 2026,DIFFERS,"override [[0, 0.05]] vs data tax_team [[0.0, 0.05], [1083150.0, 0.09]]"
+MA,mfj,override vs compiled 2026,DIFFERS,"override [[0, 0.05]] vs data tax_team [[0.0, 0.05], [1083150.0, 0.09]]"
+MA,all,unverified fields,1,surtax threshold 2026 (2025 value used)
+MI,hoh,hoh brackets,FALLBACK,hoh schedule in data is 2021: single schedule of a newer year used
+MI,all,unverified fields,1,2026 CPI update of the limit (2025 value used)
+MN,single,source conflict,INFO,"kept loop; other: [[0.0, 0.0535], [33310.0, 0.068], [109430.0, 0.0785], [203150.0, 0.09849999999999999]]"
+MN,mfj,source conflict,INFO,"kept loop; other: [[0.0, 0.0535], [48700.0, 0.068], [193480.0, 0.0785], [337930.0, 0.09849999999999999]]"
+MN,all,unverified fields,4,"1% net investment income tax over $1M (not re-read); 65+ add-on 2026 (2025 values); SS thresholds 2026 (2025 values); standard deduction limitation above AGI $238,950 not modelled"
+MS,all,unverified fields,0,
+MO,hoh,hoh brackets,FALLBACK,hoh schedule in data is 2024: single schedule of a newer year used
+MO,all,unverified fields,2,"private pension exemption ($6,000, income-limited) not modelled: taxable; federal tax deduction percentages by AGI"
+MT,all,unverified fields,1,SS taxed as federal (follows federal taxable income start)
+NE,all,unverified fields,1,65+ additional deduction not modelled
+NV,all,unverified fields,0,
+NH,all,unverified fields,0,
+NJ,hoh,hoh brackets,FALLBACK,no hoh schedule in data: single schedule used (conservative)
+NJ,all,unverified fields,1,unclaimed-exclusion (ORIE) not modelled
+NM,hoh,hoh brackets,FALLBACK,hoh schedule in data is 2021: single schedule of a newer year used
+NM,all,unverified fields,3,"65+ exemption income bands (modelled as all-or-nothing at $28,500 / $51,000 AGI); capital gains deduction after the 2025 change (modelled as $2,500 flat); low/middle-income exemption not modelled"
+NY,hoh,bracket year,OLDER,newest valid schedule is 2025 (loop)
+NY,hoh,golden base tax,pass,8 rows
+NY,all,unverified fields,0,
+NC,all,unverified fields,0,
+ND,single,golden base tax,pass,3 rows
+ND,single,source conflict,INFO,"kept loop; other: [[0.0, 0.0], [48475.0, 0.0195], [244825.0, 0.025]]"
+ND,mfj,golden base tax,pass,3 rows
+ND,mfj,source conflict,INFO,"kept loop; other: [[0.0, 0.0], [80975.0, 0.0195], [298075.0, 0.025]]"
+ND,hoh,golden base tax,pass,3 rows
+ND,all,unverified fields,1,2026 bracket indexing (compiled schedule used)
+OH,all,unverified fields,2,retirement income credit table; school district tax not applied by default (only some districts levy it)
+OK,all,unverified fields,0,
+OR,hoh,hoh brackets,FALLBACK,no hoh schedule in data: single schedule used (conservative)
+OR,all,unverified fields,2,"65+ additional deduction ($1,250 / $1,000); retirement income credit (low income only) not modelled"
+PA,all,unverified fields,1,losses cannot offset across PA income classes (not modelled)
+RI,hoh,hoh brackets,FALLBACK,no hoh schedule in data: single schedule used (conservative)
+RI,all,unverified fields,3,IRA distributions counted in the pension modification; full retirement age modelled as 67; 2026 AGI thresholds (2025 values)
+SC,all,unverified fields,2,SCIAD reduction by federal AGI (amounts not read); 44% LTCG deduction after Act 110 (pre-2026 rule kept)
+SD,all,unverified fields,0,
+TN,all,unverified fields,0,
+TX,all,unverified fields,0,
+UT,single,std vs data,DIFFERS,"curated 0 vs data 15750.0 (L-B0088-V00011, 2025)"
+UT,mfj,std vs data,DIFFERS,"curated 0 vs data 31500.0 (L-B0088-V00013, 2025)"
+UT,all,unverified fields,3,"taxpayer credit base modelled as 6% of the federal standard deduction (personal exemption part for dependents omitted); SS credit phase rate 2.5%; retirement credit ($450, 65+) not modelled"
+VT,hoh,bracket year,OLDER,newest valid schedule is 2025 (loop)
+VT,hoh,golden base tax,pass,5 rows
+VT,all,unverified fields,0,
+VA,hoh,hoh brackets,FALLBACK,no hoh schedule in data: single schedule used (conservative)
+VA,all,unverified fields,0,
+WA,all,unverified fields,0,
+WV,single,golden base tax,pass,4 rows
+WV,single,source conflict,INFO,"kept loop; other: [[0.0, 0.0222], [10000.0, 0.0296], [25000.0, 0.0333], [40000.0, 0.0444], [60000.0, 0.0482]]"
+WV,mfj,golden base tax,pass,4 rows
+WV,mfj,source conflict,INFO,"kept loop; other: [[0.0, 0.0222], [10000.0, 0.0296], [25000.0, 0.0333], [40000.0, 0.0444], [60000.0, 0.0482]]"
+WV,hoh,golden base tax,pass,4 rows
+WV,all,unverified fields,1,"personal exemption $2,000 (not re-read)"
+WI,hoh,bracket year,OLDER,newest valid schedule is 2025 (loop)
+WI,all,unverified fields,2,standard deduction modelled at its maximum (sliding-scale phase-out not modelled); muni: most Wisconsin municipal interest is taxable
+WY,all,unverified fields,0,

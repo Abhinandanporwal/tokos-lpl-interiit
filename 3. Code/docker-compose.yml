@@ -1,0 +1,59 @@
+# One service, because the web app is a folder of files that the API serves.
+#
+# The engines, the pipeline and the data are in this folder and are mounted
+# read-only; nothing else needs setting up:
+#
+#   ./engines                          optimiser_transition_engine, retirement_engine,
+#                                      comparison_engine, backtest_engine, tax_engine
+#   ./pipeline                         the end-to-end pipeline (the backend's only engine route)
+#   ./data/optengine-data              the five data packages in the layout the engines read
+#   ./data/annuity                     synthetic annuity and longevity tables
+#
+#   docker compose up --build          then open http://localhost:8000
+#
+# ENGINES_DIR, PIPELINE_DIR, DATA_DIR and ANNUITY_DIR override these paths.
+
+services:
+  tokos:
+    build:
+      context: .
+      # `web-only` instead for a deployment that never starts a run: it skips
+      # ~700 MB of solver wheels.
+      target: runtime
+    image: tokos-transition:latest
+    ports:
+      - "8000:8000"
+    volumes:
+      # Read-only on purpose. The engines are a released artifact; nothing
+      # here may write to them, and a container that cannot modify them cannot
+      # be the thing that broke the release.
+      - ${ENGINES_DIR:-./engines}:/engines:ro
+      - ${PIPELINE_DIR:-./pipeline}:/pipeline:ro
+      - ${DATA_DIR:-./data/optengine-data}:/data/optengine-data:ro
+      - ${ANNUITY_DIR:-./data/annuity}:/data/annuity:ro
+      # The runs. A named volume rather than a bind mount so the container's
+      # own uid owns it without anyone chowning a host folder.
+      - jobs:/srv/jobs
+    environment:
+      # Unset means open. Set it before this is reachable from anywhere but
+      # localhost: there is no other authentication in front of /v1, and the
+      # runs behind it are client portfolios.
+      API_KEY: ${API_KEY:-}
+      # A client takes 3-20 minutes; these are the measured worst cases, not
+      # guesses. Lower them and a slow client is reported as a failure.
+      SLOW_MAX_SECONDS: ${SLOW_MAX_SECONDS:-3600}
+      COMPARISON_MAX_SECONDS: ${COMPARISON_MAX_SECONDS:-5400}
+      PROJECTION_MAX_SECONDS: ${PROJECTION_MAX_SECONDS:-9000}
+      # 100 is the project owner's decision, not a default: a run is minutes
+      # instead of an hour, at a standard error of 2-3 points on p(success).
+      # Raise it when a result is being prepared rather than exercised.
+      PROJECTION_PATHS: ${PROJECTION_PATHS:-100}
+      COMPARISON_PATHS: ${COMPARISON_PATHS:-100}
+    # The optimiser and the projection fan out over workers (8 by default) and
+    # the engines are memory-hungry; a default 2 GB Docker Desktop VM will OOM
+    # part-way through a run and report it as a crash.
+    shm_size: "1gb"
+    restart: unless-stopped
+
+volumes:
+  jobs:

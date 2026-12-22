@@ -1,0 +1,48 @@
+{
+  "_note": "LOCKS = the values YOU expect, worked by hand (this file holds the author's hand-worked numbers for the unedited case; see WORKSHEET.md). null = not locked. The string NULL = must be empty/null. Change a lock only when you re-do the arithmetic.",
+  "tolerance": "0",
+  "stages": {
+    "opening_lots": {
+      "AAA-1": {"units": "100", "basis": "5000", "acquisition_date": "2023-03-15"},
+      "AAA-2": {"units": "100", "basis": "8000", "acquisition_date": "2026-02-10"},
+      "BBB-1": {"units": "60", "basis": "6000", "acquisition_date": "2025-01-10"}
+    },
+    "sales": {
+      "S1:AAA-1": {"units": "100", "allocated_basis": "5000", "net_proceeds": "11980", "gain": "6980", "term": "long_term", "disallowed_loss": "0", "adjusted_gain": "6980", "wash_status": "not_applicable_no_loss"},
+      "S1:AAA-2": {"units": "50", "allocated_basis": "4000", "net_proceeds": "5990", "gain": "1990", "term": "short_term", "disallowed_loss": "0", "adjusted_gain": "1990", "wash_status": "not_applicable_no_loss"},
+      "S2:BBB-1": {"units": "60", "allocated_basis": "6000", "net_proceeds": "4200", "gain": "-1800", "term": "long_term", "disallowed_loss": "900", "adjusted_gain": "-900", "wash_status": "final_adjusted"},
+      "S3:BBB-2": {"units": "20", "allocated_basis": "1600", "net_proceeds": "1300", "gain": "-300", "term": "long_term", "disallowed_loss": "0", "adjusted_gain": "-300", "wash_status": "final_no_wash"}
+    },
+    "income": {
+      "D1:qualified_dividend": {"amount": "400", "income_inclusion_amount": "400"},
+      "D1:ordinary_dividend": {"amount": "150", "income_inclusion_amount": "150"},
+      "N1:ordinary": {"amount": "2000", "income_inclusion_amount": "2000"},
+      "I1:ordinary": {"amount": "4000", "income_inclusion_amount": "4000"}
+    },
+    "account_states": {
+      "ANN1": {"investment_in_contract": "12000"},
+      "me": {"ira_basis_after": "9000", "pro_rata_ratio": "0.2"}
+    },
+    "remaining_lots": {
+      "AAA-2": {"units": "50", "basis": "4000"},
+      "BBB-2": {"units": "10", "basis": "800", "holding_start": "2025-01-10"}
+    },
+    "tax_facts": {
+      "income": {"noncapital_income": "106550", "qualified_dividends": "400", "adjustments": "0"},
+      "prior_carryovers": {"short": "0", "long": "0"},
+      "capital_event:S1:AAA-1": {"character": "long_term", "adjusted_gain": "6980"},
+      "capital_event:S1:AAA-2": {"character": "short_term", "adjusted_gain": "1990"},
+      "capital_event:S2:BBB-1": {"character": "long_term", "adjusted_gain": "-900"},
+      "capital_event:S3:BBB-2": {"character": "long_term", "adjusted_gain": "-300"}
+    },
+    "netting": {
+      "all": {"short_net": "1990", "long_net": "5780", "net_capital": "7770", "preferential_gain": "5780", "ordinary_gain": "1990", "loss_deduction": "0", "carryover_short": "0", "carryover_long": "0"}
+    },
+    "tax": {
+      "all": {"adjusted_gross_income": "114320", "deduction": "16100", "taxable_income": "98220", "ordinary_taxable_income": "92040", "preferential_taxable_income": "6180", "regular_tax": "15887.80", "niit": "0", "nonrefundable_credits_used": "0", "bounded_federal_tax": "15887.80"}
+    },
+    "outcome": {
+      "all": {"status": "provisional", "ledger_status": "processed", "ledger_finality": "final", "blocking_issue_codes": []}
+    }
+  }
+}

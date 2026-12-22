@@ -1,0 +1,64 @@
+{
+ "income_tax": false,
+ "year_basis": 2026,
+ "std": {
+  "single": 0,
+  "mfj": 0,
+  "hoh": 0
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 0,
+  "mfj": 0,
+  "dependent": 0
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 0
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "exempt",
+  "ira": "exempt",
+  "tiers": [],
+  "covers": [],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "exempt"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": false,
+  "provenance": {
+   "in_state": "T-investment_tax_rules-INV-FL-2026-municipal_bond_in_state-taxable_fraction",
+   "out_state": "T-investment_tax_rules-INV-FL-2026-municipal_bond_out_of_state-taxable_fraction",
+   "treasury": "T-investment_tax_rules-INV-FL-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "income_tax": [
+   "data ST-01 individual_income_tax_applicable=false (no state individual income tax)"
+  ]
+ },
+ "unverified": [],
+ "notes": [],
+ "state": "FL",
+ "tax_year": 2026,
+ "brackets": {
+  "single": [],
+  "mfj": [],
+  "hoh": []
+ },
+ "bracket_provenance": {},
+ "treasury_taxable": false,
+ "build_flags": []
+}

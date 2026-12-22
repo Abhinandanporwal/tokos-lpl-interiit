@@ -1,0 +1,121 @@
+{
+ "run_id": "r_9ed8ff5f86cc783a",
+ "verdict": "full",
+ "target_label": "A5 glide S15 to 30%",
+ "feasible": true,
+ "no_feasible_candidate": false,
+ "p_success_current": null,
+ "p_success_recommended": null,
+ "delta_pts": null,
+ "standard_errors": null,
+ "net_benefit": {
+  "value": "1382.77",
+  "basis": "usd_nominal",
+  "tier": 6,
+  "caveat": null,
+  "source_ref": null
+ },
+ "cost_to_switch": {
+  "value": "142.77",
+  "basis": "usd_nominal",
+  "tier": 3,
+  "caveat": null,
+  "source_ref": null
+ },
+ "reasons": [
+  {
+   "code": "scoring.rule",
+   "params": {
+    "rule": "v2",
+    "horizon_years": 10.0
+   }
+  }
+ ],
+ "recommended_id": "D01",
+ "recommended_label": "Benchmark 1/N",
+ "recommended_verdict": "switch",
+ "recommended_source": "decider",
+ "recommended_reason": "Benchmark 1/N is no worse than the current portfolio on any measured criterion beyond the noise, and better on at least one",
+ "recommended_confidence": "MEDIUM",
+ "recommendation_differs_from_optimiser": true,
+ "recommended_better_on": [
+  "funded",
+  "curve",
+  "unfunded",
+  "tax_costs"
+ ],
+ "recommended_worse_on": [],
+ "final_portfolio": {
+  "kind": "proposed",
+  "total_value": 939638,
+  "sleeves_before": {
+   "balanced_target_date": 0.0288,
+   "bank_deposit_cd": 0.2362,
+   "bonds_nominal": 0.0595,
+   "international_equity": 0.0945,
+   "real_estate_listed": 0.0031,
+   "us_growth_nasdaq": 0.0517,
+   "us_large_cap": 0.333,
+   "us_total_mid_small": 0.1933
+  },
+  "sleeves_after": {
+   "balanced_target_date": 0.0338,
+   "bank_deposit_cd": 0.2397,
+   "bonds_nominal": 0.0544,
+   "gold_and_commodities": 0.0411,
+   "international_equity": 0.1637,
+   "real_estate_listed": 0.0031,
+   "us_growth_nasdaq": 0.0476,
+   "us_large_cap": 0.1937,
+   "us_total_mid_small": 0.2229
+  },
+  "accounts": [
+   {
+    "label": "Bank Deposit",
+    "owner": "Joint",
+    "value_before": 222576
+   },
+   {
+    "label": "Taxable Brokerage",
+    "owner": "Joint",
+    "value_before": 200777
+   },
+   {
+    "label": "Rollover Ira",
+    "owner": "Primary",
+    "value_before": 33619.42
+   },
+   {
+    "label": "Roth Ira",
+    "owner": "Primary",
+    "value_before": 5395.06
+   },
+   {
+    "label": "Plan 401K Traditional",
+    "owner": "Primary",
+    "value_before": 321852.28
+   },
+   {
+    "label": "Traditional Ira",
+    "owner": "Spouse",
+    "value_before": 27147.72
+   },
+   {
+    "label": "Roth Ira",
+    "owner": "Spouse",
+    "value_before": 14148.8
+   },
+   {
+    "label": "Plan 401K Traditional",
+    "owner": "Spouse",
+    "value_before": 105285.95
+   },
+   {
+    "label": "Plan 401K Roth",
+    "owner": "Spouse",
+    "value_before": 8835.77
+   }
+  ],
+  "trades": []
+ }
+}

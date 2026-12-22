@@ -1,0 +1,390 @@
+<title>Back-test Engine Blueprint</title>
+<meta name="an AI assistant:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,600&display=swap">
+<style>
+/* Layout: one reading column with a sticky section index on wide screens; tables and diagrams scroll in their own boxes */
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --ink:#18212f; --muted:#5a6578; --line:#dde2ea;
+  --accent:#1f6f5c; --accent-soft:#e3f1ec; --hold:#b4661a; --hold-soft:#fbeedd; --stress:#a63d40; --stress-soft:#f7e3e3;
+  --code-bg:#eef1f5;
+  --f-display:"Fraunces", Georgia, serif;
+  --f-body:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono:"IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#11161e; --panel:#171e28; --ink:#e4e8ef; --muted:#9aa5b6; --line:#2a3342;
+  --accent:#5cc3a6; --accent-soft:#16302a; --hold:#e2a05a; --hold-soft:#33261a; --stress:#e07a7c; --stress-soft:#36201f;
+  --code-bg:#1d2532; color-scheme:dark }}
+:root[data-theme="dark"]{
+  --bg:#11161e; --panel:#171e28; --ink:#e4e8ef; --muted:#9aa5b6; --line:#2a3342;
+  --accent:#5cc3a6; --accent-soft:#16302a; --hold:#e2a05a; --hold-soft:#33261a; --stress:#e07a7c; --stress-soft:#36201f;
+  --code-bg:#1d2532; color-scheme:dark }
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15.5px;line-height:1.6;margin:0;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 80px}
+.wrap{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:190px minmax(0,1fr);gap:48px}
+nav.toc{position:sticky;top:calc(24px + env(safe-area-inset-top,0px));align-self:start;font-size:13px}
+nav.toc a{display:block;color:var(--muted);text-decoration:none;padding:4px 0 4px 12px;border-left:2px solid var(--line)}
+nav.toc a:hover,nav.toc a:focus-visible{color:var(--accent);border-left-color:var(--accent);outline:none}
+main{min-width:0}
+header{margin-bottom:36px}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h1{font-family:var(--f-display);font-size:clamp(30px,5vw,44px);line-height:1.1;margin:8px 0 14px;text-wrap:balance}
+h2{font-family:var(--f-display);font-size:25px;margin:56px 0 10px;text-wrap:balance}
+h3{font-size:16px;margin:22px 0 6px}
+p{max-width:68ch;margin:0 0 12px}
+.lede{font-size:18px;max-width:62ch}
+.muted{color:var(--muted)}
+.plain{font-size:16.5px;max-width:64ch;border-left:3px solid var(--line);padding-left:14px;color:var(--ink)}
+code,.mono{font-family:var(--f-mono);font-size:.88em;background:var(--code-bg);padding:1px 5px;border-radius:4px}
+.not-do{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{font-size:13px;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:3px 12px;color:var(--muted)}
+.chip b{color:var(--ink);font-weight:500}
+.scroll{overflow-x:auto;margin:14px 0;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}
+th,td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--line)}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;background:var(--code-bg)}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600}
+td.num{font-family:var(--f-mono);white-space:nowrap}
+ol.steps{list-style:none;padding:0;margin:14px 0;display:grid;gap:10px;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+ol.steps li::before{content:counter(s);font-family:var(--f-mono);font-weight:500;color:var(--accent);background:var(--accent-soft);border-radius:6px;height:28px;display:grid;place-items:center}
+ol.steps b{display:block}
+.callout{border-left:3px solid var(--accent);background:var(--accent-soft);padding:12px 16px;border-radius:0 8px 8px 0;margin:16px 0;max-width:72ch}
+.callout.hold{border-color:var(--hold);background:var(--hold-soft)}
+.callout b.t{display:block;margin-bottom:2px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;min-width:0}
+.card h3{margin-top:0}
+.card ul{margin:0;padding-left:18px}
+.card p:last-child{margin-bottom:0}
+.example{font-family:var(--f-mono);font-size:13.5px;line-height:1.75;background:var(--code-bg);border-radius:8px;padding:12px 14px;margin:10px 0;overflow-x:auto;white-space:pre}
+.svgbox svg{display:block;width:100%;height:auto}
+.flow svg{min-width:760px}
+.timeline svg{min-width:720px}
+ul.tight{padding-left:20px;max-width:72ch}
+ul.tight li{margin:5px 0}
+footer{margin-top:64px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+@media (max-width:860px){.wrap{grid-template-columns:minmax(0,1fr)}nav.toc{display:none}.grid2{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<div class="wrap">
+<nav class="toc" aria-label="Sections">
+  <a href="#big">The big picture</a>
+  <a href="#read">1 · Read the client</a>
+  <a href="#months">2 · Pick the months</a>
+  <a href="#replay">3 · Replay</a>
+  <a href="#tax">4 · Tax</a>
+  <a href="#check">5 · Tax check</a>
+  <a href="#score">6 · Score</a>
+  <a href="#compare">7 · CI vs PI</a>
+  <a href="#wf">8 · Walk-forward</a>
+  <a href="#fast">Fast and full</a>
+  <a href="#tests">How we know</a>
+  <a href="#limits">Limits &amp; questions</a>
+  <a href="#status">Build status</a>
+</nav>
+
+<main>
+<header>
+  <div class="eyebrow">LPL transition pipeline · how the back-test works · v0.3 · 17 Nov 2026</div>
+  <h1>Back-test engine</h1>
+  <p class="lede">You give it a client's portfolio. It asks: <b>"if this client had held exactly this for the last ten years, what would they have ended up with, after fees and after tax?"</b> Then it does the same for the proposed portfolio and puts the two side by side.</p>
+  <p class="muted">Data: our own bundle, Dec 2016 to Oct 2026 (119 months, 766 products). Nothing is fetched from outside and nothing is made up.</p>
+  <div class="not-do">
+    <span class="chip">Cost of switching → <b>transition engine</b></span>
+    <span class="chip">Choosing the PI → <b>optimiser</b></span>
+    <span class="chip">The future → <b>projection engine</b></span>
+  </div>
+</header>
+
+<section id="big">
+<h2>The big picture</h2>
+<p class="plain">Think of it as a time machine for one portfolio. Put the money in at the start, let each month's real market returns happen to it, take out fees and tax as they fall due, and see what is left.</p>
+<div class="scroll svgbox flow">
+<svg viewBox="0 0 1000 190" role="img" aria-label="Flow: read the client, pick the months, replay month by month, charge tax, score, then compare and report">
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+  <g font-family="IBM Plex Sans, system-ui, sans-serif">
+    <g>
+      <rect x="10" y="40" width="140" height="84" rx="10" fill="var(--panel)" stroke="var(--line)"/>
+      <text x="80" y="70" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)">1 · Read</text>
+      <text x="80" y="92" text-anchor="middle" font-size="12" fill="var(--muted)">portfolio +</text>
+      <text x="80" y="108" text-anchor="middle" font-size="12" fill="var(--muted)">household</text>
+    </g>
+    <line x1="150" y1="82" x2="178" y2="82" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ar)"/>
+    <g>
+      <rect x="180" y="40" width="140" height="84" rx="10" fill="var(--panel)" stroke="var(--line)"/>
+      <text x="250" y="70" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)">2 · Months</text>
+      <text x="250" y="92" text-anchor="middle" font-size="12" fill="var(--muted)">which stretches</text>
+      <text x="250" y="108" text-anchor="middle" font-size="12" fill="var(--muted)">of history</text>
+    </g>
+    <line x1="320" y1="82" x2="348" y2="82" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ar)"/>
+    <g>
+      <rect x="350" y="40" width="140" height="84" rx="10" fill="var(--accent-soft)" stroke="var(--accent)"/>
+      <text x="420" y="70" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)">3 · Replay</text>
+      <text x="420" y="92" text-anchor="middle" font-size="12" fill="var(--muted)">month by month,</text>
+      <text x="420" y="108" text-anchor="middle" font-size="12" fill="var(--muted)">fees, rebalancing</text>
+    </g>
+    <line x1="490" y1="82" x2="518" y2="82" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ar)"/>
+    <g>
+      <rect x="520" y="40" width="140" height="84" rx="10" fill="var(--accent-soft)" stroke="var(--accent)"/>
+      <text x="590" y="70" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)">4 · Tax</text>
+      <text x="590" y="92" text-anchor="middle" font-size="12" fill="var(--muted)">each year, on top</text>
+      <text x="590" y="108" text-anchor="middle" font-size="12" fill="var(--muted)">of real income</text>
+    </g>
+    <line x1="660" y1="82" x2="688" y2="82" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ar)"/>
+    <g>
+      <rect x="690" y="40" width="140" height="84" rx="10" fill="var(--panel)" stroke="var(--line)"/>
+      <text x="760" y="70" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)">6 · Score</text>
+      <text x="760" y="92" text-anchor="middle" font-size="12" fill="var(--muted)">return, risk,</text>
+      <text x="760" y="108" text-anchor="middle" font-size="12" fill="var(--muted)">money lost to costs</text>
+    </g>
+    <line x1="830" y1="82" x2="858" y2="82" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#ar)"/>
+    <g>
+      <rect x="860" y="40" width="130" height="84" rx="10" fill="var(--panel)" stroke="var(--line)"/>
+      <text x="925" y="70" text-anchor="middle" font-size="15" font-weight="600" fill="var(--ink)">7 · Compare</text>
+      <text x="925" y="92" text-anchor="middle" font-size="12" fill="var(--muted)">CI vs PI,</text>
+      <text x="925" y="108" text-anchor="middle" font-size="12" fill="var(--muted)">report</text>
+    </g>
+    <path d="M590,124 L590,158 L250,158" fill="none" stroke="var(--hold)" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <rect x="300" y="146" width="250" height="26" rx="6" fill="var(--hold-soft)"/>
+    <text x="425" y="164" text-anchor="middle" font-size="12.5" fill="var(--ink)">5 · Tax check: re-done by tax_person2</text>
+    <text x="80" y="24" text-anchor="middle" font-size="11" fill="var(--muted)" font-family="IBM Plex Mono, monospace">CI or PI</text>
+    <text x="420" y="24" text-anchor="middle" font-size="11" fill="var(--muted)" font-family="IBM Plex Mono, monospace">the heart</text>
+  </g>
+</svg>
+</div>
+<p class="muted">The same path runs for the current portfolio (CI) and the proposed one (PI). The PI arrives from the transition gateway already net of the cost of switching, so that cost is never charged twice.</p>
+</section>
+
+<section id="read">
+<h2>1 · Read the client</h2>
+<p class="plain">The engine turns whatever it is given into one tidy list: which accounts, what is in each, what it cost, and what the household's tax picture looks like.</p>
+<div class="grid2">
+  <div class="card"><h3>The portfolio</h3>
+    <p>Takes a full CI record, the gateway's PI record, or a simple form: accounts with tickers and dollar values. Each account gets its bucket (taxable, IRA, Roth…), its fee and, for taxable money, its purchase lots.</p></div>
+  <div class="card"><h3>The household is just parameters</h3>
+    <p>State, filing status, ages, wages, other income, Social Security. Any state, any combination. A persona is only a fallback for filling gaps. Missing facts go on a <code>needs_input</code> list; they are never guessed.</p></div>
+</div>
+<p class="muted">Holdings with no market price: a fixed annuity grows at its credited rate, a CD or deposit at the FDIC national rate, cash at the T-bill rate.</p>
+<div class="callout">
+  <b class="t">No cost basis given?</b>
+  It is estimated from the product's own price: bought in Mar 2020 at a price 0.45× today's means a basis of 0.45 × value. No date at all: the simple form assumes "bought today", and the other end of the range is "held since 2016". Both ends are always shown, so a missing basis never silently changes the answer.
+</div>
+</section>
+
+<section id="months">
+<h2>2 · Pick the months</h2>
+<p class="plain">One ten-year run tells you about one lucky or unlucky decade. So the engine also tests every 1, 2, 4 and 8-year stretch inside it, plus the crashes, and keeps the last two years aside as an exam.</p>
+<div class="scroll svgbox timeline">
+<svg viewBox="0 0 1240 130" role="img" aria-label="Timeline of the 119 months, with three stress periods and the 24-month holdout">
+  <rect x="20" y="40" width="950" height="34" rx="3" fill="var(--accent-soft)"/>
+  <rect x="970" y="40" width="240" height="34" rx="3" fill="var(--hold-soft)"/>
+  <rect x="240" y="40" width="30" height="34" fill="var(--stress-soft)" stroke="var(--stress)" stroke-width="1"/>
+  <rect x="400" y="40" width="20" height="34" fill="var(--stress-soft)" stroke="var(--stress)" stroke-width="1"/>
+  <rect x="630" y="40" width="120" height="34" fill="var(--stress-soft)" stroke="var(--stress)" stroke-width="1"/>
+  <text x="30" y="62" font-family="IBM Plex Mono, monospace" font-size="13" fill="var(--accent)">used for fitting · 95 months</text>
+  <text x="980" y="62" font-family="IBM Plex Mono, monospace" font-size="13" fill="var(--hold)">holdout (exam) · 24 months</text>
+  <text x="255" y="30" text-anchor="middle" font-size="12" fill="var(--stress)">Q4 2018</text>
+  <text x="410" y="30" text-anchor="middle" font-size="12" fill="var(--stress)">COVID</text>
+  <text x="690" y="30" text-anchor="middle" font-size="12" fill="var(--stress)">2022</text>
+  <g font-family="IBM Plex Mono, monospace" font-size="11" fill="var(--muted)">
+    <line x1="30" y1="78" x2="30" y2="86" stroke="var(--muted)"/><text x="30" y="100" text-anchor="middle">2017</text>
+    <line x1="150" y1="78" x2="150" y2="86" stroke="var(--muted)"/><text x="150" y="100" text-anchor="middle">2018</text>
+    <line x1="270" y1="78" x2="270" y2="86" stroke="var(--muted)"/><text x="270" y="100" text-anchor="middle">2019</text>
+    <line x1="390" y1="78" x2="390" y2="86" stroke="var(--muted)"/><text x="390" y="100" text-anchor="middle">2020</text>
+    <line x1="510" y1="78" x2="510" y2="86" stroke="var(--muted)"/><text x="510" y="100" text-anchor="middle">2021</text>
+    <line x1="630" y1="78" x2="630" y2="86" stroke="var(--muted)"/><text x="630" y="100" text-anchor="middle">2022</text>
+    <line x1="750" y1="78" x2="750" y2="86" stroke="var(--muted)"/><text x="750" y="100" text-anchor="middle">2023</text>
+    <line x1="870" y1="78" x2="870" y2="86" stroke="var(--muted)"/><text x="870" y="100" text-anchor="middle">2024</text>
+    <line x1="990" y1="78" x2="990" y2="86" stroke="var(--muted)"/><text x="990" y="100" text-anchor="middle">2025</text>
+    <line x1="1110" y1="78" x2="1110" y2="86" stroke="var(--muted)"/><text x="1110" y="100" text-anchor="middle">2026</text>
+    <text x="20" y="122">Dec 2016</text><text x="1210" y="122" text-anchor="end">Oct 2026</text>
+  </g>
+</svg>
+</div>
+<div class="scroll">
+<table>
+<thead><tr><th>Stretch</th><th>What it is</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Full period</td><td>All 119 months (9.9 years, never called "10")</td><td>The headline numbers</td></tr>
+<tr><td>Rolling 1, 2, 4, 8 y</td><td>Every start month: 108, 96, 72 and 24 runs</td><td>Worst, typical and best case</td></tr>
+<tr><td>Back-to-back 1, 2, 4, 8 y</td><td>No shared months: 9, 4, 2 and 1 runs</td><td>Honest win counts (rolling runs overlap, so 24 of them are not 24 pieces of evidence)</td></tr>
+<tr><td>Stress</td><td>Q4 2018, COVID crash, 2022</td><td>How deep it fell and how fast it came back</td></tr>
+<tr><td>Holdout</td><td>Nov 2024 to Oct 2026</td><td>The exam: an optimised PI is never fitted on these months</td></tr>
+</tbody>
+</table>
+</div>
+<p class="muted">A product that starts late (e.g. a crypto fund from 2019) only uses months it actually has. Fewer than 12 shared months and the run is refused with the reason. An optional, clearly labelled "proxy run" fills the early years with the closest full-history product.</p>
+</section>
+
+<section id="replay">
+<h2>3 · Replay, month by month</h2>
+<p class="plain">This is the heart of it. For each month, in this order:</p>
+<ol class="steps">
+  <li><div><b>The market moves</b>Each holding grows or shrinks by its product's real return that month.</div></li>
+  <li><div><b>Dividends and interest arrive</b>They are reinvested in the same product. In a taxable account each dollar is tagged by its tax type (qualified dividend, ordinary, capital-gain distribution) for later.</div></li>
+  <li><div><b>The advisory fee is taken</b>From the account, at its billing rate. Fund expense ratios are not taken again: the prices already include them.</div></li>
+  <li><div><b>Rebalance, if it is time</b>Once a year by default. Trades stay inside each account. The engine sells the lots that cause the least tax first and pays each trade's costs. Gains are recorded as short or long term.</div></li>
+  <li><div><b>Once every 12 months: pay the tax</b>The year's tagged income and gains go to the tax step (next section). The tax is paid by selling a slice of the taxable accounts; no outside cash comes in.</div></li>
+  <li><div><b>Write it down</b>Value before tax, value after tax, the month's fees, tax and trades.</div></li>
+</ol>
+<div class="callout">
+  <b class="t">Rebalanced or left to drift</b>
+  Each full run also replays the same portfolio with no trades at all. Both are shown side by side (growth, after-tax value, volatility, worst fall, costs, tax), then the difference. Also: how far the mix wanders if left alone (e.g. bonds 18% → 7%), how often rebalancing came out ahead over every start month, and how both did in the crashes.
+</div>
+<p class="muted">Trade cost per trade = the SAM trade charge + half the bid-ask spread + any exchange fee (crypto, 0.1% a leg). The cost data's low and high figures give a range.</p>
+</section>
+
+<section id="tax">
+<h2>4 · Tax</h2>
+<p class="plain">The question is never "what is the tax rate on a dividend?" It is "how much more tax does <i>this</i> household pay because of this portfolio?"</p>
+<div class="example">extra tax = tax(household income + this year's portfolio income)
+          − tax(household income alone)</div>
+<p>So the same $1,000 dividend costs a retiree in a low bracket very little and a high earner in California a lot. Federal tax, NIIT and state tax are all counted. A year with a deductible loss gives tax back, and unused losses carry to next year, keeping their short- or long-term type (IRS worksheet).</p>
+
+<h3>What is the money worth after tax at the end?</h3>
+<div class="scroll">
+<table>
+<thead><tr><th>Account</th><th>After-tax value at the end</th></tr></thead>
+<tbody>
+<tr><td>Taxable</td><td>Value minus the tax of selling everything (on top of income)</td></tr>
+<tr><td>IRA, 401(k)…</td><td>Value minus the tax of taking it out <b>evenly over the years</b> until the plan-until age (see below)</td></tr>
+<tr><td>Annuity (non-qualified)</td><td>Same as the IRA, but only the gain is taxed</td></tr>
+<tr><td>Roth, HSA</td><td>Full value, no tax</td></tr>
+</tbody>
+</table>
+</div>
+<div class="callout">
+  <b class="t">The IRA rule, in one example ("take the average")</b>
+  An IRA is not cashed out in one go, so taxing it as a lump would punish every IRA. Instead:
+  <div class="example">$500,000 IRA, client 65, plans until 95 → 30 years
+yearly withdrawal  = $500,000 / 30 ≈ $16,667
+tax per year       = extra tax of $16,667 on top of income
+IRA after tax      = $500,000 − 30 × (that tax)</div>
+  The cash-it-all-today value (with the 10% penalty under 59½ and any surrender charge) is shown next to it as the worst case.
+</div>
+<p class="muted">The rules are 2026 law with today's household in every year, the team's shared rule. Funds whose dividend type is unknown get a range: all qualified (low tax) to all ordinary (high tax).</p>
+</section>
+
+<section id="check">
+<h2>5 · Checking the tax</h2>
+<p class="plain">The fast tax maths could be wrong. So every full run re-does its tax years with the team's official tax engine, <code>tax_person2</code>, and shows the gap line by line.</p>
+<p>We also ran it on 1,800 random cases: random households in all 50 states and DC, each with random gains, dividends and losses:</p>
+<div class="scroll">
+<table>
+<thead><tr><th>Part</th><th>Agree within $1</th><th>Biggest gap</th></tr></thead>
+<tbody>
+<tr><td>Federal tax</td><td class="num">900 / 900</td><td class="num">$0.01</td></tr>
+<tr><td>NIIT (3.8% tax)</td><td class="num">900 / 900</td><td class="num">$0.01</td></tr>
+<tr><td>Losses carried to next year</td><td class="num">900 / 900</td><td class="num">$0.00</td></tr>
+<tr><td>State tax</td><td class="num">415 / 426</td><td class="num">$718</td></tr>
+</tbody>
+</table>
+</div>
+<p class="muted">First sweep shown; the second (another 900 cases) gave the same. State: the 11 gaps are SC, VT and IL rules in the transition engine, reported to its owner. The check also caught one real bug in the back-test (loss carry-over), now fixed.</p>
+</section>
+
+<section id="score">
+<h2>6 · Score it</h2>
+<p class="plain">Turn the month-by-month values into the numbers an advisor asks about. Every dollar is shown three ways: before costs, after fees, and after tax.</p>
+<div class="grid2">
+  <div class="card"><h3>How much did it grow?</h3><ul><li>Total and yearly growth (CAGR), also after inflation</li><li>Each calendar year 2017–2026</li><li>Best and worst month and year</li></ul></div>
+  <div class="card"><h3>How bumpy was it?</h3><ul><li>Volatility and the worst fall (max drawdown), with how long it took to recover</li><li>Bad-month losses (VaR, CVaR)</li><li>Sharpe, Sortino: return per unit of risk</li></ul></div>
+  <div class="card"><h3>Fair against risk</h3><p>A risky portfolio is compared with a cheap stock/bond mix of the <b>same</b> risk. If it earned less than just taking that risk cheaply, that shows.</p></div>
+  <div class="card"><h3>Where the money went</h3><ul><li>Fees, trading costs and tax, in dollars</li><li>Allocation over time</li><li>Which holding made or lost what</li></ul></div>
+</div>
+</section>
+
+<section id="compare">
+<h2>7 · Compare CI and PI</h2>
+<p class="plain">Run both portfolios on exactly the same months, then answer: is the client better off after switching, and from when?</p>
+<ul class="tight">
+  <li><b>Fair fee.</b> The PI pays the proposed advisory fee: 1.00% a year (LPL SAM) on its managed accounts. The CI keeps its own fee, and pays the same 1.00% where its record states none.</li>
+  <li><b>After-tax gap.</b> Difference in ending after-tax dollars, for the full period and for the worst, typical and best stretch of each length.</li>
+  <li><b>Win share, two ways.</b> "PI ahead in 20 of 24 overlapping 8-year runs" and "1 of 1 independent one". Never mixed up.</li>
+  <li><b>Break-even.</b> The month from which the PI <i>stays</i> ahead (not the first time it touches), plus a forward estimate.</li>
+  <li><b>Waterfall.</b> From the PI's raw advantage down to what is left after switching cost, fees and tax.</li>
+  <li><b>Same risk, without a made-up threshold.</b> Instead of "PI volatility within 10%", the two portfolios' monthly returns over the same months are reshuffled together 4,000 times in 6-month blocks. If the PI/CI volatility ratio's middle 95% includes 1, the data can't tell them apart: same risk. Shown beside it in plain terms: "the CI behaves like a 74% stock mix, the PI like 69%".</li>
+  <li><b>Risk answer.</b> The client's "less / same / more risk" and their worst-fall limit are checked against that test.</li>
+  <li><b>Does the answer hold?</b> The gap is re-run at both ends of every uncertain input (dividend tax type, trade cost figures, a missing cost basis). Any input that could flip the answer is flagged at the top.</li>
+  <li><b>Rebalanced vs drift for both.</b> Each portfolio run both ways, side by side.</li>
+</ul>
+<p class="muted">The engine reports; it does not recommend. Everything above is in one page per comparison (<code>render_compare</code>): the answer in one sentence, value over time, where the difference comes from, every measure side by side, risk, how often and from when, year by year, holdings, tax and fees.</p>
+</section>
+
+<section id="wf">
+<h2>8 · Walk-forward</h2>
+<p class="plain">A real test of a strategy: fit using only the past, then see how it does on the next year it has never seen. Repeat, moving forward a year each time.</p>
+<div class="example">fold 1: learn 2017–2019 → test 2020
+fold 2: learn 2017–2020 → test 2021
+fold 3: learn 2017–2021 → test 2022   … and so on, up to Oct 2024</div>
+<p>The optimiser plugs in through <code>walk_forward(ci, build_pi)</code>: for each fold the engine asks it for a PI using data up to that date only. It stops at Oct 2024, so the holdout stays unseen unless <code>holdout=true</code> is passed. A test checks this.</p>
+</section>
+
+<section id="fast">
+<h2>Fast and full</h2>
+<div class="grid2">
+  <div class="card"><h3><code>fast</code>: for the optimiser's loops</h3><p>The key numbers only (growth, risk, Sharpe, after-tax end), up to Oct 2024. A batched simulator runs all windows at once and matches the plain loop to 1e-15.</p></div>
+  <div class="card"><h3><code>full</code>: for the advisor</h3><p>Everything above, plus the holdout, the no-rebalancing baseline, the tax check, charts and the HTML report.</p></div>
+</div>
+<div class="example">bt = Backtester(data_dir)                    # loads the data once
+result = bt.run(portfolio, tax_profile=household)
+ci, pi, diff = bt.run_pair(ci_record, pi_record)
+folds = bt.walk_forward(ci_record, build_pi)</div>
+<p class="muted">Dict in, dict out, never crashes: a bad input returns a clear error instead.</p>
+</section>
+
+<section id="tests">
+<h2>How we know it works</h2>
+<ul class="tight">
+  <li><b>No hand-picked cases.</b> 41 tests build fresh random clients every run: random states, filing status, ages, incomes and portfolios from the real data. Any failure prints its seed so it can be replayed.</li>
+  <li><b>Self-checks on every run.</b> Values add up to the cent; no negative balances; with no fees, tax or rebalancing the result equals the products' own returns multiplied together.</li>
+  <li><b>Data check.</b> Rebuilt yearly returns match the fund issuers' published figures: 108 of 108 within 0.5 pp.</li>
+  <li><b>Any portfolio.</b> 180 random portfolios of every shape (one holding, cash only, 45 holdings, weights, crypto, mutual funds, $1 to $50M, every cost-basis form, households aged 18 to 100, every rebalance rule) and 53 CI-vs-PI pairs: 0 failures.</li>
+  <li><b>Soak through the transition gateway.</b> 12 generated clients, 36 priced PIs, 36 comparisons with both reports built: 0 failures.</li>
+</ul>
+</section>
+
+<section id="limits">
+<h2>Limits and open questions</h2>
+<ul class="tight">
+  <li>It replays <b>today's</b> portfolio, not the trades the client really made.</li>
+  <li>2026 tax law and today's household in every year; ages do not advance.</li>
+  <li>One mostly-bull decade, and only funds that still exist today (closed funds are missing). Both stated in every report.</li>
+  <li>Wash sales are not modelled (monthly data can't see 30 days).</li>
+  <li>The 2025 senior deduction (65+) is in <code>tax_person2</code> but not in the fast model. It changes the portfolio's tax for about 44% of households aged 65+, by up to ~$2,400 a year, in either direction.</li>
+</ul>
+<div class="callout">
+  <b class="t">Reviewed and decided (17 Nov)</b>
+  <ul class="tight" style="margin:4px 0 0">
+    <li>Kept as they are: today's law and household every year (that is what a back-test is), IRA withdrawals on today's income, state tax as the data gives it, the PI fee at 1.00%, the one decade of data.</li>
+    <li>Changed: "same risk" is now a test, not a 10% threshold; a missing cost basis is estimated with a range; trade costs gained the exchange fee and a range; rebalanced vs drift is shown side by side.</li>
+    <li>Still open: the optimiser must fit only on months before Nov 2024, so the holdout stays a real test.</li>
+  </ul>
+</div>
+</section>
+
+<section id="status">
+<h2>Build status</h2>
+<div class="scroll">
+<table>
+<thead><tr><th>Part</th><th>State</th></tr></thead>
+<tbody>
+<tr><td>Read, months, replay, tax, score, compare</td><td>Built</td></tr>
+<tr><td>Tax check against tax_person2</td><td>Built, runs on every full run</td></tr>
+<tr><td>IRA average rule</td><td>Built. Retirees whose IRA showed a 0% tax rate: 16 of 54 before, 2 now</td></tr>
+<tr><td>Walk-forward, proxy run, allocation over time, surrender charges</td><td>Built</td></tr>
+<tr><td>Same-risk test, cost-basis estimate, rebalanced vs drift, trade-cost range (0.3)</td><td>Built</td></tr>
+<tr><td>Reports</td><td>One page per portfolio (every output) and one CI-vs-PI page (everything side by side)</td></tr>
+<tr><td>Fast model</td><td>Built for before-tax numbers; after-tax still uses the plain loop</td></tr>
+<tr><td>Not yet</td><td>Fast after-tax model, long-history (1973, 2000, 2008) check</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<footer>Detail lives in <code>backtest_engine/ARCHITECTURE.md</code>, <code>docs/TAX_AUDIT.md</code>, <code>docs/DECISIONS.md</code>, <code>docs/LIMITATIONS.md</code> and <code>docs/OPEN_QUESTIONS.md</code>.</footer>
+</main>
+</div>

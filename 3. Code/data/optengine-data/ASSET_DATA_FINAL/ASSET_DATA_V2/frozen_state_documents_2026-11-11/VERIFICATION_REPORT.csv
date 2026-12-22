@@ -1,0 +1,162 @@
+check,target,rows_in_file,sampled,problems,examples
+A_row_sample,01_Equities_and_indices\prices.csv,1200604,2208,0,
+A_row_sample,01_Equities_and_indices\series.csv,39390,256,0,
+A_row_sample,01_Equities_and_indices\series_annual.csv,70,74,0,
+A_row_sample,02_ETFs_and_mutual_funds\distributions.csv,7857,483,0,
+A_row_sample,02_ETFs_and_mutual_funds\facts.csv,15,19,0,
+A_row_sample,02_ETFs_and_mutual_funds\prices.csv,611465,1008,0,
+A_row_sample,02_ETFs_and_mutual_funds\splits.csv,1,2,0,
+A_row_sample,03_Bonds_and_nominal_Treasuries\distributions.csv,5022,384,0,
+A_row_sample,03_Bonds_and_nominal_Treasuries\facts.csv,27,39,0,
+A_row_sample,03_Bonds_and_nominal_Treasuries\prices.csv,102580,388,0,
+A_row_sample,03_Bonds_and_nominal_Treasuries\series.csv,30927,204,0,
+A_row_sample,04_TIPS\distributions.csv,639,240,0,
+A_row_sample,04_TIPS\facts.csv,9,13,0,
+A_row_sample,04_TIPS\prices.csv,20220,236,0,
+A_row_sample,04_TIPS\series.csv,32570,216,0,
+A_row_sample,04_TIPS\splits.csv,1,2,0,
+A_row_sample,05_Cash_and_T-bills\distributions.csv,353,220,0,
+A_row_sample,05_Cash_and_T-bills\facts.csv,1,2,0,
+A_row_sample,05_Cash_and_T-bills\prices.csv,17421,232,0,
+A_row_sample,05_Cash_and_T-bills\series.csv,37493,209,0,
+A_row_sample,06_Gold_and_commodities\distributions.csv,32,48,0,
+A_row_sample,06_Gold_and_commodities\facts.csv,20,29,0,
+A_row_sample,06_Gold_and_commodities\prices.csv,42201,268,0,
+A_row_sample,06_Gold_and_commodities\series.csv,946,208,0,
+A_row_sample,07_Bitcoin_and_Ethereum\facts.csv,2,4,0,
+A_row_sample,07_Bitcoin_and_Ethereum\prices.csv,15707,232,0,
+A_row_sample,08_Real_estate_listed_REIT_or_fund\distributions.csv,1078,308,0,
+A_row_sample,08_Real_estate_listed_REIT_or_fund\facts.csv,41,49,0,
+A_row_sample,08_Real_estate_listed_REIT_or_fund\prices.csv,120032,392,0,
+A_row_sample,10_Annuities\facts.csv,72,82,0,
+A_row_sample,12_Cross_cutting_inflation_and_reference\facts.csv,208,212,0,
+A_row_sample,12_Cross_cutting_inflation_and_reference\series.csv,6839,304,0,
+D_date_order_checked,all canonical tables,2291372,1359,0,"1359 (source file, product/series) groups and 2,291,372 date steps checked; 0 source files with steps against their direction"
+E_window_start,distributions,,,0,earliest date 2016-11-14; latest 2026-11-03
+E_window_start,prices,,,0,earliest date 2016-11-10; latest 2026-11-10
+E_window_start,series,,,0,earliest date 2016-11-01; latest 2026-11-06
+E_window_start,series_annual,,,0,earliest date 2016; latest 
+E_window_start,splits,,,0,earliest date 2024-10-11; latest 2026-04-21
+B_column_not_carried,01_Equities_and_indices\index_series\damodaran_annual_returns\damodaran_histret_annual.csv :: year,,,1,10 of 10 distinct numeric values of this source column do not occur in the output (e.g. 2016)
+B_column_not_carried,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Vanguard_Digrin_Distributions_24_Funds.zip :: adjusted_price,,,1,1048 of 1048 distinct numeric values of this source column do not occur in the output (e.g. 1.00)
+B_column_not_carried,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Vanguard_Digrin_Distributions_24_Funds.zip :: close_price,,,1,1082 of 1082 distinct numeric values of this source column do not occur in the output (e.g. 247.63)
+B_column_not_carried,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Vanguard_ETF_Dividends_Distributions_Combined.xlsx :: Distribution type,,,1,1 of 1 distinct numeric values of this source column do not occur in the output (e.g. 1250)
+B_column_not_carried,02_ETFs_and_mutual_funds\distributions\teammates_dataset\fidelity_distributions_34_funds.csv.xlsx :: fund_number,,,1,33 of 33 distinct numeric values of this source column do not occur in the output (e.g. 4)
+B_column_not_carried,03_Bonds_and_nominal_Treasuries\distributions\old_loop_clean\BND_distributions.csv :: distribution_yield_as_published,,,1,15 of 15 distinct numeric values of this source column do not occur in the output (e.g. 0.0407)
+B_column_not_carried,03_Bonds_and_nominal_Treasuries\price_nav\teammates_manual_market_close\fullhistory_yahooformat__IEF_market_close.csv :: Dividend,,,1,1 of 85 distinct numeric values of this source column do not occur in the output (e.g. 0.0)
+B_column_not_carried,03_Bonds_and_nominal_Treasuries\price_nav\teammates_manual_market_close\fullhistory_yahooformat__IEF_market_close.csv :: SplitRatio,,,1,1 of 1 distinct numeric values of this source column do not occur in the output (e.g. 0.0)
+B_column_not_carried,03_Bonds_and_nominal_Treasuries\price_nav\teammates_manual_market_close\fullhistory_yahooformat__LQD_market_close.csv :: Dividend,,,1,1 of 80 distinct numeric values of this source column do not occur in the output (e.g. 0.0)
+B_column_not_carried,03_Bonds_and_nominal_Treasuries\price_nav\teammates_manual_market_close\fullhistory_yahooformat__LQD_market_close.csv :: SplitRatio,,,1,1 of 1 distinct numeric values of this source column do not occur in the output (e.g. 0.0)
+B_column_not_carried,03_Bonds_and_nominal_Treasuries\price_nav\teammates_manual_market_close\fullhistory_yahooformat__MUB_market_close.csv :: Dividend,,,1,1 of 77 distinct numeric values of this source column do not occur in the output (e.g. 0.0)
+B_column_not_carried,03_Bonds_and_nominal_Treasuries\price_nav\teammates_manual_market_close\fullhistory_yahooformat__MUB_market_close.csv :: SplitRatio,,,1,1 of 1 distinct numeric values of this source column do not occur in the output (e.g. 0.0)
+B_column_not_carried,03_Bonds_and_nominal_Treasuries\price_nav\teammates_manual_market_close\fullhistory_yahooformat__SHY_market_close.csv :: Dividend,,,1,1 of 95 distinct numeric values of this source column do not occur in the output (e.g. 0.0)
+B_column_not_carried,03_Bonds_and_nominal_Treasuries\price_nav\teammates_manual_market_close\fullhistory_yahooformat__SHY_market_close.csv :: SplitRatio,,,1,1 of 1 distinct numeric values of this source column do not occur in the output (e.g. 0.0)
+B_column_not_carried,03_Bonds_and_nominal_Treasuries\price_nav\teammates_manual_market_close\fullhistory_yahooformat__TLT_market_close.csv :: Dividend,,,1,1 of 84 distinct numeric values of this source column do not occur in the output (e.g. 0.0)
+B_column_not_carried,03_Bonds_and_nominal_Treasuries\price_nav\teammates_manual_market_close\fullhistory_yahooformat__TLT_market_close.csv :: SplitRatio,,,1,1 of 1 distinct numeric values of this source column do not occur in the output (e.g. 0.0)
+B_column_not_carried,03_Bonds_and_nominal_Treasuries\price_nav\teammates_manual_market_close\fullhistory_yahooformat__VCIT_market_close.csv :: Dividend,,,1,1 of 91 distinct numeric values of this source column do not occur in the output (e.g. 0.0)
+B_column_not_carried,03_Bonds_and_nominal_Treasuries\price_nav\teammates_manual_market_close\fullhistory_yahooformat__VCIT_market_close.csv :: SplitRatio,,,1,1 of 1 distinct numeric values of this source column do not occur in the output (e.g. 0.0)
+B_column_not_carried,04_TIPS\price_nav\teammates_manual_market_close\fullhistory_yahooformat__SCHP_market_close.csv :: Dividend,,,1,1 of 89 distinct numeric values of this source column do not occur in the output (e.g. 0.0)
+B_column_not_carried,04_TIPS\price_nav\teammates_manual_market_close\fullhistory_yahooformat__SCHP_market_close.csv :: SplitRatio,,,1,2 of 2 distinct numeric values of this source column do not occur in the output (e.g. 0.0)
+B_column_not_carried,04_TIPS\price_nav\teammates_manual_market_close\fullhistory_yahooformat__TIP_market_close.csv :: Dividend,,,1,1 of 87 distinct numeric values of this source column do not occur in the output (e.g. 0.0)
+B_column_not_carried,04_TIPS\price_nav\teammates_manual_market_close\fullhistory_yahooformat__TIP_market_close.csv :: SplitRatio,,,1,1 of 1 distinct numeric values of this source column do not occur in the output (e.g. 0.0)
+B_column_not_carried,05_Cash_and_T-bills\price_nav\teammates_manual_market_close\fullhistory_yahooformat__SGOV_market_close.csv :: Dividend,,,1,1 of 61 distinct numeric values of this source column do not occur in the output (e.g. 0.0)
+B_column_not_carried,05_Cash_and_T-bills\price_nav\teammates_manual_market_close\fullhistory_yahooformat__SGOV_market_close.csv :: SplitRatio,,,1,1 of 1 distinct numeric values of this source column do not occur in the output (e.g. 0.0)
+B_column_not_carried,06_Gold_and_commodities\price_nav\teammates_manual_market_close\fullhistory_yahooformat__PDBC_market_close.csv :: Dividend,,,1,1 of 12 distinct numeric values of this source column do not occur in the output (e.g. 0.0)
+B_column_not_carried,06_Gold_and_commodities\price_nav\teammates_manual_market_close\fullhistory_yahooformat__PDBC_market_close.csv :: SplitRatio,,,1,1 of 1 distinct numeric values of this source column do not occur in the output (e.g. 0.0)
+B_column_not_carried,08_Real_estate_listed_REIT_or_fund\price_nav\teammates_manual_market_close__Yahoo_format\fullhistory_yahooformat__VNQ_1d.csv :: Dividend,,,1,1 of 39 distinct numeric values of this source column do not occur in the output (e.g. 0.0)
+B_column_not_carried,08_Real_estate_listed_REIT_or_fund\price_nav\teammates_manual_market_close__Yahoo_format\fullhistory_yahooformat__VNQ_1d.csv :: SplitRatio,,,1,1 of 1 distinct numeric values of this source column do not occur in the output (e.g. 0.0)
+B_column_not_carried,12_Cross_cutting_inflation_and_reference\index_series\us_inflation_database_teammates__categories\cpi_category_history.csv :: year,,,1,11 of 11 distinct numeric values of this source column do not occur in the output (e.g. 2016)
+B_column_not_carried,12_Cross_cutting_inflation_and_reference\index_series\us_inflation_database_teammates__categories\cpi_category_history.csv :: month,,,1,12 of 12 distinct numeric values of this source column do not occur in the output (e.g. 1)
+B_column_not_carried,12_Cross_cutting_inflation_and_reference\index_series\us_inflation_database_teammates__categories\cpi_category_history.csv :: published_decimals,,,1,1 of 1 distinct numeric values of this source column do not occur in the output (e.g. 3)
+B_column_not_carried,12_Cross_cutting_inflation_and_reference\index_series\us_inflation_database_teammates__monthly\chained_cpi_monthly.csv :: year,,,1,11 of 11 distinct numeric values of this source column do not occur in the output (e.g. 2016)
+B_column_not_carried,12_Cross_cutting_inflation_and_reference\index_series\us_inflation_database_teammates__monthly\chained_cpi_monthly.csv :: month,,,1,12 of 12 distinct numeric values of this source column do not occur in the output (e.g. 1)
+B_column_not_carried,12_Cross_cutting_inflation_and_reference\index_series\us_inflation_database_teammates__monthly\chained_cpi_monthly.csv :: published_decimals,,,1,1 of 1 distinct numeric values of this source column do not occur in the output (e.g. 3)
+B_column_not_carried,12_Cross_cutting_inflation_and_reference\index_series\us_inflation_database_teammates__monthly\core_cpi_monthly.csv :: year,,,1,11 of 11 distinct numeric values of this source column do not occur in the output (e.g. 2016)
+B_column_not_carried,12_Cross_cutting_inflation_and_reference\index_series\us_inflation_database_teammates__monthly\core_cpi_monthly.csv :: month,,,1,12 of 12 distinct numeric values of this source column do not occur in the output (e.g. 1)
+B_column_not_carried,12_Cross_cutting_inflation_and_reference\index_series\us_inflation_database_teammates__monthly\core_cpi_monthly.csv :: published_decimals,,,1,1 of 1 distinct numeric values of this source column do not occur in the output (e.g. 3)
+B_column_not_carried,12_Cross_cutting_inflation_and_reference\index_series\us_inflation_database_teammates__monthly\cpi_u_monthly.csv :: year,,,1,11 of 11 distinct numeric values of this source column do not occur in the output (e.g. 2016)
+B_column_not_carried,12_Cross_cutting_inflation_and_reference\index_series\us_inflation_database_teammates__monthly\cpi_u_monthly.csv :: month,,,1,12 of 12 distinct numeric values of this source column do not occur in the output (e.g. 1)
+B_column_not_carried,12_Cross_cutting_inflation_and_reference\index_series\us_inflation_database_teammates__monthly\cpi_u_monthly.csv :: published_decimals,,,1,1 of 1 distinct numeric values of this source column do not occur in the output (e.g. 3)
+B_column_not_carried,12_Cross_cutting_inflation_and_reference\index_series\us_inflation_database_teammates__monthly\cpi_w_monthly.csv :: year,,,1,11 of 11 distinct numeric values of this source column do not occur in the output (e.g. 2016)
+B_column_not_carried,12_Cross_cutting_inflation_and_reference\index_series\us_inflation_database_teammates__monthly\cpi_w_monthly.csv :: month,,,1,12 of 12 distinct numeric values of this source column do not occur in the output (e.g. 1)
+B_column_not_carried,12_Cross_cutting_inflation_and_reference\index_series\us_inflation_database_teammates__monthly\cpi_w_monthly.csv :: published_decimals,,,1,1 of 1 distinct numeric values of this source column do not occur in the output (e.g. 3)
+C_full_compare,00_INDEX_and_loop_reports\combined_files\yahoo_dividend_master_files\extraction_status.csv,55,all,0,
+C_full_compare,00_INDEX_and_loop_reports\combined_files\yahoo_dividend_master_files\ticker_metadata.csv,55,all,0,
+C_full_compare,00_INDEX_and_loop_reports\combined_files\yahoo_dividend_master_files\yahoo_dividend_history.csv,5574,all,0,
+C_full_compare,01_Equities_and_indices\index_series\shiller_long_run\FETCH_LOG.csv,1,all,0,
+C_full_compare,01_Equities_and_indices\index_series\shiller_long_run\shiller_ie_data__Data.csv,,,0,source is not a csv (xlsx/xls sheet dump): row counts only in CONVERSION_LOG
+C_full_compare,01_Equities_and_indices\index_series\shiller_long_run\shiller_ie_data__Disclaimer.csv,,,0,source is not a csv (xlsx/xls sheet dump): row counts only in CONVERSION_LOG
+C_full_compare,02_ETFs_and_mutual_funds\derived\old_loop_clean\c01_jump_candidates.csv,8,all,0,
+C_full_compare,02_ETFs_and_mutual_funds\derived\old_loop_clean\c01_scan_summary.csv,69,all,0,
+C_full_compare,02_ETFs_and_mutual_funds\derived\old_loop_clean\c02_adjusted_close_anomalies.csv,13,all,0,
+C_full_compare,02_ETFs_and_mutual_funds\derived\old_loop_clean\c04_vbiax_2019-08-12_context.csv,33,all,0,
+C_full_compare,02_ETFs_and_mutual_funds\distributions\teammates_dataset\BNY_Mellon_BKLC_Dividends_Distributions__Notes.csv,,,0,source is not a csv (xlsx/xls sheet dump): row counts only in CONVERSION_LOG
+C_full_compare,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Direxion_QQQE_Dividends_Distributions__Notes.csv,,,0,source is not a csv (xlsx/xls sheet dump): row counts only in CONVERSION_LOG
+C_full_compare,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Invesco_Combined_Dividends_Distributions__Notes.csv,,,0,source is not a csv (xlsx/xls sheet dump): row counts only in CONVERSION_LOG
+C_full_compare,02_ETFs_and_mutual_funds\distributions\teammates_dataset\ProShares_NOBL_Dividends_Distributions__Notes.csv,,,0,source is not a csv (xlsx/xls sheet dump): row counts only in CONVERSION_LOG
+C_full_compare,02_ETFs_and_mutual_funds\distributions\teammates_dataset\Schwab_ETF_Dividend_Distributions_10_Years__Coverage_and_sources.csv,,,0,source is not a csv (xlsx/xls sheet dump): row counts only in CONVERSION_LOG
+C_full_compare,02_ETFs_and_mutual_funds\facts_and_metadata\fund_metadata_SEC_all_funds__includes_fee_columns\fund_metadata.csv,235,all,0,
+C_full_compare,02_ETFs_and_mutual_funds\facts_and_metadata\fund_metadata_SEC_all_funds__includes_fee_columns\fund_metadata_coverage.csv,3525,all,0,
+C_full_compare,02_ETFs_and_mutual_funds\facts_and_metadata\fund_metadata_SEC_all_funds__includes_fee_columns\fund_metadata_not_found.csv,8,all,0,
+C_full_compare,02_ETFs_and_mutual_funds\facts_and_metadata\fund_metadata_SEC_all_funds__includes_fee_columns\fund_metadata_pilot.csv,5,all,0,
+C_full_compare,02_ETFs_and_mutual_funds\facts_and_metadata\fund_metadata_SEC_all_funds__includes_fee_columns\fund_metadata_pilot_coverage.csv,80,all,0,
+C_full_compare,02_ETFs_and_mutual_funds\facts_and_metadata\old_loop_clean\VFIAX_annual_returns_published.csv,15,all,0,
+C_full_compare,03_Bonds_and_nominal_Treasuries\facts_and_metadata\old_loop_clean\BND_annual_returns.csv,15,all,0,
+C_full_compare,03_Bonds_and_nominal_Treasuries\facts_and_metadata\teammates_sec_facts_quotes\inception_FNBGX_from2018-01-01__hits.csv,1,all,0,
+C_full_compare,03_Bonds_and_nominal_Treasuries\facts_and_metadata\teammates_sec_facts_quotes\inception_FNBGX__hits.csv,12,all,0,
+C_full_compare,03_Bonds_and_nominal_Treasuries\facts_and_metadata\teammates_sec_facts_quotes\inception_FUAMX_from2018-01-01__hits.csv,1,all,0,
+C_full_compare,03_Bonds_and_nominal_Treasuries\facts_and_metadata\teammates_sec_facts_quotes\inception_FUAMX__hits.csv,27,all,0,
+C_full_compare,03_Bonds_and_nominal_Treasuries\facts_and_metadata\teammates_sec_facts_quotes\swagx__hits.csv,20,all,0,
+C_full_compare,03_Bonds_and_nominal_Treasuries\price_nav\teammates_dataset\Bill_Note_bond__Treasury_Backtest_Cash_Flows.csv,,,0,source is not a csv (xlsx/xls sheet dump): row counts only in CONVERSION_LOG
+C_full_compare,04_TIPS\facts_and_metadata\tips_data_teammates\securityprice.csv,463,all,0,
+C_full_compare,04_TIPS\facts_and_metadata\tips_data_teammates\td_tips_outstanding.csv,52,all,0,
+C_full_compare,06_Gold_and_commodities\facts_and_metadata\old_loop_clean\gold_missing_weekdays_2026.csv,3,all,0,
+C_full_compare,06_Gold_and_commodities\facts_and_metadata\old_loop_clean\gold_removed_weekend_rows.csv,54,all,0,
+C_full_compare,06_Gold_and_commodities\facts_and_metadata\old_loop_clean\gold_source_change_evidence.csv,23,all,0,
+C_full_compare,07_Bitcoin_and_Ethereum\derived\loop_verified_laptop2\B0031__F-BTC-ETH__crypto_teammate_binance_comparison.csv,5602,all,0,
+C_full_compare,07_Bitcoin_and_Ethereum\derived\old_loop_clean\btc_gap_day_pilot.csv,1,all,0,
+C_full_compare,07_Bitcoin_and_Ethereum\derived\old_loop_clean\btc_gap_day_pilot_overlap_check.csv,5,all,0,
+C_full_compare,07_Bitcoin_and_Ethereum\facts_and_metadata\teammates_sec_facts_quotes\fbtc__hits.csv,20,all,0,
+C_full_compare,10_Annuities\annuity_terms\fidelity_deferred_fixed_rates_by_state\compare_long.csv,127,all,0,
+C_full_compare,10_Annuities\annuity_terms\fidelity_deferred_fixed_rates_by_state\compare_wide.csv,22,all,0,
+C_full_compare,10_Annuities\annuity_terms\fidelity_deferred_fixed_rates_by_state\footnotes.csv,23,all,0,
+C_full_compare,10_Annuities\annuity_terms\fidelity_deferred_fixed_rates_by_state\manifest.csv,3,all,0,
+C_full_compare,10_Annuities\annuity_terms\fidelity_deferred_fixed_rates_by_state\manifest__teammates_fidelity_deferred_rates.csv,51,all,0,
+C_full_compare,10_Annuities\annuity_terms\fidelity_deferred_fixed_rates_by_state\rates_all_states.csv,1068,all,0,
+C_full_compare,10_Annuities\annuity_terms\fidelity_product_pages_and_extracts\Deferred_Income_Annuities_Steady_Predictable_Payments_Fideli__blocks.csv,238,all,0,
+C_full_compare,10_Annuities\annuity_terms\fidelity_product_pages_and_extracts\Deferred_Income_Annuities_Steady_Predictable_Payments_Fideli__links.csv,2,all,0,
+C_full_compare,10_Annuities\annuity_terms\fidelity_product_pages_and_extracts\Fidelity_Personal_Retirement_Annuity_Tax_Deferred_Variable_A__blocks.csv,448,all,0,
+C_full_compare,10_Annuities\annuity_terms\fidelity_product_pages_and_extracts\Fidelity_Personal_Retirement_Annuity_Tax_Deferred_Variable_A__links.csv,36,all,0,
+C_full_compare,10_Annuities\annuity_terms\fidelity_product_pages_and_extracts\Guaranteed_Lifetime_Withdrawal_Benefit_GLWB_Deferred_Variabl__blocks.csv,253,all,0,
+C_full_compare,10_Annuities\annuity_terms\fidelity_product_pages_and_extracts\Guaranteed_Lifetime_Withdrawal_Benefit_GLWB_Deferred_Variabl__links.csv,6,all,0,
+C_full_compare,10_Annuities\annuity_terms\fidelity_product_pages_and_extracts\Immediate_Fixed_Income_Annuities_A_Guaranteed_Income_Fidelit__blocks.csv,228,all,0,
+C_full_compare,10_Annuities\annuity_terms\fidelity_product_pages_and_extracts\New_York_Life_Clear_Income_Fixed_Annuity_FP_Series_Fidelity__blocks.csv,230,all,0,
+C_full_compare,10_Annuities\annuity_terms\fidelity_product_pages_and_extracts\New_York_Life_Clear_Income_Fixed_Annuity_FP_Series_Fidelity__links.csv,3,all,0,
+C_full_compare,10_Annuities\annuity_terms\fidelity_product_pages_and_extracts\New_York_Life_Premier_Variable_Annuity_P_Series_Fidelity__blocks.csv,224,all,0,
+C_full_compare,10_Annuities\annuity_terms\fidelity_product_pages_and_extracts\New_York_Life_Premier_Variable_Annuity_P_Series_Fidelity__links.csv,3,all,0,
+C_full_compare,10_Annuities\annuity_terms\fidelity_product_pages_and_extracts\pages_manifest.csv,7,all,0,
+C_full_compare,12_Cross_cutting_inflation_and_reference\derived\cpi_inflation__loop_verified_laptop2\B0104__V-CPI-R1__cpi_comparison.csv,16387,all,0,
+C_full_compare,12_Cross_cutting_inflation_and_reference\derived\data_quality_c08_bound_violations\c08_bound_violations.csv,6,all,0,
+C_full_compare,12_Cross_cutting_inflation_and_reference\derived\data_quality_c08_bound_violations\c08_bound_violations_context.csv,42,all,0,
+C_full_compare,12_Cross_cutting_inflation_and_reference\derived\loop_verified_laptop1\B0103__D-SHORTHIST-1__D-SHORTHIST-1.csv,10,all,0,
+C_full_compare,12_Cross_cutting_inflation_and_reference\derived\loop_verified_laptop1\B0149__D-SHORTHIST-1-R1__common_window.csv,10,all,0,
+C_full_compare,12_Cross_cutting_inflation_and_reference\derived\loop_verified_laptop2\B0085__D-MF-TR-2__mf_total_return_partial.csv,4146,all,0,
+C_full_compare,12_Cross_cutting_inflation_and_reference\derived\loop_verified_laptop2\B0096__D-SHORTHIST-2-R1__common_window.csv,8,all,0,
+C_full_compare,12_Cross_cutting_inflation_and_reference\derived\old_loop_clean\windows.csv,224,all,0,
+C_full_compare,12_Cross_cutting_inflation_and_reference\facts_and_metadata\teammates_manual_dividends_digrin\estimated_payable_dates.csv,73,all,0,
+C_full_compare,12_Cross_cutting_inflation_and_reference\index_series\cpi_inflation__fred_series_teammate\fred_cpi_manifest.csv,19,all,0,
+C_full_compare,12_Cross_cutting_inflation_and_reference\index_series\us_inflation_database_teammates__annual\annual_inflation_rates.csv,634,all,0,
+C_full_compare,12_Cross_cutting_inflation_and_reference\index_series\us_inflation_database_teammates__annual\chained_cpi_annual.csv,28,all,0,
+C_full_compare,12_Cross_cutting_inflation_and_reference\index_series\us_inflation_database_teammates__annual\cpi_u_annual.csv,184,all,0,
+C_full_compare,12_Cross_cutting_inflation_and_reference\index_series\us_inflation_database_teammates__annual\cpi_w_annual.csv,114,all,0,
+C_full_compare,12_Cross_cutting_inflation_and_reference\index_series\us_inflation_database_teammates__calculations\cumulative_inflation.csv,617,all,0,
+C_full_compare,12_Cross_cutting_inflation_and_reference\index_series\us_inflation_database_teammates__calculations\monthly_inflation.csv,10473,all,0,
+C_full_compare,12_Cross_cutting_inflation_and_reference\index_series\us_inflation_database_teammates__calculations\rolling_inflation.csv,10492,all,0,
+C_full_compare,12_Cross_cutting_inflation_and_reference\index_series\us_inflation_database_teammates__calculations\yoy_inflation.csv,10264,all,0,
+C_full_compare,12_Cross_cutting_inflation_and_reference\index_series\us_inflation_database_teammates__categories\cpi_category_annual.csv,324,all,0,
+C_full_compare,highlights__highlights_distributions.csv,8342,all,0,
+C_full_compare,highlights__not_found.csv,0,all,0,
+C_full_compare,tax_character__tax_character.csv,1468,all,0,
+C_full_compare,vanguard_st__capital_gain_lines.csv,460,all,0,
+C_full_compare,vanguard_st__st_footnotes.csv,110,all,0,
+C_full_compare,vanguard_st__st_lt_split_DERIVED.csv,112,all,0,

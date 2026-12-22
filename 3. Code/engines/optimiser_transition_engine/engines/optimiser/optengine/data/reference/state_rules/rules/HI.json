@@ -1,0 +1,342 @@
+{
+ "year_basis": 2026,
+ "std": {
+  "single": 8000,
+  "mfj": 16000,
+  "hoh": 6424.0
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 1144,
+  "mfj": 2288,
+  "dependent": 1144
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 1144
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "exempt",
+  "ira": "taxable",
+  "tiers": [],
+  "covers": [],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "lt_rate_cap",
+  "cap": 0.0725
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-HI-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "std": [
+   "https://files.hawaii.gov/tax/news/announce/ann24-03.pdf (Act 46: 2026 $16,000 joint, $8,000 single; brackets as 2025)",
+   "https://www.capitol.hawaii.gov/slh/Years/SLH2024/SLH2024_Act46.pdf"
+  ],
+  "personal": [
+   "data ST-02 2025 loop personal_exemption_amount $1,144 per exemption (incl. age-65 exemptions)"
+  ],
+  "cg": [
+   "data ST-03/ST-10 2025 loop: alternative tax 7.25% on net capital gain (HRS 235-51(f))"
+  ],
+  "retirement": [
+   "https://www.law.cornell.edu/regulations/hawaii/Haw-Code-R-SS-18-235-7-03 (HAR 18-235-7-03: pension attributable to employer contributions excluded; employee deferrals / IRA taxable)"
+  ],
+  "std_hoh": [
+   "data L-B0471-V00230 (2025)"
+  ]
+ },
+ "unverified": [
+  "ss"
+ ],
+ "notes": [
+  "Data 2026 tax_team row ($4,400 / $8,800) predates Act 46; the Act's $8,000 / $16,000 is used."
+ ],
+ "state": "HI",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.013999999999999999
+   ],
+   [
+    9600.0,
+    0.032
+   ],
+   [
+    14400.0,
+    0.055
+   ],
+   [
+    19200.0,
+    0.064
+   ],
+   [
+    24000.0,
+    0.068
+   ],
+   [
+    36000.0,
+    0.07200000000000001
+   ],
+   [
+    48000.0,
+    0.076
+   ],
+   [
+    125000.0,
+    0.079
+   ],
+   [
+    175000.0,
+    0.0825
+   ],
+   [
+    225000.0,
+    0.09
+   ],
+   [
+    275000.0,
+    0.1
+   ],
+   [
+    325000.0,
+    0.11
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.013999999999999999
+   ],
+   [
+    19200.0,
+    0.032
+   ],
+   [
+    28800.0,
+    0.055
+   ],
+   [
+    38400.0,
+    0.064
+   ],
+   [
+    48000.0,
+    0.068
+   ],
+   [
+    72000.0,
+    0.07200000000000001
+   ],
+   [
+    96000.0,
+    0.076
+   ],
+   [
+    250000.0,
+    0.079
+   ],
+   [
+    350000.0,
+    0.0825
+   ],
+   [
+    450000.0,
+    0.09
+   ],
+   [
+    550000.0,
+    0.1
+   ],
+   [
+    650000.0,
+    0.11
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.014
+   ],
+   [
+    14400.0,
+    0.032
+   ],
+   [
+    21600.0,
+    0.055
+   ],
+   [
+    28800.0,
+    0.064
+   ],
+   [
+    36000.0,
+    0.068
+   ],
+   [
+    54000.0,
+    0.072
+   ],
+   [
+    72000.0,
+    0.076
+   ],
+   [
+    187500.0,
+    0.079
+   ],
+   [
+    262500.0,
+    0.0825
+   ],
+   [
+    337500.0,
+    0.09
+   ],
+   [
+    412500.0,
+    0.1
+   ],
+   [
+    487500.0,
+    0.11
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-HI-2026-ordinary_income-single-01-bracket_rate",
+    "T-brackets-BR-HI-2026-ordinary_income-single-01-bracket_lower",
+    "T-brackets-BR-HI-2026-ordinary_income-single-10-bracket_rate",
+    "T-brackets-BR-HI-2026-ordinary_income-single-10-bracket_lower",
+    "T-brackets-BR-HI-2026-ordinary_income-single-11-bracket_rate",
+    "T-brackets-BR-HI-2026-ordinary_income-single-11-bracket_lower",
+    "T-brackets-BR-HI-2026-ordinary_income-single-12-bracket_rate",
+    "T-brackets-BR-HI-2026-ordinary_income-single-12-bracket_lower",
+    "T-brackets-BR-HI-2026-ordinary_income-single-02-bracket_rate",
+    "T-brackets-BR-HI-2026-ordinary_income-single-02-bracket_lower",
+    "T-brackets-BR-HI-2026-ordinary_income-single-03-bracket_rate",
+    "T-brackets-BR-HI-2026-ordinary_income-single-03-bracket_lower",
+    "T-brackets-BR-HI-2026-ordinary_income-single-04-bracket_rate",
+    "T-brackets-BR-HI-2026-ordinary_income-single-04-bracket_lower",
+    "T-brackets-BR-HI-2026-ordinary_income-single-05-bracket_rate",
+    "T-brackets-BR-HI-2026-ordinary_income-single-05-bracket_lower",
+    "T-brackets-BR-HI-2026-ordinary_income-single-06-bracket_rate",
+    "T-brackets-BR-HI-2026-ordinary_income-single-06-bracket_lower",
+    "T-brackets-BR-HI-2026-ordinary_income-single-07-bracket_rate",
+    "T-brackets-BR-HI-2026-ordinary_income-single-07-bracket_lower",
+    "T-brackets-BR-HI-2026-ordinary_income-single-08-bracket_rate",
+    "T-brackets-BR-HI-2026-ordinary_income-single-08-bracket_lower",
+    "T-brackets-BR-HI-2026-ordinary_income-single-09-bracket_rate",
+    "T-brackets-BR-HI-2026-ordinary_income-single-09-bracket_lower"
+   ],
+   "notes": []
+  },
+  "mfj": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+    "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+    "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-10-bracket_rate",
+    "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-10-bracket_lower",
+    "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-11-bracket_rate",
+    "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-11-bracket_lower",
+    "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-12-bracket_rate",
+    "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-12-bracket_lower",
+    "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+    "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+    "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+    "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+    "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+    "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-04-bracket_lower",
+    "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-05-bracket_rate",
+    "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-05-bracket_lower",
+    "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-06-bracket_rate",
+    "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-06-bracket_lower",
+    "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-07-bracket_rate",
+    "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-07-bracket_lower",
+    "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-08-bracket_rate",
+    "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-08-bracket_lower",
+    "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-09-bracket_rate",
+    "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-09-bracket_lower"
+   ],
+   "notes": []
+  },
+  "hoh": {
+   "source": "loop",
+   "tax_year": 2025,
+   "fact_ids": [
+    "L-B0471-V00217",
+    "L-B0471-V00215",
+    "L-B0471-V00221",
+    "L-B0471-V00219",
+    "L-B0471-V00224",
+    "L-B0471-V00223",
+    "L-B0471-V00185",
+    "L-B0471-V00183",
+    "L-B0471-V00189",
+    "L-B0471-V00187",
+    "L-B0471-V00193",
+    "L-B0471-V00191",
+    "L-B0471-V00197",
+    "L-B0471-V00195",
+    "L-B0471-V00201",
+    "L-B0471-V00199",
+    "L-B0471-V00205",
+    "L-B0471-V00203",
+    "L-B0471-V00209",
+    "L-B0471-V00207",
+    "L-B0471-V00213",
+    "L-B0471-V00211",
+    "L-B0471-V00182"
+   ],
+   "notes": []
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": [
+  {
+   "state": "HI",
+   "fs": "hoh",
+   "check": "bracket year",
+   "result": "OLDER",
+   "detail": "newest valid schedule is 2025 (loop)"
+  },
+  {
+   "state": "HI",
+   "fs": "single",
+   "check": "std vs data",
+   "result": "DIFFERS",
+   "detail": "curated 8000 vs data 4400.0 (T-allowances-ALW-HI-2026-single-standard_deduction-standard_deduction, 2026)"
+  },
+  {
+   "state": "HI",
+   "fs": "mfj",
+   "check": "std vs data",
+   "result": "DIFFERS",
+   "detail": "curated 16000 vs data 8800.0 (T-allowances-ALW-HI-2026-married_filing_jointly-standard_deduction-standard_deduction, 2026)"
+  }
+ ]
+}

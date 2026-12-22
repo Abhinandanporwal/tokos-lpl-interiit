@@ -1,0 +1,237 @@
+{
+ "year_basis": 2025,
+ "std": {
+  "single": 3250,
+  "mfj": 6500,
+  "hoh": 3250.0
+ },
+ "personal": {
+  "kind": "credit",
+  "single": 110,
+  "mfj": 220,
+  "dependent": 110
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 2500
+ },
+ "age60_credit": 110,
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "exclusion",
+  "ira": "exclusion",
+  "tiers": [
+   {
+    "min_age": 0,
+    "per_person": 2000,
+    "covers": [
+     "pension"
+    ]
+   },
+   {
+    "min_age": 60,
+    "per_person": 12500
+   }
+  ],
+  "covers": [
+   "pension",
+   "ira",
+   "investment"
+  ],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-DE-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "named_only",
+  "base": "wages"
+ },
+ "src": {
+  "std": [
+   "https://revenuefiles.delaware.gov/2025/PITForms_Instructions/Instructions/PIT-RES_Instructions_2025-01.pdf (line 20a: $3,250 / $6,500; line 21: $2,500 per 65+ box)",
+   "https://delcode.delaware.gov/title30/c011/sc02/index.html (\u00a71108)"
+  ],
+  "personal": [
+   "https://delcode.delaware.gov/title30/c011/sc02/index.html (\u00a71110(b): $110 per exemption, +$110 age 60+)"
+  ],
+  "retirement": [
+   "https://revenue.delaware.gov/frequently-asked-questions/personal-income-tax-faqs/ (60+: up to $12,500 of pension + dividends, interest, capital gains, IRA, 401(k); under 60: $2,000 pension)"
+  ],
+  "ss": [
+   "https://revenue.delaware.gov/frequently-asked-questions/personal-income-tax-faqs/ (SS not taxable)"
+  ],
+  "std_hoh": [
+   "data L-B0459-V00028 (2026)"
+  ]
+ },
+ "unverified": [
+  "brackets: newest schedule in data is 2021 (rates unchanged since 2014 per data)"
+ ],
+ "notes": [
+  "Wilmington city wage tax applies only when named."
+ ],
+ "state": "DE",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    2000.0,
+    0.022000000000000002
+   ],
+   [
+    5000.0,
+    0.039
+   ],
+   [
+    10000.0,
+    0.048
+   ],
+   [
+    20000.0,
+    0.052000000000000005
+   ],
+   [
+    25000.0,
+    0.0555
+   ],
+   [
+    60000.0,
+    0.066
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    2000.0,
+    0.022000000000000002
+   ],
+   [
+    5000.0,
+    0.039
+   ],
+   [
+    10000.0,
+    0.048
+   ],
+   [
+    20000.0,
+    0.052000000000000005
+   ],
+   [
+    25000.0,
+    0.0555
+   ],
+   [
+    60000.0,
+    0.066
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    2000.0,
+    0.022000000000000002
+   ],
+   [
+    5000.0,
+    0.039
+   ],
+   [
+    10000.0,
+    0.048
+   ],
+   [
+    20000.0,
+    0.052000000000000005
+   ],
+   [
+    25000.0,
+    0.0555
+   ],
+   [
+    60000.0,
+    0.066
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-DE-2026-ordinary_income-single-01-bracket_rate",
+    "T-brackets-BR-DE-2026-ordinary_income-single-01-bracket_lower",
+    "T-brackets-BR-DE-2026-ordinary_income-single-02-bracket_rate",
+    "T-brackets-BR-DE-2026-ordinary_income-single-02-bracket_lower",
+    "T-brackets-BR-DE-2026-ordinary_income-single-03-bracket_rate",
+    "T-brackets-BR-DE-2026-ordinary_income-single-03-bracket_lower",
+    "T-brackets-BR-DE-2026-ordinary_income-single-04-bracket_rate",
+    "T-brackets-BR-DE-2026-ordinary_income-single-04-bracket_lower",
+    "T-brackets-BR-DE-2026-ordinary_income-single-05-bracket_rate",
+    "T-brackets-BR-DE-2026-ordinary_income-single-05-bracket_lower",
+    "T-brackets-BR-DE-2026-ordinary_income-single-06-bracket_rate",
+    "T-brackets-BR-DE-2026-ordinary_income-single-06-bracket_lower"
+   ],
+   "notes": [
+    "0% first band added below 2,000 (data omits zero-rate bands)"
+   ]
+  },
+  "mfj": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+    "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+    "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+    "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+    "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+    "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+    "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+    "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-04-bracket_lower",
+    "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-05-bracket_rate",
+    "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-05-bracket_lower",
+    "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-06-bracket_rate",
+    "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-06-bracket_lower"
+   ],
+   "notes": [
+    "0% first band added below 2,000 (data omits zero-rate bands)"
+   ]
+  },
+  "hoh": {
+   "source": "hoh schedule in data is 2021: single schedule of a newer year used"
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": [
+  {
+   "state": "DE",
+   "fs": "hoh",
+   "check": "hoh brackets",
+   "result": "FALLBACK",
+   "detail": "hoh schedule in data is 2021: single schedule of a newer year used"
+  }
+ ]
+}

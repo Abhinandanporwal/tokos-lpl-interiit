@@ -1,0 +1,797 @@
+{
+ "holdings": [
+  {
+   "account": "ACC01",
+   "label": "Savings and checking",
+   "sleeve": "Cash",
+   "value": {
+    "value": "222576.00",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC02",
+   "label": "SWPPX",
+   "sleeve": "Equity",
+   "value": {
+    "value": "137294.25",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC02",
+   "label": "FPADX",
+   "sleeve": "Equity",
+   "value": {
+    "value": "63429.75",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC03",
+   "label": "SCHH",
+   "sleeve": "Equity",
+   "value": {
+    "value": "2976.05",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC03",
+   "label": "BND",
+   "sleeve": "Bonds",
+   "value": {
+    "value": "2701.22",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC03",
+   "label": "FPADX",
+   "sleeve": "Equity",
+   "value": {
+    "value": "27901.20",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC04",
+   "label": "SCHB",
+   "sleeve": "Equity",
+   "value": {
+    "value": "3104.27",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC04",
+   "label": "VTIAX",
+   "sleeve": "Equity",
+   "value": {
+    "value": "1671.53",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC04",
+   "label": "BSV",
+   "sleeve": "Bonds",
+   "value": {
+    "value": "619.26",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC05",
+   "label": "SPY",
+   "sleeve": "Equity",
+   "value": {
+    "value": "99718.37",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC05",
+   "label": "SCHG",
+   "sleeve": "Equity",
+   "value": {
+    "value": "42736.44",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC05",
+   "label": "VO",
+   "sleeve": "Equity",
+   "value": {
+    "value": "42736.44",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC05",
+   "label": "EFA",
+   "sleeve": "Equity",
+   "value": {
+    "value": "71227.41",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC05",
+   "label": "ITOT",
+   "sleeve": "Equity",
+   "value": {
+    "value": "28490.96",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC05",
+   "label": "BND",
+   "sleeve": "Bonds",
+   "value": {
+    "value": "25859.86",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC05",
+   "label": "TLT",
+   "sleeve": "Bonds",
+   "value": {
+    "value": "11082.80",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC06",
+   "label": "FPADX",
+   "sleeve": "Equity",
+   "value": {
+    "value": "26983.19",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC07",
+   "label": "SCHB",
+   "sleeve": "Equity",
+   "value": {
+    "value": "8141.11",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC07",
+   "label": "VEA",
+   "sleeve": "Equity",
+   "value": {
+    "value": "4383.67",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC07",
+   "label": "FPADX",
+   "sleeve": "Equity",
+   "value": {
+    "value": "1588.28",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC08",
+   "label": "VTI",
+   "sleeve": "Equity",
+   "value": {
+    "value": "93201.08",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC08",
+   "label": "SWAGX",
+   "sleeve": "Bonds",
+   "value": {
+    "value": "12084.87",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC09",
+   "label": "FXAIX",
+   "sleeve": "Equity",
+   "value": {
+    "value": "2737.56",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC09",
+   "label": "QQQ",
+   "sleeve": "Equity",
+   "value": {
+    "value": "1173.24",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC09",
+   "label": "IJR",
+   "sleeve": "Equity",
+   "value": {
+    "value": "1173.24",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC09",
+   "label": "VTIAX",
+   "sleeve": "Equity",
+   "value": {
+    "value": "1955.40",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC09",
+   "label": "VTI",
+   "sleeve": "Equity",
+   "value": {
+    "value": "782.16",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC09",
+   "label": "VBTLX",
+   "sleeve": "Bonds",
+   "value": {
+    "value": "709.93",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  },
+  {
+   "account": "ACC09",
+   "label": "SHY",
+   "sleeve": "Bonds",
+   "value": {
+    "value": "304.24",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   }
+  }
+ ],
+ "trades": [
+  {
+   "action": "sell",
+   "account": "ACC02",
+   "label": "SWPPX",
+   "value": {
+    "value": "4473.76",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "lot": "L003"
+  },
+  {
+   "action": "sell",
+   "account": "ACC02",
+   "label": "SWPPX",
+   "value": {
+    "value": "58855.91",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "lot": "L004"
+  },
+  {
+   "action": "sell",
+   "account": "ACC03",
+   "label": "IVV",
+   "value": {
+    "value": "10416.19",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "lot": "L005"
+  },
+  {
+   "action": "sell",
+   "account": "ACC03",
+   "label": "QQQ",
+   "value": {
+    "value": "4464.08",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "lot": "L006"
+  },
+  {
+   "action": "sell",
+   "account": "ACC03",
+   "label": "IJH",
+   "value": {
+    "value": "4464.08",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "lot": "L007"
+  },
+  {
+   "action": "sell",
+   "account": "ACC03",
+   "label": "FTIHX",
+   "value": {
+    "value": "7440.13",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "lot": "L008"
+  },
+  {
+   "action": "sell",
+   "account": "ACC03",
+   "label": "SCHH",
+   "value": {
+    "value": "1598.50",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "lot": "L009"
+  },
+  {
+   "action": "sell",
+   "account": "ACC03",
+   "label": "TLT",
+   "value": {
+    "value": "1157.67",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "lot": "L011"
+  },
+  {
+   "action": "sell",
+   "account": "ACC06",
+   "label": "VBIAX",
+   "value": {
+    "value": "27147.72",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "lot": "L022"
+  },
+  {
+   "action": "sell",
+   "account": "ACC07",
+   "label": "VCIT",
+   "value": {
+    "value": "1624.02",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "lot": "L025"
+  },
+  {
+   "action": "buy",
+   "account": "ACC02",
+   "label": "FPADX",
+   "value": {
+    "value": "63276.67",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "lot": null
+  },
+  {
+   "action": "buy",
+   "account": "ACC03",
+   "label": "FPADX",
+   "value": {
+    "value": "29477.43",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "lot": null
+  },
+  {
+   "action": "buy",
+   "account": "ACC06",
+   "label": "FPADX",
+   "value": {
+    "value": "27094.72",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "lot": null
+  },
+  {
+   "action": "buy",
+   "account": "ACC07",
+   "label": "SCHH",
+   "value": {
+    "value": "1605.54",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "lot": null
+  }
+ ],
+ "ledger": [
+  {
+   "category": "spread",
+   "amount": {
+    "value": "0.52",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "rule": "P01",
+   "basis": "half of the full spread, sell leg",
+   "scope": "ACC03/L005"
+  },
+  {
+   "category": "spread",
+   "amount": {
+    "value": "0.06",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "rule": "P01",
+   "basis": "half of the full spread, sell leg",
+   "scope": "ACC03/L006"
+  },
+  {
+   "category": "spread",
+   "amount": {
+    "value": "0.22",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "rule": "P01",
+   "basis": "half of the full spread, sell leg",
+   "scope": "ACC03/L007"
+  },
+  {
+   "category": "spread",
+   "amount": {
+    "value": "0.24",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "rule": "P02",
+   "basis": "half of the full spread, sell leg",
+   "scope": "ACC03/L009"
+  },
+  {
+   "category": "spread",
+   "amount": {
+    "value": "0.17",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "rule": "P02",
+   "basis": "half of the full spread, sell leg",
+   "scope": "ACC03/L011"
+  },
+  {
+   "category": "spread",
+   "amount": {
+    "value": "0.24",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "rule": "P02",
+   "basis": "half of the full spread, sell leg",
+   "scope": "ACC07/L025"
+  },
+  {
+   "category": "trade_charge",
+   "amount": {
+    "value": "26.50",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "rule": "T04",
+   "basis": "SAM transaction charge per sale",
+   "scope": "ACC02/SWPPX sell"
+  },
+  {
+   "category": "trade_charge",
+   "amount": {
+    "value": "26.50",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "rule": "T04",
+   "basis": "SAM transaction charge per sale",
+   "scope": "ACC03/FTIHX sell"
+  },
+  {
+   "category": "trade_charge",
+   "amount": {
+    "value": "9.00",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "rule": "T02/T03",
+   "basis": "SAM transaction charge per sale",
+   "scope": "ACC03/SCHH sell"
+  },
+  {
+   "category": "trade_charge",
+   "amount": {
+    "value": "26.50",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "rule": "T04",
+   "basis": "SAM transaction charge per sale",
+   "scope": "ACC06/VBIAX sell"
+  },
+  {
+   "category": "trade_charge",
+   "amount": {
+    "value": "9.00",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "rule": "T02/T03",
+   "basis": "SAM transaction charge per sale",
+   "scope": "ACC07/VCIT sell"
+  },
+  {
+   "category": "trade_charge",
+   "amount": {
+    "value": "26.50",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "rule": "T04",
+   "basis": "SAM transaction charge per purchase",
+   "scope": "ACC02/FPADX buy"
+  },
+  {
+   "category": "trade_charge",
+   "amount": {
+    "value": "26.50",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "rule": "T04",
+   "basis": "SAM transaction charge per purchase",
+   "scope": "ACC03/FPADX buy"
+  },
+  {
+   "category": "trade_charge",
+   "amount": {
+    "value": "26.50",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "rule": "T04",
+   "basis": "SAM transaction charge per purchase",
+   "scope": "ACC06/FPADX buy"
+  },
+  {
+   "category": "spread",
+   "amount": {
+    "value": "0.24",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "rule": "P02",
+   "basis": "half of the full spread, buy leg",
+   "scope": "ACC07/SCHH buy"
+  },
+  {
+   "category": "trade_charge",
+   "amount": {
+    "value": "9.00",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "rule": "T02/T03",
+   "basis": "SAM transaction charge per purchase",
+   "scope": "ACC07/SCHH buy"
+  },
+  {
+   "category": "tax_federal_ordinary",
+   "amount": {
+    "value": "-35.49",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "rule": "tax_model",
+   "basis": "marginal tax on the persona's baseline (tax year 2026)",
+   "scope": "persona"
+  },
+  {
+   "category": "tax_state",
+   "amount": {
+    "value": "-9.43",
+    "basis": "usd_nominal",
+    "tier": 2,
+    "caveat": null,
+    "source_ref": null
+   },
+   "rule": "tax_model",
+   "basis": "marginal tax on the persona's baseline (tax year 2026)",
+   "scope": "persona"
+  }
+ ],
+ "flags": [
+  "assumed_fund_trade_charge:T04",
+  "assumed_spread:P02 BND",
+  "assumed_spread:P02 SCHB",
+  "assumed_spread:P02 SCHH",
+  "assumed_spread:P02 VEA",
+  "baseline includes the income of the moves (conversion / annuity events)",
+  "baseline_excludes_portfolio_withdrawals_and_pretax_income_of_the_retirement_plan",
+  "modelled:Additional Medicare Tax 3384.00 (0.9% of wages and SE earnings 626000.00 over the threshold)",
+  "modelled:annual_gross_is_before_pre_tax_deferrals:primary taxed wage = 462000.00 - 18500.00 (the same reading as the annual tax engine; L-015)",
+  "modelled:annual_gross_is_before_pre_tax_deferrals:spouse taxed wage = 164000.00 - 2900.00 (the same reading as the annual tax engine; L-015)"
+ ],
+ "checks": {
+  "conservation_gap_usd": 0.0001,
+  "conservation_ok": true,
+  "outside_cash_within_tax_paid": true,
+  "max_weight_error": 0.00036289690590061497,
+  "max_weight_deviation_usd": 99.98000000001048,
+  "pi_reached": true,
+  "min_holding_usd": 0.0,
+  "no_negative_holdings": true,
+  "no_loss_sale_with_rebuy": true,
+  "tax_withheld_excess_usd": 0.0,
+  "tax_funded_by_the_portfolio": true
+ }
+}

@@ -1,0 +1,604 @@
+{
+ "suite": "team3_goldens",
+ "note": "Expected values were worked by hand; none came from calling the engine. Reviewer and verification date are empty until a second person signs.",
+ "cases": [
+  {
+   "case_id": "G1",
+   "scope": "two sales, tax total",
+   "title": "Short-term loss and long-term gain, single filer 136000 (the other branch hand-worked vector)",
+   "event_year": 2026,
+   "law_year": 2026,
+   "dollar_basis": "nominal_usd",
+   "input": {
+    "opening_state": {
+     "lots": [
+      {
+       "lot_id": "S-LOT",
+       "owner_id": "owner-a",
+       "account_id": "acct-a",
+       "asset_id": "SSS",
+       "units": "100",
+       "basis": "10000",
+       "acquisition_date": "2026-01-15",
+       "how_acquired": "purchase"
+      },
+      {
+       "lot_id": "L-LOT",
+       "owner_id": "owner-a",
+       "account_id": "acct-a",
+       "asset_id": "LLL",
+       "units": "10",
+       "basis": "4000",
+       "acquisition_date": "2020-01-01",
+       "how_acquired": "purchase"
+      }
+     ]
+    },
+    "events": [
+     {
+      "event_id": "sale-a",
+      "event_type": "sale",
+      "owner_id": "owner-a",
+      "account_id": "acct-a",
+      "asset_id": "SSS",
+      "effective_date": "2026-06-01",
+      "units": "100",
+      "gross_proceeds": "5000"
+     },
+     {
+      "event_id": "sale-b",
+      "event_type": "sale",
+      "owner_id": "owner-a",
+      "account_id": "acct-a",
+      "asset_id": "LLL",
+      "effective_date": "2026-07-01",
+      "units": "10",
+      "gross_proceeds": "5000"
+     }
+    ],
+    "run_context": {
+     "event_year": 2026,
+     "law_year": 2026
+    },
+    "household_patch": {}
+   },
+   "input_sha256": "a05d58c3fa8c3bdd7e3269de48c074bc83437cb86fc822aa84e0f781c3c3799b",
+   "expected": {
+    "status": "provisional",
+    "short_net": "-5000",
+    "long_net": "1000",
+    "loss_deduction": "3000",
+    "carry_short": "1000",
+    "carry_long": "0",
+    "bounded_federal_tax": "21934.000"
+   },
+   "authority": "Schedule D instructions (capital loss carryover worksheet); IRC 1211(b) loss limit, IRC 1091 wash sale, Publication 550 basis",
+   "hand_arithmetic": [
+    "ST: 5000 - 10000 = -5000",
+    "LT: 5000 - 4000 = +1000",
+    "net -4000, deduction min(4000,3000)=3000",
+    "carryover short = 5000 - 3000 - 1000 = 1000",
+    "tax 21934 = the other branch hand-worked figure (their test file)"
+   ],
+   "assumptions": [
+    "household income excludes event income",
+    "NIIT and other-tax inputs as in the vector"
+   ],
+   "excluded_components": "state, local, health, credits beyond the stated household facts",
+   "reviewer": null,
+   "verification_date": null,
+   "kind": "synthetic_mechanics_with_authority_cited_rules"
+  },
+  {
+   "case_id": "G2",
+   "scope": "partial sale with fee",
+   "title": "Sell 40 of 100 units with a 10 selling cost",
+   "event_year": 2026,
+   "law_year": 2026,
+   "dollar_basis": "nominal_usd",
+   "input": {
+    "opening_state": {
+     "lots": [
+      {
+       "lot_id": "P1",
+       "owner_id": "owner-a",
+       "account_id": "acct-a",
+       "asset_id": "AAA",
+       "units": "100",
+       "basis": "1000",
+       "acquisition_date": "2020-01-01",
+       "how_acquired": "purchase"
+      }
+     ]
+    },
+    "events": [
+     {
+      "event_id": "s1",
+      "event_type": "sale",
+      "owner_id": "owner-a",
+      "account_id": "acct-a",
+      "asset_id": "AAA",
+      "effective_date": "2026-06-01",
+      "units": "40",
+      "gross_proceeds": "800",
+      "eligible_selling_cost": "10"
+     }
+    ],
+    "run_context": {
+     "event_year": 2026,
+     "law_year": 2026
+    },
+    "household_patch": {}
+   },
+   "input_sha256": "9198fb8d3670e045bbd53576574e0de7f8da034f27f7ee63638765aa56ae397a",
+   "expected": {
+    "status": "provisional",
+    "short_net": "0",
+    "long_net": "390",
+    "loss_deduction": "0",
+    "carry_short": "0",
+    "carry_long": "0",
+    "remaining_basis": {
+     "P1": "600"
+    },
+    "remaining_units": {
+     "P1": "60"
+    }
+   },
+   "authority": "Schedule D instructions (capital loss carryover worksheet); IRC 1211(b) loss limit, IRC 1091 wash sale, Publication 550 basis",
+   "hand_arithmetic": [
+    "basis of 40 units = 1000 x 40/100 = 400",
+    "net proceeds = 800 - 10 = 790",
+    "gain = 790 - 400 = 390, long term (held since 2020)",
+    "left: 60 units, basis 600"
+   ],
+   "assumptions": [
+    "fee is an eligible selling cost"
+   ],
+   "excluded_components": "state, local, health, credits beyond the stated household facts",
+   "reviewer": null,
+   "verification_date": null,
+   "kind": "synthetic_mechanics_with_authority_cited_rules"
+  },
+  {
+   "case_id": "G3",
+   "scope": "purchase fee and sale fee",
+   "title": "Buy 10 units for 1000 plus 10 fee, sell all for 1200 less 10 fee",
+   "event_year": 2026,
+   "law_year": 2026,
+   "dollar_basis": "nominal_usd",
+   "input": {
+    "opening_state": {
+     "lots": []
+    },
+    "events": [
+     {
+      "event_id": "b1",
+      "event_type": "purchase",
+      "owner_id": "owner-a",
+      "account_id": "acct-a",
+      "asset_id": "AAA",
+      "effective_date": "2026-01-10",
+      "lot_id": "N1",
+      "units": "10",
+      "gross_amount": "1000",
+      "eligible_cost": "10"
+     },
+     {
+      "event_id": "s1",
+      "event_type": "sale",
+      "owner_id": "owner-a",
+      "account_id": "acct-a",
+      "asset_id": "AAA",
+      "effective_date": "2026-09-01",
+      "units": "10",
+      "gross_proceeds": "1200",
+      "eligible_selling_cost": "10"
+     }
+    ],
+    "run_context": {
+     "event_year": 2026,
+     "law_year": 2026
+    },
+    "household_patch": {
+     "wash_status.coverage_start": "2026-01-01",
+     "wash_status.coverage_end": "2026-12-31"
+    }
+   },
+   "input_sha256": "b33418fb0c7ecea407fec4a47dc4686d0c26248c1e2dd5526d70815b17e0e930",
+   "expected": {
+    "status": "provisional",
+    "short_net": "180",
+    "long_net": "0",
+    "loss_deduction": "0",
+    "carry_short": "0",
+    "carry_long": "0"
+   },
+   "authority": "Schedule D instructions (capital loss carryover worksheet); IRC 1211(b) loss limit, IRC 1091 wash sale, Publication 550 basis",
+   "hand_arithmetic": [
+    "basis = 1000 + 10 = 1010",
+    "net proceeds = 1200 - 10 = 1190",
+    "gain = 1190 - 1010 = 180, short term (held under a year)"
+   ],
+   "assumptions": [
+    "fees are eligible"
+   ],
+   "excluded_components": "state, local, health, credits beyond the stated household facts",
+   "reviewer": null,
+   "verification_date": null,
+   "kind": "synthetic_mechanics_with_authority_cited_rules"
+  },
+  {
+   "case_id": "G4",
+   "scope": "plain loss over the limit",
+   "title": "Short-term loss of 8000, nothing else",
+   "event_year": 2026,
+   "law_year": 2026,
+   "dollar_basis": "nominal_usd",
+   "input": {
+    "opening_state": {
+     "lots": [
+      {
+       "lot_id": "P1",
+       "owner_id": "owner-a",
+       "account_id": "acct-a",
+       "asset_id": "SSS",
+       "units": "100",
+       "basis": "10000",
+       "acquisition_date": "2026-01-15",
+       "how_acquired": "purchase"
+      }
+     ]
+    },
+    "events": [
+     {
+      "event_id": "s1",
+      "event_type": "sale",
+      "owner_id": "owner-a",
+      "account_id": "acct-a",
+      "asset_id": "SSS",
+      "effective_date": "2026-06-01",
+      "units": "100",
+      "gross_proceeds": "2000"
+     }
+    ],
+    "run_context": {
+     "event_year": 2026,
+     "law_year": 2026
+    },
+    "household_patch": {}
+   },
+   "input_sha256": "e085583474a786af828bfd943264ca4f50be007251a1d0bcfd3ee161cec7451b",
+   "expected": {
+    "status": "provisional",
+    "short_net": "-8000",
+    "long_net": "0",
+    "loss_deduction": "3000",
+    "carry_short": "5000",
+    "carry_long": "0"
+   },
+   "authority": "Schedule D instructions (capital loss carryover worksheet); IRC 1211(b) loss limit, IRC 1091 wash sale, Publication 550 basis",
+   "hand_arithmetic": [
+    "loss = 2000 - 10000 = -8000",
+    "deduction = min(8000, 3000) = 3000",
+    "carryover = 8000 - 3000 = 5000"
+   ],
+   "assumptions": [
+    "single-filer limit 3000"
+   ],
+   "excluded_components": "state, local, health, credits beyond the stated household facts",
+   "reviewer": null,
+   "verification_date": null,
+   "kind": "synthetic_mechanics_with_authority_cited_rules"
+  },
+  {
+   "case_id": "G5",
+   "scope": "wash adjustment before carryover",
+   "title": "Loss of 8000 with 50 of 100 units re-bought 9 days later, plus a long-term gain of 1000",
+   "event_year": 2026,
+   "law_year": 2026,
+   "dollar_basis": "nominal_usd",
+   "input": {
+    "opening_state": {
+     "lots": [
+      {
+       "lot_id": "S-LOT",
+       "owner_id": "owner-a",
+       "account_id": "acct-a",
+       "asset_id": "SSS",
+       "units": "100",
+       "basis": "10000",
+       "acquisition_date": "2026-01-15",
+       "how_acquired": "purchase"
+      },
+      {
+       "lot_id": "L-LOT",
+       "owner_id": "owner-a",
+       "account_id": "acct-a",
+       "asset_id": "LLL",
+       "units": "10",
+       "basis": "4000",
+       "acquisition_date": "2020-01-01",
+       "how_acquired": "purchase"
+      }
+     ]
+    },
+    "events": [
+     {
+      "event_id": "sale-a",
+      "event_type": "sale",
+      "owner_id": "owner-a",
+      "account_id": "acct-a",
+      "asset_id": "SSS",
+      "effective_date": "2026-06-01",
+      "units": "100",
+      "gross_proceeds": "2000"
+     },
+     {
+      "event_id": "sale-b",
+      "event_type": "sale",
+      "owner_id": "owner-a",
+      "account_id": "acct-a",
+      "asset_id": "LLL",
+      "effective_date": "2026-07-01",
+      "units": "10",
+      "gross_proceeds": "5000"
+     },
+     {
+      "event_id": "b1",
+      "event_type": "purchase",
+      "owner_id": "owner-a",
+      "account_id": "acct-a",
+      "asset_id": "SSS",
+      "effective_date": "2026-06-10",
+      "lot_id": "S-NEW",
+      "units": "50",
+      "gross_amount": "2500"
+     }
+    ],
+    "run_context": {
+     "event_year": 2026,
+     "law_year": 2026
+    },
+    "household_patch": {}
+   },
+   "input_sha256": "846e02c1a533e57dfd06be4de17f145395fe3be517c8c39148552cc5940ff761",
+   "expected": {
+    "status": "provisional",
+    "short_net": "-4000",
+    "long_net": "1000",
+    "loss_deduction": "3000",
+    "carry_short": "0",
+    "carry_long": "0",
+    "remaining_basis": {
+     "S-NEW": "6500"
+    }
+   },
+   "authority": "Schedule D instructions (capital loss carryover worksheet); IRC 1211(b) loss limit, IRC 1091 wash sale, Publication 550 basis",
+   "hand_arithmetic": [
+    "loss -8000; replaced 50 of 100 units so disallowed = 8000 x 50/100 = 4000",
+    "adjusted ST = -4000; LT +1000; net -3000; deduction 3000",
+    "carryover short = 4000 - 3000 - 1000 = 0",
+    "replacement basis = 2500 + 4000 = 6500"
+   ],
+   "assumptions": [
+    "wash window 30 days each side; events assumed complete (T1-10)"
+   ],
+   "excluded_components": "state, local, health, credits beyond the stated household facts",
+   "reviewer": null,
+   "verification_date": null,
+   "kind": "synthetic_mechanics_with_authority_cited_rules"
+  },
+  {
+   "case_id": "G6",
+   "scope": "December loss, replacement in January",
+   "title": "Loss of 5000 on 2026-12-20, same units re-bought 2027-01-10",
+   "event_year": 2026,
+   "law_year": 2026,
+   "dollar_basis": "nominal_usd",
+   "input": {
+    "opening_state": {
+     "lots": [
+      {
+       "lot_id": "P1",
+       "owner_id": "owner-a",
+       "account_id": "acct-a",
+       "asset_id": "SSS",
+       "units": "100",
+       "basis": "10000",
+       "acquisition_date": "2026-01-15",
+       "how_acquired": "purchase"
+      }
+     ]
+    },
+    "events": [
+     {
+      "event_id": "s1",
+      "event_type": "sale",
+      "owner_id": "owner-a",
+      "account_id": "acct-a",
+      "asset_id": "SSS",
+      "effective_date": "2026-12-20",
+      "units": "100",
+      "gross_proceeds": "5000"
+     },
+     {
+      "event_id": "b1",
+      "event_type": "purchase",
+      "owner_id": "owner-a",
+      "account_id": "acct-a",
+      "asset_id": "SSS",
+      "effective_date": "2027-01-10",
+      "lot_id": "S-JAN",
+      "units": "100",
+      "gross_amount": "5000"
+     }
+    ],
+    "run_context": {
+     "event_year": 2026,
+     "law_year": 2026
+    },
+    "household_patch": {
+     "wash_status.coverage_start": "2026-11-20",
+     "wash_status.coverage_end": "2027-01-31"
+    }
+   },
+   "input_sha256": "9740bbb339974432e8b5ecf8effb1a7931ba1c0534782dfd484eddff2670f5c5",
+   "expected": {
+    "status": "provisional",
+    "short_net": "0",
+    "long_net": "0",
+    "loss_deduction": "0",
+    "carry_short": "0",
+    "carry_long": "0",
+    "remaining_basis": {
+     "S-JAN": "10000"
+    }
+   },
+   "authority": "Schedule D instructions (capital loss carryover worksheet); IRC 1211(b) loss limit, IRC 1091 wash sale, Publication 550 basis",
+   "hand_arithmetic": [
+    "loss -5000; 21 days to the re-buy, all 100 units replaced, so all 5000 disallowed",
+    "adjusted gain 0",
+    "replacement basis = 5000 + 5000 = 10000"
+   ],
+   "assumptions": [
+    "window coverage must reach 2027-01-31"
+   ],
+   "excluded_components": "state, local, health, credits beyond the stated household facts",
+   "reviewer": null,
+   "verification_date": null,
+   "kind": "synthetic_mechanics_with_authority_cited_rules"
+  },
+  {
+   "case_id": "G7",
+   "scope": "non-terminating gain",
+   "title": "Sell 1 unit of a 3-unit lot with basis 100 for 10",
+   "event_year": 2026,
+   "law_year": 2026,
+   "dollar_basis": "nominal_usd",
+   "input": {
+    "opening_state": {
+     "lots": [
+      {
+       "lot_id": "T1",
+       "owner_id": "owner-a",
+       "account_id": "acct-a",
+       "asset_id": "TTT",
+       "units": "3",
+       "basis": "100",
+       "acquisition_date": "2026-02-01",
+       "how_acquired": "purchase"
+      }
+     ]
+    },
+    "events": [
+     {
+      "event_id": "s1",
+      "event_type": "sale",
+      "owner_id": "owner-a",
+      "account_id": "acct-a",
+      "asset_id": "TTT",
+      "effective_date": "2026-06-01",
+      "units": "1",
+      "gross_proceeds": "10"
+     }
+    ],
+    "run_context": {
+     "event_year": 2026,
+     "law_year": 2026
+    },
+    "household_patch": {}
+   },
+   "input_sha256": "fc6978e17a6fb731565cb30549c019e3e7c70e632e82dec1dfb23401cda80255",
+   "expected": {
+    "status": "provisional",
+    "short_net": "-23.333333",
+    "long_net": "0",
+    "loss_deduction": "23.333333",
+    "carry_short": "0",
+    "carry_long": "0"
+   },
+   "authority": "Schedule D instructions (capital loss carryover worksheet); IRC 1211(b) loss limit, IRC 1091 wash sale, Publication 550 basis",
+   "hand_arithmetic": [
+    "basis = 100/3 = 33.3333...",
+    "gain = 10 - 33.3333... = -23.3333...; rounded once to 6 places = -23.333333"
+   ],
+   "assumptions": [
+    "adapter rounds once to 6 places (T3-1)"
+   ],
+   "excluded_components": "state, local, health, credits beyond the stated household facts",
+   "reviewer": null,
+   "verification_date": null,
+   "kind": "synthetic_mechanics_with_authority_cited_rules"
+  },
+  {
+   "case_id": "G8",
+   "scope": "missing fact",
+   "title": "Household other income unknown",
+   "event_year": 2026,
+   "law_year": 2026,
+   "dollar_basis": "nominal_usd",
+   "input": {
+    "opening_state": {
+     "lots": [
+      {
+       "lot_id": "S-LOT",
+       "owner_id": "owner-a",
+       "account_id": "acct-a",
+       "asset_id": "SSS",
+       "units": "100",
+       "basis": "10000",
+       "acquisition_date": "2026-01-15",
+       "how_acquired": "purchase"
+      },
+      {
+       "lot_id": "L-LOT",
+       "owner_id": "owner-a",
+       "account_id": "acct-a",
+       "asset_id": "LLL",
+       "units": "10",
+       "basis": "4000",
+       "acquisition_date": "2020-01-01",
+       "how_acquired": "purchase"
+      }
+     ]
+    },
+    "events": [
+     {
+      "event_id": "sale-a",
+      "event_type": "sale",
+      "owner_id": "owner-a",
+      "account_id": "acct-a",
+      "asset_id": "SSS",
+      "effective_date": "2026-06-01",
+      "units": "100",
+      "gross_proceeds": "5000"
+     }
+    ],
+    "run_context": {
+     "event_year": 2026,
+     "law_year": 2026
+    },
+    "household_patch": {
+     "income.noncapital_income": null
+    }
+   },
+   "input_sha256": "863ada696f96a4c5b3c3e0e923b37c63f07fd9d592fc0cf410f78f309b6dce42",
+   "expected": {
+    "status": "needs_input",
+    "bounded_federal_tax": null
+   },
+   "authority": "Schedule D instructions (capital loss carryover worksheet); IRC 1211(b) loss limit, IRC 1091 wash sale, Publication 550 basis",
+   "hand_arithmetic": [
+    "other income is null, so AGI cannot be stated: no total, and not zero"
+   ],
+   "assumptions": [
+    "null is never zero"
+   ],
+   "excluded_components": "state, local, health, credits beyond the stated household facts",
+   "reviewer": null,
+   "verification_date": null,
+   "kind": "synthetic_mechanics_with_authority_cited_rules"
+  }
+ ]
+}

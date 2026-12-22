@@ -1,0 +1,139 @@
+{
+ "year_basis": 2026,
+ "std": "federal",
+ "personal": {
+  "kind": "deduction",
+  "single": 0,
+  "mfj": 0,
+  "dependent": 0
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 5500
+ },
+ "ss": {
+  "mode": "federal"
+ },
+ "retirement": {
+  "pension": "taxable",
+  "ira": "taxable",
+  "tiers": [],
+  "covers": [],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "stacked_rates",
+  "lt_rate_low": 0.03,
+  "lt_rate_high": 0.041,
+  "lt_low_top": {
+   "single": 47500,
+   "mfj": 95000,
+   "hoh": 71250
+  }
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-MT-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "rate": [
+   "https://revenue.mt.gov/news/recent-news/HB-337 (2026: 4.7% to $47,500 / $95,000, 5.65% above; LTCG 3% / 4.1%)"
+  ],
+  "std": [
+   "https://revenue.mt.gov/files/Forms/Montana-Individual-Income-Tax-Return-Form-2/Form-2-Changes.pdf (federal AGI less federal deduction; +$5,500 subtraction per person 65+)"
+  ]
+ },
+ "unverified": [
+  "SS taxed as federal (follows federal taxable income start)"
+ ],
+ "notes": [
+  "Montana ordinary income includes qualified dividends."
+ ],
+ "state": "MT",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0,
+    0.047
+   ],
+   [
+    47500,
+    0.0565
+   ]
+  ],
+  "mfj": [
+   [
+    0,
+    0.047
+   ],
+   [
+    95000,
+    0.0565
+   ]
+  ],
+  "hoh": [
+   [
+    0,
+    0.047
+   ],
+   [
+    71250,
+    0.0565
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.047
+    ],
+    [
+     47500.0,
+     0.0565
+    ]
+   ]
+  },
+  "mfj": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.047
+    ],
+    [
+     95000.0,
+     0.0565
+    ]
+   ]
+  },
+  "hoh": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.047
+    ],
+    [
+     71250.0,
+     0.0565
+    ]
+   ]
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": []
+}

@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "validation_complete": true,
+    "schema_valid": true,
+    "no_missing_client_inputs": true,
+    "represented_gross_matches": true,
+    "deduction_matches": true,
+    "taxable_matches": true,
+    "regular_schedule_matches": true,
+    "state_zero": true,
+    "local_zero": true,
+    "no_unrealized_gain_as_income": true,
+    "annual_total_honestly_unavailable": true
+  },
+  "all_passed": true,
+  "scope": "One valid synthetic scenario; numerical subcomponents checked, not certification of complete annual tax coverage."
+}

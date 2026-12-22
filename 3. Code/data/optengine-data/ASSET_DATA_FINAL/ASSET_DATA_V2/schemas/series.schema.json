@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "series",
+  "description": "One CSV row = one object; empty CSV cell = null/absent. Header row present, UTF-8, comma separated.",
+  "type": "object",
+  "properties": {
+    "series_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Series name: loop product_id (e.g. X-SP500) or '<source file stem>:<column>' for wide files turned long, or the source's own series id (e.g. CPIAUCNS)."
+    },
+    "date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "ISO date YYYY-MM-DD of the observation as the source dates it.",
+      "format": "date"
+    },
+    "frequency": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Only where the source file name or a column states it (daily/monthly/annual/M); otherwise empty."
+    },
+    "value": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Number as printed; facts table: text as printed."
+    },
+    "unit": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Unit exactly as the source states; empty if it states none."
+    },
+    "coverage": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Source's coverage / quality_flag / date_source_form text where the file has one."
+    },
+    "source_file": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Path of the source in ASSET_DATA_COMPILED (zip members: zip path + '::' + member)."
+    },
+    "source_row": {
+      "type": [
+        "integer"
+      ],
+      "description": "csv: record number after the header (1 = first data record); xlsx: sheet row number (header = row 1). Locates the exact source cell row."
+    }
+  },
+  "required": [
+    "source_file",
+    "source_row"
+  ]
+}

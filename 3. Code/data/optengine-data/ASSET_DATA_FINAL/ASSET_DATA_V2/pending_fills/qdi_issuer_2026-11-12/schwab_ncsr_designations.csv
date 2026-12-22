@@ -1,0 +1,187 @@
+label,fiscal_year_end,fund,period,qdi_percent,form,source_file,qdi_dollars,ordinary_income_dollars
+SCHWSTRAT,2021-10-31,Schwab Core Equity Fund,fiscal_year,85.7083,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,14767607,17230074
+SCHWSTRAT,2021-10-31,Schwab Dividend Equity Fund,fiscal_year,61.2215,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,8325574,13599106
+SCHWSTRAT,2021-10-31,Schwab Small-Cap Equity Fund,fiscal_year,100.0000,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,1114839,1114839
+SCHWSTRAT,2021-10-31,Schwab Health Care Fund,fiscal_year,98.5154,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,6323944,6419244
+SCHWSTRAT,2021-10-31,Schwab S&P 500 Index Fund,fiscal_year,100.0000,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,913293066,913293066
+SCHWSTRAT,2021-10-31,Schwab 1000 Index Fund,fiscal_year,97.2421,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,183962574,189179998
+SCHWSTRAT,2021-10-31,Schwab Small-Cap Index Fund,fiscal_year,58.9832,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,33684436,57108519
+SCHWSTRAT,2021-10-31,Schwab Total Stock Market Index Fund,fiscal_year,94.3317,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,205791857,218157695
+SCHWSTRAT,2021-10-31,Schwab U.S. Large-Cap Growth Index Fund,fiscal_year,92.3321,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,3527530,3820481
+SCHWSTRAT,2021-10-31,Schwab U.S. Large-Cap Value Index Fund,fiscal_year,83.1959,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,6455964,7759956
+SCHWSTRAT,2021-10-31,Schwab U.S. Mid-Cap Index Fund,fiscal_year,91.8343,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,7640090,8319433
+SCHWCAP,2021-10-31,Schwab International Index Fund,fiscal_year,91.9151,Schwab_QDI_dollars_over_(ordinary_income_dollars+foreign_tax_credit_dollars),SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,138381927,150554070
+SCHWSTRAT,2021-10-31,Schwab Fundamental US Large Company Index Fund,fiscal_year,99.0407,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,120504610,121671839
+SCHWSTRAT,2021-10-31,Schwab Fundamental US Small Company Index Fund,fiscal_year,68.7865,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,16826848,24462415
+SCHWSTRAT,2021-10-31,Schwab Fundamental International Small Company Index Fund,fiscal_year,88.4348,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,11790597,13332524
+SCHWSTRAT,2021-10-31,Schwab Fundamental Emerging Markets Large Company Index Fund,fiscal_year,81.8997,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,15458756,18875238
+SCHWSTRAT,2021-10-31,Schwab Target 2010 Fund,fiscal_year,26.3734,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,305635,1158878
+SCHWSTRAT,2021-10-31,Schwab Target 2015 Fund,fiscal_year,29.1002,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,466632,1603533
+SCHWSTRAT,2021-10-31,Schwab Target 2020 Fund,fiscal_year,31.3841,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,3277417,10442930
+SCHWSTRAT,2021-10-31,Schwab Target 2025 Fund,fiscal_year,38.8710,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,4136469,10641524
+SCHWSTRAT,2021-10-31,Schwab Target 2030 Fund,fiscal_year,45.8296,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,7672433,16741235
+SCHWSTRAT,2021-10-31,Schwab Target 2035 Fund,fiscal_year,51.1319,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,3905971,7639008
+SCHWSTRAT,2021-10-31,Schwab Target 2040 Fund,fiscal_year,56.3244,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,8166816,14499604
+SCHWSTRAT,2021-10-31,Schwab Target 2045 Fund,fiscal_year,61.5172,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,1457330,2368978
+SCHWSTRAT,2021-10-31,Schwab Target 2050 Fund,fiscal_year,61.4411,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,1370748,2230995
+SCHWSTRAT,2021-10-31,Schwab Target 2055 Fund,fiscal_year,66.2646,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,841686,1270190
+SCHWSTRAT,2021-10-31,Schwab Target 2060 Fund,fiscal_year,62.3653,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,149597,239872
+SCHWSTRAT,2022-03-31,Schwab Target 2010 Index Fund,fiscal_year,27.9117,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-03-31_0001193125-22-163680_d345214dncsr.htm,323302,1158303
+SCHWSTRAT,2022-03-31,Schwab Target 2015 Index Fund,fiscal_year,30.2007,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-03-31_0001193125-22-163680_d345214dncsr.htm,464130,1536817
+SCHWSTRAT,2022-03-31,Schwab Target 2020 Index Fund,fiscal_year,31.6672,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-03-31_0001193125-22-163680_d345214dncsr.htm,1961979,6195620
+SCHWSTRAT,2022-03-31,Schwab Target 2025 Index Fund,fiscal_year,42.5433,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-03-31_0001193125-22-163680_d345214dncsr.htm,4192813,9855412
+SCHWSTRAT,2022-03-31,Schwab Target 2030 Index Fund,fiscal_year,51.4776,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-03-31_0001193125-22-163680_d345214dncsr.htm,7413716,14401824
+SCHWSTRAT,2022-03-31,Schwab Target 2035 Index Fund,fiscal_year,58.9678,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-03-31_0001193125-22-163680_d345214dncsr.htm,5018726,8510965
+SCHWSTRAT,2022-03-31,Schwab Target 2040 Index Fund,fiscal_year,64.8678,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-03-31_0001193125-22-163680_d345214dncsr.htm,7098258,10942651
+SCHWSTRAT,2022-03-31,Schwab Target 2045 Index Fund,fiscal_year,69.6158,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-03-31_0001193125-22-163680_d345214dncsr.htm,4474616,6427587
+SCHWSTRAT,2022-03-31,Schwab Target 2050 Index Fund,fiscal_year,72.5979,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-03-31_0001193125-22-163680_d345214dncsr.htm,5538980,7629666
+SCHWSTRAT,2022-03-31,Schwab Target 2055 Index Fund,fiscal_year,74.4315,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-03-31_0001193125-22-163680_d345214dncsr.htm,3424219,4600497
+SCHWSTRAT,2022-03-31,Schwab Target 2060 Index Fund,fiscal_year,76.1697,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-03-31_0001193125-22-163680_d345214dncsr.htm,4306954,5654421
+SCHWSTRAT,2022-03-31,Schwab Target 2065 Index Fund,fiscal_year,76.2160,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-03-31_0001193125-22-163680_d345214dncsr.htm,224819,294976
+SCHWSTRAT,2022-10-31,Schwab Core Equity Fund,fiscal_year,16.2497,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,31580500,194345554
+SCHWSTRAT,2022-10-31,Schwab Dividend Equity Fund,fiscal_year,72.4044,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,21729739,30011611
+SCHWSTRAT,2022-10-31,Schwab Large-Cap Growth Fund,fiscal_year,32.6661,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,1863412,5704425
+SCHWSTRAT,2022-10-31,Schwab Small-Cap Equity Fund,fiscal_year,100.0000,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,825168,825168
+SCHWSTRAT,2022-10-31,Schwab Health Care Fund,fiscal_year,46.6974,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,13467930,28840838
+SCHWSTRAT,2022-10-31,Schwab International Core Equity Fund,fiscal_year,100.0000,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,19624124,19624124
+SCHWSTRAT,2022-10-31,Schwab S&P 500 Index Fund,fiscal_year,100.0000,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,827352159,827352159
+SCHWSTRAT,2022-10-31,Schwab 1000 Index Fund,fiscal_year,99.7102,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,169571883,170064667
+SCHWSTRAT,2022-10-31,Schwab Small-Cap Index Fund,fiscal_year,70.6990,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,93271782,131927919
+SCHWSTRAT,2022-10-31,Schwab Total Stock Market Index Fund,fiscal_year,93.7356,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,211471310,225603990
+SCHWSTRAT,2022-10-31,Schwab U.S. Large-Cap Growth Index Fund,fiscal_year,84.6301,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,5391873,6371109
+SCHWSTRAT,2022-10-31,Schwab U.S. Large-Cap Value Index Fund,fiscal_year,60.0357,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,10503674,17495710
+SCHWSTRAT,2022-10-31,Schwab U.S. Mid-Cap Index Fund,fiscal_year,73.9476,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,8673831,11729695
+SCHWCAP,2022-10-31,Schwab International Index Fund,fiscal_year,80.2857,Schwab_QDI_dollars_over_(ordinary_income_dollars+foreign_tax_credit_dollars),SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,247613149,308414971
+SCHWSTRAT,2022-10-31,Schwab Fundamental US Large Company Index Fund,fiscal_year,95.7176,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,130837168,136690830
+SCHWSTRAT,2022-10-31,Schwab Fundamental US Small Company Index Fund,fiscal_year,52.1365,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,28023659,53750563
+SCHWSTRAT,2022-10-31,Schwab Fundamental International Large Company Index Fund,fiscal_year,93.6981,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,48797132,52079126
+SCHWSTRAT,2022-10-31,Schwab Fundamental International Small Company Index Fund,fiscal_year,79.1337,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,15613869,19730992
+SCHWSTRAT,2022-10-31,Schwab Fundamental Emerging Markets Large Company Index Fund,fiscal_year,75.8223,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,22890279,30189359
+SCHWSTRAT,2022-10-31,Schwab Target 2010 Fund,fiscal_year,22.4107,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,298309,1331099
+SCHWSTRAT,2022-10-31,Schwab Target 2015 Fund,fiscal_year,23.1742,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,404374,1744930
+SCHWSTRAT,2022-10-31,Schwab Target 2020 Fund,fiscal_year,24.6251,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,2908859,11812575
+SCHWSTRAT,2022-10-31,Schwab Target 2025 Fund,fiscal_year,32.1556,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,5113024,15900882
+SCHWSTRAT,2022-10-31,Schwab Target 2030 Fund,fiscal_year,38.8743,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,11494428,29568203
+SCHWSTRAT,2022-10-31,Schwab Target 2035 Fund,fiscal_year,43.6005,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,7195826,16504016
+SCHWSTRAT,2022-10-31,Schwab Target 2040 Fund,fiscal_year,46.5130,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,16000106,34399189
+SCHWSTRAT,2022-10-31,Schwab Target 2045 Fund,fiscal_year,49.3811,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,3557701,7204576
+SCHWSTRAT,2022-10-31,Schwab Target 2050 Fund,fiscal_year,49.7403,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,3748741,7536621
+SCHWSTRAT,2022-10-31,Schwab Target 2055 Fund,fiscal_year,51.2670,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,2450357,4779602
+SCHWSTRAT,2022-10-31,Schwab Target 2060 Fund,fiscal_year,51.2663,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,641044,1250419
+SCHWSTRAT,2022-10-31,Schwab Target 2065 Fund,fiscal_year,46.5620,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,61894,132928
+SCHWSTRAT,2023-03-31,Schwab Target 2015 Index Fund,fiscal_year,28.3316,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-03-31_0001193125-23-157926_d625403dncsr.htm,388926,1372764
+SCHWSTRAT,2023-03-31,Schwab Target 2020 Index Fund,fiscal_year,30.4941,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-03-31_0001193125-23-157926_d625403dncsr.htm,1613413,5290898
+SCHWSTRAT,2023-03-31,Schwab Target 2025 Index Fund,fiscal_year,39.3323,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-03-31_0001193125-23-157926_d625403dncsr.htm,4125764,10489514
+SCHWSTRAT,2023-03-31,Schwab Target 2030 Index Fund,fiscal_year,50.7409,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-03-31_0001193125-23-157926_d625403dncsr.htm,8045903,15856833
+SCHWSTRAT,2023-03-31,Schwab Target 2035 Index Fund,fiscal_year,59.2870,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-03-31_0001193125-23-157926_d625403dncsr.htm,5626636,9490510
+SCHWSTRAT,2023-03-31,Schwab Target 2040 Index Fund,fiscal_year,65.9933,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-03-31_0001193125-23-157926_d625403dncsr.htm,8035270,12175890
+SCHWSTRAT,2023-03-31,Schwab Target 2045 Index Fund,fiscal_year,71.2697,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-03-31_0001193125-23-157926_d625403dncsr.htm,5059414,7098974
+SCHWSTRAT,2023-03-31,Schwab Target 2050 Index Fund,fiscal_year,74.3359,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-03-31_0001193125-23-157926_d625403dncsr.htm,6483004,8721233
+SCHWSTRAT,2023-03-31,Schwab Target 2055 Index Fund,fiscal_year,76.1390,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-03-31_0001193125-23-157926_d625403dncsr.htm,4236867,5564651
+SCHWSTRAT,2023-03-31,Schwab Target 2060 Index Fund,fiscal_year,78.0283,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-03-31_0001193125-23-157926_d625403dncsr.htm,5249322,6727461
+SCHWSTRAT,2023-03-31,Schwab Target 2065 Index Fund,fiscal_year,77.7871,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-03-31_0001193125-23-157926_d625403dncsr.htm,531502,683278
+SCHWSTRAT,2023-10-31,Schwab Dividend Equity Fund,fiscal_year,100.0000,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-10-31_0001193125-24-000546_d425954dncsr.htm,11160645,11160645
+SCHWSTRAT,2023-10-31,Schwab Large-Cap Growth Fund,fiscal_year,100.0000,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-10-31_0001193125-24-000546_d425954dncsr.htm,45563,45563
+SCHWSTRAT,2023-10-31,Schwab Small-Cap Equity Fund,fiscal_year,100.0000,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-10-31_0001193125-24-000546_d425954dncsr.htm,658510,658510
+SCHWSTRAT,2023-10-31,Schwab Health Care Fund,fiscal_year,100.0000,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-10-31_0001193125-24-000546_d425954dncsr.htm,6173136,6173136
+SCHWSTRAT,2023-10-31,Schwab 1000 Index Fund,fiscal_year,97.8285,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-10-31_0001193125-24-000546_d425954dncsr.htm,183145173,187210509
+SCHWSTRAT,2023-10-31,Schwab Small-Cap Index Fund,fiscal_year,78.2921,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-10-31_0001193125-24-000546_d425954dncsr.htm,52706065,67319807
+SCHWSTRAT,2023-10-31,Schwab Total Stock Market Index Fund,fiscal_year,94.9971,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-10-31_0001193125-24-000546_d425954dncsr.htm,241122882,253821250
+SCHWSTRAT,2023-10-31,Schwab U.S. Large-Cap Growth Index Fund,fiscal_year,97.3015,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-10-31_0001193125-24-000546_d425954dncsr.htm,8205812,8433385
+SCHWSTRAT,2023-10-31,Schwab U.S. Large-Cap Value Index Fund,fiscal_year,95.5591,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-10-31_0001193125-24-000546_d425954dncsr.htm,12820161,13415952
+SCHWSTRAT,2023-10-31,Schwab U.S. Mid-Cap Index Fund,fiscal_year,87.2436,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-10-31_0001193125-24-000546_d425954dncsr.htm,11799919,13525251
+SCHWCAP,2023-10-31,Schwab International Index Fund,fiscal_year,97.0161,Schwab_QDI_dollars_over_(ordinary_income_dollars+foreign_tax_credit_dollars),SCHWCAP_2023-10-31_0001193125-24-000546_d425954dncsr.htm,224355900,231256355
+SCHWSTRAT,2023-10-31,Schwab Fundamental US Small Company Index Fund,fiscal_year,91.5094,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-10-31_0001193125-24-000546_d425954dncsr.htm,16690656,18239275
+SCHWSTRAT,2023-10-31,Schwab Fundamental Emerging Markets Large Company Index Fund,fiscal_year,54.9869,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-10-31_0001193125-24-000546_d425954dncsr.htm,19645528,35727633
+SCHWSTRAT,2023-10-31,Schwab Target 2015 Fund,fiscal_year,21.2882,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-10-31_0001193125-24-000546_d425954dncsr.htm,298173,1400648
+SCHWSTRAT,2023-10-31,Schwab Target 2020 Fund,fiscal_year,22.8511,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-10-31_0001193125-24-000546_d425954dncsr.htm,2074099,9076587
+SCHWSTRAT,2023-10-31,Schwab Target 2025 Fund,fiscal_year,29.1054,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-10-31_0001193125-24-000546_d425954dncsr.htm,3153023,10833138
+SCHWSTRAT,2023-10-31,Schwab Target 2030 Fund,fiscal_year,37.6980,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-10-31_0001193125-24-000546_d425954dncsr.htm,6710738,17801309
+SCHWSTRAT,2023-10-31,Schwab Target 2035 Fund,fiscal_year,45.9332,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-10-31_0001193125-24-000546_d425954dncsr.htm,4090878,8906155
+SCHWSTRAT,2023-10-31,Schwab Target 2040 Fund,fiscal_year,54.3119,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-10-31_0001193125-24-000546_d425954dncsr.htm,9221384,16978583
+SCHWSTRAT,2023-10-31,Schwab Target 2045 Fund,fiscal_year,61.8697,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-10-31_0001193125-24-000546_d425954dncsr.htm,2163745,3497260
+SCHWSTRAT,2023-10-31,Schwab Target 2050 Fund,fiscal_year,68.7814,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-10-31_0001193125-24-000546_d425954dncsr.htm,2364396,3437553
+SCHWSTRAT,2023-10-31,Schwab Target 2055 Fund,fiscal_year,72.7220,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-10-31_0001193125-24-000546_d425954dncsr.htm,1636433,2250258
+SCHWSTRAT,2023-10-31,Schwab Target 2060 Fund,fiscal_year,76.9695,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-10-31_0001193125-24-000546_d425954dncsr.htm,508286,660373
+SCHWSTRAT,2023-10-31,Schwab Target 2065 Fund,fiscal_year,74.3106,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2023-10-31_0001193125-24-000546_d425954dncsr.htm,90838,122241
+SCHWSTRAT,2024-03-31,Schwab Target 2015 Index Fund,fiscal_year,21.9482,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2024-03-31_0001193125-24-151414_d798970dncsr.htm,362952,1653672
+SCHWSTRAT,2024-03-31,Schwab Target 2020 Index Fund,fiscal_year,25.1628,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2024-03-31_0001193125-24-151414_d798970dncsr.htm,1760209,6995291
+SCHWSTRAT,2024-03-31,Schwab Target 2025 Index Fund,fiscal_year,30.0175,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2024-03-31_0001193125-24-151414_d798970dncsr.htm,4024817,13408237
+SCHWSTRAT,2024-03-31,Schwab Target 2030 Index Fund,fiscal_year,40.3044,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2024-03-31_0001193125-24-151414_d798970dncsr.htm,8910958,22109143
+SCHWSTRAT,2024-03-31,Schwab Target 2035 Index Fund,fiscal_year,48.3801,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2024-03-31_0001193125-24-151414_d798970dncsr.htm,7003256,14475491
+SCHWSTRAT,2024-03-31,Schwab Target 2040 Index Fund,fiscal_year,55.3228,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2024-03-31_0001193125-24-151414_d798970dncsr.htm,9727066,17582370
+SCHWSTRAT,2024-03-31,Schwab Target 2045 Index Fund,fiscal_year,61.4625,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2024-03-31_0001193125-24-151414_d798970dncsr.htm,6621251,10772839
+SCHWSTRAT,2024-03-31,Schwab Target 2050 Index Fund,fiscal_year,65.2650,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2024-03-31_0001193125-24-151414_d798970dncsr.htm,8794149,13474522
+SCHWSTRAT,2024-03-31,Schwab Target 2055 Index Fund,fiscal_year,67.5918,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2024-03-31_0001193125-24-151414_d798970dncsr.htm,5991900,8864830
+SCHWSTRAT,2024-03-31,Schwab Target 2060 Index Fund,fiscal_year,69.4462,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2024-03-31_0001193125-24-151414_d798970dncsr.htm,7175130,10331923
+SCHWSTRAT,2024-03-31,Schwab Target 2065 Index Fund,fiscal_year,69.7401,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWCAP_2024-03-31_0001193125-24-151414_d798970dncsr.htm,1028845,1475256
+SCHWSTRAT,2017-08-31,Schwab International Equity ETF,fiscal_year,95.4712,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2017-08-31_0001193125-17-326928_d457164dncsr.htm,165571828,173425920
+SCHWSTRAT,2017-08-31,Schwab International Small-Cap Equity ETF,fiscal_year,68.7409,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2017-08-31_0001193125-17-326928_d457164dncsr.htm,12389973,18024160
+SCHWSTRAT,2017-08-31,Schwab Emerging Markets Equity ETF,fiscal_year,71.1917,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2017-08-31_0001193125-17-326928_d457164dncsr.htm,35500195,49865640
+SCHWSTRAT,2017-08-31,Schwab U.S. Broad Market ETF,fiscal_year,94.8086,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2017-08-31_0001193125-17-326928_d457164dncsr.htm,140651302,148352855
+SCHWSTRAT,2017-08-31,Schwab U.S. Large-Cap ETF,fiscal_year,96.6864,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2017-08-31_0001193125-17-326928_d457164dncsr.htm,139897990,144692485
+SCHWSTRAT,2017-08-31,Schwab U.S. Large-Cap Growth ETF,fiscal_year,92.9703,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2017-08-31_0001193125-17-326928_d457164dncsr.htm,35730467,38432115
+SCHWSTRAT,2017-08-31,Schwab U.S. Large-Cap Value ETF,fiscal_year,99.2152,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2017-08-31_0001193125-17-326928_d457164dncsr.htm,78398892,79019055
+SCHWSTRAT,2017-08-31,Schwab U.S. Mid-Cap ETF,fiscal_year,77.0711,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2017-08-31_0001193125-17-326928_d457164dncsr.htm,34668429,44982425
+SCHWSTRAT,2017-08-31,Schwab U.S. Small-Cap ETF,fiscal_year,70.6449,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2017-08-31_0001193125-17-326928_d457164dncsr.htm,49870703,70593475
+SCHWSTRAT,2017-08-31,Schwab U.S. Dividend Equity ETF,fiscal_year,100.0000,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2017-08-31_0001193125-17-326928_d457164dncsr.htm,149368750,149368750
+SCHWSTRAT,2018-08-31,Schwab International Small-Cap Equity ETF,fiscal_year,63.9803,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2018-08-31_0001193125-18-313653_d613430dncsr.htm,30655260,47913600
+SCHWSTRAT,2018-08-31,Schwab Emerging Markets Equity ETF,fiscal_year,63.2162,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2018-08-31_0001193125-18-313653_d613430dncsr.htm,67821994,107285800
+SCHWSTRAT,2018-08-31,Schwab U.S. Broad Market ETF,fiscal_year,94.4562,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2018-08-31_0001193125-18-313653_d613430dncsr.htm,188627547,199698380
+SCHWSTRAT,2018-08-31,Schwab 1000 Index ETF,fiscal_year,96.4940,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2018-08-31_0001193125-18-313653_d613430dncsr.htm,3488948,3615715
+SCHWSTRAT,2018-08-31,Schwab U.S. Large-Cap ETF,fiscal_year,96.4586,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2018-08-31_0001193125-18-313653_d613430dncsr.htm,201032337,208413000
+SCHWSTRAT,2018-08-31,Schwab U.S. Large-Cap Growth ETF,fiscal_year,93.4331,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2018-08-31_0001193125-18-313653_d613430dncsr.htm,49206217,52664675
+SCHWSTRAT,2018-08-31,Schwab U.S. Large-Cap Value ETF,fiscal_year,98.0713,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2018-08-31_0001193125-18-313653_d613430dncsr.htm,102868786,104891835
+SCHWSTRAT,2018-08-31,Schwab U.S. Mid-Cap ETF,fiscal_year,72.7618,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2018-08-31_0001193125-18-313653_d613430dncsr.htm,39231878,53918230
+SCHWSTRAT,2018-08-31,Schwab U.S. Small-Cap ETF,fiscal_year,68.6223,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2018-08-31_0001193125-18-313653_d613430dncsr.htm,57870897,84332535
+SCHWSTRAT,2018-08-31,Schwab U.S. Dividend Equity ETF,fiscal_year,100.0000,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2018-08-31_0001193125-18-313653_d613430dncsr.htm,202365750,202365750
+SCHWSTRAT,2019-08-31,Schwab International Equity ETF,fiscal_year,89.9635,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2019-08-31_0001193125-19-280284_d696253dncsr.htm,532817515,592259760
+SCHWSTRAT,2019-08-31,Schwab International Small-Cap Equity ETF,fiscal_year,62.5665,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2019-08-31_0001193125-19-280284_d696253dncsr.htm,37229951,59504600
+SCHWSTRAT,2019-08-31,Schwab Emerging Markets Equity ETF,fiscal_year,60.0942,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2019-08-31_0001193125-19-280284_d696253dncsr.htm,96513664,160604080
+SCHWSTRAT,2019-08-31,Schwab U.S. Broad Market ETF,fiscal_year,91.6877,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2019-08-31_0001193125-19-280284_d696253dncsr.htm,243237990,265289790
+SCHWSTRAT,2019-08-31,Schwab 1000 Index ETF,fiscal_year,99.5459,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2019-08-31_0001193125-19-280284_d696253dncsr.htm,11705287,11758680
+SCHWSTRAT,2019-08-31,Schwab U.S. Large-Cap ETF,fiscal_year,94.0991,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2019-08-31_0001193125-19-280284_d696253dncsr.htm,284993472,302865295
+SCHWSTRAT,2019-08-31,Schwab U.S. Large-Cap Growth ETF,fiscal_year,91.8725,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2019-08-31_0001193125-19-280284_d696253dncsr.htm,73911841,80450420
+SCHWSTRAT,2019-08-31,Schwab U.S. Large-Cap Value ETF,fiscal_year,95.6608,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2019-08-31_0001193125-19-280284_d696253dncsr.htm,147156788,153831815
+SCHWSTRAT,2019-08-31,Schwab U.S. Mid-Cap ETF,fiscal_year,72.8806,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2019-08-31_0001193125-19-280284_d696253dncsr.htm,58875457,80783475
+SCHWSTRAT,2019-08-31,Schwab U.S. Small-Cap ETF,fiscal_year,70.8980,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2019-08-31_0001193125-19-280284_d696253dncsr.htm,80255761,113198860
+SCHWSTRAT,2019-08-31,Schwab U.S. Dividend Equity ETF,fiscal_year,100.0000,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2019-08-31_0001193125-19-280284_d696253dncsr.htm,258520350,258520350
+SCHWSTRAT,2020-08-31,Schwab International Equity ETF,fiscal_year,88.8648,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2020-08-31_0001193125-20-287821_d900321dncsr.htm,525355753,591185650
+SCHWSTRAT,2020-08-31,Schwab International Small-Cap Equity ETF,fiscal_year,64.2035,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2020-08-31_0001193125-20-287821_d900321dncsr.htm,43378739,67564440
+SCHWSTRAT,2020-08-31,Schwab Emerging Markets Equity ETF,fiscal_year,45.9944,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2020-08-31_0001193125-20-287821_d900321dncsr.htm,95055628,206667900
+SCHWSTRAT,2020-08-31,Schwab U.S. Broad Market ETF,fiscal_year,90.8917,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2020-08-31_0001193125-20-287821_d900321dncsr.htm,273016150,300375280
+SCHWSTRAT,2020-08-31,Schwab 1000 Index ETF,fiscal_year,93.7170,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2020-08-31_0001193125-20-287821_d900321dncsr.htm,16710843,17831170
+SCHWSTRAT,2020-08-31,Schwab U.S. Large-Cap ETF,fiscal_year,92.2158,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2020-08-31_0001193125-20-287821_d900321dncsr.htm,344416655,373490030
+SCHWSTRAT,2020-08-31,Schwab U.S. Large-Cap Growth ETF,fiscal_year,94.3234,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2020-08-31_0001193125-20-287821_d900321dncsr.htm,68965101,73115600
+SCHWSTRAT,2020-08-31,Schwab U.S. Large-Cap Value ETF,fiscal_year,92.3330,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2020-08-31_0001193125-20-287821_d900321dncsr.htm,198210618,214669300
+SCHWSTRAT,2020-08-31,Schwab U.S. Mid-Cap ETF,fiscal_year,74.6975,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2020-08-31_0001193125-20-287821_d900321dncsr.htm,76642080,102603225
+SCHWSTRAT,2020-08-31,Schwab U.S. Small-Cap ETF,fiscal_year,75.4004,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2020-08-31_0001193125-20-287821_d900321dncsr.htm,90588542,120143285
+SCHWSTRAT,2020-08-31,Schwab U.S. Dividend Equity ETF,fiscal_year,100.0000,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2020-08-31_0001193125-20-287821_d900321dncsr.htm,372797395,372797395
+SCHWSTRAT,2021-08-31,Schwab International Equity ETF,fiscal_year,85.4426,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2021-08-31_0001193125-21-316800_d62759dncsr.htm,476092821,557207730
+SCHWSTRAT,2021-08-31,Schwab International Small-Cap Equity ETF,fiscal_year,57.6450,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2021-08-31_0001193125-21-316800_d62759dncsr.htm,38580177,66927200
+SCHWSTRAT,2021-08-31,Schwab International Dividend Equity ETF,fiscal_year,77.7970,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2021-08-31_0001193125-21-316800_d62759dncsr.htm,74055,95190
+SCHWSTRAT,2021-08-31,Schwab Emerging Markets Equity ETF,fiscal_year,38.9267,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2021-08-31_0001193125-21-316800_d62759dncsr.htm,79683219,204700900
+SCHWSTRAT,2021-08-31,Schwab U.S. Broad Market ETF,fiscal_year,97.4801,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2021-08-31_0001193125-21-316800_d62759dncsr.htm,282064101,289355570
+SCHWSTRAT,2021-08-31,Schwab 1000 Index ETF,fiscal_year,98.0594,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2021-08-31_0001193125-21-316800_d62759dncsr.htm,21471488,21896405
+SCHWSTRAT,2021-08-31,Schwab U.S. Large-Cap ETF,fiscal_year,97.8087,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2021-08-31_0001193125-21-316800_d62759dncsr.htm,406612717,415722485
+SCHWSTRAT,2021-08-31,Schwab U.S. Large-Cap Growth ETF,fiscal_year,99.1159,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2021-08-31_0001193125-21-316800_d62759dncsr.htm,64109522,64681390
+SCHWSTRAT,2021-08-31,Schwab U.S. Large-Cap Value ETF,fiscal_year,97.2102,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2021-08-31_0001193125-21-316800_d62759dncsr.htm,216045477,222245635
+SCHWSTRAT,2021-08-31,Schwab U.S. Mid-Cap ETF,fiscal_year,81.8537,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2021-08-31_0001193125-21-316800_d62759dncsr.htm,78227887,95570430
+SCHWSTRAT,2021-08-31,Schwab U.S. Small-Cap ETF,fiscal_year,83.7943,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2021-08-31_0001193125-21-316800_d62759dncsr.htm,127038220,151607245
+SCHWSTRAT,2021-08-31,Schwab U.S. Dividend Equity ETF,fiscal_year,100.0000,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2021-08-31_0001193125-21-316800_d62759dncsr.htm,601978825,601978825
+SCHWSTRAT,2022-02-28,Schwab Fundamental U.S. Broad Market Index ETF,fiscal_year,100.0000,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2022-02-28_0001193125-22-138626_d216169dncsr.htm,6475295,6475295
+SCHWSTRAT,2022-02-28,Schwab Fundamental U.S. Large Company Index ETF,fiscal_year,100.0000,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2022-02-28_0001193125-22-138626_d216169dncsr.htm,130197615,130197615
+SCHWSTRAT,2022-02-28,Schwab Fundamental U.S. Small Company Index ETF,fiscal_year,97.8367,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2022-02-28_0001193125-22-138626_d216169dncsr.htm,55175302,56395300
+SCHWSTRAT,2022-02-28,Schwab Fundamental International Small Company Index ETF,fiscal_year,89.6443,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2022-02-28_0001193125-22-138626_d216169dncsr.htm,61332264,68417380
+SCHWSTRAT,2022-02-28,Schwab Fundamental Emerging Markets Large Company Index ETF,fiscal_year,64.9455,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2022-02-28_0001193125-22-138626_d216169dncsr.htm,136410603,210038530
+SCHWSTRAT,2022-08-31,Schwab International Equity ETF,fiscal_year,98.3284,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2022-08-31_0001193125-22-274047_d347105dncsr.htm,868317158,883078400
+SCHWSTRAT,2022-08-31,Schwab International Small-Cap Equity ETF,fiscal_year,72.8882,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2022-08-31_0001193125-22-274047_d347105dncsr.htm,68231475,93611110
+SCHWSTRAT,2022-08-31,Schwab Emerging Markets Equity ETF,fiscal_year,45.7598,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2022-08-31_0001193125-22-274047_d347105dncsr.htm,101507631,221827290
+SCHWSTRAT,2022-08-31,Schwab U.S. Broad Market ETF,fiscal_year,96.8491,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2022-08-31_0001193125-22-274047_d347105dncsr.htm,292049578,301551265
+SCHWSTRAT,2022-08-31,Schwab 1000 Index ETF,fiscal_year,98.9131,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2022-08-31_0001193125-22-274047_d347105dncsr.htm,28812277,29128865
+SCHWSTRAT,2022-08-31,Schwab U.S. Large-Cap ETF,fiscal_year,100.0000,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2022-08-31_0001193125-22-274047_d347105dncsr.htm,444552685,444552685
+SCHWSTRAT,2022-08-31,Schwab U.S. Large-Cap Growth ETF,fiscal_year,100.0000,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2022-08-31_0001193125-22-274047_d347105dncsr.htm,75895760,75895760
+SCHWSTRAT,2022-08-31,Schwab U.S. Large-Cap Value ETF,fiscal_year,100.0000,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2022-08-31_0001193125-22-274047_d347105dncsr.htm,212274805,212274805
+SCHWSTRAT,2022-08-31,Schwab U.S. Mid-Cap ETF,fiscal_year,83.2938,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2022-08-31_0001193125-22-274047_d347105dncsr.htm,118245046,141961375
+SCHWSTRAT,2022-08-31,Schwab U.S. Small-Cap ETF,fiscal_year,82.9691,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2022-08-31_0001193125-22-274047_d347105dncsr.htm,166084319,200176110
+SCHWSTRAT,2022-08-31,Schwab U.S. Dividend Equity ETF,fiscal_year,100.0000,Schwab_QDI_dollars_over_ordinary_income_dollars,SCHWSTRAT_2022-08-31_0001193125-22-274047_d347105dncsr.htm,1019575010,1019575010

@@ -1,0 +1,14 @@
+{
+ "built_by": "tools/export_monthly_inflation_path.py",
+ "csv": "config/inflation_monthly_path.csv",
+ "csv_sha256_after_crlf_to_lf": "cee70b65f792385d543d347b3aa16cff9308acff372ca561256041e85a97fc9c",
+ "first_month": "2026-12",
+ "last_month": "2100-12",
+ "months": 889,
+ "source_forecast_csv_sha256_after_crlf_to_lf": "7079ee1a46fe95d785653910b3c95556c11b35de987998f87be691903ab5c007",
+ "estimation_start": "1947-03",
+ "last_observation": "2026-09",
+ "long_run_pct_yearly_cpi_w": 2.4,
+ "seasonal_from_year": 2010,
+ "monthly_rate_definition": "exp((sa_forecast + seasonal_factor) / 1200) - 1; the no_seasonality column leaves the factor out"
+}

@@ -1,0 +1,16 @@
+# data the team must supply (not in this branch)
+inputs/ASSET_DATA_V2/
+tax_engine/ASSET_DATA_V2/
+research_papers/
+
+# build and editor leftovers
+__pycache__/
+*.pyc
+.pytest_cache/
+.idea/
+.vscode/
+.env
+venv/
+.venv/
+result*.json
+names_to_block.txt

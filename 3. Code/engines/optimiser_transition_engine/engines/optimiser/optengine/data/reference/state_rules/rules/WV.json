@@ -1,0 +1,191 @@
+{
+ "year_basis": 2026,
+ "std": {
+  "single": 0,
+  "mfj": 0,
+  "hoh": 0
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 2000,
+  "mfj": 4000,
+  "dependent": 2000
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 0
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "exclusion",
+  "ira": "exclusion",
+  "tiers": [
+   {
+    "min_age": 65,
+    "per_person": 8000
+   }
+  ],
+  "covers": [
+   "pension",
+   "ira",
+   "investment"
+  ],
+  "agi_limit": null,
+  "shares_cap_with_ss": true
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-WV-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "rate": [
+   "https://tax.wv.gov/Individuals/Pages/PersonalIncomeTaxReductionBill.aspx/ (SB 392: 2026 rates 2.11% ...)",
+   "https://code.wvlegislature.gov/11-21-4j/"
+  ],
+  "ss": [
+   "https://tax.wv.gov/Individuals/SeniorCitizens/Pages/SeniorCitizenSocialSecurityModification.aspx (100% from 2026; the $8,000 senior modification is the higher of $8,000 or the itemised decreasing modifications incl. SS)"
+  ]
+ },
+ "unverified": [
+  "personal exemption $2,000 (not re-read)"
+ ],
+ "notes": [
+  "Brackets: compiled loop schedule (2.11%...4.58%) confirmed by SB 392."
+ ],
+ "state": "WV",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.0211
+   ],
+   [
+    10000.0,
+    0.0281
+   ],
+   [
+    25000.0,
+    0.0316
+   ],
+   [
+    40000.0,
+    0.0422
+   ],
+   [
+    60000.0,
+    0.0458
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.0211
+   ],
+   [
+    10000.0,
+    0.0281
+   ],
+   [
+    25000.0,
+    0.0316
+   ],
+   [
+    40000.0,
+    0.0422
+   ],
+   [
+    60000.0,
+    0.0458
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.0211
+   ],
+   [
+    10000.0,
+    0.0281
+   ],
+   [
+    25000.0,
+    0.0316
+   ],
+   [
+    40000.0,
+    0.0422
+   ],
+   [
+    60000.0,
+    0.0458
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "loop",
+   "tax_year": 2026,
+   "fact_ids": [
+    "L-B0093-V00005",
+    "L-B0093-V00004",
+    "L-B0093-V00009",
+    "L-B0093-V00008",
+    "L-B0093-V00013",
+    "L-B0093-V00012",
+    "L-B0093-V00016",
+    "L-B0093-V00015",
+    "L-B0093-V00002"
+   ],
+   "notes": []
+  },
+  "mfj": {
+   "source": "loop",
+   "tax_year": 2026,
+   "fact_ids": [
+    "L-B0093-V00022",
+    "L-B0093-V00021",
+    "L-B0093-V00026",
+    "L-B0093-V00025",
+    "L-B0093-V00030",
+    "L-B0093-V00029",
+    "L-B0093-V00033",
+    "L-B0093-V00032",
+    "L-B0093-V00019"
+   ],
+   "notes": []
+  },
+  "hoh": {
+   "source": "loop",
+   "tax_year": 2026,
+   "fact_ids": [
+    "L-B0093-V00039",
+    "L-B0093-V00038",
+    "L-B0093-V00043",
+    "L-B0093-V00042",
+    "L-B0093-V00047",
+    "L-B0093-V00046",
+    "L-B0093-V00050",
+    "L-B0093-V00049",
+    "L-B0093-V00036"
+   ],
+   "notes": []
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": []
+}

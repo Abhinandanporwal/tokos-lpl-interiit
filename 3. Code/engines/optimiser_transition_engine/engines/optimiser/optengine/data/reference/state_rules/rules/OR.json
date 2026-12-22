@@ -1,0 +1,204 @@
+{
+ "year_basis": 2025,
+ "std": {
+  "single": 2910.0,
+  "mfj": 5820.0,
+  "hoh": 4650.0
+ },
+ "personal": {
+  "kind": "credit",
+  "single": 256,
+  "mfj": 512,
+  "dependent": 256,
+  "phaseout": {
+   "start": {
+    "single": 100000,
+    "mfj": 200000
+   },
+   "end": {
+    "single": 100000.01,
+    "mfj": 200000.01
+   }
+  }
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 1000,
+  "per_person_single": 1250
+ },
+ "fed_tax_deduction": {
+  "pct": 1.0,
+  "cap": {
+   "single": 8500,
+   "mfj": 8500
+  },
+  "phase": {
+   "start": {
+    "single": 125000,
+    "mfj": 250000
+   },
+   "end": {
+    "single": 145000,
+    "mfj": 290000
+   }
+  }
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "taxable",
+  "ira": "taxable",
+  "tiers": [],
+  "covers": [],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-OR-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "named_only",
+  "base": "state_taxable"
+ },
+ "src": {
+  "std": [
+   "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-17_101-431_2025.pdf (2025: $2,835 / $5,670; exemption credit $256, $0 above AGI $100,000 / $200,000; federal tax subtraction max $8,500)"
+  ],
+  "fed_tax_deduction": [
+   "https://www.oregon.gov/dor/forms/FormsPubs/form-or-40-inst_101-040-1_2025.pdf (Table 4: phased from $125,000 to $145,000 single, $250,000 to $290,000 joint)"
+  ],
+  "ss": [
+   "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-pit-vet_101-009.pdf ('Oregon doesn't tax your Social Security benefits')"
+  ],
+  "std_hoh": [
+   "data L-B0081-V00040 (2025)"
+  ],
+  "updates": [
+   "TAX_DATA_FINAL tax/ENGINE/current_values.csv (rows listed in notes)"
+  ]
+ },
+ "unverified": [
+  "65+ additional deduction ($1,250 / $1,000)",
+  "retirement income credit (low income only) not modelled"
+ ],
+ "notes": [
+  "Portland Metro SHS and Multnomah PFA taxes only when named.",
+  "V1.1 update (S2 (std) / S3 (hoh), owner 15 Nov 2026): std/hoh = 4650.0 from TAX_DATA_FINAL rows E016093 (tier 2)",
+  "V1.1 update (S2 (std) / S3 (hoh), owner 15 Nov 2026): std/mfj = 5820.0 from TAX_DATA_FINAL rows E016214 (tier 2)",
+  "V1.1 update (S2 (std) / S3 (hoh), owner 15 Nov 2026): std/single = 2910.0 from TAX_DATA_FINAL rows E016213 (tier 2)",
+  "V1.1 update (S2 (std) / S3 (hoh), owner 15 Nov 2026): brackets/hoh = [[0.0, 0.0475], [9100.0, 0.0675], [22800.0, 0.0875], [250000.0, 0.099]] from TAX_DATA_FINAL rows E016071,E016074,E016077,E016080,E016083,E016086,E016089 (tier 2)"
+ ],
+ "state": "OR",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.0475
+   ],
+   [
+    4550.0,
+    0.0675
+   ],
+   [
+    11400.0,
+    0.0875
+   ],
+   [
+    125000.0,
+    0.099
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.0475
+   ],
+   [
+    9100.0,
+    0.0675
+   ],
+   [
+    22800.0,
+    0.0875
+   ],
+   [
+    250000.0,
+    0.099
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.0475
+   ],
+   [
+    9100.0,
+    0.0675
+   ],
+   [
+    22800.0,
+    0.0875
+   ],
+   [
+    250000.0,
+    0.099
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-OR-2026-ordinary_income-single-01-bracket_rate",
+    "T-brackets-BR-OR-2026-ordinary_income-single-01-bracket_lower",
+    "T-brackets-BR-OR-2026-ordinary_income-single-02-bracket_rate",
+    "T-brackets-BR-OR-2026-ordinary_income-single-02-bracket_lower",
+    "T-brackets-BR-OR-2026-ordinary_income-single-03-bracket_rate",
+    "T-brackets-BR-OR-2026-ordinary_income-single-03-bracket_lower",
+    "T-brackets-BR-OR-2026-ordinary_income-single-04-bracket_rate",
+    "T-brackets-BR-OR-2026-ordinary_income-single-04-bracket_lower"
+   ],
+   "notes": []
+  },
+  "mfj": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-OR-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+    "T-brackets-BR-OR-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+    "T-brackets-BR-OR-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+    "T-brackets-BR-OR-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+    "T-brackets-BR-OR-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+    "T-brackets-BR-OR-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+    "T-brackets-BR-OR-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+    "T-brackets-BR-OR-2026-ordinary_income-married_filing_jointly-04-bracket_lower"
+   ],
+   "notes": []
+  },
+  "hoh": {
+   "source": "no hoh schedule in data: single schedule used (conservative)"
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": [
+  {
+   "state": "OR",
+   "fs": "hoh",
+   "check": "hoh brackets",
+   "result": "FALLBACK",
+   "detail": "no hoh schedule in data: single schedule used (conservative)"
+  }
+ ]
+}

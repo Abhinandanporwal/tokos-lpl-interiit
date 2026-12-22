@@ -1,0 +1,714 @@
+/* ---------------------------------------------------------------------------
+   Analysis dashboard.
+
+   The design is the Tokos dashboard (css/base.css + css/dashboard.css):
+   forest/lime, Inter Tight display, glass top bar, dark recommendation hero,
+   pill tab bar, rounded white panels. The LOADER is deliberately not ported --
+   this app already runs one (components/RunOverlay).
+
+   Everything is scoped under `.dash` so it cannot reach the intake pages,
+   which run on the Tokos tokens in styles/tokens.css and share class names
+   like `.panel`, `.chip`, `.tab` and `.seg`.
+
+   Light and dark both live here; `data-theme` is set on the `.dash` element
+   itself, not on <html>, so the rest of the app is unaffected.
+--------------------------------------------------------------------------- */
+
+@font-face {
+  font-family: "Inter Tight";
+  src: url("/fonts/inter-tight-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+.dash,
+.dash[data-theme="light"] {
+  --bg: #f2f4ef;
+  --surface: #ffffff;
+  --surface-2: #ecefe9;
+  --surface-3: #e4e8e0;
+  --text: #12230a;
+  --muted: #5d6857;
+  --line: #e1e5db;
+  --bar-glass: rgba(255, 255, 255, 0.82);
+  --chip: #e9ece5;
+  --rec: #14290a;
+  --pro: #d9622b;
+  --cur: #7d837a;
+  /* Sibling advisor proposals. The page draws every proposal entered, so the
+     second and third need their own hue rather than a tint of the first --
+     two orange lines at 60% and 40% opacity are indistinguishable once they
+     cross. Validated as a categorical set with --pro across ALL pairs (chart
+     lines neighbour in any order): worst CVD dE 9.0, normal-vision dE 21.7.
+     Do not substitute one without re-running that check. */
+  --pro2: #1f78c4;
+  --pro3: #a8328f;
+  --band: #c8f0ae;
+  --grid: #d9ded3;
+  --seg-on-bg: #14290a;
+  --seg-on-fg: #8fe468;
+  --ac-large: #14290a;
+  --ac-growth: #f7b690;
+  --ac-bonds: #8fe468;
+  --ac-annuity: #8ad8d4;
+  --ac-real: #fbc9e2;
+  --ac-other: #c6cac2;
+  --ac-large-fg: #bff29f;
+  --ac-on-light: #14290a;
+  --good-bg: #dff6cf;
+  --good-fg: #1d3d0e;
+  --bad-bg: #f7e2de;
+  --bad-fg: #9c3024;
+  --warn-bg: #fdf3c9;
+  --warn-fg: #7a5b00;
+  --shadow: 0 1px 2px rgba(15, 34, 6, 0.04), 0 18px 40px -26px rgba(15, 34, 6, 0.28);
+}
+
+.dash[data-theme="dark"] {
+  --bg: #0f110e;
+  --surface: #181a17;
+  --surface-2: #222521;
+  --surface-3: #2b2f2a;
+  --text: #f1f5ec;
+  --muted: #a3ac9d;
+  --line: #2a2e28;
+  --bar-glass: rgba(24, 26, 23, 0.86);
+  --chip: #232621;
+  --rec: #8fe468;
+  --pro: #f29a68;
+  --cur: #9ca295;
+  /* Dark steps are chosen against the dark surface, not flipped from light:
+     worst CVD dE 10.5, normal-vision dE 16.6, all pairs. */
+  --pro2: #68b5f0;
+  --pro3: #d86ea8;
+  --band: rgba(143, 228, 104, 0.2);
+  --grid: #2e322c;
+  --seg-on-bg: #8fe468;
+  --seg-on-fg: #10200a;
+  --ac-large: #dff5cf;
+  --ac-growth: #f4a97b;
+  --ac-bonds: #8fe468;
+  --ac-annuity: #5fc9ca;
+  --ac-real: #f9bfdc;
+  --ac-other: #6d736a;
+  --ac-large-fg: #10200a;
+  --ac-on-light: #10200a;
+  --good-bg: #1e3216;
+  --good-fg: #cff3c6;
+  --bad-bg: #3e1e1b;
+  --bad-fg: #f2877d;
+  --warn-bg: #3a3212;
+  --warn-fg: #f2d472;
+  --shadow: 0 1px 0 rgba(255, 255, 255, 0.03) inset, 0 18px 40px -26px rgba(0, 0, 0, 0.8);
+}
+
+.dash {
+  --lime: #8fe468;
+  --orange: #e2682d;
+  --font: "Inter Tight", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 14px;
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+  transition: background 0.4s, color 0.4s;
+}
+
+body:has(.dash) { background: #f2f4ef; margin: 0; }
+body:has(.dash[data-theme="dark"]) { background: #0f110e; }
+
+.dash *, .dash *::before, .dash *::after { box-sizing: border-box; }
+.dash h1, .dash h2, .dash h3, .dash h4, .dash p, .dash ul, .dash ol { margin: 0; padding: 0; }
+.dash ul, .dash ol { list-style: none; }
+.dash a { color: inherit; text-decoration: none; }
+.dash button { font: inherit; color: inherit; cursor: pointer; border: 0; background: none; }
+.dash svg { display: block; }
+
+/* globals.css styles a bare `.display` for the app's Source Serif headings,
+   and sets `color: var(--ink)` -- the Tokos navy. The dashboard reuses the
+   class name, so the family AND the colour have to be restated here or every
+   heading turns serif navy, which is invisible on the dark theme. */
+.dash .display {
+  font-weight: 850;
+  text-transform: uppercase;
+  letter-spacing: -0.025em;
+  line-height: 0.93;
+  font-family: var(--font);
+  color: var(--text);
+}
+.dash .num { font-variant-numeric: tabular-nums; }
+.dash .ph { color: var(--muted); font-style: italic; }
+
+.dash-main { width: min(1180px, 100% - 48px); margin-inline: auto; padding: 8px 0 90px; }
+
+/* ---------- Top bar ---------- */
+.dash .topbar {
+  position: sticky; top: 0; z-index: 40;
+  display: flex; align-items: center; gap: 14px;
+  padding: 12px max(24px, calc((100% - 1180px) / 2));
+  background: var(--bar-glass);
+  backdrop-filter: blur(14px) saturate(1.3);
+  -webkit-backdrop-filter: blur(14px) saturate(1.3);
+  transition: background 0.4s;
+}
+.dash .brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; letter-spacing: 0.02em; font-size: 15px; }
+.dash .brand svg { width: 18px; height: 18px; }
+.dash .chips { display: flex; gap: 8px; flex: 1; min-width: 0; overflow: hidden; }
+.dash .chip {
+  display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 12px;
+  border-radius: 999px; background: var(--chip); font-size: 11.5px; font-weight: 500;
+  color: var(--muted); white-space: nowrap;
+}
+.dash .chip b { color: var(--text); font-weight: 700; }
+
+/* The chips row is one line inside a sticky bar, so it cannot wrap without
+   pushing the tab bar out of position, and `overflow:hidden` alone clips a
+   chip mid-word -- which reads as a broken page rather than a full one.
+   Instead the least load-bearing chips are dropped as the bar narrows, in
+   reverse order of importance: the run id and the client identity always
+   survive. Nothing here is a figure the page reports; each is also stated in
+   full on the proposal. */
+@media (max-width: 1460px) { .dash .chip-opt3 { display: none; } }
+@media (max-width: 1320px) { .dash .chip-opt2 { display: none; } }
+@media (max-width: 1180px) { .dash .chip-opt1 { display: none; } }
+.dash .chip-warn { background: var(--warn-bg); color: var(--warn-fg); font-weight: 700; }
+.dash .chip-warn i { width: 6px; height: 6px; border-radius: 50%; background: #f1b400; }
+.dash .top-actions { display: flex; align-items: center; gap: 10px; margin-left: auto; }
+
+.dash .theme-toggle { display: inline-flex; padding: 3px; gap: 2px; background: var(--chip); border-radius: 999px; }
+.dash .theme-toggle button {
+  width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center;
+  color: var(--muted); transition: background 0.25s, color 0.25s;
+}
+.dash .theme-toggle button.is-on { background: var(--seg-on-bg); color: var(--seg-on-fg); }
+.dash .btn-edit {
+  display: inline-flex; align-items: center; gap: 7px; height: 34px; padding: 0 14px;
+  border-radius: 999px; background: var(--chip); font-size: 12px; font-weight: 600; white-space: nowrap;
+}
+.dash .btn-edit svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+/* Proposal picker: a chip that happens to hold a select, so it sits in the
+   top bar as a sibling of the two buttons rather than as a form control
+   dropped among them. Only rendered when a run carries more than one. */
+.dash .pi-pick {
+  display: inline-flex; align-items: center; gap: 8px; height: 34px; padding: 0 6px 0 14px;
+  border-radius: 999px; background: var(--chip); font-size: 12px; white-space: nowrap;
+}
+.dash .pi-pick > span {
+  font-size: 10px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--muted);
+}
+.dash .pi-pick select {
+  height: 26px; max-width: 190px; border: 0; border-radius: 999px; padding: 0 8px;
+  background: transparent; color: inherit; font: inherit; font-weight: 600; cursor: pointer;
+}
+.dash .pi-pick select:focus-visible { outline: 2px solid var(--rec); outline-offset: 1px; }
+
+.dash .btn-proposal {
+  display: inline-flex; align-items: center; gap: 7px; height: 34px; padding: 0 16px;
+  border-radius: 999px; background: #14290a; color: var(--lime);
+  font-size: 12px; font-weight: 700; white-space: nowrap;
+  transition: transform 0.2s var(--ease), background 0.25s;
+}
+.dash[data-theme="dark"] .btn-proposal { background: var(--lime); color: #10200a; }
+.dash .btn-proposal:hover { transform: translateY(-1px); }
+
+/* ---------- Recommendation hero ---------- */
+.dash .reco {
+  margin-top: 8px; border-radius: 34px; padding: clamp(24px, 4vw, 44px);
+  display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(20px, 3vw, 44px);
+  color: #fff; position: relative; overflow: hidden; isolation: isolate;
+  background:
+    radial-gradient(70% 90% at 92% 100%, rgba(120, 200, 70, 0.22), transparent 60%),
+    linear-gradient(135deg, #234a10 0%, #17330a 55%, #112808 100%);
+  box-shadow: 0 30px 60px -34px rgba(17, 40, 8, 0.8);
+}
+.dash .reco-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.dash .tag {
+  display: inline-flex; align-items: center; height: 24px; padding: 0 11px; border-radius: 999px;
+  font-size: 10px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--lime);
+}
+.dash .tag-soft { background: rgba(255, 255, 255, 0.09); }
+.dash .reco-title { font-size: clamp(46px, 6.4vw, 94px); color: var(--lime); letter-spacing: -0.03em; }
+.dash .reco-title.sm { font-size: clamp(40px, 5.4vw, 78px); }
+.dash .reco-lede { margin-top: 22px; font-size: clamp(15px, 1.35vw, 19px); line-height: 1.42; font-weight: 500; max-width: 33em; color: #eef8e6; }
+.dash .reco-points { display: grid; gap: 10px; margin-top: 20px; }
+.dash .reco-points li { display: grid; grid-template-columns: 18px 1fr; gap: 10px; font-size: 12.5px; line-height: 1.45; color: rgba(238, 248, 230, 0.82); max-width: 54em; }
+.dash .reco-points svg { width: 18px; height: 18px; margin-top: 1px; fill: rgba(143, 228, 104, 0.18); stroke: var(--lime); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.dash .reco-risk { margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(255, 255, 255, 0.2); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.dash .risk-lbl { font-size: 12.5px; color: #d6ebdf; font-weight: 600; margin-right: 4px; }
+.dash .risk-lbl b { color: #fff; }
+.dash .risk-pill { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px; font-weight: 800; font-size: 12.5px; }
+.dash .risk-pill.ok { background: var(--lime); color: #0b2a1b; }
+.dash .risk-pill.warn { background: #fbefd5; color: #7a4f00; }
+.dash .risk-pill.bad { background: #f9e4e1; color: #8e2a22; }
+
+.dash .reco-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-content: start; }
+.dash .stat {
+  background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 22px; padding: 18px 18px 16px; min-height: 168px;
+  display: flex; flex-direction: column; backdrop-filter: blur(4px); min-width: 0;
+}
+.dash .stat-k { font-size: 11.5px; line-height: 1.3; color: rgba(238, 248, 230, 0.72); min-height: 30px; }
+.dash .stat-v {
+  margin-top: 4px; font-size: clamp(30px, 3.4vw, 48px); font-weight: 850;
+  letter-spacing: -0.03em; color: var(--lime); line-height: 1.05; font-variant-numeric: tabular-nums;
+}
+.dash .stat-v.plain { color: #f4fbee; }
+.dash .spark { width: 100%; height: 26px; margin-top: 8px; overflow: visible; }
+.dash .spark path { fill: none; stroke: var(--lime); stroke-width: 1.6; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.dash .stat-legend {
+  margin-top: auto; padding-top: 10px; display: flex; flex-wrap: wrap;
+  gap: 4px 12px; font-size: 10.5px; color: rgba(238, 248, 230, 0.7);
+}
+.dash .stat-legend span { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+/* A legend entry that is a phrase rather than a chip. `nowrap` is right for
+   "Proposed · age 71" and wrong for anything with a verb in it: the line ran
+   straight out of the card. */
+/* `display: block`, not the strip's `inline-flex`: as a flex container each
+   word of the phrase became a flex item with the chip gap between them, so
+   "where its / median wealth / catches staying put" laid out as three
+   columns. A phrase is flowed text, not a row of items. */
+.dash .stat-legend span.wrap {
+  display: block; white-space: normal; flex: 1 1 100%; line-height: 1.45;
+}
+.dash .stat-legend span.wrap .d { margin-right: 5px; position: relative; top: 1px; }
+.dash .stat-legend b { color: #f4fbee; font-weight: 600; }
+
+.dash .d { display: inline-block; width: 8px; height: 8px; border-radius: 50%; flex: none; }
+.dash .d-rec { background: var(--rec); }
+.dash .d-pro { background: var(--pro); }
+.dash .d-cur { background: var(--cur); }
+.dash .d-pro2 { background: var(--pro2); }
+.dash .d-pro3 { background: var(--pro3); }
+/* Opacity tints, kept for the fourth proposal onward. Up to three siblings
+   get their own validated hue above; past that the slots run out and a tint
+   is better than reusing a hue outright. */
+.dash .d.d-alt1 { opacity: 0.6; }
+.dash .d.d-alt2 { opacity: 0.4; }
+.dash .d.d-alt3 { opacity: 0.28; }
+
+.dash .reco .d-rec { background: var(--lime); }
+.dash .reco .d-pro { background: #f2a06c; }
+.dash .reco .d-cur { background: #aab2a3; }
+
+/* ---------- Tab bar ---------- */
+.dash .tabbar {
+  position: sticky; top: 62px; z-index: 30; margin-top: 16px;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  background: var(--bar-glass); backdrop-filter: blur(14px) saturate(1.3); -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--line); border-radius: 999px; padding: 6px;
+  box-shadow: 0 -4px 0 4px var(--bg), var(--shadow);
+  transition: background 0.4s, border-color 0.4s;
+}
+.dash .tabs { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+.dash .tabs::-webkit-scrollbar { display: none; }
+.dash .tab {
+  display: inline-flex; align-items: center; gap: 7px; height: 34px; padding: 0 16px;
+  border-radius: 999px; font-size: 12.5px; font-weight: 600; color: var(--muted); white-space: nowrap;
+  transition: background 0.3s var(--ease), color 0.3s;
+}
+.dash .tab b { font-size: 10.5px; font-weight: 700; opacity: 0.75; }
+.dash .tab:hover { color: var(--text); }
+.dash .tab.is-active { background: var(--seg-on-bg); color: var(--seg-on-fg); }
+.dash .tab.is-active b { color: var(--seg-on-fg); opacity: 0.8; }
+.dash .legend-toggles { display: flex; flex-wrap: wrap; gap: 6px; padding-right: 4px; }
+.dash .lg {
+  display: inline-flex; align-items: center; gap: 7px; height: 30px; padding: 0 13px;
+  border-radius: 999px; background: var(--chip); font-size: 12px; font-weight: 600;
+  color: var(--text); transition: opacity 0.25s, background 0.25s;
+}
+.dash .lg:not(.is-on) { opacity: 0.45; }
+.dash .lg:not(.is-on) .d { background: transparent; box-shadow: inset 0 0 0 1.5px currentColor; }
+.dash .rec-badge {
+  font-size: 9.5px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase;
+  padding: 2px 7px; border-radius: 999px; background: var(--good-bg); color: var(--good-fg);
+}
+
+/* ---------- Panels ---------- */
+.dash .row { margin-top: 16px; display: grid; gap: 16px; align-items: stretch; }
+.dash .row-a { grid-template-columns: minmax(0, 1.78fr) minmax(0, 1fr); }
+.dash .row-b { grid-template-columns: minmax(0, 1.34fr) minmax(0, 1fr); }
+.dash .panel {
+  position: relative; background: var(--surface); border-radius: 30px;
+  padding: 26px clamp(20px, 2.6vw, 34px) 30px; box-shadow: var(--shadow);
+  transition: background 0.4s; min-width: 0;
+}
+.dash .panel + .panel, .dash .panel-standalone { margin-top: 16px; }
+.dash .panel-head { display: flex; flex-wrap: wrap; gap: 12px 20px; justify-content: space-between; align-items: flex-start; }
+/* The tab bar is anchor links, so the jump should glide rather than cut. */
+html:has(.dash) { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html:has(.dash) { scroll-behavior: auto; } }
+
+.dash .panel-no { font-size: 10.5px; font-weight: 600; color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; scroll-margin-top: 120px; display: block; }
+.dash .panel-title { margin-top: 8px; font-size: clamp(26px, 2.9vw, 38px); letter-spacing: -0.02em; }
+.dash .panel-title.sm { font-size: clamp(22px, 2.2vw, 28px); }
+.dash .panel-sub { margin-top: 10px; font-size: 12.5px; line-height: 1.5; color: var(--muted); max-width: 62ch; }
+.dash .mini-h { font-size: 13px; font-weight: 700; margin-bottom: 8px; color: var(--text); }
+.dash .mini-cap { font-size: 11px; color: var(--muted); margin-top: 6px; }
+.dash .src {
+  display: flex; gap: 8px; align-items: center; font-size: 11.5px; color: var(--muted);
+  margin-top: 16px; padding-top: 10px; border-top: 1px dashed var(--line);
+}
+
+.dash .seg { display: inline-flex; flex-wrap: wrap; gap: 2px; padding: 3px; border-radius: 999px; background: var(--surface-2); }
+.dash .seg button {
+  height: 28px; padding: 0 14px; border-radius: 999px; font-size: 11.5px; font-weight: 600;
+  color: var(--muted); transition: background 0.25s, color 0.25s;
+}
+.dash .seg button.is-on { background: var(--seg-on-bg); color: var(--seg-on-fg); }
+.dash .seg button:not(.is-on):hover { color: var(--text); }
+.dash .seg button:disabled { text-decoration: line-through; opacity: 0.6; cursor: default; }
+
+/* sub-panel: a recessed block inside a panel */
+.dash .sub-panel { background: var(--surface-2); border-radius: 22px; padding: 18px; display: flex; flex-direction: column; gap: 12px; min-width: 0; transition: background 0.4s; }
+.dash .lbl { font-size: 9.5px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+.dash .big { font-size: 34px; font-weight: 850; letter-spacing: -0.03em; line-height: 1; font-variant-numeric: tabular-nums; }
+
+.dash .g { display: grid; gap: 18px; margin-top: 18px; }
+.dash .r12 { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.dash .r21 { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+.dash .c3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+/* ---------- Charts ---------- */
+.dash .chart svg { width: 100%; height: auto; overflow: visible; }
+.dash .chart text { font-family: var(--font); fill: var(--muted); font-size: 11px; font-weight: 600; }
+.dash .chart text.b {
+  fill: var(--text); font-weight: 800;
+  paint-order: stroke; stroke: var(--surface); stroke-width: 5px; stroke-linejoin: round;
+}
+.dash .chart .grid { stroke: var(--grid); stroke-width: 1; }
+.dash .chart .ax { stroke: var(--muted); stroke-width: 1; }
+.dash .l-cur { fill: none; stroke: var(--cur); stroke-width: 1.9; stroke-dasharray: 6 4; stroke-linejoin: round; }
+.dash .l-pro { fill: none; stroke: var(--pro); stroke-width: 2.3; stroke-linejoin: round; }
+.dash .l-rec { fill: none; stroke: var(--rec); stroke-width: 3; stroke-linejoin: round; }
+/* Second and third advisor proposals. Same weight as --pro: they are peers of
+   it, not footnotes to it. Colour alone separates them, which is why the hues
+   were validated rather than chosen. */
+.dash .l-pro2 { fill: none; stroke: var(--pro2); stroke-width: 2.3; stroke-linejoin: round; }
+.dash .l-pro3 { fill: none; stroke: var(--pro3); stroke-width: 2.3; stroke-linejoin: round; }
+.dash .pc-cur { fill: var(--cur); } .dash .pc-pro { fill: var(--pro); } .dash .pc-rec { fill: var(--rec); }
+.dash .pc-pro2 { fill: var(--pro2); } .dash .pc-pro3 { fill: var(--pro3); }
+
+/* The engine's reference series (60/40, S&P 500). Deliberately quieter than
+   the three portfolios: thin, muted and finely dashed, so it reads as a
+   backdrop to compare against rather than a fourth option on the table. It
+   opts out of `draw-in`, whose stroke-dasharray is what animates the draw and
+   would fight this dash pattern. */
+.dash .l-bench {
+  fill: none;
+  stroke: var(--muted, #8a8f98);
+  stroke-width: 1.4;
+  stroke-dasharray: 2 3;
+  stroke-linejoin: round;
+  opacity: .72;
+}
+.dash .pc-bench { fill: var(--muted, #8a8f98); }
+
+/* ---------- Checkpoint rail (01) ---------- */
+.dash .wealth-grid { margin-top: 18px; display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 1.25fr); gap: 22px; align-items: start; }
+.dash .cp-age { font-size: 34px; font-weight: 850; letter-spacing: -0.03em; line-height: 1; text-transform: uppercase; }
+.dash .cp-row { border-top: 1px solid var(--line); padding-top: 10px; display: flex; flex-direction: column; gap: 3px; }
+.dash .cp-row:first-of-type { border-top: 0; padding-top: 0; }
+.dash .cp-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.dash .cp-name { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 13px; }
+.dash .cp-val { font-size: 22px; font-weight: 850; letter-spacing: -0.02em; }
+.dash .cp-rng { font-size: 11px; color: var(--muted); }
+
+/* ---------- Gauges (02) ---------- */
+.dash .gauges { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.dash .gauge { display: grid; justify-items: center; gap: 2px; }
+.dash .gauge svg { width: 100%; max-width: 128px; }
+.dash .g-track { fill: none; stroke: var(--surface-3); stroke-width: 10; stroke-linecap: round; }
+.dash .g-val { fill: none; stroke-width: 10; stroke-linecap: round; transition: stroke-dasharray 0.6s var(--ease); }
+.dash .g-val.rec { stroke: var(--rec); } .dash .g-val.pro { stroke: var(--pro); } .dash .g-val.cur { stroke: var(--cur); }
+.dash .gauge .g-pct { font-weight: 850; font-size: 22px; fill: var(--text); text-anchor: middle; }
+.dash .gauge .g-name { font-size: 12px; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; }
+
+/* ---------- Stacks, bars, tables ---------- */
+.dash .legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 11.5px; color: var(--muted); font-weight: 600; }
+.dash .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.dash .stk { display: flex; gap: 3px; height: 36px; }
+.dash .stk div { display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 800; min-width: 0; border-radius: 9px; overflow: hidden; }
+.dash .mix-grid { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 12px; align-items: center; }
+.dash .mix-name { display: flex; align-items: center; gap: 7px; font-size: 12.5px; font-weight: 700; }
+
+.dash .bars { display: flex; flex-direction: column; gap: 12px; }
+.dash .br { display: grid; grid-template-columns: 112px minmax(0, 1fr) 132px; gap: 12px; align-items: center; font-size: 13px; }
+.dash .br .tk { position: relative; height: 20px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
+.dash .br .bar { position: absolute; top: 0; bottom: 0; left: 0; border-radius: 999px; }
+.dash .br .v { text-align: right; font-weight: 800; white-space: nowrap; }
+.dash .br .v .sub { font-weight: 500; color: var(--muted); font-size: 11.5px; }
+.dash .bar-rec { background: var(--rec); } .dash .bar-pro { background: var(--pro); } .dash .bar-cur { background: var(--cur); }
+
+.dash .tw { overflow-x: auto; }
+.dash .tbl { width: 100%; border-collapse: collapse; font-size: 13px; }
+.dash .tbl th {
+  font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--muted); text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); white-space: nowrap;
+}
+.dash .tbl td { padding: 11px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.dash .tbl .n { text-align: right; white-space: nowrap; }
+.dash .tbl tr.tot td { font-weight: 800; border-bottom: 0; background: var(--surface-2); }
+.dash .best { background: var(--good-bg); color: var(--good-fg); font-weight: 800; }
+
+.dash .pill { display: inline-block; font-size: 10.5px; font-weight: 800; padding: 2px 9px; border-radius: 999px; letter-spacing: 0.02em; }
+.dash .pill-g { background: var(--good-bg); color: var(--good-fg); }
+.dash .pill-w { background: var(--warn-bg); color: var(--warn-fg); }
+.dash .pill-b { background: var(--bad-bg); color: var(--bad-fg); }
+.dash .pill-n { background: var(--surface-2); color: var(--muted); border: 1px solid var(--line); }
+
+.dash .kv { display: flex; justify-content: space-between; gap: 12px; font-size: 13px; padding: 7px 0; border-bottom: 1px solid var(--line); }
+.dash .kv:last-child { border-bottom: 0; }
+
+/* collapsible day-one cost rows */
+.dash details.dd summary {
+  list-style: none; border: 1px solid var(--line); border-radius: 14px; padding: 0 14px;
+  background: var(--surface); cursor: pointer; display: grid;
+  grid-template-columns: minmax(0, 1fr) 96px 18px; gap: 12px; align-items: center; min-height: 46px;
+}
+.dash details.dd summary::-webkit-details-marker { display: none; }
+.dash details.dd .chev { color: var(--muted); transition: transform 0.2s; }
+.dash details.dd[open] .chev { transform: rotate(180deg); }
+.dash details.dd .ddbody { padding: 8px 0 4px 18px; }
+.dash .dd-name { font-size: 13.5px; font-weight: 700; display: flex; gap: 8px; align-items: center; }
+
+/* stat card used by the back-test and break-even blocks */
+.dash .hc { background: var(--surface-2); border-radius: 20px; padding: 16px; display: flex; flex-direction: column; gap: 10px; min-width: 0; transition: background 0.4s; }
+.dash .hc .row { display: flex; flex-direction: column; gap: 6px; font-size: 12px; color: var(--muted); line-height: 1.35; }
+.dash .hc .row .line { display: flex; justify-content: space-between; gap: 8px; }
+.dash .hc .row b { color: var(--text); }
+.dash .hc .tk { position: relative; display: block; height: 8px; background: var(--surface-3); border-radius: 999px; overflow: hidden; }
+.dash .hc .tk i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 999px; }
+
+.dash .watch { display: flex; flex-direction: column; gap: 10px; font-size: 13px; }
+.dash .watch li { background: var(--surface-2); border-radius: 16px; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+.dash .watch .d { background: #f1b400; margin-top: 6px; }
+
+/* ---------- Notes ---------- */
+/* Four notes in three columns left the last one alone on a second row with
+   two empty cells beside it, which reads as something failing to load rather
+   than as the end of the page. Four columns, and the 38ch measure below still
+   keeps the lines short. */
+.dash .notes { margin-top: 44px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; padding: 0 6px; align-items: stretch; }
+/* Each note on its own small panel, so the footer reads as part of the page
+   rather than as text that escaped it. The same surface and radius language
+   as the panels above, one step quieter: no shadow, a hairline instead, and
+   the radius of a card rather than a section. */
+.dash .notes > div {
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: 18px; padding: 16px 18px 18px;
+  transition: background 0.4s, border-color 0.4s;
+}
+.dash .notes h4 { font-size: 12px; font-weight: 700; margin-bottom: 6px; }
+.dash .notes p { font-size: 11.5px; line-height: 1.55; color: var(--muted); max-width: none; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1060px) {
+  .dash .reco { grid-template-columns: 1fr; }
+  .dash .row-a, .dash .row-b, .dash .r12, .dash .r21, .dash .c3 { grid-template-columns: minmax(0, 1fr); }
+  .dash .wealth-grid { grid-template-columns: minmax(0, 1fr); }
+  .dash .notes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .dash .chips .chip:nth-child(n + 3) { display: none; }
+}
+@media (max-width: 760px) {
+  .dash-main { width: calc(100% - 28px); }
+  .dash .topbar { padding: 10px 14px; }
+  .dash .chips { display: none; }
+  .dash .tabbar { top: 52px; border-radius: 24px; flex-direction: column; align-items: stretch; }
+  .dash .legend-toggles { justify-content: center; padding-bottom: 4px; }
+  .dash .reco-stats { grid-template-columns: 1fr 1fr; }
+  .dash .notes { grid-template-columns: 1fr; gap: 20px; }
+  .dash .notes p { max-width: none; }
+  .dash .br { grid-template-columns: 96px minmax(0, 1fr) 90px; }
+  .dash .mix-grid { grid-template-columns: 84px minmax(0, 1fr); }
+}
+@media (max-width: 480px) {
+  .dash .reco-stats { grid-template-columns: 1fr; }
+  .dash .gauges { grid-template-columns: 1fr; }
+}
+@media print {
+  .dash .topbar, .dash .tabbar { display: none !important; }
+  .dash { background: #fff; }
+}
+
+/* ===========================================================================
+   Entrance and reveal -- the reference's transitions.
+
+   The reference dashboard does not simply print itself: the bar and the main
+   column fly in, and every panel waits until it is scrolled to before its
+   lines draw, its bands fade up and its bars grow out of nothing. None of
+   that came across in the first port, so the page arrived fully drawn and
+   read as a static document rather than a thing being computed.
+
+   Nothing here hides anything on its own. Every held-back state is written
+   against `.panel.will-draw`, a class the page's own effect puts on each
+   panel at the moment it starts observing it. So a panel is invisible only
+   while an observer is holding a reveal for it: with no JavaScript, no
+   IntersectionObserver, or a panel that appears after the effect has run,
+   the class is absent and the panel is simply there. A reveal that depends
+   on script must never be able to swallow the content.
+   =========================================================================== */
+
+@keyframes dash-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes dash-draw { to { stroke-dashoffset: 0; } }
+/* Only a `from`: the implied `to` is whatever the element's own opacity is,
+   so one rule fades up both a solid end label and a band sitting at .13. */
+@keyframes dash-fade { from { opacity: 0; } }
+@keyframes dash-grow { from { transform: scaleX(0); } to { transform: none; } }
+
+.dash .topbar { animation: dash-in .8s var(--ease) both; }
+.dash .dash-main { animation: dash-in .8s .08s var(--ease) both; }
+
+.dash .panel.will-draw { opacity: 0; }
+.dash .panel.will-draw.drawn { animation: dash-in .7s var(--ease) both; }
+
+/* Lines draw themselves. pathLength="1" normalises the dash units, so one
+   rule covers every chart on the page without measuring any of them. */
+.dash .panel.will-draw .draw-in { stroke-dasharray: 1; stroke-dashoffset: 1; }
+.dash .panel.drawn .draw-in { animation: dash-draw 1.4s var(--ease) forwards; }
+
+/* Bands, end labels and marks come up under the line rather than with it.
+   `both` holds the opening frame through the delay, which is what keeps them
+   from flashing at full strength first. */
+.dash .panel.drawn .fade-in { animation: dash-fade .9s .35s both; }
+
+/* Every bar on the page grows from its own left edge: the back-test tracks,
+   the comparison bars, the driver bars and the allocation strips. */
+.dash .panel.will-draw .tk > i,
+.dash .panel.will-draw .tk > .bar,
+.dash .panel.will-draw .bars .bar,
+.dash .panel.will-draw .stk > div { transform: scaleX(0); transform-origin: left; }
+.dash .panel.drawn .tk > i,
+.dash .panel.drawn .tk > .bar,
+.dash .panel.drawn .bars .bar,
+.dash .panel.drawn .stk > div { animation: dash-grow 1s .15s var(--ease) both; }
+
+/* The gauges sweep round to their reading instead of appearing at it. Every
+   arc is the same 138.2 long, so a `from` of nothing-drawn is all it takes --
+   the implied `to` is each gauge's own dash array. */
+@keyframes dash-sweep { from { stroke-dasharray: 0 138.2; } }
+.dash .panel.drawn .g-val { animation: dash-sweep 1.1s .25s var(--ease) both; }
+
+/* Asked for no motion, the page is simply there -- fully drawn, nothing
+   hidden, nothing moving. */
+@media (prefers-reduced-motion: reduce) {
+  .dash .topbar,
+  .dash .dash-main,
+  .dash .panel.will-draw,
+  .dash .panel.will-draw.drawn { animation: none; opacity: 1; }
+  .dash .panel.will-draw .draw-in { stroke-dasharray: none; stroke-dashoffset: 0; }
+  .dash .panel.drawn .draw-in,
+  .dash .panel.drawn .fade-in { animation: none; }
+  .dash .panel.will-draw .tk > i,
+  .dash .panel.will-draw .tk > .bar,
+  .dash .panel.will-draw .bars .bar,
+  .dash .panel.will-draw .stk > div { transform: none; }
+  .dash .panel.drawn .tk > i,
+  .dash .panel.drawn .tk > .bar,
+  .dash .panel.drawn .bars .bar,
+  .dash .panel.drawn .stk > div,
+  .dash .panel.drawn .g-val { animation: none; }
+}
+
+/* ===========================================================================
+   Chart hover -- the crosshair, the dots and the tooltip.
+
+   The reference builds its tooltip as an HTML box positioned over the chart.
+   This one is drawn inside the SVG instead, so it scales with the viewBox
+   like the rest of the chart's type and needs no measuring, no portal and no
+   second coordinate system to keep in step.
+   =========================================================================== */
+
+.dash .chart .hover-line { stroke: var(--text); stroke-width: 1; opacity: 0.45; }
+.dash .chart .cp-line { stroke: var(--text); stroke-width: 1; stroke-dasharray: 2 3; opacity: 0.35; }
+.dash .chart .cp-line.is-sel { stroke-dasharray: none; stroke-width: 1.4; opacity: 0.7; }
+
+.dash .chart .tip-box {
+  fill: var(--surface);
+  stroke: var(--line);
+  stroke-width: 1;
+  filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.16));
+}
+.dash .chart text.tip-h {
+  fill: var(--muted); font-size: 9.5px; font-weight: 700;
+  letter-spacing: 0.1em; text-transform: uppercase;
+}
+.dash .chart text.tip-n { fill: var(--muted); font-size: 11px; font-weight: 600; }
+.dash .chart text.tip-v { fill: var(--text); font-size: 11.5px; font-weight: 800; }
+
+/* ===========================================================================
+   "What would change the call" -- the reference's accordion.
+   =========================================================================== */
+
+.dash .acc { display: grid; gap: 8px; }
+.dash .acc-item { background: var(--surface-2); border-radius: 16px; overflow: hidden; transition: background 0.3s; }
+.dash .acc-btn {
+  width: 100%; display: flex; align-items: center; gap: 10px;
+  padding: 14px 16px; text-align: left; font-size: 12.5px; font-weight: 700;
+}
+.dash .acc-btn .t { flex: 1; }
+.dash .acc-tag {
+  font-size: 10px; font-weight: 700; padding: 2px 8px; border-radius: 6px;
+  background: var(--warn-bg); color: var(--warn-fg); flex: none;
+}
+.dash .acc-tag.holds { background: var(--lime); color: #10200a; }
+.dash .acc-ic { width: 14px; height: 14px; position: relative; flex: none; transition: transform 0.3s var(--ease); }
+.dash .acc-ic::before,
+.dash .acc-ic::after {
+  content: ""; position: absolute; inset: 50% 0 auto 0; height: 1.8px;
+  margin-top: -0.9px; background: currentColor; border-radius: 2px;
+}
+.dash .acc-ic::after { transform: rotate(90deg); }
+.dash .acc-item.is-open .acc-ic { transform: rotate(45deg); }
+/* 0fr to 1fr, so it opens to the content's own height without measuring it. */
+.dash .acc-body { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.35s var(--ease); }
+.dash .acc-item.is-open .acc-body { grid-template-rows: 1fr; }
+.dash .acc-body > div { overflow: hidden; }
+.dash .acc-body p { padding: 0 16px 16px; font-size: 12px; line-height: 1.55; color: var(--muted); }
+
+@media (prefers-reduced-motion: reduce) {
+  .dash .acc-body, .dash .acc-ic { transition: none; }
+}
+
+/* The age slider in "Chance the money lasts". */
+.dash .age-slider { margin-top: 20px; max-width: 420px; }
+.dash .age-slider label { font-size: 12px; color: var(--muted); }
+.dash .age-slider label b { color: var(--text); font-weight: 800; font-size: 13px; }
+.dash .age-slider input[type="range"] {
+  -webkit-appearance: none; appearance: none; width: 100%; height: 6px;
+  margin: 12px 0 4px; border-radius: 4px; outline: none;
+  background: linear-gradient(to right, var(--rec) var(--p, 85%), var(--surface-2) var(--p, 85%));
+}
+.dash .age-slider input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 20px; height: 20px; border-radius: 50%;
+  background: var(--lime); border: 3px solid var(--rec);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25); cursor: grab;
+}
+.dash .age-slider input[type="range"]::-moz-range-thumb {
+  width: 14px; height: 14px; border-radius: 50%;
+  background: var(--lime); border: 3px solid var(--rec); cursor: grab;
+}
+.dash[data-theme="dark"] .age-slider input[type="range"]::-webkit-slider-thumb { border-color: #10200a; }
+
+/* ---------------------------------------------------------------------------
+   Brand mark across the theme toggle.
+
+   The top bar is light in the light theme and dark in the dark one, so the
+   mark carries both tones and the theme chooses. Same technique as the
+   landing nav: stacked, opacity only, no reflow.
+--------------------------------------------------------------------------- */
+.dash .brand-swap { position: relative; display: block; line-height: 0; }
+.dash .brand-swap img { transition: opacity .3s ease; }
+.dash .brand-swap .bm-light { position: absolute; left: 0; top: 0; opacity: 0; }
+.dash[data-theme="dark"] .brand-swap .bm-ink { opacity: 0; }
+.dash[data-theme="dark"] .brand-swap .bm-light { opacity: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  .dash .brand-swap img { transition: none; }
+}

@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "splits",
+  "description": "One CSV row = one object; empty CSV cell = null/absent. Header row present, UTF-8, comma separated.",
+  "type": "object",
+  "properties": {
+    "product_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Ticker / product id exactly as the source names it (loop files: product_id column; teammates' files: file or ticker column, upper-case)."
+    },
+    "date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "ISO date YYYY-MM-DD of the observation as the source dates it.",
+      "format": "date"
+    },
+    "ratio_from": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Loop split file column as printed (may be empty). Rows added 13 Nov 2026: number of OLD shares (2-for-1 split: 1)."
+    },
+    "ratio_to": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Loop split file column as printed (may be empty). Rows added 13 Nov 2026: number of NEW shares (2-for-1 split: 2)."
+    },
+    "split_ratio_as_published": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "SplitRatio column of Yahoo-format files, kept as text; only non-zero/non-1 values are written. Rows added 13 Nov 2026: Yahoo's text, new:old (2:1)."
+    },
+    "source_file": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Path of the source in ASSET_DATA_COMPILED (zip members: zip path + '::' + member)."
+    },
+    "source_row": {
+      "type": [
+        "integer"
+      ],
+      "description": "csv: record number after the header (1 = first data record); xlsx: sheet row number (header = row 1). Locates the exact source cell row."
+    },
+    "data_status": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Added 13 Nov 2026. Empty = a row held in the frozen data. collected_yahoo_split_confirmed (Yahoo event confirmed by data we hold), collected_yahoo_split_not_confirmed (Yahoo only), from_register_split_correction."
+    },
+    "fill_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Added 13 Nov 2026. Row of FILL_REGISTER.csv (YH-SPLITS-CONFIRMED, YH-SPLITS-NOT-CONFIRMED)."
+    }
+  },
+  "required": [
+    "source_file",
+    "source_row"
+  ]
+}

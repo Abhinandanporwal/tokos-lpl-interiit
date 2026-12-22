@@ -1,0 +1,29 @@
+ticker,yield_12m,source,source_url,as_of,retrieved_on,note
+FCOM,0.0096,StockAnalysis Fidelity ETF list (Div. Yield),https://stockanalysis.com/etf/provider/fidelity/,,2026-11-12,no distribution rows in ASSET_DATA_STANDARD
+FDIS,0.0077,StockAnalysis Fidelity ETF list (Div. Yield),https://stockanalysis.com/etf/provider/fidelity/,,2026-11-12,
+FENY,0.0211,StockAnalysis Fidelity ETF list (Div. Yield),https://stockanalysis.com/etf/provider/fidelity/,,2026-11-12,
+FHLC,0.0119,StockAnalysis Fidelity ETF list (Div. Yield),https://stockanalysis.com/etf/provider/fidelity/,,2026-11-12,
+FIDU,0.0093,StockAnalysis Fidelity ETF list (Div. Yield),https://stockanalysis.com/etf/provider/fidelity/,,2026-11-12,
+FMAT,0.0142,StockAnalysis Fidelity ETF list (Div. Yield),https://stockanalysis.com/etf/provider/fidelity/,,2026-11-12,
+FNCL,0.0163,StockAnalysis Fidelity ETF list (Div. Yield),https://stockanalysis.com/etf/provider/fidelity/,,2026-11-12,
+FREL,0.0349,StockAnalysis Fidelity ETF list (Div. Yield),https://stockanalysis.com/etf/provider/fidelity/,,2026-11-12,
+FSTA,0.0214,StockAnalysis Fidelity ETF list (Div. Yield),https://stockanalysis.com/etf/provider/fidelity/,,2026-11-12,
+FTEC,0.0038,StockAnalysis Fidelity ETF list (Div. Yield),https://stockanalysis.com/etf/provider/fidelity/,,2026-11-12,
+FUTY,0.0282,StockAnalysis Fidelity ETF list (Div. Yield),https://stockanalysis.com/etf/provider/fidelity/,,2026-11-12,
+ONEQ,0.0049,StockAnalysis Fidelity ETF list (Div. Yield),https://stockanalysis.com/etf/provider/fidelity/,,2026-11-12,
+ICF,0.0269,StockAnalysis BlackRock ETF list (Div. Yield),https://stockanalysis.com/etf/provider/blackrock,,2026-11-12,
+REZ,0.0217,StockAnalysis BlackRock ETF list (Div. Yield),https://stockanalysis.com/etf/provider/blackrock,,2026-11-12,
+SMH,0.0024,StockAnalysis VanEck ETF list (Div. Yield),https://stockanalysis.com/etf/provider/vaneck/,,2026-11-12,
+UUP,0.0321,StockAnalysis Invesco ETF list (Div. Yield),https://stockanalysis.com/etf/provider/invesco/,,2026-11-12,
+UDN,0.0300,StockAnalysis Invesco ETF list (Div. Yield),https://stockanalysis.com/etf/provider/invesco/,,2026-11-12,
+SWVXX,0.0375,Schwab Asset Management money fund yields (7-day yield),https://www.schwabassetmanagement.com/products/money-fund-yields,2026-11-10,2026-11-12,7-day yield used as forward income yield
+SPAXX,0.0348,YCharts SPAXX (7-day SEC yield),https://ycharts.com/mutual_funds/M:SPAXX,2026-09-30,2026-11-12,7-day yield used as forward income yield
+GLD,0.0,ASSET_DATA_STANDARD 06 facts.csv (grantor trust; no income distributions),,,2026-11-12,
+IAU,0.0,StockAnalysis BlackRock ETF list (no dividend),https://stockanalysis.com/etf/provider/blackrock,,2026-11-12,grantor trust
+SLV,0.0,StockAnalysis BlackRock ETF list (no dividend),https://stockanalysis.com/etf/provider/blackrock,,2026-11-12,grantor trust
+GLDM,0.0,grantor trust (same structure as GLD),,,2026-11-12,physical metal trust; pays no distributions
+SGOL,0.0,grantor trust (physical metal),,,2026-11-12,physical metal trust; pays no distributions
+SIVR,0.0,grantor trust (physical metal),,,2026-11-12,physical metal trust; pays no distributions
+BAR,0.0,grantor trust (physical metal),,,2026-11-12,physical metal trust; pays no distributions
+PSLV,0.0,Sprott Physical Silver Trust (closed-end trust),,,2026-11-12,pays no distributions
+VMFXX,0.0379,YCharts VMFXX (7-day SEC yield),https://ycharts.com/mutual_funds/M:VMFXX,2026-09-30,2026-11-12,7-day yield used as forward income yield

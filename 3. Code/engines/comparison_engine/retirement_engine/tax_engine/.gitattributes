@@ -1,0 +1,14 @@
+# Keep supplied source bytes stable across Windows/Linux checkouts.
+# Their release/integrity manifests hash the original byte sequences.
+* text=auto eol=lf
+annual_tax/COSTS_V2/** -text -whitespace
+TAX_DATA_STANDARD/** -text -whitespace
+# TAX_DATA_FINAL ships its own MANIFEST.csv of SHA-256 digests, which
+# tests/test_supplied_package_manifests.py checks. Normalising a line ending
+# anywhere under it would break every one of those hashes on a fresh clone.
+TAX_DATA_FINAL/** -text -whitespace
+CI_PI/** -text -whitespace
+Persona/** -text -whitespace
+outputs/source_material_manifest_current.json -text
+docs/team2/*.json -text -whitespace
+docs/costs/*.json -text -whitespace

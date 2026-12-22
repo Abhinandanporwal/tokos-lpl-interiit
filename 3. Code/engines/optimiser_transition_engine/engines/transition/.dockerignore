@@ -1,0 +1,8 @@
+external
+results/generated
+results/soak*
+results/gateway_soak*
+results/hunt_misses.*
+**/__pycache__
+*.pyc
+.git

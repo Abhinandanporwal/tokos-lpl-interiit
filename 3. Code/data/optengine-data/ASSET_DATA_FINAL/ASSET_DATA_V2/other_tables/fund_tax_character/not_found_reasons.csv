@@ -1,0 +1,14 @@
+product_id,kind,status_13_nov_night_2,reason,where_it_might_be_found
+NOBL,ProShares ETF,REAL figures 2016-2025 (ProShares ICI Primary workbooks),"98.4% in 2016, 100% in 2017-2025; no proxy needed",
+SCHH,Schwab REIT ETF,REAL figures 2020-2023 (own annual reports),"qualified dividends / ordinary income, fiscal years ended Feb 2021-Feb 2024",
+SFENX,Schwab emerging-markets fund,REAL figures 2020-2022 (own annual reports),"qualified dividends / (ordinary income + foreign tax credit), fiscal years ended Oct 2021-Oct 2023",
+PRDSX,T. Rowe fund,REAL figures 2018 2019 2020 2021 2024 (T. Rowe own tax tables),"dash = 0%; N/A = no ordinary dividend; 2025: no ordinary dividend",
+RPMGX,T. Rowe fund,REAL figures 2018-2024 (T. Rowe own tax tables),"2025: no ordinary dividend",
+FBGRX,Fidelity fund,REAL figures 2016-2018 2020 2021 2024 (own annual reports),"10 reports read",
+SWISX,Schwab international fund,REAL figures 2020-2022 (own annual reports with foreign-tax-credit gross-up),"checked against EFA (same index)",
+CUBE,REIT stock,assumed zero (labelled),see proxy_assignments.csv,nothing real to find: no filing or notice of the company prints a qualified amount
+MAA,REIT stock,assumed zero (labelled),see proxy_assignments.csv,nothing real to find
+O,REIT stock,assumed zero (labelled),see proxy_assignments.csv,nothing real to find
+FAGIX,Fidelity fund,derived zero 2016-2024 from its own reports,see proxy_assignments.csv,Fidelity's tax information centre (pages refuse automated download; a browser-saved copy would give real per-year figures)
+FRESX,Fidelity fund,sibling proxy (FSRNX),see proxy_assignments.csv,Fidelity's tax information centre (same)
+QNDX,SPDR Nasdaq-100 ETF,sibling proxy (QQQM; same index),see proxy_assignments.csv,"State Street's yearly tax workbook for 2025 does not list QNDX; older workbooks are not online"

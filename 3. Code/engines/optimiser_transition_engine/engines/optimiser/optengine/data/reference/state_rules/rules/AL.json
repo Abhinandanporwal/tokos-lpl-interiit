@@ -1,0 +1,188 @@
+{
+ "year_basis": 2025,
+ "std": {
+  "single": 3000,
+  "mfj": 8500,
+  "phase": {
+   "max": {
+    "single": 3000,
+    "mfj": 8500
+   },
+   "min": {
+    "single": 2500,
+    "mfj": 5000
+   },
+   "agi_start": {
+    "single": 23000,
+    "mfj": 23000
+   },
+   "agi_end": {
+    "single": 35500,
+    "mfj": 35500
+   }
+  },
+  "hoh": 3000
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 1500,
+  "mfj": 3000,
+  "dependent": 1000
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 0
+ },
+ "fed_tax_deduction": {
+  "pct": 1.0,
+  "cap": {
+   "single": null,
+   "mfj": null
+  }
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "exempt",
+  "ira": "exclusion",
+  "tiers": [
+   {
+    "min_age": 65,
+    "per_person": 6000
+   }
+  ],
+  "covers": [
+   "ira"
+  ],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-AL-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "named_only",
+  "base": "wages"
+ },
+ "src": {
+  "personal": [
+   "https://admincode.legislature.state.al.us/api/chapter/810-3-19 (810-3-19-.02: $1,500 single, $3,000 joint)"
+  ],
+  "std": [
+   "data ST-02 2026 tax_team state_standard_deduction 3000/8500 (maximum); chart: https://www.revenue.alabama.gov/wp-content/uploads/2026/01/25f40bk.pdf p.9"
+  ],
+  "ss": [
+   "https://admincode.legislature.state.al.us/api/chapter/810-3-19 (810-3-19-.01(1)(c): Federal Social Security Acts exempt)"
+  ],
+  "retirement": [
+   "https://admincode.legislature.state.al.us/api/chapter/810-3-19 (810-3-19-.01(1)(f) and -.04: defined benefit plans exempt)",
+   "https://www.revenue.alabama.gov/wp-content/uploads/2025/01/24schrsinstr.pdf (line 10: 65+, up to $6,000 of taxable retirement income)"
+  ]
+ },
+ "unverified": [
+  "std.phase (AGI band and minimum from the chart, not read)",
+  "fed_tax_deduction"
+ ],
+ "notes": [
+  "Defined-benefit pensions are exempt; IRA/401(k) distributions are taxable above the $6,000 65+ exclusion."
+ ],
+ "state": "AL",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.02
+   ],
+   [
+    500.0,
+    0.04
+   ],
+   [
+    3000.0,
+    0.05
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.02
+   ],
+   [
+    1000.0,
+    0.04
+   ],
+   [
+    6000.0,
+    0.05
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.02
+   ],
+   [
+    500.0,
+    0.04
+   ],
+   [
+    3000.0,
+    0.05
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-AL-2026-ordinary_income-single-01-bracket_rate",
+    "T-brackets-BR-AL-2026-ordinary_income-single-01-bracket_lower",
+    "T-brackets-BR-AL-2026-ordinary_income-single-02-bracket_rate",
+    "T-brackets-BR-AL-2026-ordinary_income-single-02-bracket_lower",
+    "T-brackets-BR-AL-2026-ordinary_income-single-03-bracket_rate",
+    "T-brackets-BR-AL-2026-ordinary_income-single-03-bracket_lower"
+   ],
+   "notes": []
+  },
+  "mfj": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-AL-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+    "T-brackets-BR-AL-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+    "T-brackets-BR-AL-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+    "T-brackets-BR-AL-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+    "T-brackets-BR-AL-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+    "T-brackets-BR-AL-2026-ordinary_income-married_filing_jointly-03-bracket_lower"
+   ],
+   "notes": []
+  },
+  "hoh": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-AL-2026-ordinary_income-head_of_household-01-bracket_rate",
+    "T-brackets-BR-AL-2026-ordinary_income-head_of_household-01-bracket_lower",
+    "T-brackets-BR-AL-2026-ordinary_income-head_of_household-02-bracket_rate",
+    "T-brackets-BR-AL-2026-ordinary_income-head_of_household-02-bracket_lower",
+    "T-brackets-BR-AL-2026-ordinary_income-head_of_household-03-bracket_rate",
+    "T-brackets-BR-AL-2026-ordinary_income-head_of_household-03-bracket_lower"
+   ],
+   "notes": []
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": []
+}

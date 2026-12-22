@@ -1,0 +1,11 @@
+{
+  "schema_version": "0.12.0",
+  "persona_id": "P01",
+  "tax_year": 2026,
+  "valuation_date": "2026-11-07",
+  "household": {
+    "filing_status": "married_joint",
+    "state": "IL",
+    "full_year_state_resident": true
+  }
+}

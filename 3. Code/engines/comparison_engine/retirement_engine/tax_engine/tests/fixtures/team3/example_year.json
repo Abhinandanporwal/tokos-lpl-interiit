@@ -1,0 +1,117 @@
+{
+  "opening_state": {
+    "lots": [
+      {
+        "lot_id": "S-LOT",
+        "owner_id": "owner-a",
+        "account_id": "acct-a",
+        "asset_id": "SSS",
+        "units": "100",
+        "basis": "10000",
+        "acquisition_date": "2026-01-15",
+        "how_acquired": "purchase"
+      },
+      {
+        "lot_id": "L-LOT",
+        "owner_id": "owner-a",
+        "account_id": "acct-a",
+        "asset_id": "LLL",
+        "units": "10",
+        "basis": "4000",
+        "acquisition_date": "2020-01-01",
+        "how_acquired": "purchase"
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "sale-a",
+      "event_type": "sale",
+      "owner_id": "owner-a",
+      "account_id": "acct-a",
+      "asset_id": "SSS",
+      "effective_date": "2026-06-01",
+      "units": "100",
+      "gross_proceeds": "5000"
+    },
+    {
+      "event_id": "sale-b",
+      "event_type": "sale",
+      "owner_id": "owner-a",
+      "account_id": "acct-a",
+      "asset_id": "LLL",
+      "effective_date": "2026-07-01",
+      "units": "10",
+      "gross_proceeds": "5000"
+    }
+  ],
+  "run_context": {
+    "event_year": 2026,
+    "law_year": 2026
+  },
+  "household": {
+    "event_income_disjoint": true,
+    "return_scope_id": "return-a",
+    "filing_status": "single",
+    "coverage": {
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "owners": [
+        "owner-a"
+      ],
+      "accounts": [
+        "acct-a"
+      ],
+      "income_sources": [
+        "earnings",
+        "capital"
+      ],
+      "complete": true,
+      "source_id": "coverage-attestation"
+    },
+    "wash_status": {
+      "coverage_start": "2026-05-02",
+      "coverage_end": "2026-07-31",
+      "source_id": "wash-review"
+    },
+    "prior_carryovers": {
+      "short": "0",
+      "long": "0",
+      "source_id": "prior-return"
+    },
+    "income": {
+      "noncapital_income": "136000",
+      "adjustments": "0",
+      "qualified_dividends": "0",
+      "scope_supported": true,
+      "source_id": "annual-income"
+    },
+    "deduction": {
+      "method": "basic_standard",
+      "eligible": true,
+      "itemized_amount": null,
+      "source_id": "deduction-review"
+    },
+    "tax_computation": {
+      "rate_schedule_applicable": true,
+      "worksheet_applicable": true,
+      "source_id": "worksheet-review"
+    },
+    "niit": {
+      "applicability": "applies",
+      "magi": "210000",
+      "investment_income": "20000",
+      "source_id": "niit-review"
+    },
+    "credits": {
+      "nonrefundable_eligible": "200",
+      "source_id": "credits-review"
+    },
+    "other_taxes": {
+      "pre_credit": "100",
+      "post_credit_excluding_niit": "1000",
+      "complete": true,
+      "source_id": "other-taxes-review"
+    }
+  }
+}

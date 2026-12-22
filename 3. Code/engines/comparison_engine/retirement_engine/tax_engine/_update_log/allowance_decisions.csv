@@ -1,0 +1,51 @@
+state,block,status,action,amount,box_step,years,tiers,source_ids,reason
+AL,standard_deduction,mfs,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+AL,standard_deduction,hoh,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+AL,standard_deduction,qss,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+AL,personal_exemption,qss,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+AR,personal_exemption,mfs,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+AR,personal_exemption,hoh,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+AR,personal_exemption,qss,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+AZ,standard_deduction,qss,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+CO,standard_deduction,mfs,skip,,,,,,standard deduction is already inside the starting point (federal taxable income); no state amount is subtracted
+CO,standard_deduction,hoh,skip,,,,,,standard deduction is already inside the starting point (federal taxable income); no state amount is subtracted
+CO,standard_deduction,qss,skip,,,,,,standard deduction is already inside the starting point (federal taxable income); no state amount is subtracted
+DE,standard_deduction,qss,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+DE,personal_exemption,mfs,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+DE,personal_exemption,hoh,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+DE,personal_exemption,qss,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+IA,standard_deduction,mfs,skip,,,2022,3,L-B0156-V00032,standard deduction is already inside the starting point (federal taxable income); no state amount is subtracted
+IA,standard_deduction,hoh,skip,,,2022,3,L-B0156-V00034,standard deduction is already inside the starting point (federal taxable income); no state amount is subtracted
+IA,standard_deduction,qss,skip,,,2022,3,L-B0156-V00035,standard deduction is already inside the starting point (federal taxable income); no state amount is subtracted
+ME,standard_deduction,qss,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+MI,standard_deduction,single,reject_conditional,,,2021,3,L-B0325-V00075;L-B0325-V00078,the figure depends on who the filer is: Tier 2 Michigan Standard Deduction: older of filer or spouse born Janu; Tier 3 Michigan Standard Deduction (up to): older of filer or spouse b
+MI,standard_deduction,mfj,reject_conditional,,,2021,3,L-B0325-V00077;L-B0325-V00080,the figure depends on who the filer is: Tier 2 Michigan Standard Deduction: older of filer or spouse born Janu; Tier 3 Michigan Standard Deduction (up to): joint return
+MI,standard_deduction,mfs,reject_conditional,,,2021,3,L-B0325-V00076;L-B0325-V00079,the figure depends on who the filer is: Tier 2 Michigan Standard Deduction: older of filer or spouse born Janu; Tier 3 Michigan Standard Deduction (up to): married filing separately
+MI,standard_deduction,hoh,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+MI,standard_deduction,qss,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+MS,standard_deduction,qss,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+MS,personal_exemption,qss,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+MT,standard_deduction,mfs,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+MT,standard_deduction,hoh,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+MT,standard_deduction,qss,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+NC,standard_deduction,mfs,reject_conditional,,,2025,3,L-B0486-V00003;L-B0486-V00004,the figure depends on who the filer is: spouse claims NC itemized deductions (separate return): standard deduc; spouse does not claim NC itemized deductions (separate return)
+ND,standard_deduction,mfs,skip,,,,,,standard deduction is already inside the starting point (federal taxable income); no state amount is subtracted
+ND,standard_deduction,hoh,skip,,,,,,standard deduction is already inside the starting point (federal taxable income); no state amount is subtracted
+ND,standard_deduction,qss,skip,,,,,,standard deduction is already inside the starting point (federal taxable income); no state amount is subtracted
+NE,standard_deduction,qss,reject_conditional,,,2025,3,L-B0074-V00066;L-B0074-V00067,a per-box schedule whose zero-box amount is not stated
+NM,standard_deduction,mfs,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+NM,standard_deduction,hoh,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+NM,standard_deduction,qss,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+OH,personal_exemption,mfs,reject_conditional,,,2021,3,L-B0349-V00267;L-B0349-V00269;L-B0349-V00271,several amounts with no box count to choose by
+OH,personal_exemption,hoh,reject_conditional,,,2021,3,L-B0349-V00267;L-B0349-V00269;L-B0349-V00271,several amounts with no box count to choose by
+OH,personal_exemption,qss,reject_conditional,,,2021,3,L-B0349-V00267;L-B0349-V00269;L-B0349-V00271,several amounts with no box count to choose by
+OR,personal_exemption,mfs,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+OR,personal_exemption,hoh,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+OR,personal_exemption,qss,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+UT,standard_deduction,single,reject_conditional,,,2025,3,L-B0088-V00011,the figure depends on who the filer is: Federal standard deduction amount entered in the Utah qualified exempt
+UT,standard_deduction,mfj,reject_conditional,,,2025,3,L-B0088-V00013,the figure depends on who the filer is: Federal standard deduction amount entered in the Utah qualified exempt
+UT,standard_deduction,mfs,reject_conditional,,,2025,3,L-B0088-V00014,the figure depends on who the filer is: Federal standard deduction amount entered in the Utah qualified exempt
+UT,standard_deduction,hoh,reject_conditional,,,2025,3,L-B0088-V00012,the figure depends on who the filer is: Federal standard deduction amount entered in the Utah qualified exempt
+UT,standard_deduction,qss,reject_conditional,,,2025,3,L-B0088-V00015,the figure depends on who the filer is: Federal standard deduction amount entered in the Utah qualified exempt
+VA,standard_deduction,qss,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell
+WI,standard_deduction,qss,absent,,,,,,TAX_DATA_FINAL has no recommended row for this cell

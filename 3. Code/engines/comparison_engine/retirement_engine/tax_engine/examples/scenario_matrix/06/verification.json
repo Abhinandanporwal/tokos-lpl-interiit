@@ -1,0 +1,22 @@
+{
+  "case": "06",
+  "title": "Unknown income stored as zero must remain unknown",
+  "passed": true,
+  "checks": {
+    "validation_matches_expected": true,
+    "unresolved_annual_total_not_zero": true,
+    "annual_fields_not_confused_with_diagnostics": true,
+    "marked_zero_not_taxed_as_zero": true,
+    "ledger_amount_unknown": true,
+    "texas_tax_zero": true
+  },
+  "expected": {
+    "validation": "needs_input",
+    "annual_income_tax_total": null,
+    "scope": "Supported numeric diagnostic or explicitly expected coverage refusal."
+  },
+  "actual_regular_tax": null,
+  "validation": "needs_input",
+  "finality": "needs_input",
+  "scope": "Expected calculations/refusals only; annual tax coverage remains incomplete."
+}

@@ -1,0 +1,502 @@
+product_id,dividend_rows_added,status,basis
+A,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+AAPL,39,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ABBV,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ABNB,0,no dividend in Yahoo; SEC shows none either,
+ABT,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ACGL,1,confirmed,check 2: every SEC company-facts figure (1 of 1 payments equal an SEC figure)
+ACN,32,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ADBE,0,no dividend in Yahoo; SEC shows none either,
+ADI,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ADM,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ADP,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ADSK,0,no dividend in Yahoo; SEC shows none either,
+AEE,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+AEP,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+AES,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+AFL,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+AIG,40,confirmed,check 2 + 3: 34 of 40 payments equal an SEC figure and 6 more amounts are printed in the company's own filings
+AIZ,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+AJG,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+AKAM,0,no dividend in Yahoo; SEC shows none either,
+ALAB,0,no dividend in Yahoo; SEC shows none either,
+ALB,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ALGN,0,no dividend in Yahoo; SEC shows none either,
+ALL,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ALLE,38,confirmed,check 2: every SEC company-facts figure (38 of 38 payments equal an SEC figure)
+ALNY,0,no dividend in Yahoo; SEC shows none either,
+AMAT,40,confirmed,check 2: every SEC company-facts figure (40 of 40 payments equal an SEC figure)
+AMCR,36,excluded,foreign company (incorporated in Jersey; annual report on form 10-K)
+AMD,0,no dividend in Yahoo; SEC shows none either,
+AME,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+AMGN,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+AMP,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+AMZN,0,no dividend in Yahoo; SEC shows none either,
+ANET,0,no dividend in Yahoo; SEC shows none either,
+AON,39,confirmed,check 2: every SEC company-facts figure (39 of 39 payments equal an SEC figure)
+AOS,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+APA,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+APD,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+APH,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+APO,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+APP,0,no dividend in Yahoo; SEC shows none either,
+APTV,11,confirmed,check 2: every SEC company-facts figure (11 of 11 payments equal an SEC figure)
+ARE,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ARES,42,confirmed,check 2 + 3: 33 of 42 payments equal an SEC figure and 9 more amounts are printed in the company's own filings
+ARM,0,no dividend in Yahoo; SEC shows none either,
+ASML,27,excluded,foreign company (incorporated in ?; annual report on form 20-F)
+ATO,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+AVGO,40,confirmed,check 2: every SEC company-facts figure (38 of 40 payments equal an SEC figure)
+AVY,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+AWK,39,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+AXON,0,no dividend in Yahoo; SEC shows none either,
+AXP,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+AZO,0,no dividend in Yahoo; SEC shows none either,
+BA,13,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+BAC,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+BALL,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+BAX,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+BBY,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+BDX,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+BE,0,no dividend in Yahoo; SEC shows none either,
+BEN,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+BG,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+BIIB,0,no dividend in Yahoo; SEC shows none either,
+BKNG,11,confirmed,check 2 + 3: 9 of 11 payments equal an SEC figure and 2 more amounts are printed in the company's own filings
+BKR,41,confirmed,"37 of 41 payments confirmed (SEC figure 0, company filings 37) ; round 4 (rounding, predecessor filings): 4 more found, 0 open"
+BLK,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+BMY,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+BNY,42,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+BR,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+BRK-B,0,no dividend in Yahoo; SEC shows none either,
+BRO,40,confirmed,check 2: every SEC company-facts figure (39 of 40 payments equal an SEC figure)
+BSX,0,no dividend in Yahoo; SEC shows none either,
+BX,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+BXP,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+C,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+CAH,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+CARR,26,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+CASY,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+CAT,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+CB,38,confirmed,check 2 + 3: 27 of 38 payments equal an SEC figure and 11 more amounts are printed in the company's own filings
+CBOE,38,confirmed,check 2: every SEC company-facts figure (38 of 38 payments equal an SEC figure)
+CBRE,0,no dividend in Yahoo; SEC shows none either,
+CCEP,22,excluded,foreign company (incorporated in United Kingdom; annual report on form 20-F)
+CCI,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+CCL,18,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+CDNS,0,no dividend in Yahoo; SEC shows none either,
+CDW,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+CEG,19,confirmed,check 2: every SEC company-facts figure (19 of 19 payments equal an SEC figure)
+CF,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+CFG,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+CHD,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+CHRW,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+CHTR,0,no dividend in Yahoo; SEC shows none either,
+CI,27,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+CIEN,0,no dividend in Yahoo; SEC shows none either,
+CINF,41,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+CL,40,confirmed,check 2: every SEC company-facts figure (40 of 40 payments equal an SEC figure)
+CLX,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+CMCSA,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+CME,49,confirmed,check 2: every SEC company-facts figure (47 of 49 payments equal an SEC figure)
+CMG,0,no dividend in Yahoo; SEC shows none either,
+CMI,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+CMS,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+CNC,0,no dividend in Yahoo; SEC shows none either,
+CNP,40,confirmed,"35 of 40 payments confirmed (SEC figure 35, company filings 0) ; round 4 (rounding, predecessor filings): 5 more found, 0 open"
+COF,39,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+COHR,0,no dividend in Yahoo; SEC shows none either,
+COIN,0,no dividend in Yahoo; SEC shows none either,
+COO,14,confirmed,"13 of 14 payments confirmed (SEC figure 12, company filings 1) ; round 4 (rounding, predecessor filings): 1 more found, 0 open"
+COP,47,confirmed,check 2 + 3: 36 of 47 payments equal an SEC figure and 10 more amounts are printed in the company's own filings
+COR,40,confirmed,"40 of 40 remaining payments equal an SEC figure; 12 payments of another company (former user of the ticker, 2019-2021) left out"
+COST,43,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+CPAY,0,no dividend in Yahoo; SEC shows none either,
+CPRT,0,no dividend in Yahoo; SEC shows none either,
+CPT,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+CRH,25,excluded,foreign company (incorporated in Ireland; annual report on form 10-K)
+CRL,0,no dividend in Yahoo; SEC shows none either,
+CRM,11,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+CRWD,0,no dividend in Yahoo; SEC shows none either,
+CRWV,0,no dividend in Yahoo; SEC shows none either,
+CSCO,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+CSGP,0,no dividend in Yahoo; SEC shows none either,
+CSX,40,confirmed,check 2: every SEC company-facts figure (40 of 40 payments equal an SEC figure)
+CTAS,27,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+CTSH,38,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+CVNA,0,no dividend in Yahoo; SEC shows none either,
+CVS,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+CVX,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+D,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+DAL,27,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+DASH,0,no dividend in Yahoo; SEC shows none either,
+DD,40,confirmed,check 2: every SEC company-facts figure (40 of 40 payments equal an SEC figure)
+DDOG,0,no dividend in Yahoo; SEC shows none either,
+DE,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+DECK,0,no dividend in Yahoo; SEC shows none either,
+DELL,19,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+DG,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+DGX,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+DHI,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+DHR,40,confirmed,check 2 + 3: 0 of 40 payments equal an SEC figure and 40 more amounts are printed in the company's own filings
+DIS,13,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+DLTR,0,no dividend in Yahoo; SEC shows none either,
+DOV,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+DOW,30,confirmed,check 2: every SEC company-facts figure (30 of 30 payments equal an SEC figure)
+DPZ,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+DRI,38,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+DTE,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+DUK,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+DVA,0,no dividend in Yahoo; SEC shows none either,
+DVN,41,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+DXCM,0,no dividend in Yahoo; SEC shows none either,
+EBAY,31,confirmed,check 2 + 3: 0 of 31 payments equal an SEC figure and 31 more amounts are printed in the company's own filings
+ECHO,0,no dividend in Yahoo; SEC shows none either,
+ECL,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ED,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+EFX,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+EG,37,confirmed,check 2: every SEC company-facts figure (37 of 37 payments equal an SEC figure)
+EIX,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+EL,39,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ELV,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+EME,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+EMR,39,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+EOG,47,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+EQT,33,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ERIE,41,confirmed,"21 of 41 payments confirmed (SEC figure 0, company filings 21) ; round 4 (rounding, predecessor filings): 20 more found, 0 open"
+ES,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ESS,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ETN,38,confirmed,check 2: every SEC company-facts figure (37 of 38 payments equal an SEC figure)
+ETR,39,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+EVRG,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+EW,0,no dividend in Yahoo; SEC shows none either,
+EXC,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+EXE,22,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+EXPD,20,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+EXPE,21,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+F,34,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+FANG,34,confirmed,check 2: every SEC company-facts figure (34 of 34 payments equal an SEC figure)
+FAST,42,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+FCX,31,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+FDS,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+FDX,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+FDXF,0,no dividend in Yahoo; SEC shows none either,
+FE,40,confirmed,check 2: every SEC company-facts figure (39 of 40 payments equal an SEC figure)
+FER,18,excluded,foreign company (incorporated in Netherlands; annual report on form 20-F)
+FERG,27,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+FFIV,0,no dividend in Yahoo; SEC shows none either,
+FICO,2,confirmed,check 2 + 3: 0 of 2 payments equal an SEC figure and 2 more amounts are printed in the company's own filings
+FIS,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+FISV,0,no dividend in Yahoo; SEC shows none either,
+FITB,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+FIX,39,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+FLEX,0,no dividend in Yahoo; SEC shows none either,
+FOXA,16,confirmed,check 2 + 3: 0 of 16 payments equal an SEC figure and 16 more amounts are printed in the company's own filings
+FRT,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+FSLR,0,no dividend in Yahoo; SEC shows none either,
+FTNT,0,no dividend in Yahoo; SEC shows none either,
+FTV,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+GD,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+GDDY,0,no dividend in Yahoo; SEC shows none either,
+GE,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+GEHC,15,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+GEN,41,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+GEV,8,confirmed,check 2: every SEC company-facts figure (8 of 8 payments equal an SEC figure)
+GILD,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+GIS,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+GL,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+GLW,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+GM,31,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+GNRC,0,no dividend in Yahoo; SEC shows none either,
+GOOG,10,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+GOOGL,10,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+GPC,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+GPN,39,confirmed,check 2: every SEC company-facts figure (39 of 39 payments equal an SEC figure)
+GRMN,40,confirmed,check 2 + 3: 16 of 40 payments equal an SEC figure and 23 more amounts are printed in the company's own filings
+GS,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+GWW,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+HAL,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+HAS,39,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+HBAN,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+HCA,34,confirmed,"32 of 34 payments confirmed (SEC figure 32, company filings 0) ; round 4 (rounding, predecessor filings): 1 more found, 1 open"
+HD,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+HIG,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+HII,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+HLT,31,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+HON,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+HONA,0,no dividend in Yahoo; SEC shows none either,
+HOOD,0,no dividend in Yahoo; SEC shows none either,
+HPE,40,confirmed,check 2: every SEC company-facts figure (38 of 40 payments equal an SEC figure)
+HPQ,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+HRL,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+HSIC,0,no dividend in Yahoo; SEC shows none either,
+HST,33,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+HSY,40,confirmed,"22 of 40 payments confirmed (SEC figure 0, company filings 22) ; round 4 (rounding, predecessor filings): 18 more found, 0 open"
+HUBB,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+HUM,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+HWM,35,confirmed,"26 of 35 payments confirmed (SEC figure 26, company filings 0) ; round 4 (rounding, predecessor filings): 9 more found, 0 open"
+IBKR,40,confirmed,check 2: every SEC company-facts figure (40 of 40 payments equal an SEC figure)
+IBM,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ICE,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+IDXX,0,no dividend in Yahoo; SEC shows none either,
+IEX,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+IFF,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ILMN,0,no dividend in Yahoo; SEC shows none either,
+INCY,0,no dividend in Yahoo; SEC shows none either,
+INTC,31,confirmed,"20 of 31 payments confirmed (SEC figure 16, company filings 4) ; round 4 (rounding, predecessor filings): 11 more found, 0 open"
+INTU,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+INVH,39,confirmed,check 2: every SEC company-facts figure (39 of 39 payments equal an SEC figure)
+IP,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+IQV,0,no dividend in Yahoo; SEC shows none either,
+IR,24,confirmed,"6 of 24 payments confirmed (SEC figure 0, company filings 6) ; round 4 (rounding, predecessor filings): 18 more found, 0 open ; 4 payments of 2019 (former user of the ticker) removed"
+IRM,40,confirmed,check 2: every SEC company-facts figure (40 of 40 payments equal an SEC figure)
+ISRG,0,no dividend in Yahoo; SEC shows none either,
+IT,0,no dividend in Yahoo; SEC shows none either,
+ITW,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+IVZ,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+J,39,confirmed,check 2 + 3: 22 of 39 payments equal an SEC figure and 17 more amounts are printed in the company's own filings
+JBHT,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+JBL,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+JCI,38,confirmed,check 2: every SEC company-facts figure (38 of 38 payments equal an SEC figure)
+JKHY,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+JNJ,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+JPM,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+KDP,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+KEY,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+KEYS,0,no dividend in Yahoo; SEC shows none either,
+KHC,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+KIM,39,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+KKR,39,confirmed,check 2: every SEC company-facts figure (39 of 39 payments equal an SEC figure)
+KLAC,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+KMB,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+KMI,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+KO,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+KR,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+L,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+LDOS,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+LEN,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+LH,18,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+LHX,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+LII,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+LIN,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+LITE,0,no dividend in Yahoo; SEC shows none either,
+LLY,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+LMT,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+LNT,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+LOW,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+LRCX,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+LULU,0,no dividend in Yahoo; SEC shows none either,
+LUV,30,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+LVS,28,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+LYB,40,confirmed,check 2: every SEC company-facts figure (39 of 40 payments equal an SEC figure)
+LYV,0,no dividend in Yahoo; SEC shows none either,
+MA,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+MAR,32,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+MAS,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+MCD,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+MCHP,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+MCK,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+MCO,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+MDLZ,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+MDT,39,confirmed,check 2: every SEC company-facts figure (39 of 39 payments equal an SEC figure)
+MELI,5,confirmed,check 2: every SEC company-facts figure (5 of 5 payments equal an SEC figure)
+MET,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+META,11,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+MGM,24,confirmed,check 2: every SEC company-facts figure (24 of 24 payments equal an SEC figure)
+MKC,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+MLM,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+MMM,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+MNST,0,no dividend in Yahoo; SEC shows none either,
+MO,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+MOS,41,confirmed,check 2 + 3: 38 of 41 payments equal an SEC figure and 2 more amounts are printed in the company's own filings
+MPC,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+MPWR,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+MRK,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+MRNA,0,no dividend in Yahoo; SEC shows none either,
+MRSH,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+MRVL,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+MS,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+MSCI,39,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+MSFT,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+MSI,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+MSTR,0,no dividend in Yahoo; SEC shows none either,
+MTB,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+MTD,0,no dividend in Yahoo; SEC shows none either,
+MU,21,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+NBIS,0,no dividend in Yahoo; SEC shows none either,
+NCLH,0,no dividend in Yahoo; SEC shows none either,
+NDAQ,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+NDSN,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+NEE,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+NEM,41,confirmed,check 2: every SEC company-facts figure (40 of 41 payments equal an SEC figure)
+NFLX,0,no dividend in Yahoo; SEC shows none either,
+NI,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+NKE,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+NOC,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+NOW,0,no dividend in Yahoo; SEC shows none either,
+NRG,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+NSC,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+NTAP,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+NTRS,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+NUE,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+NVDA,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+NVR,0,no dividend in Yahoo; SEC shows none either,
+NWSA,20,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+NXPI,33,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ODFL,39,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+OKE,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+OKTA,0,no dividend in Yahoo; SEC shows none either,
+OMC,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ON,0,no dividend in Yahoo; SEC shows none either,
+ORCL,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ORLY,0,no dividend in Yahoo; SEC shows none either,
+OTIS,26,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+OXY,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+P,0,no dividend in Yahoo; SEC shows none either,
+PANW,0,no dividend in Yahoo; SEC shows none either,
+PAYX,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+PCAR,51,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+PCG,16,confirmed,"14 of 16 payments confirmed (SEC figure 4, company filings 10) ; round 4 (rounding, predecessor filings): 2 more found, 0 open"
+PDD,0,no dividend in Yahoo; SEC shows none either,
+PEG,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+PEP,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+PFE,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+PFG,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+PG,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+PGR,35,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+PH,39,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+PHM,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+PKG,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+PLTR,0,no dividend in Yahoo; SEC shows none either,
+PM,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+PNC,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+PNR,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+PNW,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+PODD,0,no dividend in Yahoo; SEC shows none either,
+PPG,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+PPL,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+PRU,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+PSX,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+PTC,0,no dividend in Yahoo; SEC shows none either,
+PWR,32,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+PYPL,4,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+Q,4,confirmed,check 2: every SEC company-facts figure (4 of 4 payments equal an SEC figure)
+QCOM,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+RCL,23,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+RDDT,0,no dividend in Yahoo; SEC shows none either,
+REGN,7,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+RF,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+RJF,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+RKLB,0,no dividend in Yahoo; SEC shows none either,
+RL,36,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+RMD,39,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ROK,39,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ROL,40,confirmed,check 2 + 3: 37 of 40 payments equal an SEC figure and 2 more amounts are printed in the company's own filings
+ROP,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ROST,37,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+RSG,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+RTX,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+RVTY,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+SBAC,29,confirmed,check 2 + 3: 0 of 29 payments equal an SEC figure and 29 more amounts are printed in the company's own filings
+SBUX,40,confirmed,check 2: every SEC company-facts figure (40 of 40 payments equal an SEC figure)
+SCHW,39,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+SHOP,0,no dividend in Yahoo; SEC shows none either,
+SHW,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+SJM,39,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+SKYD,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+SLB,40,confirmed,check 2 + 3: 0 of 40 payments equal an SEC figure and 40 more amounts are printed in the company's own filings
+SMCI,0,no dividend in Yahoo; SEC shows none either,
+SNA,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+SNDK,0,no dividend in Yahoo; SEC shows none either,
+SNPS,0,no dividend in Yahoo; SEC shows none either,
+SO,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+SOLV,0,no dividend in Yahoo; SEC shows none either,
+SPCX,0,no dividend in Yahoo; SEC shows none either,
+SPGI,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+SRE,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+STE,39,excluded,foreign company (incorporated in Ireland; annual report on form 10-K)
+STLD,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+STT,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+STX,40,confirmed,check 2: every SEC company-facts figure (40 of 40 payments equal an SEC figure)
+STZ,40,confirmed,check 2 + 3: 0 of 40 payments equal an SEC figure and 40 more amounts are printed in the company's own filings
+SW,22,excluded,foreign company (incorporated in Ireland; annual report on form 10-K)
+SWK,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+SWKS,39,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+SYF,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+SYK,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+SYY,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+T,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+TDG,7,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+TDY,0,no dividend in Yahoo; SEC shows none either,
+TECH,39,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+TEL,39,confirmed,check 2: every SEC company-facts figure (39 of 39 payments equal an SEC figure)
+TER,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+TFC,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+TGT,41,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+TJX,36,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+TKO,35,confirmed,"9 of 35 payments confirmed (SEC figure 0, company filings 9) ; round 4 (rounding, predecessor filings): 26 more found, 0 open"
+TMO,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+TMUS,12,confirmed,check 2: every SEC company-facts figure (12 of 12 payments equal an SEC figure)
+TPL,29,confirmed,"25 of 29 payments confirmed (SEC figure 25, company filings 0) ; round 4 (rounding, predecessor filings): 4 more found, 0 open"
+TPR,35,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+TRGP,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+TRI,40,confirmed,check 2 + 3: 0 of 40 payments equal an SEC figure and 38 more amounts are printed in the company's own filings
+TRMB,0,no dividend in Yahoo; SEC shows none either,
+TROW,41,confirmed,check 2: every SEC company-facts figure (40 of 41 payments equal an SEC figure)
+TRV,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+TSCO,39,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+TSLA,0,no dividend in Yahoo; SEC shows none either,
+TSN,40,confirmed,"26 of 40 payments confirmed (SEC figure 0, company filings 26) ; round 4 (rounding, predecessor filings): 14 more found, 0 open"
+TT,39,confirmed,check 2: every SEC company-facts figure (39 of 39 payments equal an SEC figure)
+TTWO,0,no dividend in Yahoo; SEC shows none either,
+TWLO,0,no dividend in Yahoo; SEC shows none either,
+TXN,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+TXT,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+TYL,0,no dividend in Yahoo; SEC shows none either,
+UAL,0,no dividend in Yahoo; SEC shows none either,
+UBER,0,no dividend in Yahoo; SEC shows none either,
+UDR,42,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+UHS,37,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ULTA,0,no dividend in Yahoo; SEC shows none either,
+UNH,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+UNP,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+UPS,39,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+URI,16,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+USB,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+V,41,confirmed,check 2 + 3: 32 of 41 payments equal an SEC figure and 9 more amounts are printed in the company's own filings
+VEEV,0,no dividend in Yahoo; SEC shows none either,
+VLO,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+VLTO,12,confirmed,check 2 + 3: 6 of 12 payments equal an SEC figure and 6 more amounts are printed in the company's own filings
+VMC,41,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+VMRK,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+VRSK,31,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+VRSN,6,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+VRT,15,confirmed,"7 of 15 payments confirmed (SEC figure 0, company filings 7) ; round 4 (rounding, predecessor filings): 8 more found, 0 open"
+VRTX,0,no dividend in Yahoo; SEC shows none either,
+VST,32,confirmed,check 2 + 3: 28 of 32 payments equal an SEC figure and 4 more amounts are printed in the company's own filings
+VTRS,22,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+VYLR,0,no dividend in Yahoo; SEC shows none either,
+VZ,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+WAB,39,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+WAT,0,no dividend in Yahoo; SEC shows none either,
+WDAY,0,no dividend in Yahoo; SEC shows none either,
+WDC,20,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+WEC,39,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+WFC,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+WM,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+WMB,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+WMT,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+WRB,42,confirmed,check 2: every SEC company-facts figure (41 of 42 payments equal an SEC figure)
+WSM,40,confirmed,check 2: every SEC company-facts figure (40 of 40 payments equal an SEC figure)
+WST,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+WTW,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+WY,41,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+WYNN,28,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+XEL,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+XOM,39,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+XYL,39,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+XYZ,0,no dividend in Yahoo; SEC shows none either,
+YUM,39,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ZBH,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)
+ZBRA,0,no dividend in Yahoo; SEC shows none either,
+ZTS,40,confirmed,check 1: yearly/quarterly SEC XBRL figures (frames)

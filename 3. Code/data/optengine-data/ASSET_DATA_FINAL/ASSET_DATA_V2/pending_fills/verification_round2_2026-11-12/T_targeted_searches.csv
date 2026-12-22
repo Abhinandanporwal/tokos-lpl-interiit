@@ -1,0 +1,4 @@
+product_id,open_payments_resolved,query,filings_found
+HSY,8,"""dividend"" ""$1.370""",10-Q 2024-11-07 0000047111-24-000055 and 10-Q 2025-10-30 0001628280-25-047471 (Hershey prints 1.370)
+TPL,4,"""dividend"" ""$4.05"" / ""$6.00"" / ""$10.00"" / ""$1.00""","filings of the predecessor Texas Pacific Land Trust (CIK 97517): 10-Q 2018-05-07, DEFA14A 2019-04-29, 10-Q 2020-11-05, 10-K 2017-02-28; Yahoo's amounts are these divided by 9 (two 3-for-1 splits); the 2017 total 1.35 itself was not found, its special part 1.00 was"
+COO,1,"""dividend"" ""3 cents per share""",10-Q 2017-09-01 0000711404-17-000031 (0.03 as paid = 0.0075 after the 4-for-1 split)

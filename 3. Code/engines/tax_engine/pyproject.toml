@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "supplied-annual-tax-engine"
+version = "0.3.0"
+description = "Offline annual tax component constrained to the supplied Persona, CI and 2026 tax policy material"
+requires-python = ">=3.11"
+dependencies = ["jsonschema==4.26.0"]
+
+[project.scripts]
+annual-tax = "annual_tax.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["annual_tax*"]

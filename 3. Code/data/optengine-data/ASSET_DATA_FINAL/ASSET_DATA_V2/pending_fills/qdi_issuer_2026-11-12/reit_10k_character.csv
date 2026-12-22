@@ -1,0 +1,65 @@
+ticker,year,ordinary_fraction,capital_gain_fraction,return_of_capital_fraction,evidence,source_10k
+DOC,2018,0.64716,0.35284,0.00000,"DOC distributions table: ordinary 0.957800, capital gains 0.522200, nondividend 0.000000, total 1.480000",DOC_2020-12-31_10-K_peak-20201231.htm
+DOC,2019,0.51574,0.18338,0.30088,"DOC distributions table: ordinary 0.763300, capital gains 0.271400, nondividend 0.445300, total 1.480000",DOC_2021-12-31_10-K_peak-20211231.htm
+DOC,2020,0.48234,0.35797,0.15969,"DOC distributions table: ordinary 0.713864, capital gains 0.529796, nondividend 0.236340, total 1.480000",DOC_2022-12-31_10-K_peak-20221231.htm
+DOC,2021,0.12695,0.31663,0.55642,"DOC distributions table: ordinary 0.152336, capital gains 0.379960, nondividend 0.667704, total 1.200000",DOC_2023-12-31_10-K_peak-20231231.htm
+DOC,2022,0.72746,0.15267,0.11987,"DOC distributions table: ordinary 0.872948, capital gains 0.183208, nondividend 0.143844, total 1.200000",DOC_2024-12-31_10-K_peak-20241231.htm
+DOC,2023,0.75808,0.09749,0.14443,"DOC distributions table: ordinary 0.909692, capital gains 0.116992, nondividend 0.173316, total 1.200000",DOC_2025-12-31_10-K_peak-20251231.htm
+DOC,2024,0.60037,0.24588,0.15375,"DOC distributions table: ordinary 0.720440, capital gains 0.295060, nondividend 0.184500, total 1.200000",DOC_2025-12-31_10-K_peak-20251231.htm
+DOC,2025,0.69558,0.04241,0.26201,"DOC distributions table: ordinary 0.848632, capital gains 0.051744, nondividend 0.319654, total 1.220030",DOC_2025-12-31_10-K_peak-20251231.htm
+EQIX,2019,1.00000,0.00000,0.00000,"Equinix statement: no portion classified as qualified ordinary dividend, capital gains or return of capital",EQIX_2021-12-31_10-K_eqix-20211231.htm
+EQIX,2020,1.00000,0.00000,0.00000,"Equinix statement: no portion classified as qualified ordinary dividend, capital gains or return of capital",EQIX_2022-12-31_10-K_eqix-20221231.htm
+EQIX,2021,1.00000,0.00000,0.00000,"Equinix statement: no portion classified as qualified ordinary dividend, capital gains or return of capital",EQIX_2023-12-31_10-K_eqix-20231231.htm
+EQIX,2022,1.00000,0.00000,0.00000,"Equinix statement: no portion classified as qualified ordinary dividend, capital gains or return of capital",EQIX_2023-12-31_10-K_eqix-20231231.htm
+EQIX,2023,1.00000,0.00000,0.00000,"Equinix statement: no portion classified as qualified ordinary dividend, capital gains or return of capital",EQIX_2023-12-31_10-K_eqix-20231231.htm
+MAA,2019,0.91390,0.08610,0.00000,"MAA table (percent of total): ordinary 91.39%, capital gains 5.54%, 1250 gains 3.07%",MAA_2021-12-31_10-K_maa-20211231.htm
+MAA,2020,0.99980,0.00020,0.00000,"MAA table (percent of total): ordinary 99.98%, capital gains 0.02%, 1250 gains 0%",MAA_2022-12-31_10-K_maa-20221231.htm
+MAA,2021,0.59180,0.40820,0.00000,"MAA table (percent of total): ordinary 59.18%, capital gains 33.15%, 1250 gains 7.67%",MAA_2022-12-31_10-K_maa-20221231.htm
+MAA,2022,0.95030,0.04970,0.00000,"MAA table (percent of total): ordinary 95.03%, capital gains 4.78%, 1250 gains 0.19%",MAA_2022-12-31_10-K_maa-20221231.htm
+NNN,2019,0.86842,0.00000,0.13158,"NNN characterisation table (percent of total): ordinary 86.8423%, capital gain 0%, nontaxable 13.1577%",NNN_2021-12-31_10-K_nnn-20211231.htm
+NNN,2020,0.80181,0.00000,0.19819,"NNN characterisation table (percent of total): ordinary 80.1814%, capital gain 0%, nontaxable 19.8186%",NNN_2022-12-31_10-K_nnn-20221231.htm
+NNN,2021,0.76941,0.00000,0.23059,"NNN characterisation table (percent of total): ordinary 76.9406%, capital gain 0%, nontaxable 23.0594%",NNN_2023-12-31_10-K_nnn-20231231.htm
+NNN,2022,0.99830,0.00000,0.00170,"NNN characterisation table (percent of total): ordinary 99.8301%, capital gain 0%, nontaxable 0.1699%",NNN_2023-12-31_10-K_nnn-20231231.htm
+NNN,2023,0.98325,0.00000,0.01675,"NNN characterisation table (percent of total): ordinary 98.3245%, capital gain 0%, nontaxable 1.6755%",NNN_2024-12-31_10-K_nnn-20241231.htm
+NNN,2024,0.99847,0.00000,0.00153,"NNN characterisation table (percent of total): ordinary 99.8471%, capital gain 0%, nontaxable 0.1529%",NNN_2025-12-31_10-K_nnn-20251231.htm
+NNN,2025,0.95319,0.00000,0.04681,"NNN characterisation table (percent of total): ordinary 95.3188%, capital gain 0%, nontaxable 4.6812%",NNN_2025-12-31_10-K_nnn-20251231.htm
+PLD,2014,0.53030,0.46970,0.00000,"PLD taxability table (common stock): ordinary 0.29 + qualified 0.41, capital gains 0.62, total 1.32",PLD_2016-12-31_10-K_pld-10k_20161231.htm
+PLD,2015,0.28947,0.71053,0.00000,"PLD taxability table (common stock): ordinary 0.36 + qualified 0.08, capital gains 1.08, total 1.52",PLD_2017-12-31_10-K_pld-10k_20171231.htm
+PLD,2016,0.44643,0.55357,0.00000,"PLD taxability table (common stock): ordinary 0.60 + qualified 0.15, capital gains 0.93, total 1.68",PLD_2018-12-31_10-K_pld-10k_20181231.htm
+PLD,2017,0.70455,0.29545,0.00000,"PLD taxability table (common stock): ordinary 1.23 + qualified 0.01, capital gains 0.52, total 1.76",PLD_2019-12-31_10-K_pld-10k_20191231.htm
+PLD,2018,0.71354,0.28646,0.00000,"PLD taxability table (common stock): ordinary 1.34 + qualified 0.03, capital gains 0.55, total 1.92",PLD_2020-12-31_10-K_pld-10k_20201231.htm
+PLD,2019,0.98113,0.01887,0.00000,"PLD taxability table (common stock): ordinary 2.08 + qualified 0.00, capital gains 0.04, total 2.12",PLD_2021-12-31_10-K_pld-10k_20211231.htm
+PLD,2020,0.91379,0.08621,0.00000,"PLD taxability table (common stock): ordinary 2.12 + qualified 0.00, capital gains 0.20, total 2.32",PLD_2022-12-31_10-K_pld-10k_20221231.htm
+PLD,2021,0.97222,0.02778,0.00000,"PLD taxability table (common stock): ordinary 2.45 + qualified 0.00, capital gains 0.07, total 2.52",PLD_2023-12-31_10-K_pld-20231231.htm
+PLD,2022,0.98101,0.01899,0.00000,"PLD taxability table (common stock): ordinary 3.08 + qualified 0.02, capital gains 0.06, total 3.16",PLD_2024-12-31_10-K_pld-20241231.htm
+PLD,2023,0.94540,0.05460,0.00000,"PLD taxability table (common stock): ordinary 3.29 + qualified 0.00, capital gains 0.19, total 3.48",PLD_2025-12-31_10-K_pld-20251231.htm
+PLD,2024,0.91406,0.08594,0.00000,"PLD taxability table (common stock): ordinary 3.50 + qualified 0.01, capital gains 0.33, total 3.84",PLD_2025-12-31_10-K_pld-20251231.htm
+PLD,2025,0.90099,0.09901,0.00000,"PLD taxability table (common stock): ordinary 3.61 + qualified 0.03, capital gains 0.40, total 4.04",PLD_2025-12-31_10-K_pld-20251231.htm
+PSA,2016,1.00000,0.00000,0.00000,"For the tax year ended December 31, 2016, 100% of the distributions for the common shares and all the various series of preferred shares were classified as ordinary income",PSA_2016-12-31_10-K_psa-20161231x10k.htm
+REG,2014,0.70000,0.16000,0.14000,"REG tax status table (percent of the dividend): ordinary 70%, capital gain 16%, return of capital 14%",REG_2016-12-31_10-K_reg10-k123116.htm
+REG,2016,0.53000,0.08000,0.39000,"REG tax status table (percent of the dividend): ordinary 53%, capital gain 8%, return of capital 39%",REG_2018-12-31_10-K_reg10-k123118.htm
+REG,2017,0.86000,0.10000,0.04000,"REG tax status table (percent of the dividend): ordinary 86%, capital gain 10%, return of capital 4%",REG_2019-12-31_10-K_reg-10k_20191231.htm
+REG,2019,0.97000,0.03000,0.00000,"REG tax status table (percent of the dividend): ordinary 97%, capital gain 3%, return of capital 0%",REG_2021-12-31_10-K_reg-20211231.htm
+REG,2020,1.00000,0.00000,0.00000,"REG tax status table (percent of the dividend): ordinary 100%, capital gain 0%, return of capital 0%",REG_2022-12-31_10-K_reg-20221231.htm
+REG,2021,0.92000,0.08000,0.00000,"REG tax status table (percent of the dividend): ordinary 92%, capital gain 8%, return of capital 0%",REG_2022-12-31_10-K_reg-20221231.htm
+REG,2022,1.00000,0.00000,0.00000,"REG tax status table (percent of the dividend): ordinary 100%, capital gain 0%, return of capital 0%",REG_2022-12-31_10-K_reg-20221231.htm
+VICI,2018,1.00000,0.00000,0.00000,"VICI characterisation table: ordinary 0.9251, capital gain 0.0000, non-dividend 0.0000",VICI_2020-12-31_10-K_vici-20201231.htm
+VICI,2019,0.89577,0.00000,0.10423,"VICI characterisation table: ordinary 0.8465, capital gain 0.0000, non-dividend 0.0985",VICI_2021-12-31_10-K_vici-20211231.htm
+VICI,2020,1.00000,0.00000,0.00000,"VICI characterisation table: ordinary 1.2225, capital gain 0.0000, non-dividend 0.0000",VICI_2022-12-31_10-K_vici-20221231.htm
+VICI,2021,0.52652,0.00000,0.47348,"VICI characterisation table: ordinary 0.7108, capital gain 0.0000, non-dividend 0.6392",VICI_2023-12-31_10-K_vici-20231231.htm
+VICI,2022,1.00000,0.00000,0.00000,"VICI characterisation table: ordinary 1.5787, capital gain 0.0000, non-dividend 0.0000",VICI_2024-12-31_10-K_vici-20241231.htm
+VICI,2023,0.98219,0.00000,0.01781,"VICI characterisation table: ordinary 1.4500, capital gain 0.0000, non-dividend 0.0263",VICI_2025-12-31_10-K_vici-20251231.htm
+VICI,2024,0.89687,0.00000,0.10313,"VICI characterisation table: ordinary 1.5045, capital gain 0.0000, non-dividend 0.1730",VICI_2025-12-31_10-K_vici-20251231.htm
+VICI,2025,0.97391,0.00000,0.02609,"VICI characterisation table: ordinary 1.7019, capital gain 0.0000, non-dividend 0.0456",VICI_2025-12-31_10-K_vici-20251231.htm
+VTR,2014,0.91651,0.08349,0.00000,"VTR tax treatment table: ordinary 2.71745, long-term gain 0.16224 + unrecaptured 1250 gain 0.08531, non-dividend 0.00000, total 2.96500",VTR_2016-12-31_10-K_vtr-20161231x10k.htm
+VTR,2015,1.00000,0.00000,0.00000,"VTR tax treatment table: ordinary 3.04000, long-term gain 0.00000 + unrecaptured 1250 gain 0.00000, non-dividend 0.00000, total 3.04000",VTR_2017-12-31_10-K_vtr-2017123110k.htm
+VTR,2016,0.92415,0.07585,0.00000,"VTR tax treatment table: ordinary 2.74010, long-term gain 0.11613 + unrecaptured 1250 gain 0.10877, non-dividend 0.00000, total 2.96500",VTR_2018-12-31_10-K_a4q18doc10k.htm
+VTR,2017,0.44366,0.55634,0.00000,"VTR tax treatment table: ordinary 1.03151, long-term gain 1.07836 + unrecaptured 1250 gain 0.21513, non-dividend 0.00000, total 2.32500",VTR_2019-12-31_10-K_vtr123119doc10k.htm
+VTR,2018,0.94253,0.05747,0.00000,"VTR tax treatment table: ordinary 2.97840, long-term gain 0.05916 + unrecaptured 1250 gain 0.12244, non-dividend 0.00000, total 3.16000",VTR_2020-12-31_10-K_vtr-20201231.htm
+VTR,2019,0.74173,0.01083,0.24744,"VTR tax treatment table: ordinary 2.35128, long-term gain 0.00000 + unrecaptured 1250 gain 0.03434, non-dividend 0.78438, total 3.17000",VTR_2021-12-31_10-K_vtr-20211231.htm
+VTR,2020,0.86550,0.13450,0.00000,"VTR tax treatment table: ordinary 2.15077, long-term gain 0.28450 + unrecaptured 1250 gain 0.04973, non-dividend 0.00000, total 2.48500",VTR_2022-12-31_10-K_vtr-20221231.htm
+VTR,2021,0.69780,0.30220,0.00000,"VTR tax treatment table: ordinary 1.25604, long-term gain 0.16448 + unrecaptured 1250 gain 0.37948, non-dividend 0.00000, total 1.80000",VTR_2023-12-31_10-K_vtr-20231231.htm
+VTR,2022,1.00000,0.00000,0.00000,"VTR tax treatment table: ordinary 1.80000, long-term gain 0.00000 + unrecaptured 1250 gain 0.00000, non-dividend 0.00000, total 1.80000",VTR_2024-12-31_10-K_vtr-20241231.htm
+VTR,2023,0.85518,0.05076,0.09406,"VTR tax treatment table: ordinary 1.53933, long-term gain 0.09136 + unrecaptured 1250 gain 0.00000, non-dividend 0.16931, total 1.80000",VTR_2025-12-31_10-K_vtr-20251231.htm
+VTR,2024,0.60878,0.00000,0.39122,"VTR tax treatment table: ordinary 1.09580, long-term gain 0.00000 + unrecaptured 1250 gain 0.00000, non-dividend 0.70420, total 1.80000",VTR_2025-12-31_10-K_vtr-20251231.htm
+VTR,2025,0.95648,0.00000,0.04352,"VTR tax treatment table: ordinary 1.80774, long-term gain 0.00000 + unrecaptured 1250 gain 0.00000, non-dividend 0.08226, total 1.89000",VTR_2025-12-31_10-K_vtr-20251231.htm

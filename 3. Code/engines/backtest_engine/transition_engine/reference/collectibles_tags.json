@@ -1,0 +1,83 @@
+{
+ "_assumption_code": "collectibles_classification_is_a_team_assumption",
+ "_assumption_message": "Shares of a physically backed metal trust are treated as a collectible (long-term gain at the ordinary rate, capped at 28%). The classification is legal knowledge, not a row in the supplied tables; the evidence level of each fund is in annual_tax/collectibles_tags.py.",
+ "_evidence_levels": {
+  "documented": "our asset data holds the fund's own statement that it is a grantor trust (GLD only)",
+  "not_tagged": "a different rule probably applies (foreign trust / futures pool); NOT treated as a collectible",
+  "product_type_only": "our data holds prices for a fund that holds physical metal, but no tax-status row for it"
+ },
+ "_source_of_truth": "annual_tax/collectibles_tags.py in the annual tax engine copy; this file is its copy for the transition engine (different Python environment, so no import). tests/test_collectibles.py fails if the two differ.",
+ "_what": "Which products are collectibles for tax. A SHORT, EXPLICIT list: the user's decision (18 Nov 2026). The classification is a TEAM ASSUMPTION, not a row in the supplied data tables.",
+ "tags": {
+  "BAR": {
+   "evidence": "product_type_only",
+   "holds": "physical gold (trust)",
+   "metal": "gold",
+   "source": "our asset data has prices for this fund but no tax-status fact row",
+   "tag": "collectible"
+  },
+  "DBC": {
+   "evidence": "not_tagged",
+   "holds": "futures contracts",
+   "metal": "commodity basket",
+   "source": "futures-based commodity pool (Schedule K-1, section 1256 contracts): a different rule",
+   "tag": "not_tagged"
+  },
+  "GLD": {
+   "evidence": "documented",
+   "holds": "physical gold",
+   "metal": "gold",
+   "source": "ASSET_DATA 06_Gold_and_commodities/facts.csv, product GLD, field tax_status = \"grantor trust\"; quote: The Trust is treated as a \"grantor trust\" for U.S. federal income tax purposes. (GLD FAQ PDF, U.S. federal income tax section)",
+   "tag": "collectible"
+  },
+  "GLDM": {
+   "evidence": "product_type_only",
+   "holds": "physical gold (trust)",
+   "metal": "gold",
+   "source": "our asset data has prices for this fund but no tax-status fact row",
+   "tag": "collectible"
+  },
+  "IAU": {
+   "evidence": "product_type_only",
+   "holds": "physical gold (trust)",
+   "metal": "gold",
+   "source": "our asset data has prices for this fund but no tax-status fact row",
+   "tag": "collectible"
+  },
+  "PDBC": {
+   "evidence": "not_tagged",
+   "holds": "futures contracts",
+   "metal": "commodity basket",
+   "source": "futures-based commodity pool (Schedule K-1, section 1256 contracts): a different rule",
+   "tag": "not_tagged"
+  },
+  "PSLV": {
+   "evidence": "not_tagged",
+   "holds": "physical silver (a foreign, Canadian-listed trust)",
+   "metal": "silver",
+   "source": "believed to fall under the passive-foreign-investment-company rules, not the collectibles rule: needs a sourced statement",
+   "tag": "not_tagged"
+  },
+  "SGOL": {
+   "evidence": "product_type_only",
+   "holds": "physical gold (trust)",
+   "metal": "gold",
+   "source": "our asset data has prices for this fund but no tax-status fact row",
+   "tag": "collectible"
+  },
+  "SIVR": {
+   "evidence": "product_type_only",
+   "holds": "physical silver (trust)",
+   "metal": "silver",
+   "source": "our asset data has prices for this fund but no tax-status fact row",
+   "tag": "collectible"
+  },
+  "SLV": {
+   "evidence": "product_type_only",
+   "holds": "physical silver (trust)",
+   "metal": "silver",
+   "source": "our asset data has prices for this fund but no tax-status fact row",
+   "tag": "collectible"
+  }
+ }
+}

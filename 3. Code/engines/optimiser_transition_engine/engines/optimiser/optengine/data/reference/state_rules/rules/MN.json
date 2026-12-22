@@ -1,0 +1,191 @@
+{
+ "year_basis": 2026,
+ "std": {
+  "single": 15300,
+  "mfj": 30600,
+  "hoh": 23000.0
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 0,
+  "mfj": 0,
+  "dependent": 5300
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 1550,
+  "per_person_single": 2000
+ },
+ "ss": {
+  "mode": "agi_phase",
+  "agi_below": {
+   "single": 86410.0,
+   "mfj": 110780.0
+  },
+  "step": 4000,
+  "step_pct": 0.1
+ },
+ "retirement": {
+  "pension": "taxable",
+  "ira": "taxable",
+  "tiers": [],
+  "covers": [],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-MN-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [
+  {
+   "over": {
+    "single": 1000000,
+    "mfj": 1000000
+   },
+   "rate": 0.01,
+   "base": "investment"
+  }
+ ],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "std": [
+   "https://www.revenue.state.mn.us/press-release/2025-12-16/minnesota-income-tax-brackets-standard-deduction-and-dependent-exemption (2026: $15,300 / $30,600; dependent $5,300; brackets)"
+  ],
+  "age65": [
+   "https://www.revenue.state.mn.us/minnesota-standard-deduction (2025: +$2,000 single, +$1,550 per spouse if born before 2 Jan 1961)"
+  ],
+  "ss": [
+   "https://www.revenue.state.mn.us/social-security-benefit-subtraction (simplified method: all SS below AGI $108,320 MFJ / $84,490 single; reduced 10% per $4,000 above)"
+  ],
+  "std_hoh": [
+   "data L-B0069-V00100 (2026)"
+  ],
+  "updates": [
+   "TAX_DATA_FINAL tax/ENGINE/current_values.csv (rows listed in notes)"
+  ]
+ },
+ "unverified": [
+  "1% net investment income tax over $1M (not re-read)",
+  "65+ add-on 2026 (2025 values)",
+  "standard deduction limitation above AGI $238,950 not modelled"
+ ],
+ "notes": [
+  "V1.1 update (S6, owner request 21 Nov 2026): ss/agi_below/single = 86410.0 from TAX_DATA_FINAL rows E034337 (tier 2); Schedule M1M 2026 draft line 14: the whole subtraction below this AGI; the 10 percent per 4,000 reduction above it is the simplified method of the same form",
+  "V1.1 update (S6, owner request 21 Nov 2026): ss/agi_below/mfj = 110780.0 from TAX_DATA_FINAL rows E034339 (tier 2); Schedule M1M 2026 draft line 14: the whole subtraction below this AGI; the 10 percent per 4,000 reduction above it is the simplified method of the same form"
+ ],
+ "state": "MN",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.0535
+   ],
+   [
+    33311.0,
+    0.068
+   ],
+   [
+    109431.0,
+    0.0785
+   ],
+   [
+    203151.0,
+    0.0985
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.0535
+   ],
+   [
+    48701.0,
+    0.068
+   ],
+   [
+    193481.0,
+    0.0785
+   ],
+   [
+    337931.0,
+    0.0985
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.0535
+   ],
+   [
+    41011.0,
+    0.068
+   ],
+   [
+    164801.0,
+    0.0785
+   ],
+   [
+    270061.0,
+    0.0985
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "loop",
+   "tax_year": 2026,
+   "fact_ids": [
+    "L-B0069-V00073",
+    "L-B0069-V00074",
+    "L-B0069-V00076",
+    "L-B0069-V00077",
+    "L-B0069-V00079",
+    "L-B0069-V00080",
+    "L-B0069-V00071"
+   ],
+   "notes": []
+  },
+  "mfj": {
+   "source": "loop",
+   "tax_year": 2026,
+   "fact_ids": [
+    "L-B0069-V00043",
+    "L-B0069-V00044",
+    "L-B0069-V00046",
+    "L-B0069-V00047",
+    "L-B0069-V00049",
+    "L-B0069-V00050",
+    "L-B0069-V00041"
+   ],
+   "notes": []
+  },
+  "hoh": {
+   "source": "loop",
+   "tax_year": 2026,
+   "fact_ids": [
+    "L-B0069-V00053",
+    "L-B0069-V00054",
+    "L-B0069-V00056",
+    "L-B0069-V00057",
+    "L-B0069-V00059",
+    "L-B0069-V00060",
+    "L-B0069-V00051"
+   ],
+   "notes": []
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": []
+}

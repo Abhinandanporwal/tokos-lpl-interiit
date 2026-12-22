@@ -1,0 +1,21 @@
+{
+  "case": "04",
+  "title": "Married separate: spouse itemizes",
+  "passed": true,
+  "checks": {
+    "validation_matches_expected": true,
+    "unresolved_annual_total_not_zero": true,
+    "annual_fields_not_confused_with_diagnostics": true,
+    "spouse_itemizes_blocks_standard": true,
+    "texas_tax_zero": true
+  },
+  "expected": {
+    "validation": "complete",
+    "annual_income_tax_total": null,
+    "scope": "Supported numeric diagnostic or explicitly expected coverage refusal."
+  },
+  "actual_regular_tax": null,
+  "validation": "complete",
+  "finality": "unsupported",
+  "scope": "Expected calculations/refusals only; annual tax coverage remains incomplete."
+}

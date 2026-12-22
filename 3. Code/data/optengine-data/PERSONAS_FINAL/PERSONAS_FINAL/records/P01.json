@@ -1,0 +1,464 @@
+{
+ "schema_version": "0.12.0",
+ "persona_id": "P01",
+ "label": "<50 couple employee IL",
+ "origin": "curated",
+ "generation": {
+  "tier": "realistic_pool",
+  "log_density": null,
+  "density_percentile": null,
+  "passes_realism_checklist": null,
+  "coverage_cell": "<50|couple|wage|300K-1M|mortgage|nokids|norental|nodb"
+ },
+ "seed": null,
+ "valuation_date": "2026-11-07",
+ "tax_year": 2026,
+ "household": {
+  "filing_status": "married_joint",
+  "state": "IL",
+  "retirement_state": null,
+  "dependents": [],
+  "primary": {
+   "date_of_birth": "1986-03-15",
+   "retirement_age": 67.0,
+   "earned_income": {
+    "annual_gross": 103000.0,
+    "real_growth_rate": 0.0,
+    "self_employed": false
+   },
+   "social_security": {
+    "claim_age": 67.0,
+    "annual_benefit_at_claim_age": 36000.0,
+    "benefit_at_full_retirement_age": null
+   },
+   "new_investment_from_income": {
+    "basis": "fixed_dollars",
+    "amount": null
+   },
+   "contributions": {
+    "traditional_401k": 0.0,
+    "roth_401k": 0.0,
+    "after_tax_401k": 0.0,
+    "traditional_ira": 0.0,
+    "roth_ira": 0.0,
+    "taxable_savings": 0.0,
+    "employer_match": 0.0,
+    "sep_or_solo_401k": 0.0,
+    "simple_ira": 0.0,
+    "hsa": 0.0,
+    "education_529": 0.0,
+    "nondeductible_ira": 0.0,
+    "health_fsa": 0.0,
+    "trump_account": 0.0
+   },
+   "tax_residency_status": "us_citizen",
+   "employment_status": "employee",
+   "is_blind": false,
+   "can_be_claimed_as_dependent": false,
+   "has_valid_ssn": true,
+   "covered_by_workplace_plan": true,
+   "plan_features": {
+    "allows_after_tax_contributions": null,
+    "accepts_incoming_rollovers": null
+   },
+   "prior_year_fica_wages": null,
+   "separation_from_service_age": null,
+   "disabled_or_terminally_ill": false,
+   "military_status": "none",
+   "five_percent_owner_of_employer": false,
+   "business_entity_type": null,
+   "qbi_eligible": null,
+   "last_indirect_rollover_date": null,
+   "rmd_taken_this_year": null,
+   "health": {
+    "coverage_before_medicare": "employer",
+    "enrolled_in_medicare": false,
+    "hsa_eligible": false,
+    "ltc_insurance_policy": false,
+    "ltc_annual_premium": 0.0
+   },
+   "work_locality": null,
+   "disabled_for_state_purposes": false,
+   "service_connected_disability_rating": null,
+   "aotc_years_claimed": 0
+  },
+  "spouse": {
+   "date_of_birth": "1988-03-15",
+   "retirement_age": 65.0,
+   "earned_income": {
+    "annual_gross": 56000.0,
+    "real_growth_rate": 0.0,
+    "self_employed": false
+   },
+   "social_security": {
+    "claim_age": 67.0,
+    "annual_benefit_at_claim_age": 20000.0,
+    "benefit_at_full_retirement_age": null
+   },
+   "new_investment_from_income": {
+    "basis": "fixed_dollars",
+    "amount": null
+   },
+   "contributions": {
+    "traditional_401k": 0.0,
+    "roth_401k": 0.0,
+    "after_tax_401k": 0.0,
+    "traditional_ira": 0.0,
+    "roth_ira": 0.0,
+    "taxable_savings": 0.0,
+    "employer_match": 0.0,
+    "sep_or_solo_401k": 0.0,
+    "simple_ira": 0.0,
+    "hsa": 0.0,
+    "education_529": 0.0,
+    "nondeductible_ira": 0.0,
+    "health_fsa": 0.0,
+    "trump_account": 0.0
+   },
+   "tax_residency_status": "us_citizen",
+   "employment_status": "employee",
+   "is_blind": false,
+   "can_be_claimed_as_dependent": false,
+   "has_valid_ssn": true,
+   "covered_by_workplace_plan": false,
+   "plan_features": {
+    "allows_after_tax_contributions": false,
+    "accepts_incoming_rollovers": false
+   },
+   "prior_year_fica_wages": null,
+   "separation_from_service_age": null,
+   "disabled_or_terminally_ill": false,
+   "military_status": "none",
+   "five_percent_owner_of_employer": false,
+   "business_entity_type": null,
+   "qbi_eligible": null,
+   "last_indirect_rollover_date": null,
+   "rmd_taken_this_year": null,
+   "health": {
+    "coverage_before_medicare": "employer",
+    "enrolled_in_medicare": false,
+    "hsa_eligible": false,
+    "ltc_insurance_policy": false,
+    "ltc_annual_premium": 0.0
+   },
+   "work_locality": null,
+   "disabled_for_state_purposes": false,
+   "service_connected_disability_rating": null,
+   "aotc_years_claimed": 0
+  },
+  "full_year_state_resident": true,
+  "local_jurisdiction": null,
+  "school_district": null,
+  "other_state_income_states": [],
+  "planned_move": null,
+  "spouse_death_year": null,
+  "mfs_facts": null,
+  "unmarried_partner": false,
+  "other_state_residence_facts": []
+ },
+ "retirement": {
+  "withdrawal_start_age": 67.0,
+  "withdrawal_rate": 0.04,
+  "income_need": {
+   "annual_amount": 120000.0,
+   "basis": "pre_tax"
+  },
+  "checkpoint_ages": [],
+  "spending_pattern": "constant_real",
+  "legacy_goal_amount": 0.0,
+  "other_income": [],
+  "health_costs": {
+   "annual_before_medicare": 0.0,
+   "annual_after_medicare": 0.0
+  },
+  "legacy_importance": "none",
+  "pension_lump_sum_offered": null,
+  "survivor_spending_fraction": null,
+  "essential_spending_share": null
+ },
+ "wealth": {
+  "investable_wealth": 489000.0,
+  "home_equity": 448000.0,
+  "mortgage_balance": 277000.0,
+  "other_debts": 69000.0,
+  "other_assets": 0.0,
+  "home_value": 725000.0,
+  "annual_property_tax": 0.0,
+  "mortgage_interest_rate": null,
+  "mortgage_payoff_year": null,
+  "homestead_exemption_claimed": false,
+  "plans_to_sell_home": false,
+  "home_purchase_date": null,
+  "home_cost_basis": null,
+  "home_main_home_periods": [],
+  "home_exclusion_last_used": null,
+  "other_debts_interest_rate": null,
+  "annual_rent_paid": null
+ },
+ "risk": {
+  "change_vs_current": "same",
+  "max_tolerable_loss": 0.2
+ },
+ "profile": {
+  "investment_experience": "intermediate",
+  "investment_objectives": [],
+  "exclusions": [],
+  "guaranteed_income_preference": "none",
+  "client_inflation_rate": null
+ },
+ "liquidity": {
+  "needs": [],
+  "emergency_reserve": 0.0,
+  "max_lockup_years": null,
+  "cash_available_for_taxes": 0.0
+ },
+ "tax_inputs": {
+  "deduction_method": "standard",
+  "itemized_amount": null,
+  "capital_loss_carryover_short_term": 0.0,
+  "capital_loss_carryover_long_term": 0.0,
+  "itemized_components": null,
+  "above_the_line_adjustments": 0.0,
+  "magi_current_year_estimate": null,
+  "magi_prior_year": null,
+  "magi_two_years_ago": null,
+  "tax_exempt_interest": 0.0,
+  "prior_year_agi": null,
+  "prior_year_total_tax": null,
+  "expected_withholding": 0.0,
+  "estimated_payments_made": 0.0,
+  "suspended_passive_losses": 0.0,
+  "nol_carryover": 0.0,
+  "charitable_carryover": 0.0,
+  "student_loan_interest_paid": 0.0,
+  "education_expenses_paid": 0.0,
+  "dependent_care_expenses": 0.0,
+  "adoption_expenses": 0.0
+ },
+ "flags": {
+  "employer_stock": false,
+  "concentrated_position": false,
+  "expected_inheritance": false,
+  "dependent_care": false,
+  "widowed_or_divorced": false,
+  "health_driven_early_retirement": false,
+  "phased_retirement": false,
+  "planned_state_move": false,
+  "short_life_expectancy": false,
+  "business_sale_expected": false,
+  "equity_compensation": false,
+  "foreign_income_or_assets": false
+ },
+ "estate_and_giving": {
+  "has_will": false,
+  "has_trust": false,
+  "prior_taxable_gifts_total": 0.0,
+  "planned_annual_gifts": 0.0,
+  "beneficiary_relationship": "none_designated",
+  "beneficiary_age": null,
+  "spouse_is_sole_beneficiary": false,
+  "expected_inheritance": null,
+  "annual_charitable_giving": 0.0,
+  "qcd_or_daf_interest": false,
+  "heirs_expected_marginal_rate": null
+ },
+ "life_events": [],
+ "transition_preferences": {
+  "max_wait_days": null,
+  "allow_next_year_realization": true,
+  "max_tax_this_year": null
+ },
+ "derived": {
+  "risk_capacity": null,
+  "risk_profile_conflict": null,
+  "required_withdrawal_age": null,
+  "marginal_federal_bracket": null,
+  "capital_gains_rate": null,
+  "niit_exposed": null,
+  "state_marginal_rate": null
+ },
+ "provenance": [
+  {
+   "field": "/retirement/income_need",
+   "source_type": "derived",
+   "confidence": "low",
+   "source": "SCF 2022 INCOME / WAGEINC; team rule",
+   "note": "75% of household earned income (workers), 85% of observed household income (retirees); placeholder rule, not decided; the amount was scaled by the same CPI-U factor (1.0484) as the survey figures"
+  },
+  {
+   "field": "/retirement/withdrawal_rate",
+   "source_type": "team_assumption",
+   "confidence": "low",
+   "source": "team assumption",
+   "note": "4.0% for every persona; placeholder, not decided"
+  },
+  {
+   "field": "/retirement/income_need",
+   "source_type": "team_assumption",
+   "confidence": "low",
+   "source": "PARAMETERS.md, section 'Backend assumptions'",
+   "note": "inflation is not a persona field (7 Nov). Inflation, expected returns and volatility, longevity method and the fee schedule are backend assumptions documented in the run's assumptions; this persona uses whatever the run sets. All survey dollar amounts here were converted on 12 Nov 2026 from the extract's 2025 dollars to 2026 dollars (CPI-U factor 1.0484) and are treated as today's dollars; amounts fixed by rule (the $50,000 Social Security cap, the overlays of P06, P15 and P17) were not scaled"
+  },
+  {
+   "field": "/household/primary/new_investment_from_income",
+   "source_type": "team_assumption",
+   "confidence": "medium",
+   "source": "PARAMETERS.md Table 3",
+   "note": "asked of everyone still working; the amount is null (asked, not answered) and listed in unknown_fields; basis fixed_dollars is the documented default and has nothing to apply to until the client gives an amount. The contribution lines (401k, IRA and so on) are all 0 and listed as unknown too"
+  },
+  {
+   "field": "/household/spouse/new_investment_from_income",
+   "source_type": "team_assumption",
+   "confidence": "medium",
+   "source": "PARAMETERS.md Table 3",
+   "note": "asked of everyone still working; the amount is null (asked, not answered) and listed in unknown_fields; basis fixed_dollars is the documented default and has nothing to apply to until the client gives an amount. The contribution lines (401k, IRA and so on) are all 0 and listed as unknown too"
+  },
+  {
+   "field": "/household/filing_status",
+   "source_type": "derived",
+   "confidence": "medium",
+   "source": "SCF 2022 MARRIED, KIDS",
+   "note": "couple = married joint (the survey cannot separate partners); unmarried with children = head of household"
+  },
+  {
+   "field": "/tax_inputs/deduction_method",
+   "source_type": "derived",
+   "confidence": "low",
+   "source": "team rule vs 2026 standard deduction and 65+ additions (IRS figures, loop-verified 11 Nov 2026, TAX_DATA_STANDARD federal_facts FED-02)",
+   "note": "itemized estimate = 4% x mortgage + min(2026 SALT cap, 1% x home value + estimated state income tax). The cap is $40,400 less 30% of earned income above $505,000, not below $10,000 (loop, GOV records, TAX_DATA_STANDARD FED-06). Estimated state income tax = the state's marginal rate at (earned income - standard deduction), including surtax brackets, x 0.5 x (earned income - standard deduction); rates are the tax team's 2026 state brackets (TAX_DATA_STANDARD ST-01, not verified by us). Placeholder rule, re-derived on 12 Nov 2026 after the dollar conversion"
+  },
+  {
+   "field": "/household/state",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "assigned by tax regime in proportion to 2024 population; regimes from the tax team's state_tax_profiles.csv",
+   "note": "the survey has no state; the state is made up to cover regimes"
+  },
+  {
+   "field": "/retirement/other_income",
+   "source_type": "public_proxy",
+   "confidence": "low",
+   "source": "SCF 2022 DBPLANT, ORESRE flags",
+   "note": "presence only; amounts and sponsor type unknown"
+  },
+  {
+   "field": "/risk/change_vs_current",
+   "source_type": "team_assumption",
+   "confidence": "low",
+   "source": "team assumption: mapped from the survey-calibrated five-level label",
+   "note": "was /risk/tolerance = moderate until schema 0.6.0 (assigned by cell from the SCF 2022 willingness-to-take-risk answers); the mapping conservative->less, moderate->same, moderately aggressive->more is a team assumption; placeholder, to be revisited once CIs exist"
+  },
+  {
+   "field": "/liquidity/needs",
+   "source_type": "team_assumption",
+   "confidence": "low",
+   "source": "team assumption",
+   "note": "8% of wealth; purpose by age and home status; none for every third persona; years placeholder; recomputed on 12 Nov 2026 from the converted wealth"
+  },
+  {
+   "field": "/wealth/investable_wealth",
+   "source_type": "public_proxy",
+   "confidence": "medium",
+   "source": "SCF 2022 FIN (the extract is in 2025 dollars), rounded to $1K",
+   "note": "survey figure converted on 12 Nov 2026 from the extract's 2025 dollars to 2026 dollars with CPI-U (not seasonally adjusted), 2026-10 / 2025 average = 1.0484, rounded to $1K; see PERSONAS.md section 12"
+  },
+  {
+   "field": "/household/primary/earned_income/annual_gross",
+   "source_type": "public_proxy",
+   "confidence": "medium",
+   "source": "SCF 2022 WAGEINC + BUSSEFARMINC, rounded to $1K",
+   "note": "household total; split 65/35 between spouses when both work (synthetic); survey figure converted on 12 Nov 2026 from the extract's 2025 dollars to 2026 dollars with CPI-U (not seasonally adjusted), 2026-10 / 2025 average = 1.0484, rounded to $1K; see PERSONAS.md section 12"
+  },
+  {
+   "field": "/household/primary/employment_status",
+   "source_type": "public_proxy",
+   "confidence": "medium",
+   "source": "SCF 2022 OCCAT1",
+   "note": ""
+  },
+  {
+   "field": "/household/primary/date_of_birth",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "derived from SCF 2022 AGE",
+   "note": "date made up to match the age"
+  },
+  {
+   "field": "/profile/investment_experience",
+   "source_type": "team_assumption",
+   "confidence": "low",
+   "source": "team assumption",
+   "note": "default 'intermediate'; placeholder, not decided"
+  },
+  {
+   "field": "/risk/max_tolerable_loss",
+   "source_type": "team_assumption",
+   "confidence": "low",
+   "source": "team assumption",
+   "note": "placeholder mapped from the old five-level label (0.10 / 0.15 / 0.20 / 0.30 / 0.40); from schema 0.6.0 a required question of its own; not decided"
+  },
+  {
+   "field": "/retirement/health_costs",
+   "source_type": "team_assumption",
+   "confidence": "low",
+   "source": "none yet",
+   "note": "0 stands for unknown; listed in unknown_fields"
+  },
+  {
+   "field": "/household/primary/social_security",
+   "source_type": "team_assumption",
+   "confidence": "low",
+   "source": "team assumption",
+   "note": "35% of the person's earned income, capped at $50,000 a year, claim age 67 (the full retirement age for these birth years); placeholder, not from data; recomputed on 12 Nov 2026 from the converted earned income; the $50,000 cap is not scaled"
+  },
+  {
+   "field": "/household/spouse",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "team assumption",
+   "note": "spouse age = primary age minus 2; both working: earned income split 65/35 (primary/spouse) and spouse is an employee; spouse retires in the same calendar year as the primary; retired couple: spouse retired"
+  },
+  {
+   "field": "/household/primary/retirement_age",
+   "source_type": "team_assumption",
+   "confidence": "low",
+   "source": "team assumption",
+   "note": "workers under 50: 67; 50-64: 65; 65 and over: age+2; self-employed: 70 or later; retired aged 65+: 65, younger: age-2."
+  }
+ ],
+ "unknown_fields": [
+  "/household/primary/contributions/employer_match",
+  "/household/primary/contributions/roth_401k",
+  "/household/primary/contributions/roth_ira",
+  "/household/primary/contributions/taxable_savings",
+  "/household/primary/contributions/traditional_401k",
+  "/household/primary/contributions/traditional_ira",
+  "/household/primary/new_investment_from_income/amount",
+  "/household/primary/social_security/benefit_at_full_retirement_age",
+  "/household/spouse/contributions/employer_match",
+  "/household/spouse/contributions/roth_401k",
+  "/household/spouse/contributions/roth_ira",
+  "/household/spouse/contributions/taxable_savings",
+  "/household/spouse/contributions/traditional_401k",
+  "/household/spouse/contributions/traditional_ira",
+  "/household/spouse/new_investment_from_income/amount",
+  "/household/spouse/social_security/benefit_at_full_retirement_age",
+  "/profile/investment_experience",
+  "/retirement/health_costs/annual_after_medicare",
+  "/retirement/health_costs/annual_before_medicare",
+  "/retirement/survivor_spending_fraction",
+  "/risk/max_tolerable_loss",
+  "/wealth/annual_property_tax",
+  "/wealth/mortgage_interest_rate",
+  "/wealth/mortgage_payoff_year",
+  "/wealth/other_debts_interest_rate",
+  "/household/primary/plan_features/allows_after_tax_contributions",
+  "/household/primary/plan_features/accepts_incoming_rollovers",
+  "/household/primary/contributions/after_tax_401k",
+  "/household/primary/contributions/simple_ira",
+  "/household/spouse/contributions/simple_ira",
+  "/household/primary/contributions/health_fsa",
+  "/household/spouse/contributions/health_fsa",
+  "/estate_and_giving/spouse_is_sole_beneficiary"
+ ]
+}

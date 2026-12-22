@@ -1,0 +1,202 @@
+{
+  "_note": "SYNTHETIC fixtures for plumbing/arithmetic only. They certify no tax eligibility. Expected values are hand-computed, never produced by the production code.",
+  "lot": {
+    "owner_id": "O1",
+    "account_id": "A1",
+    "asset_id": "X"
+  },
+  "cases": {
+    "v1_partial_sale": {
+      "opening": [
+        {
+          "lot_id": "L1",
+          "units": "100",
+          "basis": "1000",
+          "acquisition_date": "2024-01-02",
+          "how_acquired": "purchase"
+        }
+      ],
+      "events": [
+        {
+          "event_id": "S1",
+          "event_type": "sale",
+          "effective_date": "2026-03-01",
+          "units": "40",
+          "gross_proceeds": "800"
+        }
+      ],
+      "expect": {
+        "gain": "400",
+        "allocated_basis": "400",
+        "net_proceeds": "800",
+        "remaining": {
+          "L1": [
+            "60",
+            "600"
+          ]
+        }
+      }
+    },
+    "v2_costs": {
+      "opening": [],
+      "events": [
+        {
+          "event_id": "P1",
+          "event_type": "purchase",
+          "effective_date": "2025-01-10",
+          "lot_id": "L1",
+          "units": "10",
+          "gross_amount": "1000",
+          "eligible_cost": "10"
+        },
+        {
+          "event_id": "S1",
+          "event_type": "sale",
+          "effective_date": "2026-02-10",
+          "units": "10",
+          "gross_proceeds": "1200",
+          "eligible_selling_cost": "10"
+        }
+      ],
+      "expect": {
+        "gain": "180",
+        "allocated_basis": "1010",
+        "net_proceeds": "1190",
+        "remaining": {}
+      }
+    },
+    "v3_oversell": {
+      "opening": [
+        {
+          "lot_id": "L1",
+          "units": "100",
+          "basis": "1000",
+          "acquisition_date": "2024-01-02",
+          "how_acquired": "purchase"
+        }
+      ],
+      "events": [
+        {
+          "event_id": "S1",
+          "event_type": "sale",
+          "effective_date": "2026-03-01",
+          "units": "101",
+          "gross_proceeds": "800"
+        }
+      ],
+      "expect_status": "invalid",
+      "expect_code": "insufficient_units"
+    },
+    "v4_duplicate_event": {
+      "opening": [
+        {
+          "lot_id": "L1",
+          "units": "100",
+          "basis": "1000",
+          "acquisition_date": "2024-01-02",
+          "how_acquired": "purchase"
+        }
+      ],
+      "events": [
+        {
+          "event_id": "S1",
+          "event_type": "sale",
+          "effective_date": "2026-03-01",
+          "units": "10",
+          "gross_proceeds": "100"
+        },
+        {
+          "event_id": "S1",
+          "event_type": "sale",
+          "effective_date": "2026-03-02",
+          "units": "10",
+          "gross_proceeds": "100"
+        }
+      ],
+      "expect_status": "invalid",
+      "expect_code": "duplicate_event_id"
+    },
+    "same_date_prorata": {
+      "_hand": "A 60u/$600 and B 40u/$800 same date. Sell 50 for $1000. Pro rata 30 from A ($300), 20 from B ($400). Basis 700 = 50 x avg $14. Gain 300.",
+      "opening": [
+        {
+          "lot_id": "A",
+          "units": "60",
+          "basis": "600",
+          "acquisition_date": "2024-05-01",
+          "how_acquired": "purchase"
+        },
+        {
+          "lot_id": "B",
+          "units": "40",
+          "basis": "800",
+          "acquisition_date": "2024-05-01",
+          "how_acquired": "purchase"
+        }
+      ],
+      "events": [
+        {
+          "event_id": "S1",
+          "event_type": "sale",
+          "effective_date": "2026-03-01",
+          "units": "50",
+          "gross_proceeds": "1000"
+        }
+      ],
+      "expect": {
+        "gain": "300",
+        "allocated_basis": "700",
+        "net_proceeds": "1000",
+        "remaining": {
+          "A": [
+            "30",
+            "300"
+          ],
+          "B": [
+            "20",
+            "400"
+          ]
+        }
+      }
+    },
+    "fifo_earlier_lot_first": {
+      "_hand": "Old 100u/$500 (2023), new 100u/$2000 (2025). Sell 120 for $2400: 100 old (basis 500) + 20 new (basis 400) = 900. Gain 1500.",
+      "opening": [
+        {
+          "lot_id": "NEW",
+          "units": "100",
+          "basis": "2000",
+          "acquisition_date": "2025-01-01",
+          "how_acquired": "purchase"
+        },
+        {
+          "lot_id": "OLD",
+          "units": "100",
+          "basis": "500",
+          "acquisition_date": "2023-01-01",
+          "how_acquired": "purchase"
+        }
+      ],
+      "events": [
+        {
+          "event_id": "S1",
+          "event_type": "sale",
+          "effective_date": "2026-03-01",
+          "units": "120",
+          "gross_proceeds": "2400"
+        }
+      ],
+      "expect": {
+        "gain": "1500",
+        "allocated_basis": "900",
+        "net_proceeds": "2400",
+        "remaining": {
+          "NEW": [
+            "80",
+            "1600"
+          ]
+        }
+      }
+    }
+  }
+}

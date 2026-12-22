@@ -1,0 +1,126 @@
+{
+ "year_basis": 2025,
+ "std": {
+  "single": 0,
+  "mfj": 0,
+  "hoh": 0
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 5800,
+  "mfj": 11600,
+  "dependent": 5800
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 0
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "exclusion",
+  "ira": "exclusion",
+  "tiers": [
+   {
+    "min_age": 0,
+    "per_person": 65897
+   }
+  ],
+  "covers": [
+   "pension",
+   "ira"
+  ],
+  "agi_limit": null,
+  "shares_cap_with_ss": false,
+  "per_return_cap": {
+   "single": 65897,
+   "mfj": 131794
+  }
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-MI-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "named_only",
+  "base": "state_taxable"
+ },
+ "src": {
+  "rate": [
+   "https://www.michigan.gov/taxes/iit/tax-guidance/tax-year-info/tax-year-2025-guidance (4.25%; exemption $5,800; private pension limit $65,897 / $131,794)"
+  ],
+  "retirement": [
+   "https://www.michigan.gov/taxes/iit/tax-guidance/tax-situations/retirement-and-pension-benefits (phase-in: 2026 and beyond up to 100% of the private limit; IRA counts)"
+  ]
+ },
+ "unverified": [
+  "2026 CPI update of the limit (2025 value used)"
+ ],
+ "notes": [
+  "Michigan city income taxes (Detroit etc.) apply only when the persona names the city."
+ ],
+ "state": "MI",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.0425
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.0425
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.0425
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-MI-2026-ordinary_income-single-01-bracket_rate",
+    "T-brackets-BR-MI-2026-ordinary_income-single-01-bracket_lower"
+   ],
+   "notes": []
+  },
+  "mfj": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-MI-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+    "T-brackets-BR-MI-2026-ordinary_income-married_filing_jointly-01-bracket_lower"
+   ],
+   "notes": []
+  },
+  "hoh": {
+   "source": "hoh schedule in data is 2021: single schedule of a newer year used"
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": [
+  {
+   "state": "MI",
+   "fs": "hoh",
+   "check": "hoh brackets",
+   "result": "FALLBACK",
+   "detail": "hoh schedule in data is 2021: single schedule of a newer year used"
+  }
+ ]
+}

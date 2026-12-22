@@ -1,0 +1,3 @@
+# Documents of the FROZEN data set (11 Nov 2026)
+
+These files were written for `ASSET_DATA_STANDARD`, the data frozen on 2026-11-11, and were NOT regenerated. They are true for the frozen data only. Examples of what is no longer true: stocks now have dividend rows; three money-market funds now have income rows; the product USDN was removed on 13 Nov 2026 (these files may still name it); the distribution tables have four more columns. `products.csv` and `table_row_counts.csv` here are the frozen catalogue; the current ones are in the folder above. `FINAL_MANIFEST.csv` lists the hashes of the frozen files, not of this release (see `RELEASE_MANIFEST.csv`).

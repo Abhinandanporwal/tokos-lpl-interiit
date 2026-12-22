@@ -1,0 +1,276 @@
+{
+ "year_basis": 2025,
+ "std": {
+  "single": 8000,
+  "mfj": 16050,
+  "hoh": 11200.0
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 0,
+  "mfj": 0,
+  "dependent": 1000
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 0
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "exclusion",
+  "ira": "exclusion",
+  "tiers": [
+   {
+    "min_age": 59.5,
+    "per_person": 20000
+   }
+  ],
+  "covers": [
+   "pension",
+   "ira"
+  ],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-NY-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "named_only",
+  "base": "state_taxable"
+ },
+ "src": {
+  "std": [
+   "https://www.tax.ny.gov/forms/current-forms/it/it201i.htm (standard deduction $8,000 single, $16,050 joint)"
+  ],
+  "retirement": [
+   "https://www.tax.ny.gov/pit/file/information_for_seniors.htm (59 1/2+: up to $20,000 each; IRA payments qualify per IT-201-I line 29)"
+  ],
+  "ss": [
+   "https://www.tax.ny.gov/pit/file/information_for_seniors.htm (SS subtracted)"
+  ],
+  "std_hoh": [
+   "data L-B0079-V00175 (2025)"
+  ]
+ },
+ "unverified": [],
+ "notes": [
+  "NYC / Yonkers resident tax only when the persona names the city (local_facts holds NYC brackets)."
+ ],
+ "state": "NY",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.039
+   ],
+   [
+    8500.0,
+    0.044000000000000004
+   ],
+   [
+    11700.0,
+    0.051500000000000004
+   ],
+   [
+    13900.0,
+    0.054000000000000006
+   ],
+   [
+    80650.0,
+    0.059000000000000004
+   ],
+   [
+    215400.0,
+    0.06849999999999999
+   ],
+   [
+    1077550.0,
+    0.0965
+   ],
+   [
+    5000000.0,
+    0.10300000000000001
+   ],
+   [
+    25000000.0,
+    0.109
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.039
+   ],
+   [
+    17150.0,
+    0.044000000000000004
+   ],
+   [
+    23600.0,
+    0.051500000000000004
+   ],
+   [
+    27900.0,
+    0.054000000000000006
+   ],
+   [
+    161550.0,
+    0.059000000000000004
+   ],
+   [
+    323200.0,
+    0.06849999999999999
+   ],
+   [
+    2155350.0,
+    0.0965
+   ],
+   [
+    5000000.0,
+    0.10300000000000001
+   ],
+   [
+    25000000.0,
+    0.109
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.04
+   ],
+   [
+    12800.0,
+    0.045
+   ],
+   [
+    17650.0,
+    0.0525
+   ],
+   [
+    20900.0,
+    0.055
+   ],
+   [
+    107650.0,
+    0.06
+   ],
+   [
+    269300.0,
+    0.0685
+   ],
+   [
+    1616450.0,
+    0.0965
+   ],
+   [
+    5000000.0,
+    0.103
+   ],
+   [
+    25000000.0,
+    0.109
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-NY-2026-ordinary_income-single-01-bracket_rate",
+    "T-brackets-BR-NY-2026-ordinary_income-single-01-bracket_lower",
+    "T-brackets-BR-NY-2026-ordinary_income-single-02-bracket_rate",
+    "T-brackets-BR-NY-2026-ordinary_income-single-02-bracket_lower",
+    "T-brackets-BR-NY-2026-ordinary_income-single-03-bracket_rate",
+    "T-brackets-BR-NY-2026-ordinary_income-single-03-bracket_lower",
+    "T-brackets-BR-NY-2026-ordinary_income-single-04-bracket_rate",
+    "T-brackets-BR-NY-2026-ordinary_income-single-04-bracket_lower",
+    "T-brackets-BR-NY-2026-ordinary_income-single-05-bracket_rate",
+    "T-brackets-BR-NY-2026-ordinary_income-single-05-bracket_lower",
+    "T-brackets-BR-NY-2026-ordinary_income-single-06-bracket_rate",
+    "T-brackets-BR-NY-2026-ordinary_income-single-06-bracket_lower",
+    "T-brackets-BR-NY-2026-ordinary_income-single-07-bracket_rate",
+    "T-brackets-BR-NY-2026-ordinary_income-single-07-bracket_lower",
+    "T-brackets-BR-NY-2026-ordinary_income-single-08-bracket_rate",
+    "T-brackets-BR-NY-2026-ordinary_income-single-08-bracket_lower",
+    "T-brackets-BR-NY-2026-ordinary_income-single-09-bracket_rate",
+    "T-brackets-BR-NY-2026-ordinary_income-single-09-bracket_lower"
+   ],
+   "notes": []
+  },
+  "mfj": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+    "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+    "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+    "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+    "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+    "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+    "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+    "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-04-bracket_lower",
+    "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-05-bracket_rate",
+    "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-05-bracket_lower",
+    "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-06-bracket_rate",
+    "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-06-bracket_lower",
+    "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-07-bracket_rate",
+    "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-07-bracket_lower",
+    "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-08-bracket_rate",
+    "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-08-bracket_lower",
+    "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-09-bracket_rate",
+    "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-09-bracket_lower"
+   ],
+   "notes": []
+  },
+  "hoh": {
+   "source": "loop",
+   "tax_year": 2025,
+   "fact_ids": [
+    "L-B0079-V00142",
+    "L-B0079-V00140",
+    "L-B0079-V00146",
+    "L-B0079-V00144",
+    "L-B0079-V00150",
+    "L-B0079-V00148",
+    "L-B0079-V00154",
+    "L-B0079-V00152",
+    "L-B0079-V00158",
+    "L-B0079-V00156",
+    "L-B0079-V00162",
+    "L-B0079-V00160",
+    "L-B0079-V00166",
+    "L-B0079-V00164",
+    "L-B0079-V00169",
+    "L-B0079-V00168",
+    "L-B0079-V00139",
+    "L-B0079-V00137"
+   ],
+   "notes": []
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": [
+  {
+   "state": "NY",
+   "fs": "hoh",
+   "check": "bracket year",
+   "result": "OLDER",
+   "detail": "newest valid schedule is 2025 (loop)"
+  }
+ ]
+}

@@ -1,0 +1,262 @@
+{
+  "engine_version": "0.3.0",
+  "scenario_id": "CI010_DEMO_01",
+  "finality_status": "unsupported",
+  "policy": {
+    "snapshot_id": "2026-1e91779aa941c5e3b0bd8b28980f2eb3569196199af935e966d9906072a23b83",
+    "target_year": 2026,
+    "selected_ci_contract": "CI_PI/ci/schema/ci.schema.json",
+    "policy_fallback_facts": []
+  },
+  "component_statuses": {
+    "validation": "complete",
+    "realizations": "unsupported",
+    "income": "unsupported",
+    "federal": "unsupported",
+    "state": "complete",
+    "local": "complete",
+    "health": "complete"
+  },
+  "annual": {
+    "income_tax_total": null,
+    "gross_income": null,
+    "agi": null,
+    "taxable_income": null,
+    "federal_income_tax": null,
+    "state_income_tax": "0",
+    "local_income_tax": "0"
+  },
+  "diagnostics_only": {
+    "standard_deduction_on_represented_income": "16100",
+    "caller_itemized_deduction_on_represented_income": null,
+    "taxable_represented_income": "116900",
+    "regular_rate_schedule_tax_on_represented_income": "20654.00",
+    "ordinary_schedule_right_derivative": "0.24"
+  },
+  "portfolio_diagnostics": {
+    "input_path": "ci_0_1_0_accounts_snapshot_and_reported_annual_facts",
+    "embedded_gain_short_term": "-5000",
+    "embedded_gain_long_term": "10000",
+    "embedded_gain_status": "provisional",
+    "reported_taxable_events": []
+  },
+  "expense_ratio_diagnostic": {
+    "status": "provisional",
+    "valuation_date": "2026-11-07",
+    "holdings": [
+      {
+        "account_id": "A_NEW",
+        "holding_id": "A_NEW_H1",
+        "input_path": "/portfolio/accounts/0/holdings/0",
+        "market_value": "100000",
+        "expense_ratio": "0",
+        "ratio_kind": "net",
+        "expense_source": "team_assumption",
+        "indicative_annualized_expense": "0"
+      }
+    ],
+    "covered_scope": "all accounts in the supplied snapshot",
+    "known_annualized_expense": "0",
+    "indicative_annualized_expense": "0",
+    "blended_expense_ratio": "0",
+    "gross_ratio_used": false,
+    "note": "Illustrative annualized amount at snapshot values, not actual annual fees; net ratio is preferred and gross is used only when net is unavailable. No separate 12b-1 fee is added. No tax or investment return adjustment is made."
+  },
+  "portfolio_costs": {
+    "status": "needs_input",
+    "mode": "snapshot_only",
+    "holdings": [
+      {
+        "account_id": "A_NEW",
+        "holding_id": "A_NEW_H1",
+        "product_id": null,
+        "cost_parameters": null,
+        "asset_metadata": null,
+        "candidate_annuity_product_terms": [],
+        "availability": "No exact product identifier"
+      }
+    ],
+    "indicative_existing_advisory_annualized": "0",
+    "issues": [
+      {
+        "holding_id": "A_NEW_H1",
+        "code": "product_cost_mapping_unavailable"
+      }
+    ],
+    "cost_scenarios": null,
+    "data_snapshot": {
+      "law_year": 2026,
+      "cost_data_date": "2026-11-13",
+      "snapshot_id": "cost-2026-678faf279369911d15e6ea6a8c5d0b175c1efbfbeb433fdc1cd06af1bc31dc69",
+      "files_sha256": {
+        "ASSET_DATA_V2/10_Annuities/facts.csv": "d4f160680f2928f09edea2a6e1de08521c744c8adae2b808e14745f625987b69",
+        "ASSET_DATA_V2/PRODUCT_CATALOGUE.csv": "fdd944de89f9c0d23a39bf1eb4c974e2ddd58ed2d97d8ec739a48aa72379a2c2",
+        "ASSET_DATA_V2/RELEASE_MANIFEST.csv": "38396dcab7141a60a3a954ec3227869f509caceaaed42dcb3fd4038faeb07b6a",
+        "ASSET_DATA_V2/other_tables/02_ETFs_and_mutual_funds/facts_and_metadata/fund_metadata_SEC_all_funds__includes_fee_columns/fund_metadata.csv": "75295ba58b4925d066bd02f26db0f324fb28688372d2456751bade59a8a4cb44",
+        "annual_tax/COSTS_V2/COST_TABLE_BY_PRODUCT.csv": "0f08b66e3b9a7c4197d8c87b5350131b09933a116c1806b970aec8397ff5095d",
+        "annual_tax/COSTS_V2/COST_TIERS_RULES.csv": "47d05ceceffc350499ee2babcd2b80673f0f7c28bf0b35bd16ee5d033ae2e491",
+        "annual_tax/COSTS_V2/RELEASE_MANIFEST.csv": "0c82cbdafd5aabfa00e606870c236ffc3c89bf74cb982ab853eb8ee8774b8fcd",
+        "annual_tax/COSTS_V2/cost_observations.csv": "9ccd047537433c30cd5204baabcf5c8f4f87b8446090eb29920846d0cc247c9e",
+        "annual_tax/COSTS_V2/source_register.csv": "00f7fb86d452fe0cdde838b394ec33098e6c38534b3709b9a686dcdf94170d8c",
+        "docs/costs/parameters_2026.json": "0ec9d789f5a9f8751dcd9475a0733e55ca8b185e91a9901ac44d29ef9824587f"
+      },
+      "convention": "2026 release for all event years; prior-source dates and assumptions retained."
+    },
+    "note": "No trades or closures inferred. Supply portfolio_cost_facts_v1 for dated costs; annualized snapshot values are not actual paid fees."
+  },
+  "health": {
+    "aca": {
+      "status": "not_applicable_to_supplied_coverage",
+      "annual_credit": null,
+      "reconciliation": null,
+      "magi": null
+    },
+    "medicare": {
+      "status": "not_applicable_to_supplied_coverage",
+      "annual_irmaa": null,
+      "annual_premiums": null,
+      "monthly_conditional_tables": null,
+      "magi_input": null
+    }
+  },
+  "carryovers": {
+    "supplied": {
+      "capital_loss_carryover_short_term": "0",
+      "capital_loss_carryover_long_term": "0",
+      "suspended_passive_losses": "0",
+      "nol_carryover": "0",
+      "charitable_carryover": "0"
+    },
+    "input_states": {
+      "capital_loss_carryover_short_term": {
+        "input_path": "/persona/tax_inputs/capital_loss_carryover_short_term",
+        "state": "known"
+      },
+      "capital_loss_carryover_long_term": {
+        "input_path": "/persona/tax_inputs/capital_loss_carryover_long_term",
+        "state": "known"
+      },
+      "suspended_passive_losses": {
+        "input_path": "/persona/tax_inputs/suspended_passive_losses",
+        "state": "known"
+      },
+      "nol_carryover": {
+        "input_path": "/persona/tax_inputs/nol_carryover",
+        "state": "known"
+      },
+      "charitable_carryover": {
+        "input_path": "/persona/tax_inputs/charitable_carryover",
+        "state": "known"
+      }
+    },
+    "generated": null
+  },
+  "missing_inputs": [],
+  "unsupported": [
+    {
+      "code": "sale_transaction_contract_missing",
+      "path": "/portfolio/accounts",
+      "message": "Account IDs, owners, holding IDs, lot IDs, units and acquisition/basis facts are represented. Executable sale quantities/proceeds/trade dates and lot-selection instructions are absent; no sale or realized capital gain is inferred.",
+      "status": "unsupported",
+      "source": "CI_PI/ci/schema/ci.schema.json"
+    },
+    {
+      "code": "wash_sale_event_window_missing",
+      "path": "/portfolio/accounts",
+      "message": "purchased_within_30_days is only a holding flag. It does not provide dated replacement purchases/sales, quantities, substantially-identical links or future-window events; wash-sale adjustments remain unresolved.",
+      "status": "unsupported",
+      "source": "CI_PI/ci/schema/ci.schema.json"
+    },
+    {
+      "code": "annual_income_payments_missing",
+      "path": "/portfolio/accounts",
+      "message": "Holding income fields are character shares and trailing yield, not annual paid amounts. No distribution income or return-of-capital basis reduction is inferred from current value or yield.",
+      "status": "unsupported",
+      "source": "CI_PI/ci/schema/ci.schema.json"
+    },
+    {
+      "code": "annual_events_not_represented",
+      "path": "/CI_PI",
+      "message": "CI does not establish a complete annual sale/payment/realization ledger or completeness attestation. Explicit reported account facts are preserved separately; full annual gross income and AGI cannot be certified.",
+      "status": "unsupported",
+      "source": "CI_PI/ci/schema/ci.schema.json"
+    },
+    {
+      "code": "annual_realizations_incomplete",
+      "path": "/CI_PI",
+      "message": "Complete annual sale/payment/realization coverage is absent despite any explicitly reported account distributions; full annual federal income/AGI/tax cannot be certified.",
+      "status": "unsupported",
+      "source": "CI_PI/ci/schema/ci.schema.json"
+    },
+    {
+      "code": "amt_input_contract_gap",
+      "path": "/tax_inputs",
+      "message": "No AMT preference/adjustment detail, private-activity-bond interest, ISO exercise facts, or AMT credit carryforward fields; AMT not assumed zero.",
+      "status": "unsupported",
+      "source": ""
+    },
+    {
+      "code": "credits_unsupported",
+      "path": "/tax_inputs",
+      "message": "Credit eligibility/recapture and credit amounts are not fully represented or implemented; credits not assumed zero.",
+      "status": "unsupported",
+      "source": ""
+    },
+    {
+      "code": "niit_magi_and_allocation_gap",
+      "path": "/tax_inputs/magi_current_year_estimate",
+      "message": "This generic MAGI estimate is collected for ACA (Persona PARAMETERS Table 6); NIIT-specific MAGI definition/addbacks and allocable NII deductions are not fully represented in executable supplied records. Positive annual NIIT is not guessed.",
+      "status": "unsupported",
+      "source": ""
+    },
+    {
+      "code": "qbi_payroll_unsupported",
+      "path": "/household",
+      "message": "QBI/net business profit and payroll/SE taxable wage bases are not fully represented; no tax is inferred from gross income.",
+      "status": "unsupported",
+      "source": ""
+    }
+  ],
+  "assumptions": [
+    {
+      "code": "fixed_2026_snapshot_earlier_holding_rule",
+      "fact_id": "L-B0025-V00024",
+      "source_year": "2025",
+      "policy_target_year": 2026,
+      "message": "Latest supplied earlier holding-period rule retained. Affected snapshot term classifications are provisional."
+    },
+    {
+      "code": "supplied_ci_provenance",
+      "field": "/accounts",
+      "source_type": "synthetic",
+      "confidence": "low",
+      "note": "Caller-supplied provenance retained; engine did not impute."
+    },
+    {
+      "code": "supplied_ci_provenance",
+      "field": "/wealth_reconciliation",
+      "source_type": "synthetic",
+      "confidence": "low",
+      "note": "Caller-supplied provenance retained; engine did not impute."
+    },
+    {
+      "code": "federal_bundle_independent_review_pending",
+      "bundle_id": "federal-2026-investment-il-scoped-v5",
+      "note": "Source-checked selected federal policy; independent review remains pending."
+    },
+    {
+      "code": "tax_team_not_independently_verified",
+      "fact_id": "T-parameters-417-senior_age_all",
+      "verification": "SECONDARY",
+      "source_year": "2026"
+    },
+    {
+      "code": "earlier_policy",
+      "source_year": "2025",
+      "fact_id": "L-B0438-V00033",
+      "policy_year": 2026,
+      "note": "Latest supplied earlier value; not verified 2026 law."
+    }
+  ],
+  "scope_note": "Diagnostics are not complete annual liabilities. Use the full result for policy evidence and calculation trace."
+}

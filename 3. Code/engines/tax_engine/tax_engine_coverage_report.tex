@@ -1,0 +1,154 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{longtable,booktabs,array,enumitem}
+\usepackage{url}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue]{hyperref}
+\setlength{\emergencystretch}{3em}
+\title{Annual Tax Engine: Tax Rule Coverage and Gap Assessment}
+\author{Code and policy review}
+\date{12 November 2026}
+\newcommand{\code}[1]{\path{#1}}
+\newcommand{\status}[1]{\textbf{Status: #1.} }
+\newcommand{\evidence}{\textbf{Evidence:} }
+\newcommand{\improve}{\textbf{To improve:} }
+\begin{document}
+\maketitle
+\tableofcontents
+\newpage
+\section{Purpose, scope and method}
+This report assesses the active \code{annual_tax} Python package, not the many separate historical prototypes in \code{TAX_DATA_STANDARD/archive}. The README describes a U.S. individual annual-scenario component for portfolio and retirement planning, with household Persona inputs and a current-investment holdings snapshot. It explicitly does not claim a complete annual return or compare portfolios. We assume resident individuals and calendar-year planning as the principal use case; actual target users, required accuracy, and desired state and transaction coverage are unresolved. Medicare premiums are relevant planning costs but are not income tax.
+
+The executable policy snapshot is fixed at 2026, even when a scenario date is in a different year. Individual parameters may fall back to earlier supplied records; state schedules also select the latest eligible earlier year. The 2027 announced file is excluded. Therefore no historical or future-year return is validated by accepting a date. Federal thresholds and 2026 deductions were checked against IRS Revenue Procedure 2025-32 as published in Internal Revenue Bulletin 2025-45 \cite{inflation}; 2025 instructions are cited as historical references, not represented as complete 2026 instructions. No exhaustive verification of every individual CSV cell, jurisdiction, or future legislative change is claimed.
+
+Review included source modules, schema and policy-loading configuration, normalized facts and evidence inventories, documentation, federal/state/health tests, and the eleven synthetic scenarios. Data presence or an isolated helper is not sufficient evidence of an annual return. \code{outputs/scenario_matrix_report.md} reports 11 passing scenarios, including correct refusals; that is not 11 completed returns. Existing outputs and source labels are evidence, not an independent legal audit. A fresh \code{python -m unittest discover -s tests -q} run in this workspace did not pass: 49 tests were run with five errors, including hard-coded paths to a different machine and a temporary-directory permission failure. Previously recorded passing results therefore have not been reproduced here.\footnote{Relevant entry points: \code{annual_tax/engine.py}, \code{federal.py}, \code{realizations.py}, \code{jurisdictions.py}, \code{health.py}, \code{policy.py}, and \code{inputs.py}. Policy sources are under \code{TAX_DATA_STANDARD/tables}; \code{docs/COVERAGE.md} and \code{docs/LIMITATIONS.md} describe declared boundaries.}
+
+\paragraph{Status definitions.} \textbf{Fully implemented} means the specifically bounded rule is executed end to end, including required facts and applicable-year policy, with evidence; it is not a claim about a whole return. \textbf{Partially implemented} means a numerical helper, conditional diagnostic, or subset exists but important execution paths are absent. \textbf{Missing} means a relevant calculation is not implemented in the active package. \textbf{Uncertain} means the available code or evidence cannot establish correctness, applicability, or completeness. \textbf{Outside scope} is a separate disposition, not a missing-rule status. No whole-return rule is classified fully implemented on this evidence.
+
+\section{Coverage summary}
+\begin{longtable}{p{0.24\textwidth}p{0.17\textwidth}p{0.49\textwidth}}
+\toprule Area & Status & Main qualification \\ \midrule\endhead
+Federal income and rates & Partial & 2026 schedules and represented-stream diagnostics; no complete annual AGI or federal liability. \\
+Investment and gains & Partial & Preferential-rate and loss-netting helpers; no executable realized transaction contract or carryover calculation. \\
+Deductions and credits & Partial / missing & Restricted standard/blind deduction diagnostic; itemization, many new deductions, credits and AMT missing. \\
+Retirement and annuities & Partial / missing & Specified taxable fractions accepted for some streams; actual distributions, conversion and RMD calculations absent. \\
+State and local & Partial & Conditional no-tax findings and validated schedule helpers; no positive-tax annual return or multistate allocation. \\
+Health & Partial & Conditional 2026 monthly IRMAA lookup; annual Medicare and ACA reconciliation absent. \\
+Historical and future years & Missing & No year-specific policy switching; earlier values may be fallbacks, not supported year models. \\
+\bottomrule
+\end{longtable}
+
+\section{Priority recommendations}
+Priorities assume individual annual planning for investors and retirees; ordering should change if the product only needs narrow diagnostics.
+\begin{enumerate}[label=\textbf{P\arabic*.},leftmargin=*]
+\item \textbf{Establish a dated, versioned calculation contract and coverage gate.} Specify annual receipts, transactions, owners/accounts/lots, tax-year and event completeness, filing status, jurisdiction and adjustments. Reject or prominently label unsupported years; select year-specific law with effective dates and source provenance. This unlocks every annual result and prevents a 2026 diagnostic being mistaken for another year's tax.
+\item \textbf{Implement taxable sales, basis, holding period, wash sales and carryovers.} These determine the tax effect of investment transitions, including cross-year replacement purchases; preserve disallowed-loss basis and character. Build independent Form 8949/Schedule D examples, including IRA replacements, split lots, loss limits and carryover interactions.
+\item \textbf{Complete income, retirement distributions and Social Security.} Add actual dated benefits, IRA balances and basis, Roth/conversion histories and annuity contract events; calculate taxable portions and annual AGI without duplicate income. Validate Form 8606 and Social Security interactions.
+\item \textbf{Complete tax liability and health interactions.} Implement deduction eligibility, tax tables, credits, NIIT, AMT, SE and additional Medicare tax as relevant; include 2025--2028 provisions and 2026 charitable changes. Add ACA reconciliation and year-specific repayment rules. Never silently convert missing inputs to zero.
+\item \textbf{Implement state/local tax by jurisdiction.} Prioritize states represented by actual users; establish state bases, conformity dates, special taxes, residence/source periods, credits and local rules with official state examples. A bracket table alone is insufficient.
+\item \textbf{Assurance and governance.} Independently verify every selected numeric parameter against an official dated source; test 2025 versus 2026 changes, filing-status boundaries, missing facts, scenario-year gating and reconciliations against published worksheets. Define ownership, refresh cadence, legal review and reproducible provenance.
+\end{enumerate}
+
+\section{Income taxation and annual liability}
+\subsection{Filing status, ordinary brackets and income recognition}
+\status{Partially implemented} Federal graduated rates apply to taxable income and vary by filing status and year. For 2026, the IRS gives separate schedules for five statuses, including joint returns and surviving spouses \cite{inflation}. \evidence \code{federal.ordinary_schedule} and \code{bracket_tax} integrate validated bands; \code{tests/test_federal.py} exercises boundaries. \code{assemble_income} represents wages and selected interest, dividends and streams, with overlap gates. The reported represented income is an age-based annualized diagnostic, not actual calendar-year gross income or AGI. No actual annual-event completeness is established. \improve Add dated receipts, taxable/nontaxable classifications, eligibility and annual allocation; verify each filing status against official annual tables. For required cases below the tax-table threshold, implement the applicable IRS Tax Table instead of treating a marginal schedule as return tax \cite{form1040}.
+
+\subsection{Self-employment and employment taxes}
+\status{Missing} Net earnings from self-employment can trigger SE tax; wage bases and additional Medicare tax have separate rules. The 2026 Social Security wage base is \$184,500, and the 0.9\% additional Medicare tax has filing-status thresholds \cite{setax,medicare_tax}. \evidence \code{federal.assemble_income} rejects gross self-employment receipts as a proxy for net profit; \code{docs/FEDERAL.md} states payroll and SE bases are unavailable. \improve Add Schedule C net profit, wages by spouse, expenses, SE deductions, wage-base coordination, and Form 8959 calculations. Employment withholding is distinct from final tax.
+
+\subsection{Social Security benefits}
+\status{Missing} Depending on other income and filing circumstances, up to 85\% of benefits may be included in income; tax-exempt interest and special elections can matter \cite{ss}. \evidence The Persona claim-age benefit is not a record of actual payments; \code{docs/FEDERAL.md} expressly excludes a taxable-benefit computation. \improve Capture annual SSA-1099 benefits, filing/cohabitation and other worksheet facts, lump sums and interactions with IRA deductions.
+
+\subsection{Alternative minimum tax and other taxes}
+\status{Missing} AMT adjusts the regular tax base and compares tentative minimum tax with regular tax, subject to exemptions and credits \cite{amt}. \evidence \code{docs/FEDERAL.md} lists missing preferences, incentive stock options, private activity bond details and prior credits; no annual AMT is produced. \improve Implement Form 6251, year-specific exemptions and phaseouts, and credit carryovers. Business-specific and foreign tax rules need a separately agreed scope.
+
+\section{Capital gains, losses and investment income}
+\subsection{Realizations, basis and holding period}
+\status{Missing} Tax generally follows an actual disposition and adjusted basis, with short- versus long-term treatment generally turning on whether property was held more than one year; specific identification, FIFO and eligible average-basis rules differ \cite{invest}. \evidence \code{realizations.determine} returns a snapshot value-minus-basis diagnostic and does not infer a sale. \code{docs/INPUTS_EVENTS.md} identifies absent lots, owner, sale date, units and proceeds. \improve Add transaction and adjusted-basis ledgers, corporate actions and lot elections; test trade-date, fees and cross-year events.
+
+\subsection{Loss netting, annual deduction and carryovers}
+\status{Partially implemented} Capital gains and losses net by character; an individual's net loss deduction is generally limited to \$3,000, or \$1,500 for married filing separately, with remaining losses potentially carried forward under the worksheet \cite{scheduled}. \evidence \code{federal.net_capital} handles signed short/long values and a supplied ordinary-loss limit; tests cover opposing characters. The public input has no realized-sale ledger and generated carryovers remain null. \improve Connect current and prior losses, adjusted taxable income and Schedule D carryover worksheet, retaining character through successive years.
+
+\subsection{Wash sales}
+\status{Missing} A loss on stock or securities can be disallowed when substantially identical property is acquired in the 30-day window before or after sale; basis treatment differs for IRA replacements \cite{invest}. \evidence \code{docs/INPUTS_EVENTS.md} identifies absent replacement dates, quantities, account and spouse links; there is no active wash-sale computation. \improve Match partial quantities across accounts and year ends, incorporate related parties and IRA cases, and track basis and holding-period adjustments where legally applicable.
+
+\subsection{Qualified dividends and preferential gains}
+\status{Partially implemented} Eligible qualified dividends and net capital gain may receive 0\%, 15\% or 20\% rates, with stacking and special classes requiring separate worksheets; dividend holding periods and issuer eligibility matter \cite{invest,scheduled}. \evidence \code{federal.preferential_tax} implements restricted stacking; \code{tests/test_federal.py} tests thresholds and \code{assemble_income} prevents ambiguous ordinary/qualified overlap. The helper uses 2026 thresholds with a labelled 2025 worksheet/rate fallback; this is not independent validation of the complete 2026 calculation. No dividend eligibility or transaction-level 28\%/unrecaptured section 1250 calculation is established. \improve Verify year-specific worksheets and rates; add dividend qualification, special gains and comprehensive ordering examples.
+
+\subsection{Interest, distributions and NIIT}
+\status{Partially implemented} Ordinary interest/dividends generally enter income; tax-exempt interest can affect other calculations. Certain investment income may also be subject to the 3.8\% net investment income tax on the lesser of NII or MAGI above the applicable threshold \cite{invest,niit}. \evidence \code{assemble_income} represents selected streams and exempt interest separately, but \code{docs/FEDERAL.md} explicitly leaves NIIT null and does not establish complete fund-distribution, bond discount/premium or foreign-tax treatment. \improve Model income character, reporting forms, properly allocable deductions and NIIT-specific MAGI; test threshold and retirement-distribution exclusions.
+
+\section{Deductions and credits}
+\subsection{Standard deduction and filing circumstances}
+\status{Partially implemented} The standard deduction depends on year, filing status, age, blindness, dependency and certain married-filing-separately facts. For 2026 the basic amounts are \$16,100 single/MFS, \$32,200 joint/surviving spouse and \$24,150 head of household; aged/blind increments differ \cite{inflation}. \evidence \code{federal.calculate} supports a restricted standard/blind diagnostic and blocks unresolved eligibility; tests cover unknowns. Age-related, dependent and itemization interactions prevent a general annual deduction. \improve Model all eligibility, spouse itemizing and return-year age rules; independently verify selected source parameters.
+
+\subsection{Itemized deductions and charitable contributions}
+\status{Missing} Medical, state/local taxes, eligible mortgage interest and charitable contributions have separate limits and substantiation; in 2026 certain nonitemizers may deduct qualifying cash contributions up to \$1,000 (\$2,000 joint) \cite{schedulea,charity}. \evidence \code{docs/FEDERAL.md} and \code{docs/LIMITATIONS.md} reject treating generic expenses as deductible. \improve Implement year-specific SALT caps and phaseouts, mortgage acquisition debt, charity type/carryovers, medical floors and the 2026 nonitemizer provision, comparing itemization with the standard deduction. The 2025 Schedule A source is historical, not a 2026 cap.
+
+\subsection{Senior, tips, overtime and vehicle-loan deductions}
+\status{Missing} The 2025 law introduced four additional deductions with eligibility and phaseouts; the overtime deduction applies to qualifying compensation for 2025--2028 \cite{newlaw,overtime}. \evidence \code{docs/FEDERAL.md} says senior eligibility blocks the diagnostic and the parameter dataset does not make it an executed deduction; the active package does not establish the remaining Schedule 1-A computations. \improve Capture qualifying amounts and income, filing and identifier requirements; implement year-specific Schedule 1-A ordering and tests.
+
+\subsection{Credits and qualified business income}
+\status{Missing} Credits such as child/dependent and earned income credits, and the section 199A qualified business income deduction, can materially change liability depending on household and business facts \cite{form1040,qbi}. \evidence \code{docs/FEDERAL.md} explicitly excludes credits and QBI and does not treat missing values as zero. \improve Add eligible dependent and earned-income facts, refundable/nonrefundable ordering and recapture, and QBI wage/property and specified-service limitations as applicable.
+
+\section{Retirement accounts and annuities}
+\subsection{Traditional IRA contributions, distributions and conversions}
+\status{Partially implemented} Deductibility depends on income and workplace coverage; nondeductible IRA basis affects taxable distributions and conversions under Form 8606 \cite{ira8606,ira}. \evidence \code{federal.assemble_income} can represent a pension or annuity stream only when an explicit taxable fraction is supplied. \code{realizations.determine} does not calculate actual distributions or pro rata basis; existing \code{ira_details} is insufficient. \improve Add owner-level IRA aggregation, year-end values, basis history, distribution/conversion dates, rollover facts and Form 8606 reconciliation.
+
+\subsection{Roth, required minimum distributions and penalties}
+\status{Missing} Roth tax treatment depends on qualification and ordering; RMD requirements depend on owner or beneficiary, account type and timing, and insufficient distributions can create additional tax \cite{ira,rmd}. \evidence \code{docs/INPUTS_EVENTS.md} lists absent contribution/conversion ledgers, first funding year, owner and beneficiary relationships; an RMD-taken flag is not an RMD calculation. \improve Add distributions and histories, applicable tables, inherited-account rules and exceptions; separately calculate any additional tax and correction eligibility.
+
+\subsection{Annuities and tax-free exchanges}
+\status{Partially implemented} Taxation depends on investment in the contract and whether payments are periodic or withdrawals; qualifying section 1035 exchanges have conditions \cite{annuity,exchange}. \evidence Explicit caller-provided taxable fractions can be represented, but \code{docs/INPUTS_EVENTS.md} and \code{docs/DEFERRED_INTEGRATIONS.md} identify missing payments, contract identity, basis and completed exchange events. \improve Add contract history, expected return, event details, eligibility and early-distribution exceptions, and keep surrender costs distinct from tax.
+
+\section{State and local taxes}
+\subsection{Residence-state income tax and special taxes}
+\status{Partially implemented} State liability depends on each jurisdiction's tax base, additions, subtractions, exemptions, credits and rates. \evidence \code{jurisdictions.state_schedule} and \code{apply_schedule} provide validated ordinary-bracket arithmetic, while \code{calculate_state} returns conditional no-general-income-tax findings for AK, FL, NV, NH, SD, TN, TX and WY; some supplied findings are provisional. No positive-tax annual state total is implemented. Washington's general-income-tax finding does not resolve its separate capital-gains excise tax \cite{wa}. \improve Add official, dated jurisdiction-specific computations and conformity; do not infer a zero special tax from a general-income-tax finding. \code{outputs/jurisdiction_coverage.json} is a data inventory, not proof of statewide coverage.
+
+\subsection{Part-year, nonresident and local allocations}
+\status{Missing} States may tax resident and source income differently and allow credits for qualifying tax paid elsewhere; local rules can depend on work or residence. \evidence \code{docs/STATE_HEALTH.md} identifies missing residence dates, source amounts and taxes paid. Local zero is conditional only for the supported Texas case; all other local calculations are unresolved. \improve Start with actual user jurisdictions; use official resident/nonresident instructions, allocations and double-tax credit examples. For example, New York describes resident credit requirements \cite{nycredit}; rules cannot be generalized to every state.
+
+\section{Health-related calculations}
+\subsection{Medicare IRMAA}
+\status{Partially implemented} Medicare Part B and Part D income-related adjustments use prior-return MAGI and filing categories; 2026 CMS tables provide monthly amounts \cite{cms}. \evidence \code{health.irmaa_monthly_tier} reads the 2026 B0757 table and tests boundaries; \code{health.calculate} uses the supplied two-years-prior MAGI only for conditional lookups. Annual enrolled months, prior filing/cohabitation, plan costs, three-year fallback and SSA determinations remain unresolved. \improve Validate each band against CMS and add enrollment, lookback and life-event evidence; report premiums separately from tax.
+
+\subsection{Affordable Care Act premium tax credit}
+\status{Missing} Marketplace credit and advance-payment reconciliation depend on household and monthly coverage/premium data. Starting in 2026 excess advance payments generally must be repaid in full; earlier years have different rules, including the 2020 exception \cite{ptc,ptc2026}. \evidence \code{health.calculate} and \code{docs/STATE_HEALTH.md} leave annual ACA reconciliation unsupported; a health budget is not a Form 1095-A. \improve Add monthly benchmark and actual premiums, covered persons, APTC and household MAGI; implement Form 8962 by year with independent published examples.
+
+\section{Scope decisions and unresolved questions}
+Estate/gift/inheritance tax, asset-transfer costs, portfolio comparison and recommendations are described as deferred or external in \code{docs/DEFERRED_INTEGRATIONS.md} and the README. They are \emph{outside the present component}, not counted above as missing annual-income-tax calculations. Foreign/nonresident, trusts and estates, business-entity returns and complex products have no demonstrated support; whether they are outside the intended product is \textbf{uncertain}. A holding-level field or archived prototype does not change that disposition.
+
+Questions for product owners: (1) Is the goal a return-grade liability, a transition estimate, or diagnostics only? (2) Which tax years must be supported, and must projections use enacted law by future year? (3) Which jurisdictions, residency profiles and localities are required? (4) Are self-employment, dependents, ACA, and retired/inherited accounts in the target population? (5) Who supplies complete annual transactions, elections and reliable tax basis? (6) What external calculation, legal review and acceptable tolerance are required for release? The priority list assumes these are potentially relevant; no user's facts are inferred.
+
+\section{Verification strategy}
+Use official, dated Form 1040/Schedule D, 8606, 8960, 6251, 8962 and state worksheets as independently computed golden cases. Cover every filing status and bracket boundary; prior-year policy changes; short/long netting and negative taxable income; partial and cross-account wash sales; Roth and inherited IRAs; benefit and deduction interactions; AMT/NIIT thresholds; state credits and partial-year sourcing; and ACA/IRMAA monthly boundaries. Assert intermediate values, trace source year, missing-input status and final liability separately. Compare complete return outputs with independently prepared returns or authoritative examples; synthetic refusal tests should remain distinguished from positive legal calculation tests.
+
+\begin{thebibliography}{99}
+\bibitem{inflation} IRS, Revenue Procedure 2025-32, 2026 adjusted amounts, in IRB 2025-45, \href{https://www.irs.gov/irb/2025-45_IRB}{Official source}.
+\bibitem{form1040} IRS, 2025 Form 1040 instructions, \href{https://www.irs.gov/instructions/i1040gi}{Official source}.
+\bibitem{invest} IRS, Publication 550 (2025), investment income, basis and wash sales, \href{https://www.irs.gov/publications/p550}{Official source}.
+\bibitem{scheduled} IRS, Schedule D instructions (2025), \href{https://www.irs.gov/instructions/i1040sd}{Official source}.
+\bibitem{niit} IRS, Net Investment Income Tax, \href{https://www.irs.gov/individuals/net-investment-income-tax}{Official source}.
+\bibitem{setax} IRS, Self-employment tax, \href{https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes}{Official source}.
+\bibitem{medicare_tax} IRS, Additional Medicare Tax, \href{https://www.irs.gov/taxtopics/tc560}{Official source}.
+\bibitem{ss} IRS, Publication 915 (2025), \href{https://www.irs.gov/publications/p915}{Official source}.
+\bibitem{amt} IRS, Form 6251 instructions, \href{https://www.irs.gov/instructions/i6251}{Official source}.
+\bibitem{schedulea} IRS, Schedule A instructions (2025), \href{https://www.irs.gov/instructions/i1040sca}{Official source}.
+\bibitem{charity} IRS, Charitable contributions, \href{https://www.irs.gov/taxtopics/tc506}{Official source}.
+\bibitem{newlaw} IRS, tax law provisions and resources, \href{https://www.irs.gov/newsroom/irsgov-resources-can-help-answer-questions-about-the-one-big-beautiful-bill}{Official source}.
+\bibitem{overtime} IRS, qualified overtime deduction, \href{https://www.irs.gov/newsroom/treasury-irs-issue-faqs-to-address-the-new-deduction-for-qualified-overtime-compensation-under-the-one-big-beautiful-bill}{Official source}.
+\bibitem{qbi} IRS, Qualified business income deduction, \href{https://www.irs.gov/newsroom/qualified-business-income-deduction}{Official source}.
+\bibitem{ira8606} IRS, Form 8606 instructions (2025), \href{https://www.irs.gov/instructions/i8606}{Official source}.
+\bibitem{ira} IRS, Publication 590-B (2025), \href{https://www.irs.gov/publications/p590b}{Official source}.
+\bibitem{rmd} IRS, Required minimum distributions, \href{https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds}{Official source}.
+\bibitem{annuity} IRS, Publication 575, Pension and Annuity Income, \href{https://www.irs.gov/publications/p575}{Official source}.
+\bibitem{exchange} U.S. Code, 26 USC section 1035, \href{https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title26-section1035&num=0&edition=prelim}{Official source}.
+\bibitem{wa} Washington Department of Revenue, Capital gains tax, \href{https://dor.wa.gov/about/statistics-reports/tax-manuals/tax-reference-manual/capital-gains-tax}{Official source}.
+\bibitem{nycredit} New York Department of Taxation and Finance, Resident credit, \href{https://www.tax.ny.gov/pit/credits/resident_credit.htm}{Official source}.
+\bibitem{cms} CMS, 2026 Medicare premiums and adjustments, \href{https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles}{Official source}.
+\bibitem{ptc} IRS, Premium Tax Credit questions and answers, \href{https://www.irs.gov/affordable-care-act/individuals-and-families/questions-and-answers-on-the-premium-tax-credit}{Official source}.
+\bibitem{ptc2026} IRS, 2026 excess advance payment repayment change, \href{https://www.irs.gov/tax-professionals/eitc-central/repayment-caps-eliminated-for-excess-advance-payments-of-the-premium-tax-credit}{Official source}.
+\end{thebibliography}
+\end{document}
+

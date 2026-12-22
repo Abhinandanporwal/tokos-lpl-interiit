@@ -1,0 +1,120 @@
+{
+ "_about": "SYNTHETIC example year (same numbers as tests/test_team1_integration.py). Edit freely and re-run demo_run.py.",
+ "opening_state": {
+  "lots": [
+   {
+    "lot_id": "L1",
+    "owner_id": "O1",
+    "account_id": "A1",
+    "asset_id": "X",
+    "units": "100",
+    "basis": "1000",
+    "acquisition_date": "2024-01-02",
+    "how_acquired": "purchase"
+   },
+   {
+    "lot_id": "L2",
+    "owner_id": "O1",
+    "account_id": "A1",
+    "asset_id": "Y",
+    "units": "50",
+    "basis": "500",
+    "acquisition_date": "2024-06-01",
+    "how_acquired": "purchase"
+   }
+  ]
+ },
+ "run_context": {
+  "event_year": 2026,
+  "law_year": 2026,
+  "dollar_basis": "nominal_usd",
+  "policy_id": "synthetic"
+ },
+ "events": [
+  {
+   "event_id": "D1",
+   "event_type": "distribution",
+   "owner_id": "O1",
+   "account_id": "A1",
+   "asset_id": "X",
+   "effective_date": "2026-02-10",
+   "tax_bucket": "taxable",
+   "components": [
+    {
+     "character": "ordinary_dividend",
+     "amount": "30"
+    }
+   ],
+   "reinvestment": {
+    "lot_id": "R1",
+    "units": "3",
+    "amount": "30"
+   }
+  },
+  {
+   "event_id": "S1",
+   "event_type": "sale",
+   "owner_id": "O1",
+   "account_id": "A1",
+   "asset_id": "X",
+   "effective_date": "2026-03-01",
+   "units": "60",
+   "gross_proceeds": "540"
+  },
+  {
+   "event_id": "P1",
+   "event_type": "purchase",
+   "owner_id": "O1",
+   "account_id": "A1",
+   "asset_id": "X",
+   "effective_date": "2026-03-20",
+   "lot_id": "P1",
+   "units": "20",
+   "gross_amount": "160"
+  },
+  {
+   "event_id": "S2",
+   "event_type": "sale",
+   "owner_id": "O1",
+   "account_id": "A1",
+   "asset_id": "Y",
+   "effective_date": "2026-04-01",
+   "units": "10",
+   "gross_proceeds": "40"
+  },
+  {
+   "event_id": "P2",
+   "event_type": "purchase",
+   "owner_id": "O1",
+   "account_id": "IRA1",
+   "asset_id": "Y",
+   "effective_date": "2026-04-15",
+   "lot_id": "IRAY",
+   "units": "10",
+   "gross_amount": "50",
+   "tax_bucket": "tax_advantaged"
+  },
+  {
+   "event_id": "I1",
+   "event_type": "ira_distribution",
+   "owner_id": "O1",
+   "account_id": "ALL_TRAD_IRA",
+   "effective_date": "2026-12-31",
+   "distributions": "4000",
+   "conversions": "0",
+   "year_end_value": "24000",
+   "basis": "6000"
+  },
+  {
+   "event_id": "N1",
+   "event_type": "annuity_withdrawal",
+   "owner_id": "O1",
+   "account_id": "ANN1",
+   "effective_date": "2026-06-01",
+   "kind": "withdrawal",
+   "amount_received": "1500",
+   "contract_value_before": "12000",
+   "investment_in_contract_before": "10000"
+  }
+ ]
+}

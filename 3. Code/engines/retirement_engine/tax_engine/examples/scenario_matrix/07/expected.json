@@ -1,0 +1,13 @@
+{
+  "validation": "complete",
+  "annual_income_tax_total": null,
+  "scope": "Supported numeric diagnostic or explicitly expected coverage refusal.",
+  "internal_netting_expected": {
+    "net_loss": -10000,
+    "deduction_limit": "3000.0",
+    "deduction": "3000.0",
+    "fact_ids": [
+      "L-B0025-V00026"
+    ]
+  }
+}

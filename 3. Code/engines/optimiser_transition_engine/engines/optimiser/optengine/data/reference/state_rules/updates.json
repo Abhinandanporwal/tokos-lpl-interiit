@@ -1,0 +1,594 @@
+{
+ "about": "V1.1: apply the owner-approved state-rule updates (15 Nov 2026) to the compiled rules, from TAX_DATA_FINAL rows.",
+ "changes": [
+  {
+   "state": "CA",
+   "path": [
+    "std",
+    "mfj"
+   ],
+   "value": 11800.0,
+   "rows": [
+    "E017221"
+   ],
+   "tier": 1,
+   "decision": "S2"
+  },
+  {
+   "state": "CA",
+   "path": [
+    "std",
+    "single"
+   ],
+   "value": 5900.0,
+   "rows": [
+    "E017222"
+   ],
+   "tier": 1,
+   "decision": "S2"
+  },
+  {
+   "state": "DC",
+   "path": [
+    "std",
+    "mfj"
+   ],
+   "value": 32200.0,
+   "rows": [
+    "E002855"
+   ],
+   "tier": 1,
+   "decision": "S1"
+  },
+  {
+   "state": "DC",
+   "path": [
+    "std",
+    "single"
+   ],
+   "value": 16100.0,
+   "rows": [
+    "E002859"
+   ],
+   "tier": 1,
+   "decision": "S1"
+  },
+  {
+   "state": "ME",
+   "path": [
+    "std",
+    "mfj"
+   ],
+   "value": 31400.0,
+   "rows": [
+    "E004767"
+   ],
+   "tier": 1,
+   "decision": "S2 (std) / S5 (surcharge)"
+  },
+  {
+   "state": "ME",
+   "path": [
+    "std",
+    "single"
+   ],
+   "value": 15700.0,
+   "rows": [
+    "E004769"
+   ],
+   "tier": 1,
+   "decision": "S2 (std) / S5 (surcharge)"
+  },
+  {
+   "state": "OR",
+   "path": [
+    "std",
+    "hoh"
+   ],
+   "value": 4650.0,
+   "rows": [
+    "E016093"
+   ],
+   "tier": 2,
+   "decision": "S2 (std) / S3 (hoh)"
+  },
+  {
+   "state": "OR",
+   "path": [
+    "std",
+    "mfj"
+   ],
+   "value": 5820.0,
+   "rows": [
+    "E016214"
+   ],
+   "tier": 2,
+   "decision": "S2 (std) / S3 (hoh)"
+  },
+  {
+   "state": "OR",
+   "path": [
+    "std",
+    "single"
+   ],
+   "value": 2910.0,
+   "rows": [
+    "E016213"
+   ],
+   "tier": 2,
+   "decision": "S2 (std) / S3 (hoh)"
+  },
+  {
+   "state": "WI",
+   "path": [
+    "std",
+    "mfj"
+   ],
+   "value": 25840.0,
+   "rows": [
+    "E018546"
+   ],
+   "tier": 1,
+   "decision": "S1 (std) / S3 (hoh schedule)"
+  },
+  {
+   "state": "WI",
+   "path": [
+    "std",
+    "single"
+   ],
+   "value": 13960.0,
+   "rows": [
+    "E018547"
+   ],
+   "tier": 1,
+   "decision": "S1 (std) / S3 (hoh schedule)"
+  },
+  {
+   "state": "NE",
+   "path": [
+    "brackets",
+    "hoh"
+   ],
+   "value": [
+    [
+     0.0,
+     0.0246
+    ],
+    [
+     7700.0,
+     0.0351
+    ],
+    [
+     39620.0,
+     0.0455
+    ]
+   ],
+   "rows": [
+    "E016823",
+    "E016824",
+    "E016825",
+    "E016826",
+    "E016827",
+    "E016828",
+    "E016829"
+   ],
+   "tier": 2,
+   "decision": "S3"
+  },
+  {
+   "state": "OK",
+   "path": [
+    "brackets",
+    "hoh"
+   ],
+   "value": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     7500.0,
+     0.025
+    ],
+    [
+     9800.0,
+     0.035
+    ],
+    [
+     14400.0,
+     0.045
+    ]
+   ],
+   "rows": [
+    "E016036",
+    "E016039",
+    "E016042",
+    "E016045",
+    "E016048",
+    "E016051",
+    "E016054"
+   ],
+   "tier": 1,
+   "decision": "S3"
+  },
+  {
+   "state": "OR",
+   "path": [
+    "brackets",
+    "hoh"
+   ],
+   "value": [
+    [
+     0.0,
+     0.0475
+    ],
+    [
+     9100.0,
+     0.0675
+    ],
+    [
+     22800.0,
+     0.0875
+    ],
+    [
+     250000.0,
+     0.099
+    ]
+   ],
+   "rows": [
+    "E016071",
+    "E016074",
+    "E016077",
+    "E016080",
+    "E016083",
+    "E016086",
+    "E016089"
+   ],
+   "tier": 2,
+   "decision": "S2 (std) / S3 (hoh)"
+  },
+  {
+   "state": "VT",
+   "path": [
+    "brackets",
+    "hoh"
+   ],
+   "value": [
+    [
+     0.0,
+     0.0335
+    ],
+    [
+     68000.0,
+     0.066
+    ],
+    [
+     175500.0,
+     0.076
+    ],
+    [
+     284150.0,
+     0.0875
+    ]
+   ],
+   "rows": [
+    "E016132",
+    "E016133",
+    "E016134",
+    "E016135",
+    "E016136",
+    "E016137",
+    "E016138"
+   ],
+   "tier": 2,
+   "decision": "S2 (all fs) / S3 (hoh)"
+  },
+  {
+   "state": "VT",
+   "path": [
+    "brackets",
+    "mfj"
+   ],
+   "value": [
+    [
+     0.0,
+     0.0335
+    ],
+    [
+     84700.0,
+     0.066
+    ],
+    [
+     204750.0,
+     0.076
+    ],
+    [
+     312050.0,
+     0.0875
+    ]
+   ],
+   "rows": [
+    "E016104",
+    "E016106",
+    "E016108",
+    "E016110",
+    "E016112",
+    "E016114",
+    "E016116"
+   ],
+   "tier": 2,
+   "decision": "S2 (all fs) / S3 (hoh)"
+  },
+  {
+   "state": "VT",
+   "path": [
+    "brackets",
+    "single"
+   ],
+   "value": [
+    [
+     0.0,
+     0.0335
+    ],
+    [
+     50750.0,
+     0.066
+    ],
+    [
+     122850.0,
+     0.076
+    ],
+    [
+     256300.0,
+     0.0875
+    ]
+   ],
+   "rows": [
+    "E016118",
+    "E016119",
+    "E016120",
+    "E016121",
+    "E016122",
+    "E016123",
+    "E016124"
+   ],
+   "tier": 2,
+   "decision": "S2 (all fs) / S3 (hoh)"
+  },
+  {
+   "state": "WI",
+   "path": [
+    "brackets",
+    "hoh"
+   ],
+   "value": [
+    [
+     0.0,
+     0.035
+    ],
+    [
+     15110.0,
+     0.044
+    ],
+    [
+     51950.0,
+     0.053
+    ],
+    [
+     332720.0,
+     0.0765
+    ]
+   ],
+   "rows": [
+    "E016140",
+    "E016142",
+    "E016144",
+    "E016146",
+    "E016148",
+    "E016150",
+    "E016152",
+    "E016154",
+    "E016156",
+    "E016158",
+    "E016160"
+   ],
+   "tier": 1,
+   "decision": "S1 (std) / S3 (hoh schedule)"
+  },
+  {
+   "state": "UT",
+   "path": [
+    "brackets",
+    "single"
+   ],
+   "value": [
+    [
+     0.0,
+     0.0445
+    ]
+   ],
+   "rows": [
+    "E017057"
+   ],
+   "tier": 1,
+   "decision": "S5"
+  },
+  {
+   "state": "UT",
+   "path": [
+    "brackets",
+    "mfj"
+   ],
+   "value": [
+    [
+     0.0,
+     0.0445
+    ]
+   ],
+   "rows": [
+    "E017057"
+   ],
+   "tier": 1,
+   "decision": "S5"
+  },
+  {
+   "state": "UT",
+   "path": [
+    "brackets",
+    "hoh"
+   ],
+   "value": [
+    [
+     0.0,
+     0.0445
+    ]
+   ],
+   "rows": [
+    "E017057"
+   ],
+   "tier": 1,
+   "decision": "S5"
+  },
+  {
+   "state": "MA",
+   "path": [
+    "surtax",
+    0,
+    "over",
+    "single"
+   ],
+   "value": 1107750.0,
+   "rows": [
+    "E015832"
+   ],
+   "tier": 1,
+   "decision": "S5"
+  },
+  {
+   "state": "MA",
+   "path": [
+    "surtax",
+    0,
+    "over",
+    "mfj"
+   ],
+   "value": 1107750.0,
+   "rows": [
+    "E015832"
+   ],
+   "tier": 1,
+   "decision": "S5"
+  },
+  {
+   "state": "ME",
+   "path": [
+    "surtax"
+   ],
+   "value": [
+    {
+     "over": {
+      "hoh": 1500000.0,
+      "mfj": 1500000.0,
+      "mfs": 750000.0,
+      "single": 1000000.0
+     },
+     "rate": 0.02,
+     "base": "taxable"
+    }
+   ],
+   "rows": [
+    "E004682",
+    "E004683",
+    "E004684",
+    "E004685",
+    "E004686"
+   ],
+   "tier": 1,
+   "decision": "S5",
+   "note": "new 2% surcharge on Maine taxable income above the threshold, tax years from 1 Jan 2026"
+  },
+  {
+   "state": "AR",
+   "path": [
+    "brackets",
+    "single",
+    -1,
+    1
+   ],
+   "value": 0.037,
+   "rows": [
+    "E016774"
+   ],
+   "tier": 1,
+   "decision": "S1",
+   "note": "the record states the top rate for net taxable income of 100,000 and over; the compiled schedule's top band starts at 4,600 (tier-7 rows): rate applied to the existing band as approved; the band start is unchanged (mismatch logged). Owner A1 (15 Nov 2026): this is the 100k-and-over schedule, kept for everyone; the under-100k table (0% below 5,599, E000101, then 2/3/3.4% bands not in the data) is not modelled: tax overstated by up to about $300 below 100k (estimate); marginal 3.7% above about $26k either way"
+  },
+  {
+   "state": "AR",
+   "path": [
+    "brackets",
+    "mfj",
+    -1,
+    1
+   ],
+   "value": 0.037,
+   "rows": [
+    "E016774"
+   ],
+   "tier": 1,
+   "decision": "S1",
+   "note": "the record states the top rate for net taxable income of 100,000 and over; the compiled schedule's top band starts at 4,600 (tier-7 rows): rate applied to the existing band as approved; the band start is unchanged (mismatch logged). Owner A1 (15 Nov 2026): this is the 100k-and-over schedule, kept for everyone; the under-100k table (0% below 5,599, E000101, then 2/3/3.4% bands not in the data) is not modelled: tax overstated by up to about $300 below 100k (estimate); marginal 3.7% above about $26k either way"
+  },
+  {
+   "state": "AR",
+   "path": [
+    "brackets",
+    "hoh",
+    -1,
+    1
+   ],
+   "value": 0.037,
+   "rows": [
+    "E016774"
+   ],
+   "tier": 1,
+   "decision": "S1",
+   "note": "the record states the top rate for net taxable income of 100,000 and over; the compiled schedule's top band starts at 4,600 (tier-7 rows): rate applied to the existing band as approved; the band start is unchanged (mismatch logged). Owner A1 (15 Nov 2026): this is the 100k-and-over schedule, kept for everyone; the under-100k table (0% below 5,599, E000101, then 2/3/3.4% bands not in the data) is not modelled: tax overstated by up to about $300 below 100k (estimate); marginal 3.7% above about $26k either way"
+  },
+  {
+   "state": "MN",
+   "path": [
+    "ss",
+    "agi_below",
+    "single"
+   ],
+   "value": 86410.0,
+   "rows": [
+    "E034337"
+   ],
+   "tier": 2,
+   "decision": "S6",
+   "clears": "SS thresholds 2026",
+   "approved": "owner request 21 Nov 2026",
+   "note": "Schedule M1M 2026 draft line 14: the whole subtraction below this AGI; the 10 percent per 4,000 reduction above it is the simplified method of the same form"
+  },
+  {
+   "state": "MN",
+   "path": [
+    "ss",
+    "agi_below",
+    "mfj"
+   ],
+   "value": 110780.0,
+   "rows": [
+    "E034339"
+   ],
+   "tier": 2,
+   "decision": "S6",
+   "clears": "SS thresholds 2026",
+   "approved": "owner request 21 Nov 2026",
+   "note": "Schedule M1M 2026 draft line 14: the whole subtraction below this AGI; the 10 percent per 4,000 reduction above it is the simplified method of the same form"
+  }
+ ]
+}

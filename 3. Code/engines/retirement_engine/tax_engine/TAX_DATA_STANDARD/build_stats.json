@@ -1,0 +1,202 @@
+{
+ "built_at": "2026-11-11 23:29",
+ "loop": {
+  "loop_records_read": 101951,
+  "VER_records": 462,
+  "VER_mapped_to_topic": 363,
+  "VER_unmapped": 99,
+  "loop_dropped_excluded_topic": 1,
+  "loop_future_year_records": 306,
+  "loop_older_year_records_not_selected": 70721,
+  "loop_duplicates_merged": 0,
+  "loop_facts_selected": 30923
+ },
+ "tax_team": {
+  "parameters.csv": {
+   "rows_in": 4530,
+   "exploded": 11,
+   "converted": 1271,
+   "drop_empty": 6,
+   "drop_excluded": 13,
+   "drop_sales": 3229
+  },
+  "state_tables": {
+   "state_tax_brackets": 355,
+   "state_tax_allowances": 148,
+   "investment_tax_rules": 171,
+   "retirement_tax_rules": 129,
+   "estate_inheritance_tax": 106,
+   "local_income_taxes": 26,
+   "residency_rules": 22,
+   "property_tax": 14,
+   "state_tax_profiles": 51
+  },
+  "taxteam_facts_converted": 3729,
+  "taxteam_facts_selected": 3627,
+  "taxteam_older_year_not_selected": 91,
+  "taxteam_duplicates_merged": 11,
+  "taxteam_fed2027": 11
+ },
+ "tables": {
+  "federal_facts": {
+   "rows": 4360,
+   "loop": 3826,
+   "tax_team": 534
+  },
+  "state_facts": {
+   "rows": 12919,
+   "loop": 9983,
+   "tax_team": 2936
+  },
+  "local_facts": {
+   "rows": 1911,
+   "loop": 1830,
+   "tax_team": 81
+  },
+  "local_property_census_acs": {
+   "rows": 6280,
+   "loop": 6280,
+   "tax_team": 0
+  },
+  "rmd_tables": {
+   "rows": 5536,
+   "loop": 5507,
+   "tax_team": 29
+  },
+  "rules_text": {
+   "rows": 3544,
+   "loop": 3497,
+   "tax_team": 47
+  },
+  "federal_2027_announced": {
+   "rows": 317,
+   "loop": 306,
+   "tax_team": 11
+  }
+ },
+ "evidence": {
+  "loop_rows": 31229,
+  "taxteam_sources": 620,
+  "taxteam_facts_without_source_row": 15
+ },
+ "param_catalog_rows": 5792,
+ "coverage_state_topic": {
+  "ST-01": {
+   "2026": 51
+  },
+  "ST-02": {
+   "fallback": 3,
+   "2026": 46,
+   "none": 2
+  },
+  "ST-03": {
+   "2026": 13,
+   "fallback": 37,
+   "none": 1
+  },
+  "ST-04": {
+   "2026": 51
+  },
+  "ST-05": {
+   "2026": 20,
+   "fallback": 31
+  },
+  "ST-06": {
+   "2026": 18,
+   "fallback": 31,
+   "none": 2
+  },
+  "ST-07": {
+   "2026": 51
+  },
+  "ST-08": {
+   "fallback": 16,
+   "2026": 35
+  },
+  "ST-09": {
+   "fallback": 39,
+   "2026": 12
+  },
+  "ST-10": {
+   "fallback": 38,
+   "none": 7,
+   "2026": 6
+  },
+  "ST-11": {
+   "none": 8,
+   "fallback": 32,
+   "2026": 11
+  },
+  "ST-12": {
+   "none": 20,
+   "fallback": 17,
+   "2026": 14
+  },
+  "LOC-01": {
+   "none": 41,
+   "fallback": 4,
+   "2026": 6
+  }
+ },
+ "coverage_federal": {
+  "2026": 30,
+  "fallback": 13
+ },
+ "facts_flags": {
+  "is_fallback": 25829,
+  "older_than_cell_newest": 792,
+  "older_than_topic_newest": 13857,
+  "undated": 2886,
+  "year_2026": 5835,
+  "year_2025": 11506,
+  "older_than_2025": 14323,
+  "total_facts": 34550
+ },
+ "facts_by_source": {
+  "loop": 30923,
+  "tax_team": 3627
+ },
+ "facts_by_year_source": {
+  "loop": {
+   "2019": 176,
+   "undated": 2886,
+   "2025": 11423,
+   "2023": 582,
+   "2024": 8936,
+   "2026": 2291,
+   "2020": 434,
+   "2021": 2290,
+   "2022": 565,
+   "2016": 293,
+   "2017": 208,
+   "2018": 839
+  },
+  "tax_team": {
+   "2026": 3544,
+   "2025": 83
+  }
+ },
+ "unit_anomalies": 22,
+ "law_index_rows": 5510,
+ "law_text_rows": 65,
+ "law_index_verification": {
+  "MISSING_UNCONFIRMED": 1319,
+  "VERIFIED_PRIMARY_FIGURES": 2745,
+  "CITATION_UNVERIFIED": 1404,
+  "VERIFIED_PRIMARY_TEXT": 29,
+  "VERIFIED_SECONDARY": 13
+ },
+ "dropped_rows": {
+  "('loop', 'excluded_topic_leak')": 1,
+  "('tax_team', 'empty_value')": 6,
+  "('tax_team', 'excluded_topic')": 13,
+  "('tax_team', 'sales_use_tax_excluded')": 3229
+ },
+ "taxteam_files": {
+  "total": 534,
+  "converted": 14,
+  "total_mb": 551.8
+ },
+ "archive_all_records": 101951,
+ "build_seconds": 12
+}

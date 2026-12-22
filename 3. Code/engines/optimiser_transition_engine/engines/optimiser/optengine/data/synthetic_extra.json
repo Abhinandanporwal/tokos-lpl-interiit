@@ -1,0 +1,11 @@
+{
+  "_about": "SYNTHETIC values used only by the M3 plugins. Same labelling rules as synthetic_data.json; move them there when the plugins are merged.",
+  "goals_dp_inflation": {
+    "label": "SYNTHETIC",
+    "value": 0.025,
+    "unit": "per year",
+    "reason": "The goals-based DP works in real dollars and needs a single inflation rate to turn the nominal M2 return scenarios into real ones. No inflation forecast is available in the pipeline at M3 (M6 uses the CPI history on its own paths).",
+    "replace_with": "the CPI-U mean of the data window (ASSET_DATA_V2 12_Cross_cutting) or the 5-year TIPS breakeven rate",
+    "used_by": "m3_plugins.goals_dp"
+  }
+}

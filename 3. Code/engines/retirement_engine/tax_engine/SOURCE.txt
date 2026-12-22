@@ -1,0 +1,7 @@
+Copied 20 Nov 2026 from branch tax-engine-v3 (commit 04d3fa5) of the team repository, folder annual_tax_engine (RE-157).
+It replaces the earlier copy of branch tax_person2 (commit b897b4f, the 0.3.0-based engine), whose only local change was the rule lookup index (RE-156).
+Branch tax-engine-v3 = branch tax-engine-v2-latest (e393831, 56fcc06) plus a content-hashed policy load cache, a lazy evidence table and the same kind of lookup index in annual_tax/policy.py and annual_tax/engine.py. v3 is a DRAFT: see docs/CHANGES.md, section 4 (its test plan).
+Back to the v2 behaviour without changing any file: set ANNUAL_TAX_POLICY_CACHE=0 and ANNUAL_TAX_POLICY_INDEX=0 in the environment (both are read when the engine is imported / created).
+Left out: TAX_DATA_STANDARD/archive, outputs/, __pycache__ and *.pyc, *.pdf, *.tex and the other LaTeX by-products, and the four push-preparation helper files (PUSH_INSTRUCTIONS.md, tools/prepare_git_push.py, tools/check_git_push.py, tests/test_git_push_preparation.py).
+Edited (names, as the earlier copies): local personal folder paths and the repository owner name in 18 text files (examples, notes, one build script, one tool) were replaced by the placeholders <project folder>, <tax engine folder> and <owner>. No calculation code or data table was changed.
+Read-only here: do not edit; changes go to the tax engine's own branch.

@@ -1,0 +1,3707 @@
+{
+ "_schema": {
+  "about": "Curated state rules for tax year 2026 (user decision 13 Nov 2026: fill gaps from official state revenue sites). Brackets are compiled from TAX_DATA_STANDARD unless 'brackets_override' is given. Money in nominal dollars of 'year_basis'. Every field lists its source in 'src'. 'unverified' lists fields set without a primary source (shown in the build report).",
+  "std": "{'single','mfj'} or 'federal' (federal 2026 standard deduction); optional 'phase': {'max':{},'min':{},'agi_start':{},'agi_end':{}}",
+  "personal": "{'kind': deduction|credit, 'single', 'mfj', 'dependent', optional 'phaseout': {'start':{},'end':{}}}; optional 'by_agi': [[agi_upto, amount_per_person]] replaces single/mfj (OH)",
+  "age65": "{'kind': deduction|credit, 'per_person'}; 'reduced_by_retirement': the age-65 deduction is reduced by the retirement deduction claimed (SC); 'reduced_by_agi': {'start':{}} $1 per $1 over (VA)",
+  "fed_tax_deduction": "optional {'pct', 'cap':{'single','mfj'}}: deduction of federal income tax paid; 'phase': {'start':{},'end':{}} linear phase-out of the cap (OR)",
+  "ss": "{'mode': exempt|federal|agi_test|age_test}; agi_test: 'agi_below':{}, 'above': federal|'pct_taxable_above'; age_test (CO): 'full_age', 'agi_below_young':{}, 'young_age', 'young_cap'; agi_test 'pct_taxable_above': share of benefits that can be taxed above the AGI test (CT 0.25); agi_phase (MN): exempt below 'agi_below', exemption reduced by 'step_pct' per 'step' dollars above; credit (UT): 'rate' x taxable SS, reduced by 'phase_rate' x income above 'start'; optional 'min_age' with mode exempt: below it the federal taxable amount stays taxable (MO 62)",
+  "retirement": "{'pension': exempt|taxable|exclusion, 'ira': exempt|taxable|exclusion, 'tiers':[{'min_age','per_person'}], 'covers': [pension, ira, investment], 'agi_limit':{} or null, 'shares_cap_with_ss': bool}; optional 'pct': {'pension','ira'} share excluded, and 'agi_phase': {'start':{},'end':{}} linear phase-out of the exclusion; optional 'income_bands' (NJ): [{'income_upto', 'cap':{} or 'pct':{}}] by total income; above the last band no exclusion",
+  "cg": "{'mode': ordinary|exclude_pct|own_rate|exempt|separate_tax} with 'pct' (share excluded, long-term only), or 'lt_rate'/'st_rate', or separate_tax {'rate','over','rate2','over2'}; stacked_rates (MT): lt taxed at 'lt_rate_low' up to the first ordinary bracket top ('lt_low_top') minus ordinary income, 'lt_rate_high' above; lt_rate_cap (HI): long-term gains taxed at min(marginal ordinary rate, cap)",
+  "muni": "{'in_state_taxable': bool, 'out_state_taxable': bool}",
+  "surtax": "[{'over':{'single','mfj'}, 'rate', 'base': taxable|cg|agi}]",
+  "local": "{'mode': none|statewide_default|named_only, 'base': state_taxable|wages|state_tax}",
+  "credits": "optional list: {'kind': 'pct_of_federal_std', 'pct', 'phase_rate', 'start':{}} (UT taxpayer credit)",
+  "bracket_cliff": "optional {'over', 'amount'}: a fixed amount added once taxable income exceeds 'over' (OH 2026: $332 above $26,050)"
+ },
+ "AL": {
+  "year_basis": 2025,
+  "std": {
+   "single": 3000,
+   "mfj": 8500,
+   "phase": {
+    "max": {
+     "single": 3000,
+     "mfj": 8500
+    },
+    "min": {
+     "single": 2500,
+     "mfj": 5000
+    },
+    "agi_start": {
+     "single": 23000,
+     "mfj": 23000
+    },
+    "agi_end": {
+     "single": 35500,
+     "mfj": 35500
+    }
+   }
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 1500,
+   "mfj": 3000,
+   "dependent": 1000
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "fed_tax_deduction": {
+   "pct": 1.0,
+   "cap": {
+    "single": null,
+    "mfj": null
+   }
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exempt",
+   "ira": "exclusion",
+   "tiers": [
+    {
+     "min_age": 65,
+     "per_person": 6000
+    }
+   ],
+   "covers": [
+    "ira"
+   ],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "local": {
+   "mode": "named_only",
+   "base": "wages"
+  },
+  "src": {
+   "personal": [
+    "https://admincode.legislature.state.al.us/api/chapter/810-3-19 (810-3-19-.02: $1,500 single, $3,000 joint)"
+   ],
+   "std": [
+    "data ST-02 2026 tax_team state_standard_deduction 3000/8500 (maximum); chart: https://www.revenue.alabama.gov/wp-content/uploads/2026/01/25f40bk.pdf p.9"
+   ],
+   "ss": [
+    "https://admincode.legislature.state.al.us/api/chapter/810-3-19 (810-3-19-.01(1)(c): Federal Social Security Acts exempt)"
+   ],
+   "retirement": [
+    "https://admincode.legislature.state.al.us/api/chapter/810-3-19 (810-3-19-.01(1)(f) and -.04: defined benefit plans exempt)",
+    "https://www.revenue.alabama.gov/wp-content/uploads/2025/01/24schrsinstr.pdf (line 10: 65+, up to $6,000 of taxable retirement income)"
+   ]
+  },
+  "unverified": [
+   "std.phase (AGI band and minimum from the chart, not read)",
+   "fed_tax_deduction",
+   "muni"
+  ],
+  "notes": [
+   "Defined-benefit pensions are exempt; IRA/401(k) distributions are taxable above the $6,000 65+ exclusion."
+  ]
+ },
+ "AZ": {
+  "year_basis": 2025,
+  "std": {
+   "single": 15750,
+   "mfj": 31500
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 0
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 2100
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "taxable",
+   "ira": "taxable",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "exclude_pct",
+   "pct": 0.25
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "std": [
+    "https://azdor.gov/forms/individual-income-tax-highlights (2025: $15,750 single, $31,500 joint)"
+   ],
+   "age65": [
+    "https://azdor.gov/sites/default/files/document/FORMS_INDIVIDUAL_2025_BookletX_Vol1.pdf (line 13: x $2,100)"
+   ],
+   "ss": [
+    "https://www.azleg.gov/ars/43/01022.htm (43-1022(10): amount included under IRC 86 subtracted)"
+   ],
+   "cg": [
+    "https://www.azleg.gov/ars/43/01022.htm (43-1022(22)(c): 25% of net LTCG, assets acquired after 2011)"
+   ]
+  },
+  "unverified": [
+   "std 2026 (2025 value used)",
+   "muni"
+  ],
+  "notes": [
+   "Government pension subtraction ($2,500) not modelled: personas hold private plans and IRAs.",
+   "LTCG subtraction applies only to assets bought after 2011; all lots are assumed to qualify (logged)."
+  ]
+ },
+ "AR": {
+  "year_basis": 2025,
+  "std": {
+   "single": 2470,
+   "mfj": 4940
+  },
+  "personal": {
+   "kind": "credit",
+   "single": 29,
+   "mfj": 58,
+   "dependent": 29
+  },
+  "age65": {
+   "kind": "credit",
+   "per_person": 29
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exclusion",
+   "ira": "exclusion",
+   "tiers": [
+    {
+     "min_age": 59.5,
+     "per_person": 6000
+    }
+   ],
+   "covers": [
+    "pension",
+    "ira"
+   ],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "exclude_pct",
+   "pct": 0.5
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "std": [
+    "https://www.dfa.arkansas.gov/wp-content/uploads/2025_AR1000F_and_AR1000NR_Instructions.pdf (standard deduction $2,470; MFJ $4,940)"
+   ],
+   "personal": [
+    "same booklet, line 7A: $29 per personal tax credit; 65+ credit $29"
+   ],
+   "retirement": [
+    "same booklet, line 18A: $6,000 exemption, employer plans and traditional IRA after 59 1/2"
+   ],
+   "cg": [
+    "https://law.justia.com/codes/arkansas/title-26/subtitle-5/chapter-51/subchapter-8/section-26-51-815/ (50% of net capital gain exempt; gain above $10M exempt)"
+   ],
+   "ss": [
+    "https://www.law.cornell.edu/regulations/arkansas/1-26-Ark-Code-R-51-404(b-parens-7) (Ark. Code R. 51-404(b)(7): SS excluded from gross income)"
+   ]
+  },
+  "unverified": [
+   "muni"
+  ],
+  "notes": [
+   "The 65+ $29 credit is allowed only to those not claiming the retirement exemption; modelled as always allowed (small)."
+  ]
+ },
+ "CA": {
+  "year_basis": 2025,
+  "std": {
+   "single": 5706,
+   "mfj": 11412
+  },
+  "personal": {
+   "kind": "credit",
+   "single": 153,
+   "mfj": 306,
+   "dependent": 475
+  },
+  "age65": {
+   "kind": "credit",
+   "per_person": 153
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "taxable",
+   "ira": "taxable",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [
+   {
+    "over": {
+     "single": 1000000,
+     "mfj": 1000000
+    },
+    "rate": 0.01,
+    "base": "taxable"
+   }
+  ],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "std": [
+    "https://www.ftb.ca.gov/file/personal/deductions/index.html (2025: $5,706 / $11,412)"
+   ],
+   "personal": [
+    "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2025/10.html (2025 personal credit $153 / $306, senior $153 per person, dependent $475)"
+   ],
+   "ss": [
+    "data ST-06 2025 tax_team: exempt"
+   ],
+   "surtax": [
+    "data ST-10 2025 loop behavioral_health_tax_rate 1% over $1,000,000"
+   ]
+  },
+  "unverified": [
+   "muni",
+   "exemption-credit AGI phase-out (not modelled)"
+  ],
+  "notes": [
+   "Exemption credits phase out above ~$252K AGI (single); not modelled (overstates credits by at most $153-$306)."
+  ]
+ },
+ "CO": {
+  "year_basis": 2025,
+  "std": "federal",
+  "personal": {
+   "kind": "deduction",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 0
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "ss": {
+   "mode": "age_test",
+   "full_age": 65,
+   "young_age": 55,
+   "agi_below_young": {
+    "single": 75000,
+    "mfj": 95000
+   },
+   "young_cap": 20000
+  },
+  "retirement": {
+   "pension": "exclusion",
+   "ira": "exclusion",
+   "tiers": [
+    {
+     "min_age": 55,
+     "per_person": 20000
+    },
+    {
+     "min_age": 65,
+     "per_person": 24000
+    }
+   ],
+   "covers": [
+    "pension",
+    "ira"
+   ],
+   "agi_limit": null,
+   "shares_cap_with_ss": true
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "rate": [
+    "https://tax.colorado.gov/individual-income-tax-guide (2025: 4.4%)"
+   ],
+   "ss": [
+    "https://tax.colorado.gov/income-tax-topics-social-security-pensions-and-annuities (65+: entire SS; 55-64: entire if AGI <= $75,000 single / $95,000 joint, else cap $20,000)"
+   ],
+   "retirement": [
+    "https://tax.colorado.gov/sites/default/files/documents/Book104_2025.pdf (line 4: $24,000 / $20,000 minus the SS subtraction on line 3)"
+   ],
+   "std": [
+    "Colorado starts from federal taxable income (Book 104), so the federal deduction applies"
+   ]
+  },
+  "unverified": [
+   "muni",
+   "high-income deduction add-back (AGI > $300,000) not modelled"
+  ],
+  "notes": [
+   "Under 65 the SS subtraction and the pension subtraction share the $20,000 cap; at 65+ SS is fully subtracted and the pension cap is $24,000 minus the SS subtraction."
+  ]
+ },
+ "GA": {
+  "year_basis": 2026,
+  "std": {
+   "single": 15000,
+   "mfj": 30000
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 4000
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exclusion",
+   "ira": "exclusion",
+   "tiers": [
+    {
+     "min_age": 62,
+     "per_person": 35000
+    },
+    {
+     "min_age": 65,
+     "per_person": 65000
+    }
+   ],
+   "covers": [
+    "pension",
+    "ira",
+    "investment"
+   ],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "brackets_override": {
+   "single": [
+    [
+     0,
+     0.0499
+    ]
+   ],
+   "mfj": [
+    [
+     0,
+     0.0499
+    ]
+   ]
+  },
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "rate": [
+    "https://dor.georgia.gov/taxes/important-tax-updates ('2026 Income Tax Changes': flat rate 4.99%)",
+    "https://gov.georgia.gov/press-releases/2026-05-11/gov-kemp-signs-legislation-lowering-taxes-and-supporting-economic-growth (HB 463)"
+   ],
+   "std": [
+    "https://dor.georgia.gov/taxes/important-tax-updates ($15,000 single, $30,000 joint, 2026)"
+   ],
+   "retirement": [
+    "https://dor.georgia.gov/retirement-income-exclusion (62+; pensions, annuities, interest, dividends, rental, capital gains, up to $5,000 earned income)",
+    "data ST-05 2025 loop: $35,000 age 62-64, $65,000 age 65+"
+   ],
+   "dependent": [
+    "data ST-02 2025 loop: $4,000 per dependent"
+   ]
+  },
+  "unverified": [
+   "muni"
+  ],
+  "notes": [
+   "HB 463 raises the exclusion to $70,000 from 2027 (not 2026)."
+  ]
+ },
+ "CT": {
+  "year_basis": 2026,
+  "std": {
+   "single": 0,
+   "mfj": 0
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 15000,
+   "mfj": 24000,
+   "dependent": 0,
+   "phaseout": {
+    "start": {
+     "single": 30000,
+     "mfj": 48000
+    },
+    "end": {
+     "single": 45000,
+     "mfj": 72000
+    }
+   }
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "ss": {
+   "mode": "agi_test",
+   "agi_below": {
+    "single": 75000,
+    "mfj": 100000
+   },
+   "above": "pct_taxable_above",
+   "pct_taxable_above": 0.25
+  },
+  "retirement": {
+   "pension": "exclusion",
+   "ira": "exclusion",
+   "pct": {
+    "pension": 1.0,
+    "ira": 0.75
+   },
+   "tiers": [],
+   "covers": [
+    "pension",
+    "ira"
+   ],
+   "agi_limit": null,
+   "agi_phase": {
+    "start": {
+     "single": 75000,
+     "mfj": 100000
+    },
+    "end": {
+     "single": 100000,
+     "mfj": 150000
+    }
+   },
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "ss": [
+    "https://portal.ct.gov/drs/individuals/connecticut-tax-tips-for-senior-citizens (fully exempt below $75,000 / $100,000 AGI)",
+    "https://portal.ct.gov/-/media/drs/forms/2025/income/2025-ct-1040-instructions_1225.pdf (line 41 worksheet)"
+   ],
+   "retirement": [
+    "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf (2026: 100% of pension/annuity income below $75,000 / $100,000 AGI, phased out to $100,000 / $150,000; IRA: applies to 75% of IRA income)"
+   ],
+   "personal": [
+    "data ST-02 2025 loop personal_exemption_amount 15,000 / 24,000 (Table A)"
+   ]
+  },
+  "unverified": [
+   "personal.phaseout band (Table A thresholds read from data labels, not the table)",
+   "personal tax credit (Table E) and benefit recapture not modelled",
+   "muni"
+  ],
+  "notes": [
+   "SS above the AGI test: at most 25% of benefits taxed (75% exempt)."
+  ]
+ },
+ "DE": {
+  "year_basis": 2025,
+  "std": {
+   "single": 3250,
+   "mfj": 6500
+  },
+  "personal": {
+   "kind": "credit",
+   "single": 110,
+   "mfj": 220,
+   "dependent": 110
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 2500
+  },
+  "age60_credit": 110,
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exclusion",
+   "ira": "exclusion",
+   "tiers": [
+    {
+     "min_age": 0,
+     "per_person": 2000,
+     "covers": [
+      "pension"
+     ]
+    },
+    {
+     "min_age": 60,
+     "per_person": 12500
+    }
+   ],
+   "covers": [
+    "pension",
+    "ira",
+    "investment"
+   ],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "local": {
+   "mode": "named_only",
+   "base": "wages"
+  },
+  "src": {
+   "std": [
+    "https://revenuefiles.delaware.gov/2025/PITForms_Instructions/Instructions/PIT-RES_Instructions_2025-01.pdf (line 20a: $3,250 / $6,500; line 21: $2,500 per 65+ box)",
+    "https://delcode.delaware.gov/title30/c011/sc02/index.html (\u00a71108)"
+   ],
+   "personal": [
+    "https://delcode.delaware.gov/title30/c011/sc02/index.html (\u00a71110(b): $110 per exemption, +$110 age 60+)"
+   ],
+   "retirement": [
+    "https://revenue.delaware.gov/frequently-asked-questions/personal-income-tax-faqs/ (60+: up to $12,500 of pension + dividends, interest, capital gains, IRA, 401(k); under 60: $2,000 pension)"
+   ],
+   "ss": [
+    "https://revenue.delaware.gov/frequently-asked-questions/personal-income-tax-faqs/ (SS not taxable)"
+   ]
+  },
+  "unverified": [
+   "brackets: newest schedule in data is 2021 (rates unchanged since 2014 per data)",
+   "muni"
+  ],
+  "notes": [
+   "Wilmington city wage tax applies only when named."
+  ]
+ },
+ "DC": {
+  "year_basis": 2025,
+  "std": {
+   "single": 15000,
+   "mfj": 30000
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 0
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 1600,
+   "per_person_single": 2000
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "taxable",
+   "ira": "taxable",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "std": [
+    "https://otr.cfo.dc.gov/sites/default/files/dc/sites/otr/publication/attachments/2025_D40_Book_082026_v1.pdf (2025: DC decoupled; $15,000 single, $30,000 joint; additional $1,600 / $2,000 single if 65+)"
+   ],
+   "ss": [
+    "data ST-06 / D-40 booklet: SS excluded"
+   ]
+  },
+  "unverified": [
+   "2026 standard deduction (2025 value used; data shows 16,100/32,200 from a 2026 estimate worksheet that predates decoupling)",
+   "muni"
+  ],
+  "notes": [
+   "DC/federal government survivor-benefit exclusion (62+) not modelled."
+  ]
+ },
+ "HI": {
+  "year_basis": 2026,
+  "std": {
+   "single": 8000,
+   "mfj": 16000
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 1144,
+   "mfj": 2288,
+   "dependent": 1144
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 1144
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exempt",
+   "ira": "taxable",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "lt_rate_cap",
+   "cap": 0.0725
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "std": [
+    "https://files.hawaii.gov/tax/news/announce/ann24-03.pdf (Act 46: 2026 $16,000 joint, $8,000 single; brackets as 2025)",
+    "https://www.capitol.hawaii.gov/slh/Years/SLH2024/SLH2024_Act46.pdf"
+   ],
+   "personal": [
+    "data ST-02 2025 loop personal_exemption_amount $1,144 per exemption (incl. age-65 exemptions)"
+   ],
+   "cg": [
+    "data ST-03/ST-10 2025 loop: alternative tax 7.25% on net capital gain (HRS 235-51(f))"
+   ],
+   "retirement": [
+    "https://www.law.cornell.edu/regulations/hawaii/Haw-Code-R-SS-18-235-7-03 (HAR 18-235-7-03: pension attributable to employer contributions excluded; employee deferrals / IRA taxable)"
+   ]
+  },
+  "unverified": [
+   "ss",
+   "muni"
+  ],
+  "notes": [
+   "Data 2026 tax_team row ($4,400 / $8,800) predates Act 46; the Act's $8,000 / $16,000 is used."
+  ]
+ },
+ "ID": {
+  "year_basis": 2025,
+  "std": "federal",
+  "personal": {
+   "kind": "deduction",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 0
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "taxable",
+   "ira": "taxable",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "rate": [
+    "https://tax.idaho.gov/pressrelease/whats-new-for-2025-income-tax-returns/ (5.3% from 1 Jan 2025)",
+    "compiled tax_team 2026 schedule: 0% to $4,811 / $9,622, then 5.3%"
+   ],
+   "std": [
+    "same page: Idaho conforms; standard deduction matches federal"
+   ],
+   "retirement": [
+    "https://tax.idaho.gov/taxes/income-tax/individual-income/popular-credits-and-deductions/idaho-retirement-benefits-deduction/ (only certain government/police/firefighter pensions qualify)"
+   ],
+   "ss": [
+    "https://tax.idaho.gov/taxes/income-tax/individual-income/specific-guidance-for-individual-income-tax/specific-guidance-for-individuals-seniors-and-retirees/ (SS not taxable in Idaho)"
+   ]
+  },
+  "unverified": [
+   "muni"
+  ],
+  "notes": [
+   "Food tax credit ($155/person) is a sales-tax offset and is not modelled."
+  ]
+ },
+ "IL": {
+  "year_basis": 2026,
+  "std": {
+   "single": 0,
+   "mfj": 0
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 2925,
+   "mfj": 5850,
+   "dependent": 2925,
+   "phaseout": {
+    "start": {
+     "single": 250000,
+     "mfj": 500000
+    },
+    "end": {
+     "single": 250000.01,
+     "mfj": 500000.01
+    }
+   }
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 1000
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exempt",
+   "ira": "exempt",
+   "tiers": [],
+   "covers": [
+    "pension",
+    "ira"
+   ],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": true,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "personal": [
+    "https://tax.illinois.gov/questionsandanswers/answer.851.html (2026: $2,925 per exemption; +$1,000 if 65+; none if federal AGI > $500,000 joint / $250,000 other)"
+   ],
+   "retirement": [
+    "https://tax.illinois.gov/content/dam/soi/en/web/tax/forms/incometax/documents/currentyear/individual/il-1040-instr.pdf (line 5: SS and qualified plans, IRAs subtracted)"
+   ]
+  },
+  "unverified": [
+   "muni (Illinois taxes most municipal interest, incl. most Illinois issuers; only specific issues exempt)"
+  ],
+  "notes": []
+ },
+ "IN": {
+  "year_basis": 2026,
+  "std": {
+   "single": 0,
+   "mfj": 0
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 1000,
+   "mfj": 2000,
+   "dependent": 1500
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 1000,
+   "extra_if_agi_below": {
+    "amount": 500,
+    "agi": 40000
+   }
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "taxable",
+   "ira": "taxable",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "brackets_override": {
+   "single": [
+    [
+     0,
+     0.0295
+    ]
+   ],
+   "mfj": [
+    [
+     0,
+     0.0295
+    ]
+   ]
+  },
+  "local": {
+   "mode": "statewide_default",
+   "base": "state_taxable"
+  },
+  "src": {
+   "rate": [
+    "https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/ (2026: 2.95%)"
+   ],
+   "personal": [
+    "https://www.in.gov/dor/files/ib26.pdf ($1,000 per exemption, $1,000 if 65+, $500 more if 65+ and FAGI < $40,000; $1,500 dependent child)"
+   ],
+   "ss": [
+    "https://www.in.gov/dor/files/ib26.pdf (SS deducted)"
+   ],
+   "local": [
+    "https://www.in.gov/dor/files/ib26.pdf (county tax owed by every resident on 1 Jan)"
+   ]
+  },
+  "unverified": [
+   "muni"
+  ],
+  "notes": [
+   "Pensions and IRA distributions are taxable (ib26 'Taxable income includes pensions')."
+  ]
+ },
+ "IA": {
+  "year_basis": 2025,
+  "std": "federal",
+  "personal": {
+   "kind": "credit",
+   "single": 40,
+   "mfj": 80,
+   "dependent": 40
+  },
+  "age65": {
+   "kind": "credit",
+   "per_person": 20
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exclusion",
+   "ira": "exclusion",
+   "tiers": [
+    {
+     "min_age": 55,
+     "per_person": 1000000000000.0
+    }
+   ],
+   "covers": [
+    "pension",
+    "ira"
+   ],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "local": {
+   "mode": "statewide_default",
+   "base": "state_tax"
+  },
+  "src": {
+   "std": [
+    "https://revenue.iowa.gov/media/4435/download?inline= (starting point is federal taxable income from 2023)"
+   ],
+   "ss": [
+    "same: 'Iowa does not tax Social Security benefits'"
+   ],
+   "retirement": [
+    "https://revenue.iowa.gov/taxes/tax-guidance/individual-income-tax/retirement-income-tax-guidance (55+: all pension, IRA, 401(k) income excluded)"
+   ],
+   "personal": [
+    "data ST-02 2025 loop: $40 per personal credit, $40 per dependent, $20 per 65+ credit"
+   ],
+   "local": [
+    "same booklet line 19: school district surtax = Iowa tax x district rate"
+   ]
+  },
+  "unverified": [
+   "2026 rate (from compiled brackets)",
+   "muni"
+  ],
+  "notes": [
+   "With federal taxable income as the start, the federal deduction (incl. 65+ add-on) applies."
+  ]
+ },
+ "KS": {
+  "year_basis": 2025,
+  "std": {
+   "single": 3605,
+   "mfj": 8240
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 9160,
+   "mfj": 18320,
+   "dependent": 2320
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 700,
+   "per_person_single": 850
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "taxable",
+   "ira": "taxable",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "std": [
+    "https://www.ksrevenue.gov/pdf/ip25.pdf (2025: $3,605 / $8,240; exemption $9,160 / $18,320; $2,320 per dependent; rates 5.2% / 5.58% over $23,000 / $46,000)"
+   ],
+   "ss": [
+    "https://www.ksrevenue.gov/taxnotices/notice24-08.pdf (SB 1: SS subtraction for all taxpayers from 2024)"
+   ],
+   "age65": [
+    "data ST-02 2026 loop: additional standard deduction 65+ $850 (single/hoh), $700 (married)"
+   ]
+  },
+  "unverified": [
+   "muni"
+  ],
+  "notes": [
+   "KPERS and federal pensions are exempt; private pensions and IRAs are taxable."
+  ]
+ },
+ "KY": {
+  "year_basis": 2026,
+  "std": {
+   "single": 3360,
+   "mfj": 3360
+  },
+  "personal": {
+   "kind": "credit",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 0
+  },
+  "age65": {
+   "kind": "credit",
+   "per_person": 0
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exclusion",
+   "ira": "exclusion",
+   "tiers": [
+    {
+     "min_age": 0,
+     "per_person": 31110
+    }
+   ],
+   "covers": [
+    "pension",
+    "ira"
+   ],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "brackets_override": {
+   "single": [
+    [
+     0,
+     0.035
+    ]
+   ],
+   "mfj": [
+    [
+     0,
+     0.035
+    ]
+   ]
+  },
+  "local": {
+   "mode": "statewide_default",
+   "base": "wages"
+  },
+  "src": {
+   "rate": [
+    "https://revenue.ky.gov/Software-Developer/Documents/TY2026%20E-File%20HandBook%20Publication%201345%20v1.0.pdf (2026: 3.5%; standard deduction $3,360; SS exempt KRS 141.019(1)(e))",
+    "https://revenue.ky.gov/News/Pages/Kentucky-DOR-Announces-2026-Standard-Deduction.aspx"
+   ],
+   "retirement": [
+    "data ST-05 2025 loop: pension income exclusion $31,110"
+   ]
+  },
+  "unverified": [
+   "local: occupational license taxes have no rate data (0 used, flagged)",
+   "muni"
+  ],
+  "notes": [
+   "Joint return: one $3,360 deduction (data; spouses filing separately on a combined return would get two)."
+  ]
+ },
+ "LA": {
+  "year_basis": 2026,
+  "std": {
+   "single": 12838,
+   "mfj": 25676,
+   "hoh": 25676
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 0
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exclusion",
+   "ira": "exclusion",
+   "tiers": [
+    {
+     "min_age": 65,
+     "per_person": 12324
+    }
+   ],
+   "covers": [
+    "pension",
+    "ira"
+   ],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "brackets_override": {
+   "single": [
+    [
+     0,
+     0.03
+    ]
+   ],
+   "mfj": [
+    [
+     0,
+     0.03
+    ]
+   ]
+  },
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "rate": [
+    "https://revenue.louisiana.gov/individuals/general-resources/individual-income-tax/ (2025 and after: 3%)"
+   ],
+   "retirement": [
+    "https://revenue.louisiana.gov/tax-education-and-faqs/faqs/income-tax-reform/did-the-annual-retirement-exemption-change/ (65+: $12,000 from 2025, CPI-indexed)",
+    "https://revenue.louisiana.gov/tax-education-and-faqs/faqs/individual-income-tax/is-there-a-list-of-retirement-system-benefits-that-may-be-excluded-from-louisiana-income-tax/ (each spouse 65+ up to $12,000; SS excluded)"
+   ],
+   "std": [
+    "data ST-02 2026 loop: $12,838 / $25,676 (CPI-adjusted); ST-05 2026 loop: 65+ exemption $12,324"
+   ]
+  },
+  "unverified": [
+   "muni"
+  ],
+  "notes": [
+   "Federal and Louisiana public pensions are fully exempt (not modelled separately)."
+  ]
+ },
+ "ME": {
+  "year_basis": 2025,
+  "std": {
+   "single": 15000,
+   "mfj": 30000
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 5300,
+   "mfj": 10600,
+   "dependent": 0
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exclusion",
+   "ira": "exclusion",
+   "tiers": [
+    {
+     "min_age": 0,
+     "per_person": 48216
+    }
+   ],
+   "covers": [
+    "pension",
+    "ira"
+   ],
+   "agi_limit": null,
+   "shares_cap_with_ss": true,
+   "cap_reduced_by_gross_ss": true
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "std": [
+    "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/ind_tax_rate_sched_2025.pdf (2025: personal exemption $5,150; standard deduction $15,000 / $30,000)"
+   ],
+   "retirement": [
+    "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/25_1040me_gen_instr_w_cover_pg.pdf (each spouse up to $48,216 of pension/401(k)/IRA income, reduced by SS received)"
+   ],
+   "personal": [
+    "data ST-02 2026 loop: $5,300 per taxpayer ($10,600 joint)"
+   ],
+   "ss": [
+    "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/tax_expenditure_19.pdf (36 M.R.S. 5122(2)(C): SS included in federal AGI subtracted)"
+   ]
+  },
+  "unverified": [
+   "deduction/exemption phase-outs above $100,000 single income not modelled",
+   "muni",
+   "2026 standard deduction (2025 value $15,000 / $30,000 used)"
+  ],
+  "notes": [
+   "Dependent exemption is a credit ($300) in Maine; not modelled."
+  ]
+ },
+ "MD": {
+  "year_basis": 2025,
+  "std": {
+   "single": 3350,
+   "mfj": 6700
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 3200,
+   "mfj": 6400,
+   "dependent": 3200,
+   "phaseout": {
+    "start": {
+     "single": 100000,
+     "mfj": 150000
+    },
+    "end": {
+     "single": 150000,
+     "mfj": 200000
+    }
+   }
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 1000
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exclusion",
+   "ira": "taxable",
+   "tiers": [
+    {
+     "min_age": 65,
+     "per_person": 41200
+    }
+   ],
+   "covers": [
+    "pension"
+   ],
+   "agi_limit": null,
+   "shares_cap_with_ss": true,
+   "cap_reduced_by_gross_ss": true
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [
+   {
+    "over": {
+     "single": 350000,
+     "mfj": 350000
+    },
+    "rate": 0.02,
+    "base": "cg",
+    "test": "agi"
+   }
+  ],
+  "local": {
+   "mode": "statewide_default",
+   "base": "state_taxable"
+  },
+  "src": {
+   "std": [
+    "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/alerts/tax-alert-changes-to-standard-and-itemized-deductions-and-to-state-and-local-income-tax-rates-from-the-2025-legislative-session.pdf (2025: $3,350 / $6,700; local max 3.30%; +2% on net capital gain if FAGI > $350,000)"
+   ],
+   "personal": [
+    "https://services.marylandcomptroller.gov/taxes?id=kb_article_view&sysparm_article=KB0010023 ($3,200, phased out $100K-$150K / $150K-$200K joint; +$1,000 age/blind; pension exclusion $41,200 for 65+ in 2025)"
+   ],
+   "retirement": [
+    "https://mgaleg.maryland.gov/2025RS/Statute_Web/gtg/10-209.pdf (Tax-General 10-209: employee retirement systems only, IRAs/SEP excluded; cap = maximum SS benefit less SS received)"
+   ]
+  },
+  "unverified": [
+   "muni"
+  ],
+  "notes": []
+ },
+ "MA": {
+  "year_basis": 2025,
+  "std": {
+   "single": 0,
+   "mfj": 0
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 4400,
+   "mfj": 8800,
+   "dependent": 1000,
+   "hoh": 6800
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 1700
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "taxable",
+   "ira": "taxable",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "own_rate",
+   "st_rate": 0.085,
+   "lt_rate": 0.05
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [
+   {
+    "over": {
+     "single": 1083150,
+     "mfj": 1083150
+    },
+    "rate": 0.04,
+    "base": "taxable"
+   }
+  ],
+  "brackets_override": {
+   "single": [
+    [
+     0,
+     0.05
+    ]
+   ],
+   "mfj": [
+    [
+     0,
+     0.05
+    ]
+   ]
+  },
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "rate": [
+    "https://www.mass.gov/info-details/massachusetts-tax-rates (5.00%; short-term gains 8.5%; 4% surtax above $1,083,150 in 2025)"
+   ],
+   "personal": [
+    "data ST-02 2025 loop: $4,400 single / $8,800 joint / $6,800 hoh; +$1,700 per person 65+; $1,000 per dependent"
+   ]
+  },
+  "unverified": [
+   "surtax threshold 2026 (2025 value used)",
+   "muni"
+  ],
+  "notes": [
+   "Massachusetts public pensions are exempt; private pensions and IRAs taxable."
+  ]
+ },
+ "MI": {
+  "year_basis": 2025,
+  "std": {
+   "single": 0,
+   "mfj": 0
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 5800,
+   "mfj": 11600,
+   "dependent": 5800
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exclusion",
+   "ira": "exclusion",
+   "tiers": [
+    {
+     "min_age": 0,
+     "per_person": 65897
+    }
+   ],
+   "covers": [
+    "pension",
+    "ira"
+   ],
+   "agi_limit": null,
+   "shares_cap_with_ss": false,
+   "per_return_cap": {
+    "single": 65897,
+    "mfj": 131794
+   }
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "local": {
+   "mode": "named_only",
+   "base": "state_taxable"
+  },
+  "src": {
+   "rate": [
+    "https://www.michigan.gov/taxes/iit/tax-guidance/tax-year-info/tax-year-2025-guidance (4.25%; exemption $5,800; private pension limit $65,897 / $131,794)"
+   ],
+   "retirement": [
+    "https://www.michigan.gov/taxes/iit/tax-guidance/tax-situations/retirement-and-pension-benefits (phase-in: 2026 and beyond up to 100% of the private limit; IRA counts)"
+   ]
+  },
+  "unverified": [
+   "2026 CPI update of the limit (2025 value used)",
+   "muni"
+  ],
+  "notes": [
+   "Michigan city income taxes (Detroit etc.) apply only when the persona names the city."
+  ]
+ },
+ "MN": {
+  "year_basis": 2026,
+  "std": {
+   "single": 15300,
+   "mfj": 30600
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 5300
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 1550,
+   "per_person_single": 2000
+  },
+  "ss": {
+   "mode": "agi_phase",
+   "agi_below": {
+    "single": 84490,
+    "mfj": 108320
+   },
+   "step": 4000,
+   "step_pct": 0.1
+  },
+  "retirement": {
+   "pension": "taxable",
+   "ira": "taxable",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [
+   {
+    "over": {
+     "single": 1000000,
+     "mfj": 1000000
+    },
+    "rate": 0.01,
+    "base": "investment"
+   }
+  ],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "std": [
+    "https://www.revenue.state.mn.us/press-release/2025-12-16/minnesota-income-tax-brackets-standard-deduction-and-dependent-exemption (2026: $15,300 / $30,600; dependent $5,300; brackets)"
+   ],
+   "age65": [
+    "https://www.revenue.state.mn.us/minnesota-standard-deduction (2025: +$2,000 single, +$1,550 per spouse if born before 2 Jan 1961)"
+   ],
+   "ss": [
+    "https://www.revenue.state.mn.us/social-security-benefit-subtraction (simplified method: all SS below AGI $108,320 MFJ / $84,490 single; reduced 10% per $4,000 above)"
+   ]
+  },
+  "unverified": [
+   "1% net investment income tax over $1M (not re-read)",
+   "65+ add-on 2026 (2025 values)",
+   "SS thresholds 2026 (2025 values)",
+   "standard deduction limitation above AGI $238,950 not modelled",
+   "muni"
+  ],
+  "notes": []
+ },
+ "MS": {
+  "year_basis": 2026,
+  "std": {
+   "single": 2300,
+   "mfj": 4600
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 6000,
+   "mfj": 12000,
+   "dependent": 1500
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 1500
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exempt",
+   "ira": "exempt",
+   "tiers": [],
+   "covers": [
+    "pension",
+    "ira"
+   ],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "brackets_override": {
+   "single": [
+    [
+     0,
+     0.0
+    ],
+    [
+     10000,
+     0.04
+    ]
+   ],
+   "mfj": [
+    [
+     0,
+     0.0
+    ],
+    [
+     10000,
+     0.04
+    ]
+   ]
+  },
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "rate": [
+    "https://www.dor.ms.gov/sites/default/files/tax-forms/business/89700251revised1.13.2026.pdf (2026: 0% on first $10,000, 4.0% above; exemption $6,000 / $12,000, +$1,500 65+; standard deduction $2,300 / $4,600)"
+   ],
+   "retirement": [
+    "https://www.dor.ms.gov/individual/individual-income-tax-frequently-asked-questions (retirement income and SS exempt; MFJ: first $10,000 of each taxpayer exempt)"
+   ]
+  },
+  "unverified": [
+   "muni"
+  ],
+  "notes": [
+   "Joint return: one $10,000 zero band (data); DOR FAQ allows $10,000 per spouse with own income (conservative choice)."
+  ]
+ },
+ "MO": {
+  "year_basis": 2025,
+  "std": "federal",
+  "personal": {
+   "kind": "deduction",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 0
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "fed_tax_deduction": {
+   "pct_by_agi": [
+    [
+     25000,
+     0.35
+    ],
+    [
+     50000,
+     0.25
+    ],
+    [
+     75000,
+     0.15
+    ],
+    [
+     100000,
+     0.1
+    ],
+    [
+     125000,
+     0.05
+    ],
+    [
+     1e+18,
+     0.0
+    ]
+   ],
+   "cap": {
+    "single": 5000,
+    "mfj": 10000
+   }
+  },
+  "ss": {
+   "mode": "exempt",
+   "min_age": 62
+  },
+  "retirement": {
+   "pension": "taxable",
+   "ira": "taxable",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "exempt"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "local": {
+   "mode": "named_only",
+   "base": "wages"
+  },
+  "src": {
+   "cg": [
+    "https://dor.mo.gov/faq/taxation/individual/capital-gains-subtraction.html (100% of federally reported capital gains subtracted from 2025)",
+    "https://dor.mo.gov/news/newsitem/uuid/15044650-59dd-48f4-975a-01988d485255 (short- and long-term)"
+   ],
+   "rate": [
+    "https://dor.mo.gov/taxation/individual/tax-types/income/year-changes/documents/2025-Tax-Legislative-Changes.pdf (2025 top rate 4.7%)"
+   ],
+   "ss": [
+    "https://dor.mo.gov/faq/taxation/individual/pension.html (from 2024: 100% of SS exempt for individuals 62 or older; SSDI exempt)"
+   ]
+  },
+  "unverified": [
+   "private pension exemption ($6,000, income-limited) not modelled: taxable",
+   "federal tax deduction percentages by AGI",
+   "muni"
+  ],
+  "notes": [
+   "Kansas City / St. Louis 1% earnings tax only when named."
+  ]
+ },
+ "MT": {
+  "year_basis": 2026,
+  "std": "federal",
+  "personal": {
+   "kind": "deduction",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 0
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 5500
+  },
+  "ss": {
+   "mode": "federal"
+  },
+  "retirement": {
+   "pension": "taxable",
+   "ira": "taxable",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "stacked_rates",
+   "lt_rate_low": 0.03,
+   "lt_rate_high": 0.041,
+   "lt_low_top": {
+    "single": 47500,
+    "mfj": 95000,
+    "hoh": 71250
+   }
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "brackets_override": {
+   "single": [
+    [
+     0,
+     0.047
+    ],
+    [
+     47500,
+     0.0565
+    ]
+   ],
+   "mfj": [
+    [
+     0,
+     0.047
+    ],
+    [
+     95000,
+     0.0565
+    ]
+   ],
+   "hoh": [
+    [
+     0,
+     0.047
+    ],
+    [
+     71250,
+     0.0565
+    ]
+   ]
+  },
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "rate": [
+    "https://revenue.mt.gov/news/recent-news/HB-337 (2026: 4.7% to $47,500 / $95,000, 5.65% above; LTCG 3% / 4.1%)"
+   ],
+   "std": [
+    "https://revenue.mt.gov/files/Forms/Montana-Individual-Income-Tax-Return-Form-2/Form-2-Changes.pdf (federal AGI less federal deduction; +$5,500 subtraction per person 65+)"
+   ]
+  },
+  "unverified": [
+   "SS taxed as federal (follows federal taxable income start)",
+   "muni"
+  ],
+  "notes": [
+   "Montana ordinary income includes qualified dividends."
+  ]
+ },
+ "NE": {
+  "year_basis": 2026,
+  "std": {
+   "single": 8850,
+   "mfj": 17700
+  },
+  "personal": {
+   "kind": "credit",
+   "single": 176,
+   "mfj": 352,
+   "dependent": 176
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "taxable",
+   "ira": "taxable",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "brackets_override": {
+   "single": [
+    [
+     0,
+     0.0246
+    ],
+    [
+     4130,
+     0.0351
+    ],
+    [
+     24760,
+     0.0455
+    ]
+   ],
+   "mfj": [
+    [
+     0,
+     0.0246
+    ],
+    [
+     8250,
+     0.0351
+    ],
+    [
+     49530,
+     0.0455
+    ]
+   ]
+  },
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "rate": [
+    "https://revenue.nebraska.gov/sites/default/files/doc/research/chronology/4-607table1.pdf (1 Jan 2026: 2.46 / 3.51 / 4.55%; exemption credit $176; standard deduction $8,850 / $17,700; brackets)",
+    "https://revenue.nebraska.gov/sites/default/files/doc/tax-forms/2026/2026_tax_calculation_schedule.pdf"
+   ],
+   "ss": [
+    "https://revenue.nebraska.gov/about/2022-nebraska-legislative-changes (LB 873: 100% of SS excluded from 2025)"
+   ]
+  },
+  "unverified": [
+   "65+ additional deduction not modelled",
+   "muni"
+  ],
+  "notes": []
+ },
+ "NJ": {
+  "year_basis": 2025,
+  "std": {
+   "single": 0,
+   "mfj": 0
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 1000,
+   "mfj": 2000,
+   "dependent": 1500
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 1000
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exclusion",
+   "ira": "exclusion",
+   "tiers": [
+    {
+     "min_age": 62,
+     "per_person": 0
+    }
+   ],
+   "covers": [
+    "pension",
+    "ira"
+   ],
+   "agi_limit": null,
+   "shares_cap_with_ss": false,
+   "income_bands": [
+    {
+     "income_upto": 100000,
+     "cap": {
+      "single": 75000,
+      "mfj": 100000
+     }
+    },
+    {
+     "income_upto": 125000,
+     "pct": {
+      "single": 0.375,
+      "mfj": 0.5
+     }
+    },
+    {
+     "income_upto": 150000,
+     "pct": {
+      "single": 0.1875,
+      "mfj": 0.25
+     }
+    }
+   ]
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "retirement": [
+    "https://www.nj.gov/treasury/taxation/njit7.shtml (62+; pensions, annuities, IRA withdrawals; <= $100,000: $100,000 joint / $75,000 single; $100,001-$125,000: 50% / 37.5%; $125,001-$150,000: 25% / 18.75%)"
+   ],
+   "personal": [
+    "https://www.nj.gov/treasury/taxation/njit2.shtml ($1,000 regular exemption each)",
+    "data ST-02 2025 loop: $1,000 personal, $1,000 age 65+, $1,500 per dependent child"
+   ],
+   "ss": [
+    "https://www.nj.gov/treasury/taxation/njit12.shtml (Social Security benefits not taxable)"
+   ]
+  },
+  "unverified": [
+   "unclaimed-exclusion (ORIE) not modelled",
+   "muni"
+  ],
+  "notes": [
+   "NJ total income includes interest, dividends and gains; the band test uses state gross income."
+  ]
+ },
+ "NM": {
+  "year_basis": 2025,
+  "std": "federal",
+  "personal": {
+   "kind": "deduction",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 0
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 8000,
+   "agi_max": {
+    "single": 28500,
+    "mfj": 51000
+   }
+  },
+  "ss": {
+   "mode": "agi_test",
+   "agi_below": {
+    "single": 100000,
+    "mfj": 150000
+   },
+   "above": "federal"
+  },
+  "retirement": {
+   "pension": "taxable",
+   "ira": "taxable",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "flat_deduction",
+   "amount": 2500
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "ss": [
+    "https://www.tax.newmexico.gov/social-security-income-tax-exemption/ (exempt below $100,000 single, $150,000 joint)"
+   ],
+   "age65": [
+    "https://www.tax.newmexico.gov/individuals/personal-income-tax-information-overview/ (65+: up to $8,000 each, depending on income)"
+   ],
+   "std": [
+    "same page: starts with federal AGI; PIT-1 uses the federal standard deduction"
+   ]
+  },
+  "unverified": [
+   "65+ exemption income bands (modelled as all-or-nothing at $28,500 / $51,000 AGI)",
+   "capital gains deduction after the 2025 change (modelled as $2,500 flat)",
+   "low/middle-income exemption not modelled",
+   "muni"
+  ],
+  "notes": []
+ },
+ "NY": {
+  "year_basis": 2025,
+  "std": {
+   "single": 8000,
+   "mfj": 16050
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 1000
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exclusion",
+   "ira": "exclusion",
+   "tiers": [
+    {
+     "min_age": 59.5,
+     "per_person": 20000
+    }
+   ],
+   "covers": [
+    "pension",
+    "ira"
+   ],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "local": {
+   "mode": "named_only",
+   "base": "state_taxable"
+  },
+  "src": {
+   "std": [
+    "https://www.tax.ny.gov/forms/current-forms/it/it201i.htm (standard deduction $8,000 single, $16,050 joint)"
+   ],
+   "retirement": [
+    "https://www.tax.ny.gov/pit/file/information_for_seniors.htm (59 1/2+: up to $20,000 each; IRA payments qualify per IT-201-I line 29)"
+   ],
+   "ss": [
+    "https://www.tax.ny.gov/pit/file/information_for_seniors.htm (SS subtracted)"
+   ]
+  },
+  "unverified": [
+   "muni"
+  ],
+  "notes": [
+   "NYC / Yonkers resident tax only when the persona names the city (local_facts holds NYC brackets)."
+  ]
+ },
+ "NC": {
+  "year_basis": 2026,
+  "std": {
+   "single": 12750,
+   "mfj": 25500
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 0
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "taxable",
+   "ira": "taxable",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "brackets_override": {
+   "single": [
+    [
+     0,
+     0.0399
+    ]
+   ],
+   "mfj": [
+    [
+     0,
+     0.0399
+    ]
+   ]
+  },
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "rate": [
+    "https://ncseaonline.com/images/downloads/2026_Files_Sent_to_Attendees/2026_ncsea_presentation___ncdor_annual_update.pdf (NCDOR: 2025 4.25%, 2026 3.99%; standard deduction $12,750 / $25,500)"
+   ],
+   "retirement": [
+    "https://www.ncdor.gov/taxes-forms/individual-income-tax/filing-topics/bailey-decision-concerning-federal-state-and-local-retirement-benefits (only Bailey-vested government plans excluded)"
+   ],
+   "ss": [
+    "https://www.ncdor.gov/taxes-forms/individual-income-tax/filing-topics/social-security-and-railroad-retirement-benefits (taxable SS deducted, Schedule S line 19)"
+   ]
+  },
+  "unverified": [
+   "muni"
+  ],
+  "notes": []
+ },
+ "ND": {
+  "year_basis": 2025,
+  "std": "federal",
+  "personal": {
+   "kind": "deduction",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 0
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "taxable",
+   "ira": "taxable",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "exclude_pct",
+   "pct": 0.4
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "std": [
+    "https://www.tax.nd.gov/sites/www/files/documents/forms/individual/2025-iit/2025-individual-income-tax-booklet.pdf (starts from federal taxable income; line 6: 40% of net LTCG excluded; line 15: taxable SS excluded)"
+   ],
+   "rate": [
+    "https://www.tax.nd.gov/individual-income-tax (2025: 0% to $48,475, 1.95% to $244,825, 2.5% above, single)"
+   ]
+  },
+  "unverified": [
+   "2026 bracket indexing (compiled schedule used)",
+   "muni"
+  ],
+  "notes": []
+ },
+ "OH": {
+  "year_basis": 2026,
+  "std": {
+   "single": 0,
+   "mfj": 0
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 2400,
+   "mfj": 4800,
+   "dependent": 2400,
+   "by_agi": [
+    [
+     40000,
+     2400
+    ],
+    [
+     80000,
+     2150
+    ],
+    [
+     500000,
+     1900
+    ],
+    [
+     1e+18,
+     0
+    ]
+   ]
+  },
+  "age65": {
+   "kind": "credit",
+   "per_person": 0,
+   "per_return": 50,
+   "agi_max": 100000
+  },
+  "retirement_credit": {
+   "agi_max": 100000,
+   "table": [
+    [
+     500,
+     0
+    ],
+    [
+     1500,
+     25
+    ],
+    [
+     3000,
+     50
+    ],
+    [
+     5000,
+     80
+    ],
+    [
+     8000,
+     130
+    ],
+    [
+     1e+18,
+     200
+    ]
+   ]
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "taxable",
+   "ira": "taxable",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "brackets_override": {
+   "single": [
+    [
+     0,
+     0.0
+    ],
+    [
+     26050,
+     0.0275
+    ]
+   ],
+   "mfj": [
+    [
+     0,
+     0.0
+    ],
+    [
+     26050,
+     0.0275
+    ]
+   ]
+  },
+  "local": {
+   "mode": "statewide_default",
+   "base": "wages"
+  },
+  "src": {
+   "rate": [
+    "https://tax.ohio.gov/individual/file-now/annual-tax-rates (2025: 0% to $26,050, 2.75% to $100,000, 3.125% above)",
+    "https://codes.ohio.gov/ohio-revised-code/section-5747.02 ((A)(3)(c): 2026 and after, $332.00 plus 2.75% of the amount above $26,050; none at or below $26,050)"
+   ],
+   "retirement": [
+    "https://tax.ohio.gov/help-center/faqs/income-retirement-income/income-retirement-income (retirement income taxed; retirement income credit and $50 senior credit if MAGI less exemptions < $100,000)",
+    "https://tax.ohio.gov/individual/file-now/senior-citizens-and-ohio-income-tax (SS not taxed; municipal tax on earned income; school district traditional base includes retirement income)"
+   ],
+   "personal": [
+    "data ST-02 2025 loop: $2,400 (MAGI <= $40,000), $2,150 ($40,001-$80,000); credits only if MAGI less exemptions < $100,000",
+    "https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-tax-greenbook-as-enacted-136th-general-assembly.pdf (HB 96: 2026 exemptions only if MAGI <= $500,000; indexing suspended 2025-2026)"
+   ]
+  },
+  "unverified": [
+   "retirement income credit table",
+   "school district tax not applied by default (only some districts levy it)",
+   "muni"
+  ],
+  "notes": [
+   "Municipal income tax applies to earned income only (default: average municipal rate on wages)."
+  ],
+  "bracket_cliff": {
+   "over": 26050,
+   "amount": 332
+  }
+ },
+ "OK": {
+  "year_basis": 2026,
+  "std": {
+   "single": 6350,
+   "mfj": 12700,
+   "hoh": 9350
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 1000,
+   "mfj": 2000,
+   "dependent": 1000
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exclusion",
+   "ira": "exclusion",
+   "tiers": [
+    {
+     "min_age": 0,
+     "per_person": 10000
+    }
+   ],
+   "covers": [
+    "pension",
+    "ira"
+   ],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "brackets_override": {
+   "single": [
+    [
+     0,
+     0.0
+    ],
+    [
+     3750,
+     0.025
+    ],
+    [
+     4900,
+     0.035
+    ],
+    [
+     7200,
+     0.045
+    ]
+   ],
+   "mfj": [
+    [
+     0,
+     0.0
+    ],
+    [
+     7500,
+     0.025
+    ],
+    [
+     9800,
+     0.035
+    ],
+    [
+     14400,
+     0.045
+    ]
+   ]
+  },
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "rate": [
+    "https://digitalprairie.ok.gov/digital/api/collection/stgovpub/id/722248/download (Oklahoma Tax Commission, HB 2764: 2026 brackets)"
+   ],
+   "retirement": [
+    "https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/software-developers/Dev511-Pkt-26.pdf (511-A line 6: up to $10,000 each of 401, 457, IRA, 403 income; line 2: SS subtracted)"
+   ],
+   "std": [
+    "data ST-02 2026 loop: standard deduction $12,700 joint, $9,350 hoh (statute 'for tax year 2017 and subsequent'); $1,000 per exemption"
+   ]
+  },
+  "unverified": [
+   "muni"
+  ],
+  "notes": []
+ },
+ "OR": {
+  "year_basis": 2025,
+  "std": {
+   "single": 2835,
+   "mfj": 5670
+  },
+  "personal": {
+   "kind": "credit",
+   "single": 256,
+   "mfj": 512,
+   "dependent": 256,
+   "phaseout": {
+    "start": {
+     "single": 100000,
+     "mfj": 200000
+    },
+    "end": {
+     "single": 100000.01,
+     "mfj": 200000.01
+    }
+   }
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 1000,
+   "per_person_single": 1250
+  },
+  "fed_tax_deduction": {
+   "pct": 1.0,
+   "cap": {
+    "single": 8500,
+    "mfj": 8500
+   },
+   "phase": {
+    "start": {
+     "single": 125000,
+     "mfj": 250000
+    },
+    "end": {
+     "single": 145000,
+     "mfj": 290000
+    }
+   }
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "taxable",
+   "ira": "taxable",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "local": {
+   "mode": "named_only",
+   "base": "state_taxable"
+  },
+  "src": {
+   "std": [
+    "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-17_101-431_2025.pdf (2025: $2,835 / $5,670; exemption credit $256, $0 above AGI $100,000 / $200,000; federal tax subtraction max $8,500)"
+   ],
+   "fed_tax_deduction": [
+    "https://www.oregon.gov/dor/forms/FormsPubs/form-or-40-inst_101-040-1_2025.pdf (Table 4: phased from $125,000 to $145,000 single, $250,000 to $290,000 joint)"
+   ],
+   "ss": [
+    "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-pit-vet_101-009.pdf ('Oregon doesn't tax your Social Security benefits')"
+   ]
+  },
+  "unverified": [
+   "65+ additional deduction ($1,250 / $1,000)",
+   "retirement income credit (low income only) not modelled",
+   "muni"
+  ],
+  "notes": [
+   "Portland Metro SHS and Multnomah PFA taxes only when named."
+  ]
+ },
+ "PA": {
+  "year_basis": 2025,
+  "std": {
+   "single": 0,
+   "mfj": 0
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 0
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exempt",
+   "ira": "exempt",
+   "tiers": [],
+   "covers": [
+    "pension",
+    "ira"
+   ],
+   "agi_limit": null,
+   "shares_cap_with_ss": false,
+   "min_age": 59.5
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "brackets_override": {
+   "single": [
+    [
+     0,
+     0.0307
+    ]
+   ],
+   "mfj": [
+    [
+     0,
+     0.0307
+    ]
+   ]
+  },
+  "local": {
+   "mode": "statewide_default",
+   "base": "wages"
+  },
+  "src": {
+   "rate": [
+    "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/personal-income-tax (3.07%; eight income classes)"
+   ],
+   "retirement": [
+    "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/formsforindividuals/pit/documents/2025/2025_pa-40in.pdf (employer plan payments after retirement and IRA distributions at 59 1/2+ not taxable; capital gain distributions taxed as dividends)"
+   ],
+   "ss": [
+    "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/formsforindividuals/pit/documents/rev-581.pdf (REV-581: Social Security not taxable)"
+   ]
+  },
+  "unverified": [
+   "losses cannot offset across PA income classes (not modelled)",
+   "muni"
+  ],
+  "notes": [
+   "Local earned income tax applies to wages only."
+  ]
+ },
+ "RI": {
+  "year_basis": 2026,
+  "std": {
+   "single": 11200,
+   "mfj": 22400,
+   "phase": {
+    "start": {
+     "single": 261000,
+     "mfj": 261000
+    },
+    "end": {
+     "single": 290800,
+     "mfj": 290800
+    },
+    "to_zero": true
+   }
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 5250,
+   "mfj": 10500,
+   "dependent": 5250,
+   "phaseout": {
+    "start": {
+     "single": 261000,
+     "mfj": 261000
+    },
+    "end": {
+     "single": 290800,
+     "mfj": 290800
+    }
+   }
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "ss": {
+   "mode": "agi_test",
+   "agi_below": {
+    "single": 107000,
+    "mfj": 133750
+   },
+   "above": "federal",
+   "min_age": 67
+  },
+  "retirement": {
+   "pension": "exclusion",
+   "ira": "exclusion",
+   "tiers": [
+    {
+     "min_age": 67,
+     "per_person": 50000
+    }
+   ],
+   "covers": [
+    "pension",
+    "ira"
+   ],
+   "agi_limit": {
+    "single": 107000,
+    "mfj": 133750
+   },
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "std": [
+    "https://tax.ri.gov/sites/g/files/xkgbur541/files/2025-11/ADV_2025_22_Inflation_Adjustments.pdf (2026: $11,200 / $22,400; exemption $5,250; phase-out $261,000-$290,800; 2025 SS limit $107,000 / $133,750)"
+   ],
+   "retirement": [
+    "https://tax.ri.gov/sites/g/files/xkgbur541/files/2026-02/PUB_2026-01_Retirement_Income_Guide.pdf (2025: up to $50,000 per person of pension/401(k)/annuity income at full retirement age, AGI below the threshold)"
+   ]
+  },
+  "unverified": [
+   "IRA distributions counted in the pension modification",
+   "full retirement age modelled as 67",
+   "2026 AGI thresholds (2025 values)",
+   "muni"
+  ],
+  "notes": []
+ },
+ "SC": {
+  "year_basis": 2026,
+  "std": {
+   "single": 15000,
+   "mfj": 30000
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 0
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 15000,
+   "reduced_by_retirement": true
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exclusion",
+   "ira": "exclusion",
+   "tiers": [
+    {
+     "min_age": 0,
+     "per_person": 3000
+    },
+    {
+     "min_age": 65,
+     "per_person": 10000
+    }
+   ],
+   "covers": [
+    "pension",
+    "ira"
+   ],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "exclude_pct",
+   "pct": 0.44
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "brackets_override": {
+   "single": [
+    [
+     0,
+     0.0199
+    ],
+    [
+     30000,
+     0.0521
+    ]
+   ],
+   "mfj": [
+    [
+     0,
+     0.0199
+    ],
+    [
+     30000,
+     0.0521
+    ]
+   ]
+  },
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "rate": [
+    "https://www.dor.sc.gov/income-tax-individual-income-tax-reform (Information Letter #26-20, Act 110 of 2026: 1.99% below $30,000; 5.21% minus $966 from $30,000; starts from federal AGI; SCIAD $15,000 / $30,000)",
+    "https://www.dor.sc.gov/iit"
+   ],
+   "retirement": [
+    "https://www.dor.sc.gov/tax-tips/retirees-lower-your-individual-income-tax-bill-these-five-tips (retirement deduction $3,000 under 65, $10,000 65+; 65+ deduction $15,000 less the retirement deduction; SS exempt)"
+   ]
+  },
+  "unverified": [
+   "SCIAD reduction by federal AGI (amounts not read)",
+   "44% LTCG deduction after Act 110 (pre-2026 rule kept)",
+   "muni"
+  ],
+  "notes": [
+   "The 2026 bracket thresholds are the same for all filing statuses."
+  ]
+ },
+ "UT": {
+  "year_basis": 2025,
+  "std": {
+   "single": 0,
+   "mfj": 0
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 0
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "credits": [
+   {
+    "kind": "pct_of_federal_std",
+    "pct": 0.06,
+    "phase_rate": 0.013,
+    "start": {
+     "single": 18213,
+     "mfj": 36426
+    }
+   }
+  ],
+  "ss": {
+   "mode": "credit",
+   "rate": 0.045,
+   "phase_rate": 0.025,
+   "start": {
+    "single": 54000,
+    "mfj": 90000
+   }
+  },
+  "retirement": {
+   "pension": "taxable",
+   "ira": "taxable",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "brackets_override": {
+   "single": [
+    [
+     0,
+     0.045
+    ]
+   ],
+   "mfj": [
+    [
+     0,
+     0.045
+    ]
+   ]
+  },
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "rate": [
+    "https://incometax.utah.gov/general-instructions/ (HB 106: 4.5% from 2025)"
+   ],
+   "credits": [
+    "https://files.tax.utah.gov/tax/train/webinars/2026-01-15-presentation.pdf (taxpayer credit phase-out 1.3% over $18,213 single / $36,426 joint, 2025; SB 71: SS credit phase-out $54,000 single / $90,000 joint)",
+    "https://files.tax.utah.gov/tax/forms/current/tc-41inst.pdf (initial credit 6%)"
+   ]
+  },
+  "unverified": [
+   "taxpayer credit base modelled as 6% of the federal standard deduction (personal exemption part for dependents omitted)",
+   "SS credit phase rate 2.5%",
+   "retirement credit ($450, 65+) not modelled",
+   "muni"
+  ],
+  "notes": [
+   "Data shows $15,750 / $31,500 'standard deduction' = federal amount used as the taxpayer-credit base; Utah has no deduction of its own."
+  ]
+ },
+ "VT": {
+  "year_basis": 2025,
+  "std": {
+   "single": 7650,
+   "mfj": 15300,
+   "hoh": 11450
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 5300,
+   "mfj": 10600,
+   "dependent": 5300
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 1250
+  },
+  "ss": {
+   "mode": "agi_band",
+   "full_below": {
+    "single": 55000,
+    "mfj": 70000
+   },
+   "none_from": {
+    "single": 65000,
+    "mfj": 80000
+   }
+  },
+  "retirement": {
+   "pension": "taxable",
+   "ira": "taxable",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "flat_deduction",
+   "amount": 5000,
+   "cap_pct_taxable": 0.4
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "ss": [
+    "https://tax.vermont.gov/individuals/income-tax-returns/social-security-exemption (2025: full to $55,000 single / $70,000 joint, partial to $65,000 / $80,000)"
+   ],
+   "cg": [
+    "https://tax.vermont.gov/sites/tax/files/documents/IN-153-Instr-2025.pdf (flat $5,000; 40% method excludes publicly traded stocks/bonds; capped at 40% of federal taxable income)"
+   ],
+   "std": [
+    "data ST-02 2025 loop L-B0090-V00097/98: $7,650 / $15,300; hoh $11,450; 65+ $1,250 per box; exemption $5,300"
+   ]
+  },
+  "unverified": [
+   "muni"
+  ],
+  "notes": [
+   "Government-pension alternative to the SS exemption ($10,000) not modelled."
+  ]
+ },
+ "VA": {
+  "year_basis": 2025,
+  "std": {
+   "single": 8750,
+   "mfj": 17500
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 930,
+   "mfj": 1860,
+   "dependent": 930
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 800,
+   "age_deduction": 12000,
+   "reduced_by_agi": {
+    "start": {
+     "single": 50000,
+     "mfj": 75000
+    },
+    "agi_excludes_ss": true
+   }
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "taxable",
+   "ira": "taxable",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "std": [
+    "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/2025-760-instructions.pdf (2025 and 2026: $8,750 / $17,500; age deduction $12,000 each, reduced $1 per $1 of AFAGI over $50,000 single / $75,000 married)"
+   ],
+   "personal": [
+    "https://www.tax.virginia.gov/exemptions ($930 each; +$800 if 65+)"
+   ],
+   "ss": [
+    "https://www.tax.virginia.gov/subtractions (SS exempt)"
+   ]
+  },
+  "unverified": [
+   "muni"
+  ],
+  "notes": [
+   "Standard deduction reverts to $3,000 / $6,000 after 2026 under current law."
+  ]
+ },
+ "WV": {
+  "year_basis": 2026,
+  "std": {
+   "single": 0,
+   "mfj": 0
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 2000,
+   "mfj": 4000,
+   "dependent": 2000
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exclusion",
+   "ira": "exclusion",
+   "tiers": [
+    {
+     "min_age": 65,
+     "per_person": 8000
+    }
+   ],
+   "covers": [
+    "pension",
+    "ira",
+    "investment"
+   ],
+   "agi_limit": null,
+   "shares_cap_with_ss": true
+  },
+  "cg": {
+   "mode": "ordinary"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "rate": [
+    "https://tax.wv.gov/Individuals/Pages/PersonalIncomeTaxReductionBill.aspx/ (SB 392: 2026 rates 2.11% ...)",
+    "https://code.wvlegislature.gov/11-21-4j/"
+   ],
+   "ss": [
+    "https://tax.wv.gov/Individuals/SeniorCitizens/Pages/SeniorCitizenSocialSecurityModification.aspx (100% from 2026; the $8,000 senior modification is the higher of $8,000 or the itemised decreasing modifications incl. SS)"
+   ]
+  },
+  "unverified": [
+   "personal exemption $2,000 (not re-read)",
+   "muni"
+  ],
+  "notes": [
+   "Brackets: compiled loop schedule (2.11%...4.58%) confirmed by SB 392."
+  ]
+ },
+ "WI": {
+  "year_basis": 2025,
+  "std": {
+   "single": 13930,
+   "mfj": 25890
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 700,
+   "mfj": 1400,
+   "dependent": 700
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 250
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exclusion",
+   "ira": "exclusion",
+   "tiers": [
+    {
+     "min_age": 67,
+     "per_person": 24000
+    }
+   ],
+   "covers": [
+    "pension",
+    "ira"
+   ],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "exclude_pct",
+   "pct": 0.3
+  },
+  "muni": {
+   "in_state_taxable": true,
+   "out_state_taxable": true
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "retirement": [
+    "https://www.revenue.wi.gov/WisconsinTaxBulletin/230-07-31-WTB.pdf (2025 Act 15: 67+ up to $24,000 each of qualified-plan and IRA income)"
+   ],
+   "cg": [
+    "https://www.revenue.wi.gov/TaxForms2025/2025-ScheduleWD-Inst.pdf (30% of net LTCG excluded)"
+   ],
+   "personal": [
+    "data ST-02 2025 loop: $700 per exemption, $250 per 65+ exemption"
+   ],
+   "ss": [
+    "https://www.revenue.wi.gov/DOR%20Publications/pb106.pdf (Pub 106 Jan 2026: SS not taxable; 65+ additional exemption $250)"
+   ]
+  },
+  "unverified": [
+   "standard deduction modelled at its maximum (sliding-scale phase-out not modelled)",
+   "muni: most Wisconsin municipal interest is taxable"
+  ],
+  "notes": [
+   "Claiming the subtraction bars Wisconsin credits; credits are not modelled."
+  ]
+ },
+ "WA": {
+  "income_tax": false,
+  "year_basis": 2026,
+  "std": {
+   "single": 0,
+   "mfj": 0
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 0
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exempt",
+   "ira": "exempt",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "separate_tax",
+   "over": 290000,
+   "rate": 0.07,
+   "over2": 1000000,
+   "rate2": 0.099,
+   "lt_only": true
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": false
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "cg": [
+    "https://dor.wa.gov/forms-publications/publications-subject/special-notices/new-tiered-rates-washingtons-capital-gains-tax (7% to $1M, 9.9% above, from 2025)",
+    "https://dor.wa.gov/taxes-rates/other-taxes/capital-gains-tax/do-you-owe-capital-gains-tax (2026 standard deduction $290,000; retirement accounts and real estate exempt)"
+   ]
+  },
+  "unverified": [],
+  "notes": [
+   "The 9.9% tier is applied to taxable gains above $1,000,000 (after the deduction)."
+  ]
+ },
+ "AK": {
+  "income_tax": false,
+  "year_basis": 2026,
+  "std": {
+   "single": 0,
+   "mfj": 0
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 0
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exempt",
+   "ira": "exempt",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "exempt"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": false
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "income_tax": [
+    "data ST-01 individual_income_tax_applicable=false (no state individual income tax)"
+   ]
+  },
+  "unverified": [],
+  "notes": []
+ },
+ "FL": {
+  "income_tax": false,
+  "year_basis": 2026,
+  "std": {
+   "single": 0,
+   "mfj": 0
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 0
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exempt",
+   "ira": "exempt",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "exempt"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": false
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "income_tax": [
+    "data ST-01 individual_income_tax_applicable=false (no state individual income tax)"
+   ]
+  },
+  "unverified": [],
+  "notes": []
+ },
+ "NV": {
+  "income_tax": false,
+  "year_basis": 2026,
+  "std": {
+   "single": 0,
+   "mfj": 0
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 0
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exempt",
+   "ira": "exempt",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "exempt"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": false
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "income_tax": [
+    "data ST-01 individual_income_tax_applicable=false (no state individual income tax)"
+   ]
+  },
+  "unverified": [],
+  "notes": []
+ },
+ "NH": {
+  "income_tax": false,
+  "year_basis": 2026,
+  "std": {
+   "single": 0,
+   "mfj": 0
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 0
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exempt",
+   "ira": "exempt",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "exempt"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": false
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "income_tax": [
+    "data ST-01 individual_income_tax_applicable=false (interest and dividends tax repealed from 2025; no tax on wages)"
+   ]
+  },
+  "unverified": [],
+  "notes": []
+ },
+ "SD": {
+  "income_tax": false,
+  "year_basis": 2026,
+  "std": {
+   "single": 0,
+   "mfj": 0
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 0
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exempt",
+   "ira": "exempt",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "exempt"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": false
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "income_tax": [
+    "data ST-01 individual_income_tax_applicable=false (no state individual income tax)"
+   ]
+  },
+  "unverified": [],
+  "notes": []
+ },
+ "TN": {
+  "income_tax": false,
+  "year_basis": 2026,
+  "std": {
+   "single": 0,
+   "mfj": 0
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 0
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exempt",
+   "ira": "exempt",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "exempt"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": false
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "income_tax": [
+    "data ST-01 individual_income_tax_applicable=false (Hall income tax repealed 2021; no tax on wages)"
+   ]
+  },
+  "unverified": [],
+  "notes": []
+ },
+ "TX": {
+  "income_tax": false,
+  "year_basis": 2026,
+  "std": {
+   "single": 0,
+   "mfj": 0
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 0
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exempt",
+   "ira": "exempt",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "exempt"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": false
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "income_tax": [
+    "data ST-01 individual_income_tax_applicable=false (no state individual income tax)"
+   ]
+  },
+  "unverified": [],
+  "notes": []
+ },
+ "WY": {
+  "income_tax": false,
+  "year_basis": 2026,
+  "std": {
+   "single": 0,
+   "mfj": 0
+  },
+  "personal": {
+   "kind": "deduction",
+   "single": 0,
+   "mfj": 0,
+   "dependent": 0
+  },
+  "age65": {
+   "kind": "deduction",
+   "per_person": 0
+  },
+  "ss": {
+   "mode": "exempt"
+  },
+  "retirement": {
+   "pension": "exempt",
+   "ira": "exempt",
+   "tiers": [],
+   "covers": [],
+   "agi_limit": null,
+   "shares_cap_with_ss": false
+  },
+  "cg": {
+   "mode": "exempt"
+  },
+  "muni": {
+   "in_state_taxable": false,
+   "out_state_taxable": false
+  },
+  "surtax": [],
+  "local": {
+   "mode": "none",
+   "base": "wages"
+  },
+  "src": {
+   "income_tax": [
+    "data ST-01 individual_income_tax_applicable=false (no state individual income tax)"
+   ]
+  },
+  "unverified": [],
+  "notes": []
+ }
+}

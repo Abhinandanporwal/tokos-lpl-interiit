@@ -1,0 +1,13 @@
+ticker,dividend_yield,source,source_url,retrieved_on,note
+BRK-B,0.0,StockAnalysis statistics (does not pay dividends),https://stockanalysis.com/stocks/brk.b/statistics,2026-11-12,
+EXE,0.0247,StockAnalysis dividend page,https://stockanalysis.com/stocks/exe/dividend/,2026-11-12,
+CASY,0.0037,StockAnalysis dividend page,https://stockanalysis.com/stocks/casy/dividend,2026-11-12,
+EME,0.0025,Digrin (forward yield; trailing shown as 0.06%),https://www.digrin.com/stocks/detail/EME/,2026-11-12,trailing figure looked stale so forward used
+FISV,0.0,Digrin (no dividend since 2017),https://digrin.com/stocks/detail/FISV/,2026-11-12,
+BNY,0.0165,StockAnalysis dividend page (ticker BK),https://stockanalysis.com/stocks/bk/dividend/,2026-11-12,
+CCEP,0.0214,StockAnalysis dividend page,https://stockanalysis.com/stocks/ccep/dividend,2026-11-12,
+FER,0.0233,StockAnalysis dividend page,https://stockanalysis.com/stocks/fer/dividend,2026-11-12,
+LII,0.0155,StockAnalysis dividend page,https://stockanalysis.com/stocks/lii/dividend/,2026-11-12,
+TRI,0.0259,StockAnalysis dividend page,https://stockanalysis.com/stocks/tri/dividend/,2026-11-12,
+MRSH,0.0201,StockAnalysis dividend page,https://stockanalysis.com/stocks/mrsh/dividend/,2026-11-12,
+VMRK,0.0427,Digrin (trailing),https://www.digrin.com/stocks/detail/VMRK/,2026-11-12,

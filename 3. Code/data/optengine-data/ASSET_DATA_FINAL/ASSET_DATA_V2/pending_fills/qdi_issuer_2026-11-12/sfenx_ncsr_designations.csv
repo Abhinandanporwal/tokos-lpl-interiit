@@ -1,0 +1,4 @@
+label,fiscal_year_end,fund,period,qdi_percent,form,source_file,qdi_dollars,ordinary_plus_ftc_dollars
+SCHWCAP,2021-10-31,Schwab Fundamental Emerging Markets Large Company Index Fund,fiscal_year,66.4804,Schwab_QDI_dollars_over_(ordinary_income_dollars+foreign_tax_credit_dollars),SCHWCAP_2021-10-31_0001193125-22-001611_d208730dncsr.htm,15458756,23253090
+SCHWCAP,2022-10-31,Schwab Fundamental Emerging Markets Large Company Index Fund,fiscal_year,64.7563,Schwab_QDI_dollars_over_(ordinary_income_dollars+foreign_tax_credit_dollars),SCHWCAP_2022-10-31_0001193125-23-000566_d401383dncsr.htm,22890279,35348333
+SCHWCAP,2023-10-31,Schwab Fundamental Emerging Markets Large Company Index Fund,fiscal_year,48.3889,Schwab_QDI_dollars_over_(ordinary_income_dollars+foreign_tax_credit_dollars),SCHWCAP_2023-10-31_0001193125-24-000546_d425954dncsr.htm,19645528,40599228

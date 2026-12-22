@@ -1,0 +1,1497 @@
+product_id,domain,event_date,yahoo_ratio,kind,our_level_before_over_after,verdict
+AAPL,01 Equities & indices,2020-08-31,4,split,1.0000,our close IS adjusted for it
+ACGL,01 Equities & indices,2018-06-21,3,split,1.0000,our close IS adjusted for it
+AFL,01 Equities & indices,2018-03-19,2,split,1.0000,our close IS adjusted for it
+AMCR,01 Equities & indices,2026-01-15,0.2,split,1.0000,our close IS adjusted for it
+AMZN,01 Equities & indices,2022-06-06,20,split,1.0000,our close IS adjusted for it
+ANET,01 Equities & indices,2021-11-18,4,split,1.0000,our close IS adjusted for it
+ANET,01 Equities & indices,2024-12-04,4,split,1.0000,our close IS adjusted for it
+APH,01 Equities & indices,2021-03-05,2,split,1.0000,our close IS adjusted for it
+APH,01 Equities & indices,2024-06-12,2,split,1.0000,our close IS adjusted for it
+APH,01 Equities & indices,2026-09-03,2,split,1.0000,our close IS adjusted for it
+APTV,01 Equities & indices,2017-12-05,1.193,spin-off or other adjustment,1.0167,unclear
+APTV,01 Equities & indices,2026-04-01,,level shift with no Yahoo event,0.8664,our close / Yahoo close changes level here
+AVGO,01 Equities & indices,2024-07-15,10,split,1.0000,our close IS adjusted for it
+BALL,01 Equities & indices,2017-05-17,2,split,1.0000,our close IS adjusted for it
+BAR,06 Gold & commodities,2019-03-11,10,split,1.0000,our close IS adjusted for it
+BDX,01 Equities & indices,2022-04-01,1.025,spin-off or other adjustment,1.0040,unclear
+BDX,01 Equities & indices,2026-02-10,1.272,spin-off or other adjustment,1.0180,unclear
+BIIB,01 Equities & indices,2017-02-02,,level shift with no Yahoo event,0.9363,our close / Yahoo close changes level here
+BIL,05 Cash & T-bills,2017-11-30,0.5,split,1.0000,our close IS adjusted for it
+BKLC,02 ETFs & mutual funds,2026-07-20,3,split,1.0000,our close IS adjusted for it
+BKNG,01 Equities & indices,2026-04-06,25,split,1.0000,our close IS adjusted for it
+BRO,01 Equities & indices,2018-03-29,2,split,1.0000,our close IS adjusted for it
+CMCSA,01 Equities & indices,2017-02-21,2,split,1.0000,our close IS adjusted for it
+CMCSA,01 Equities & indices,2026-01-05,1.067,spin-off or other adjustment,1.0016,our close IS adjusted for it
+CMG,01 Equities & indices,2024-06-26,50,split,1.0000,our close IS adjusted for it
+CNC,01 Equities & indices,2019-02-07,2,split,1.0000,our close IS adjusted for it
+COO,01 Equities & indices,2024-02-20,4,split,1.0000,our close IS adjusted for it
+CPRT,01 Equities & indices,2017-04-11,2,split,1.0000,our close IS adjusted for it
+CPRT,01 Equities & indices,2022-11-04,2,split,1.0000,our close IS adjusted for it
+CPRT,01 Equities & indices,2023-08-22,2,split,1.0000,our close IS adjusted for it
+CRH,01 Equities & indices,2016-11-25,,level shift with no Yahoo event,0.9783,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2016-11-28,,level shift with no Yahoo event,0.9780,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2016-11-29,,level shift with no Yahoo event,0.9811,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2016-11-30,,level shift with no Yahoo event,0.9814,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2016-12-01,,level shift with no Yahoo event,0.9839,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2016-12-05,,level shift with no Yahoo event,1.0104,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2016-12-06,,level shift with no Yahoo event,1.0146,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2016-12-07,,level shift with no Yahoo event,1.0146,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2016-12-08,,level shift with no Yahoo event,1.0146,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2016-12-12,,level shift with no Yahoo event,1.0129,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2016-12-14,,level shift with no Yahoo event,1.0120,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2016-12-15,,level shift with no Yahoo event,1.0142,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2016-12-21,,level shift with no Yahoo event,1.0075,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2016-12-22,,level shift with no Yahoo event,1.0081,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2016-12-27,,level shift with no Yahoo event,1.0101,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2016-12-29,,level shift with no Yahoo event,1.0161,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2016-12-30,,level shift with no Yahoo event,1.0169,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-01-03,,level shift with no Yahoo event,1.0195,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-01-04,,level shift with no Yahoo event,1.0188,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-01-05,,level shift with no Yahoo event,1.0162,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-01-09,,level shift with no Yahoo event,1.0174,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-01-10,,level shift with no Yahoo event,1.0248,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-01-11,,level shift with no Yahoo event,1.0289,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-01-13,,level shift with no Yahoo event,1.0173,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-01-17,,level shift with no Yahoo event,1.0100,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-01-24,,level shift with no Yahoo event,0.9913,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-01-25,,level shift with no Yahoo event,0.9790,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-01-26,,level shift with no Yahoo event,0.9703,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-01-27,,level shift with no Yahoo event,0.9676,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-01-30,,level shift with no Yahoo event,0.9692,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-01-31,,level shift with no Yahoo event,0.9746,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-02-01,,level shift with no Yahoo event,0.9823,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-02-03,,level shift with no Yahoo event,0.9823,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-02-06,,level shift with no Yahoo event,0.9812,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-02-07,,level shift with no Yahoo event,0.9892,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-02-08,,level shift with no Yahoo event,0.9939,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-02-15,,level shift with no Yahoo event,1.0063,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-02-17,,level shift with no Yahoo event,1.0123,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-02-21,,level shift with no Yahoo event,1.0254,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-02-22,,level shift with no Yahoo event,1.0363,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-02-23,,level shift with no Yahoo event,1.0408,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-02-24,,level shift with no Yahoo event,1.0408,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-02-27,,level shift with no Yahoo event,1.0396,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-02-28,,level shift with no Yahoo event,1.0368,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-03-01,,level shift with no Yahoo event,1.0369,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-03-02,,level shift with no Yahoo event,1.0327,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-03-03,,level shift with no Yahoo event,1.0315,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-03-06,,level shift with no Yahoo event,1.0235,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-03-09,,level shift with no Yahoo event,0.9723,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-03-10,,level shift with no Yahoo event,0.9638,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-03-14,,level shift with no Yahoo event,0.9618,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-03-15,,level shift with no Yahoo event,0.9598,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-03-17,,level shift with no Yahoo event,0.9601,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-03-20,,level shift with no Yahoo event,0.9630,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-03-21,,level shift with no Yahoo event,0.9709,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-03-23,,level shift with no Yahoo event,0.9862,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-03-24,,level shift with no Yahoo event,0.9948,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-03-27,,level shift with no Yahoo event,0.9937,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-03-31,,level shift with no Yahoo event,0.9959,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-04-03,,level shift with no Yahoo event,0.9924,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-04-04,,level shift with no Yahoo event,0.9915,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-04-05,,level shift with no Yahoo event,0.9870,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-04-07,,level shift with no Yahoo event,0.9957,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-04-18,,level shift with no Yahoo event,1.0063,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-04-19,,level shift with no Yahoo event,1.0080,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-04-20,,level shift with no Yahoo event,1.0131,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-04-21,,level shift with no Yahoo event,1.0090,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-04-24,,level shift with no Yahoo event,1.0047,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-04-26,,level shift with no Yahoo event,1.0051,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-05-01,,level shift with no Yahoo event,1.0055,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-05-12,,level shift with no Yahoo event,0.9935,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-05-15,,level shift with no Yahoo event,0.9917,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-05-17,,level shift with no Yahoo event,0.9902,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-05-18,,level shift with no Yahoo event,0.9939,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-05-25,,level shift with no Yahoo event,1.0049,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-05-26,,level shift with no Yahoo event,1.0102,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-05-30,,level shift with no Yahoo event,1.0120,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-05-31,,level shift with no Yahoo event,1.0144,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-06-01,,level shift with no Yahoo event,1.0144,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-06-12,,level shift with no Yahoo event,0.9927,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-06-14,,level shift with no Yahoo event,0.9906,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-06-15,,level shift with no Yahoo event,0.9927,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-06-27,,level shift with no Yahoo event,1.0083,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-06-28,,level shift with no Yahoo event,1.0094,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-06-29,,level shift with no Yahoo event,1.0073,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-07-03,,level shift with no Yahoo event,1.0104,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-07-05,,level shift with no Yahoo event,1.0081,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-07-06,,level shift with no Yahoo event,1.0046,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-07-07,,level shift with no Yahoo event,1.0046,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-07-14,,level shift with no Yahoo event,0.9951,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-07-18,,level shift with no Yahoo event,0.9817,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-07-20,,level shift with no Yahoo event,0.9811,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-07-21,,level shift with no Yahoo event,0.9791,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-07-24,,level shift with no Yahoo event,0.9791,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-07-26,,level shift with no Yahoo event,0.9819,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-07-27,,level shift with no Yahoo event,0.9841,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-07-28,,level shift with no Yahoo event,0.9835,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-08-01,,level shift with no Yahoo event,0.9892,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-08-04,,level shift with no Yahoo event,1.0051,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-08-07,,level shift with no Yahoo event,1.0051,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-08-10,,level shift with no Yahoo event,1.0072,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-08-14,,level shift with no Yahoo event,1.0150,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-08-15,,level shift with no Yahoo event,1.0140,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-08-16,,level shift with no Yahoo event,1.0069,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-08-18,,level shift with no Yahoo event,0.9912,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-08-21,,level shift with no Yahoo event,0.9890,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-08-22,,level shift with no Yahoo event,0.9862,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-08-23,,level shift with no Yahoo event,0.9847,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-08-25,,level shift with no Yahoo event,0.9713,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-08-28,,level shift with no Yahoo event,0.9674,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-08-29,,level shift with no Yahoo event,0.9674,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-08-30,,level shift with no Yahoo event,0.9722,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-08-31,,level shift with no Yahoo event,0.9784,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-09-05,,level shift with no Yahoo event,0.9858,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-09-07,,level shift with no Yahoo event,0.9943,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-09-08,,level shift with no Yahoo event,1.0059,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-09-12,,level shift with no Yahoo event,1.0319,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-09-14,,level shift with no Yahoo event,1.0308,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-09-15,,level shift with no Yahoo event,1.0319,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-09-18,,level shift with no Yahoo event,1.0334,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-09-22,,level shift with no Yahoo event,1.0358,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-09-25,,level shift with no Yahoo event,1.0228,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-09-26,,level shift with no Yahoo event,1.0186,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-09-27,,level shift with no Yahoo event,1.0186,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-09-28,,level shift with no Yahoo event,1.0170,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-10-02,,level shift with no Yahoo event,0.9941,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-10-03,,level shift with no Yahoo event,0.9900,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-10-05,,level shift with no Yahoo event,0.9746,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-10-06,,level shift with no Yahoo event,0.9743,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-10-09,,level shift with no Yahoo event,0.9743,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-10-10,,level shift with no Yahoo event,0.9747,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-10-11,,level shift with no Yahoo event,0.9774,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-10-12,,level shift with no Yahoo event,0.9776,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-10-16,,level shift with no Yahoo event,1.0063,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-10-17,,level shift with no Yahoo event,1.0106,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-10-19,,level shift with no Yahoo event,1.0162,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-10-20,,level shift with no Yahoo event,1.0162,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-10-23,,level shift with no Yahoo event,1.0162,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-10-24,,level shift with no Yahoo event,1.0128,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-10-30,,level shift with no Yahoo event,0.9835,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-10-31,,level shift with no Yahoo event,0.9822,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-11-01,,level shift with no Yahoo event,0.9796,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-11-02,,level shift with no Yahoo event,0.9756,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-11-07,,level shift with no Yahoo event,0.9768,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-11-08,,level shift with no Yahoo event,0.9818,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-11-09,,level shift with no Yahoo event,0.9880,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-11-13,,level shift with no Yahoo event,0.9936,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-11-15,,level shift with no Yahoo event,0.9897,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-11-16,,level shift with no Yahoo event,0.9949,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-11-17,,level shift with no Yahoo event,0.9949,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-11-20,,level shift with no Yahoo event,1.0044,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-11-21,,level shift with no Yahoo event,1.0044,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-11-22,,level shift with no Yahoo event,1.0166,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-11-27,,level shift with no Yahoo event,1.0217,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-11-28,,level shift with no Yahoo event,1.0280,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-11-29,,level shift with no Yahoo event,1.0321,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-11-30,,level shift with no Yahoo event,1.0296,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-12-04,,level shift with no Yahoo event,1.0288,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-12-05,,level shift with no Yahoo event,1.0208,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-12-06,,level shift with no Yahoo event,1.0233,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-12-07,,level shift with no Yahoo event,1.0110,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-12-08,,level shift with no Yahoo event,1.0079,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-12-11,,level shift with no Yahoo event,1.0041,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-12-18,,level shift with no Yahoo event,1.0097,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-12-19,,level shift with no Yahoo event,1.0106,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-12-20,,level shift with no Yahoo event,1.0081,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-12-22,,level shift with no Yahoo event,1.0112,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-12-26,,level shift with no Yahoo event,1.0104,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2017-12-27,,level shift with no Yahoo event,1.0098,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-01-10,,level shift with no Yahoo event,0.9952,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-01-11,,level shift with no Yahoo event,0.9958,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-01-12,,level shift with no Yahoo event,0.9912,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-01-18,,level shift with no Yahoo event,0.9746,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-01-19,,level shift with no Yahoo event,0.9738,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-01-22,,level shift with no Yahoo event,0.9672,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-01-23,,level shift with no Yahoo event,0.9621,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-01-24,,level shift with no Yahoo event,0.9625,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-01-25,,level shift with no Yahoo event,0.9713,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-01-26,,level shift with no Yahoo event,0.9683,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-01-29,,level shift with no Yahoo event,0.9721,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-01-30,,level shift with no Yahoo event,0.9765,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-01-31,,level shift with no Yahoo event,0.9915,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-02-01,,level shift with no Yahoo event,1.0138,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-02-02,,level shift with no Yahoo event,1.0358,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-02-05,,level shift with no Yahoo event,1.0429,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-02-06,,level shift with no Yahoo event,1.0487,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-02-07,,level shift with no Yahoo event,1.0279,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-02-08,,level shift with no Yahoo event,1.0210,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-02-09,,level shift with no Yahoo event,1.0398,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-02-12,,level shift with no Yahoo event,1.0423,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-02-13,,level shift with no Yahoo event,1.0423,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-02-14,,level shift with no Yahoo event,1.0190,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-02-15,,level shift with no Yahoo event,0.9847,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-02-16,,level shift with no Yahoo event,0.9646,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-02-21,,level shift with no Yahoo event,0.9746,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-02-27,,level shift with no Yahoo event,0.9702,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-02-28,,level shift with no Yahoo event,0.9672,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-03-01,,level shift with no Yahoo event,0.9882,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-03-02,,level shift with no Yahoo event,1.0125,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-03-05,,level shift with no Yahoo event,1.0184,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-03-06,,level shift with no Yahoo event,1.0105,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-03-08,,level shift with no Yahoo event,0.9876,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-03-09,,level shift with no Yahoo event,0.9842,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-03-14,,level shift with no Yahoo event,1.0062,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-03-19,,level shift with no Yahoo event,0.9848,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-03-20,,level shift with no Yahoo event,0.9893,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-03-22,,level shift with no Yahoo event,1.0064,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-03-23,,level shift with no Yahoo event,1.0134,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-03-26,,level shift with no Yahoo event,1.0170,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-03-27,,level shift with no Yahoo event,1.0170,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-03-29,,level shift with no Yahoo event,1.0128,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-04-02,,level shift with no Yahoo event,1.0089,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-04-03,,level shift with no Yahoo event,1.0170,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-04-05,,level shift with no Yahoo event,1.0126,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-04-10,,level shift with no Yahoo event,0.9946,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-04-16,,level shift with no Yahoo event,1.0049,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-04-27,,level shift with no Yahoo event,0.9922,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-04-30,,level shift with no Yahoo event,0.9922,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-05-04,,level shift with no Yahoo event,1.0045,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-05-07,,level shift with no Yahoo event,1.0089,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-05-08,,level shift with no Yahoo event,1.0139,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-05-09,,level shift with no Yahoo event,1.0125,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-05-10,,level shift with no Yahoo event,1.0092,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-05-14,,level shift with no Yahoo event,1.0125,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-05-15,,level shift with no Yahoo event,1.0125,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-05-16,,level shift with no Yahoo event,1.0094,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-05-17,,level shift with no Yahoo event,1.0063,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-05-18,,level shift with no Yahoo event,1.0044,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-05-22,,level shift with no Yahoo event,0.9942,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-05-23,,level shift with no Yahoo event,0.9956,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-05-25,,level shift with no Yahoo event,1.0142,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-06-01,,level shift with no Yahoo event,0.9943,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-06-04,,level shift with no Yahoo event,0.9923,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-06-11,,level shift with no Yahoo event,0.9782,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-06-12,,level shift with no Yahoo event,0.9854,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-06-13,,level shift with no Yahoo event,0.9895,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-06-14,,level shift with no Yahoo event,0.9914,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-06-22,,level shift with no Yahoo event,1.0069,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-06-25,,level shift with no Yahoo event,1.0069,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-06-26,,level shift with no Yahoo event,1.0105,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-07-02,,level shift with no Yahoo event,1.0092,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-07-03,,level shift with no Yahoo event,1.0102,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-07-05,,level shift with no Yahoo event,1.0146,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-07-09,,level shift with no Yahoo event,1.0097,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-07-11,,level shift with no Yahoo event,1.0084,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-07-12,,level shift with no Yahoo event,1.0152,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-07-13,,level shift with no Yahoo event,1.0092,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-07-17,,level shift with no Yahoo event,0.9953,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-07-18,,level shift with no Yahoo event,0.9949,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-07-19,,level shift with no Yahoo event,0.9905,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-07-20,,level shift with no Yahoo event,0.9888,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-07-23,,level shift with no Yahoo event,0.9905,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-07-24,,level shift with no Yahoo event,0.9905,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-07-25,,level shift with no Yahoo event,0.9874,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-07-27,,level shift with no Yahoo event,0.9953,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-07-30,,level shift with no Yahoo event,1.0046,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-07-31,,level shift with no Yahoo event,1.0077,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-08-09,,level shift with no Yahoo event,0.9933,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-08-13,,level shift with no Yahoo event,0.9942,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-08-15,,level shift with no Yahoo event,1.0052,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-08-16,,level shift with no Yahoo event,1.0059,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-08-17,,level shift with no Yahoo event,1.0059,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-08-20,,level shift with no Yahoo event,1.0089,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-08-21,,level shift with no Yahoo event,1.0082,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-08-22,,level shift with no Yahoo event,1.0048,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-08-24,,level shift with no Yahoo event,0.9808,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-08-27,,level shift with no Yahoo event,0.9710,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-08-28,,level shift with no Yahoo event,0.9677,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-08-30,,level shift with no Yahoo event,0.9557,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-08-31,,level shift with no Yahoo event,0.9471,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-09-07,,level shift with no Yahoo event,0.9538,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-09-10,,level shift with no Yahoo event,0.9673,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-09-12,,level shift with no Yahoo event,0.9895,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-09-13,,level shift with no Yahoo event,1.0080,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-09-14,,level shift with no Yahoo event,1.0287,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-09-17,,level shift with no Yahoo event,1.0478,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-09-18,,level shift with no Yahoo event,1.0581,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-09-19,,level shift with no Yahoo event,1.0602,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-09-20,,level shift with no Yahoo event,1.0617,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-09-21,,level shift with no Yahoo event,1.0630,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-09-24,,level shift with no Yahoo event,1.0600,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-09-28,,level shift with no Yahoo event,1.0152,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-10-04,,level shift with no Yahoo event,0.9928,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-10-05,,level shift with no Yahoo event,0.9873,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-10-08,,level shift with no Yahoo event,0.9839,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-10-09,,level shift with no Yahoo event,0.9826,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-10-10,,level shift with no Yahoo event,0.9844,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-10-11,,level shift with no Yahoo event,0.9871,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-10-12,,level shift with no Yahoo event,0.9907,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-10-15,,level shift with no Yahoo event,0.9911,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-10-16,,level shift with no Yahoo event,0.9911,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-10-17,,level shift with no Yahoo event,0.9911,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-10-22,,level shift with no Yahoo event,1.0046,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-10-23,,level shift with no Yahoo event,1.0094,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-10-24,,level shift with no Yahoo event,1.0059,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-10-25,,level shift with no Yahoo event,1.0094,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-10-30,,level shift with no Yahoo event,1.0079,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-10-31,,level shift with no Yahoo event,1.0044,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-11-02,,level shift with no Yahoo event,0.9958,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-11-05,,level shift with no Yahoo event,0.9947,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-11-06,,level shift with no Yahoo event,0.9913,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-11-08,,level shift with no Yahoo event,0.9942,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-11-09,,level shift with no Yahoo event,0.9935,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-11-15,,level shift with no Yahoo event,1.0064,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-11-16,,level shift with no Yahoo event,1.0129,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-11-20,,level shift with no Yahoo event,0.9960,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-11-23,,level shift with no Yahoo event,0.9877,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-11-26,,level shift with no Yahoo event,0.9857,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-11-27,,level shift with no Yahoo event,0.9735,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-11-28,,level shift with no Yahoo event,0.9745,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-11-30,,level shift with no Yahoo event,0.9818,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-12-03,,level shift with no Yahoo event,0.9760,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-12-06,,level shift with no Yahoo event,0.9822,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-12-07,,level shift with no Yahoo event,0.9782,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-12-10,,level shift with no Yahoo event,0.9874,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-12-12,,level shift with no Yahoo event,1.0214,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-12-13,,level shift with no Yahoo event,1.0255,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-12-14,,level shift with no Yahoo event,1.0330,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-12-18,,level shift with no Yahoo event,1.0318,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-12-19,,level shift with no Yahoo event,1.0387,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-12-20,,level shift with no Yahoo event,1.0512,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-12-24,,level shift with no Yahoo event,1.0711,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-12-26,,level shift with no Yahoo event,1.0661,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-12-27,,level shift with no Yahoo event,1.0546,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2018-12-28,,level shift with no Yahoo event,1.0494,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-01-02,,level shift with no Yahoo event,1.0053,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-01-07,,level shift with no Yahoo event,0.9953,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-01-08,,level shift with no Yahoo event,0.9866,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-01-09,,level shift with no Yahoo event,0.9743,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-01-10,,level shift with no Yahoo event,0.9474,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-01-11,,level shift with no Yahoo event,0.9426,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-01-14,,level shift with no Yahoo event,0.9589,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-01-15,,level shift with no Yahoo event,0.9740,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-01-17,,level shift with no Yahoo event,0.9905,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-01-18,,level shift with no Yahoo event,0.9894,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-01-23,,level shift with no Yahoo event,0.9862,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-01-24,,level shift with no Yahoo event,0.9887,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-01-25,,level shift with no Yahoo event,1.0111,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-01-28,,level shift with no Yahoo event,1.0191,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-01-31,,level shift with no Yahoo event,1.0077,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-02-01,,level shift with no Yahoo event,1.0106,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-02-04,,level shift with no Yahoo event,1.0095,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-02-05,,level shift with no Yahoo event,1.0148,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-02-06,,level shift with no Yahoo event,1.0149,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-02-07,,level shift with no Yahoo event,1.0151,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-02-08,,level shift with no Yahoo event,1.0129,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-02-11,,level shift with no Yahoo event,1.0100,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-02-12,,level shift with no Yahoo event,1.0089,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-02-28,,level shift with no Yahoo event,0.9895,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-03-01,,level shift with no Yahoo event,0.9860,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-03-04,,level shift with no Yahoo event,0.9860,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-03-05,,level shift with no Yahoo event,0.9852,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-03-06,,level shift with no Yahoo event,0.9833,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-03-07,,level shift with no Yahoo event,0.9842,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-03-08,,level shift with no Yahoo event,0.9852,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-03-11,,level shift with no Yahoo event,0.9852,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-03-12,,level shift with no Yahoo event,0.9868,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-03-13,,level shift with no Yahoo event,0.9907,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-03-14,,level shift with no Yahoo event,0.9918,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-03-15,,level shift with no Yahoo event,0.9945,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-03-19,,level shift with no Yahoo event,0.9945,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-03-22,,level shift with no Yahoo event,1.0046,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-03-25,,level shift with no Yahoo event,1.0112,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-03-26,,level shift with no Yahoo event,1.0112,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-03-29,,level shift with no Yahoo event,1.0147,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-04-01,,level shift with no Yahoo event,1.0141,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-04-03,,level shift with no Yahoo event,1.0129,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-04-04,,level shift with no Yahoo event,1.0143,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-04-05,,level shift with no Yahoo event,1.0076,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-04-24,,level shift with no Yahoo event,0.9947,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-04-25,,level shift with no Yahoo event,0.9947,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-04-29,,level shift with no Yahoo event,0.9960,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-04-30,,level shift with no Yahoo event,0.9817,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-05-01,,level shift with no Yahoo event,0.9646,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-05-02,,level shift with no Yahoo event,0.9601,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-05-03,,level shift with no Yahoo event,0.9548,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-05-07,,level shift with no Yahoo event,0.9523,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-05-08,,level shift with no Yahoo event,0.9563,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-05-09,,level shift with no Yahoo event,0.9563,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-05-13,,level shift with no Yahoo event,0.9673,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-05-16,,level shift with no Yahoo event,1.0383,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-05-17,,level shift with no Yahoo event,1.0434,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-05-20,,level shift with no Yahoo event,1.0485,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-05-21,,level shift with no Yahoo event,1.0461,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-05-22,,level shift with no Yahoo event,1.0475,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-05-23,,level shift with no Yahoo event,1.0475,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-05-24,,level shift with no Yahoo event,1.0475,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-05-29,,level shift with no Yahoo event,1.0134,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-06-04,,level shift with no Yahoo event,0.9952,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-06-11,,level shift with no Yahoo event,0.9934,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-06-12,,level shift with no Yahoo event,0.9930,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-06-21,,level shift with no Yahoo event,1.0052,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-06-24,,level shift with no Yahoo event,1.0058,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-06-25,,level shift with no Yahoo event,1.0072,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-06-26,,level shift with no Yahoo event,1.0095,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-06-27,,level shift with no Yahoo event,1.0072,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-06-28,,level shift with no Yahoo event,1.0072,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-07-01,,level shift with no Yahoo event,1.0058,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-07-03,,level shift with no Yahoo event,1.0042,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-07-08,,level shift with no Yahoo event,0.9954,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-07-17,,level shift with no Yahoo event,0.9952,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-07-29,,level shift with no Yahoo event,0.9522,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-07-31,,level shift with no Yahoo event,0.9556,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-08-01,,level shift with no Yahoo event,0.9551,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-08-02,,level shift with no Yahoo event,0.9539,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-08-05,,level shift with no Yahoo event,0.9586,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-08-06,,level shift with no Yahoo event,0.9612,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-08-08,,level shift with no Yahoo event,0.9911,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-08-09,,level shift with no Yahoo event,1.0172,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-08-12,,level shift with no Yahoo event,1.0409,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-08-13,,level shift with no Yahoo event,1.0409,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-08-14,,level shift with no Yahoo event,1.0419,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-08-16,,level shift with no Yahoo event,1.0561,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-08-19,,level shift with no Yahoo event,1.0510,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-08-20,,level shift with no Yahoo event,1.0487,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-08-21,,level shift with no Yahoo event,1.0438,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-08-23,,level shift with no Yahoo event,1.0218,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-08-26,,level shift with no Yahoo event,1.0072,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-08-27,,level shift with no Yahoo event,1.0072,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-08-28,,level shift with no Yahoo event,1.0083,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-09-05,,level shift with no Yahoo event,0.9939,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-09-12,,level shift with no Yahoo event,0.9886,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-09-13,,level shift with no Yahoo event,0.9886,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-09-16,,level shift with no Yahoo event,0.9886,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-09-17,,level shift with no Yahoo event,0.9908,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-09-23,,level shift with no Yahoo event,1.0048,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-09-24,,level shift with no Yahoo event,1.0103,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-09-25,,level shift with no Yahoo event,1.0133,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-09-26,,level shift with no Yahoo event,1.0133,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-09-27,,level shift with no Yahoo event,1.0133,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-10-01,,level shift with no Yahoo event,1.0096,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-10-02,,level shift with no Yahoo event,1.0096,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-10-03,,level shift with no Yahoo event,1.0053,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-10-07,,level shift with no Yahoo event,0.9896,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-10-08,,level shift with no Yahoo event,0.9859,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-10-09,,level shift with no Yahoo event,0.9892,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-10-10,,level shift with no Yahoo event,0.9892,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-10-11,,level shift with no Yahoo event,0.9892,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-10-14,,level shift with no Yahoo event,0.9893,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-10-15,,level shift with no Yahoo event,0.9907,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-10-16,,level shift with no Yahoo event,0.9912,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-10-17,,level shift with no Yahoo event,0.9910,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-10-22,,level shift with no Yahoo event,1.0091,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-10-25,,level shift with no Yahoo event,1.0074,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-10-29,,level shift with no Yahoo event,1.0099,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-10-31,,level shift with no Yahoo event,1.0127,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-11-01,,level shift with no Yahoo event,1.0079,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-11-04,,level shift with no Yahoo event,1.0052,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-11-19,,level shift with no Yahoo event,0.9838,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-11-20,,level shift with no Yahoo event,0.9886,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-12-03,,level shift with no Yahoo event,1.0148,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-12-04,,level shift with no Yahoo event,1.0129,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-12-05,,level shift with no Yahoo event,1.0083,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-12-11,,level shift with no Yahoo event,0.9928,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-12-12,,level shift with no Yahoo event,0.9928,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-12-13,,level shift with no Yahoo event,0.9929,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-12-16,,level shift with no Yahoo event,0.9903,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-12-17,,level shift with no Yahoo event,0.9910,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-12-18,,level shift with no Yahoo event,0.9929,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2019-12-19,,level shift with no Yahoo event,0.9945,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-01-14,,level shift with no Yahoo event,1.0046,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-01-21,,level shift with no Yahoo event,0.9939,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-01-27,,level shift with no Yahoo event,0.9951,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-01-29,,level shift with no Yahoo event,0.9949,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-02-03,,level shift with no Yahoo event,1.0059,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-02-04,,level shift with no Yahoo event,1.0082,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-02-11,,level shift with no Yahoo event,1.0041,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-02-12,,level shift with no Yahoo event,1.0065,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-02-18,,level shift with no Yahoo event,1.0053,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-02-20,,level shift with no Yahoo event,1.0130,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-02-21,,level shift with no Yahoo event,1.0092,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-02-24,,level shift with no Yahoo event,1.0194,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-03-03,,level shift with no Yahoo event,0.9850,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-03-04,,level shift with no Yahoo event,0.9753,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-03-05,,level shift with no Yahoo event,0.9753,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-03-06,,level shift with no Yahoo event,0.9869,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-03-09,,level shift with no Yahoo event,0.9803,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-03-10,,level shift with no Yahoo event,0.9852,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-03-11,,level shift with no Yahoo event,0.9883,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-03-12,,level shift with no Yahoo event,1.0142,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-03-13,,level shift with no Yahoo event,1.0223,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-03-16,,level shift with no Yahoo event,1.0066,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-03-17,,level shift with no Yahoo event,1.0291,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-03-18,,level shift with no Yahoo event,1.0392,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-03-19,,level shift with no Yahoo event,1.0440,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-03-20,,level shift with no Yahoo event,1.0356,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-03-23,,level shift with no Yahoo event,1.0259,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-03-24,,level shift with no Yahoo event,1.0259,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-03-25,,level shift with no Yahoo event,1.0100,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-03-26,,level shift with no Yahoo event,0.9767,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-03-27,,level shift with no Yahoo event,0.9697,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-03-30,,level shift with no Yahoo event,0.9814,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-03-31,,level shift with no Yahoo event,0.9687,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-04-01,,level shift with no Yahoo event,0.9627,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-04-02,,level shift with no Yahoo event,0.9552,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-04-03,,level shift with no Yahoo event,0.9552,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-04-07,,level shift with no Yahoo event,0.9674,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-04-08,,level shift with no Yahoo event,0.9839,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-04-09,,level shift with no Yahoo event,1.0041,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-04-13,,level shift with no Yahoo event,1.0041,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-04-15,,level shift with no Yahoo event,1.0148,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-04-16,,level shift with no Yahoo event,1.0162,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-04-17,,level shift with no Yahoo event,1.0240,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-04-20,,level shift with no Yahoo event,1.0196,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-04-21,,level shift with no Yahoo event,1.0184,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-04-23,,level shift with no Yahoo event,1.0111,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-04-24,,level shift with no Yahoo event,1.0044,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-04-27,,level shift with no Yahoo event,1.0044,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-04-29,,level shift with no Yahoo event,0.9951,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-05-04,,level shift with no Yahoo event,1.0156,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-05-05,,level shift with no Yahoo event,1.0156,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-05-06,,level shift with no Yahoo event,1.0174,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-05-07,,level shift with no Yahoo event,1.0194,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-05-08,,level shift with no Yahoo event,1.0168,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-05-11,,level shift with no Yahoo event,1.0138,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-05-12,,level shift with no Yahoo event,1.0074,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-05-13,,level shift with no Yahoo event,1.0151,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-05-18,,level shift with no Yahoo event,0.9825,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-05-19,,level shift with no Yahoo event,0.9805,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-05-20,,level shift with no Yahoo event,0.9835,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-05-21,,level shift with no Yahoo event,0.9805,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-05-22,,level shift with no Yahoo event,0.9791,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-05-26,,level shift with no Yahoo event,0.9859,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-05-27,,level shift with no Yahoo event,0.9932,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-05-28,,level shift with no Yahoo event,0.9863,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-05-29,,level shift with no Yahoo event,0.9906,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-06-04,,level shift with no Yahoo event,0.9923,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-06-05,,level shift with no Yahoo event,0.9952,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-06-09,,level shift with no Yahoo event,0.9939,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-06-10,,level shift with no Yahoo event,0.9909,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-06-11,,level shift with no Yahoo event,0.9867,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-06-12,,level shift with no Yahoo event,0.9942,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-06-15,,level shift with no Yahoo event,0.9912,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-06-16,,level shift with no Yahoo event,0.9912,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-06-18,,level shift with no Yahoo event,1.0090,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-06-19,,level shift with no Yahoo event,1.0134,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-06-22,,level shift with no Yahoo event,1.0150,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-06-23,,level shift with no Yahoo event,1.0150,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-06-24,,level shift with no Yahoo event,1.0149,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-06-25,,level shift with no Yahoo event,1.0219,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-06-26,,level shift with no Yahoo event,1.0142,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-06-29,,level shift with no Yahoo event,1.0146,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-06-30,,level shift with no Yahoo event,1.0134,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-07-01,,level shift with no Yahoo event,1.0069,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-07-08,,level shift with no Yahoo event,0.9933,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-07-09,,level shift with no Yahoo event,0.9896,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-07-10,,level shift with no Yahoo event,0.9932,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-07-13,,level shift with no Yahoo event,0.9853,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-07-14,,level shift with no Yahoo event,0.9932,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-07-15,,level shift with no Yahoo event,0.9944,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-07-16,,level shift with no Yahoo event,0.9877,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-07-21,,level shift with no Yahoo event,0.9834,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-07-23,,level shift with no Yahoo event,0.9957,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-07-24,,level shift with no Yahoo event,0.9909,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-07-27,,level shift with no Yahoo event,1.0041,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-07-30,,level shift with no Yahoo event,1.0079,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-07-31,,level shift with no Yahoo event,1.0052,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-08-03,,level shift with no Yahoo event,1.0125,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-08-05,,level shift with no Yahoo event,1.0081,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-08-06,,level shift with no Yahoo event,1.0096,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-08-07,,level shift with no Yahoo event,1.0107,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-08-10,,level shift with no Yahoo event,1.0040,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-08-12,,level shift with no Yahoo event,1.0041,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-08-14,,level shift with no Yahoo event,1.0088,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-08-17,,level shift with no Yahoo event,1.0059,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-08-18,,level shift with no Yahoo event,1.0056,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-08-28,,level shift with no Yahoo event,0.9866,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-08-31,,level shift with no Yahoo event,0.9866,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-09-01,,level shift with no Yahoo event,0.9920,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-09-03,,level shift with no Yahoo event,0.9907,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-09-04,,level shift with no Yahoo event,0.9934,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-09-08,,level shift with no Yahoo event,0.9934,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-09-09,,level shift with no Yahoo event,0.9934,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-09-10,,level shift with no Yahoo event,0.9907,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-09-11,,level shift with no Yahoo event,0.9954,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-09-16,,level shift with no Yahoo event,0.9920,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-09-17,,level shift with no Yahoo event,0.9889,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-09-18,,level shift with no Yahoo event,0.9898,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-09-21,,level shift with no Yahoo event,0.9870,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-09-22,,level shift with no Yahoo event,0.9924,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-09-24,,level shift with no Yahoo event,1.0120,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-09-25,,level shift with no Yahoo event,1.0083,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-09-29,,level shift with no Yahoo event,1.0062,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-09-30,,level shift with no Yahoo event,1.0095,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-10-01,,level shift with no Yahoo event,1.0150,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-10-02,,level shift with no Yahoo event,1.0170,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-10-05,,level shift with no Yahoo event,1.0145,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-10-08,,level shift with no Yahoo event,0.9817,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-10-09,,level shift with no Yahoo event,0.9790,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-10-13,,level shift with no Yahoo event,0.9812,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-10-14,,level shift with no Yahoo event,0.9845,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-10-15,,level shift with no Yahoo event,0.9812,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-10-16,,level shift with no Yahoo event,0.9834,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-10-19,,level shift with no Yahoo event,0.9858,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-10-23,,level shift with no Yahoo event,1.0140,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-10-26,,level shift with no Yahoo event,1.0140,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-10-27,,level shift with no Yahoo event,1.0140,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-10-28,,level shift with no Yahoo event,1.0136,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-10-29,,level shift with no Yahoo event,1.0189,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-10-30,,level shift with no Yahoo event,1.0167,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-11-02,,level shift with no Yahoo event,1.0179,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-11-03,,level shift with no Yahoo event,1.0132,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-11-04,,level shift with no Yahoo event,1.0092,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-11-05,,level shift with no Yahoo event,1.0100,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-11-06,,level shift with no Yahoo event,1.0065,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-11-09,,level shift with no Yahoo event,1.0065,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-11-10,,level shift with no Yahoo event,1.0075,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-11-19,,level shift with no Yahoo event,1.0042,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-11-25,,level shift with no Yahoo event,1.0064,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-12-03,,level shift with no Yahoo event,1.0095,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-12-04,,level shift with no Yahoo event,1.0114,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-12-08,,level shift with no Yahoo event,1.0114,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-12-09,,level shift with no Yahoo event,1.0152,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-12-10,,level shift with no Yahoo event,1.0152,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-12-15,,level shift with no Yahoo event,1.0180,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-12-16,,level shift with no Yahoo event,1.0126,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-12-17,,level shift with no Yahoo event,0.9957,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-12-18,,level shift with no Yahoo event,0.9869,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-12-21,,level shift with no Yahoo event,0.9850,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-12-22,,level shift with no Yahoo event,0.9850,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-12-23,,level shift with no Yahoo event,0.9762,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-12-24,,level shift with no Yahoo event,0.9765,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-12-29,,level shift with no Yahoo event,0.9725,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-12-30,,level shift with no Yahoo event,0.9700,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2020-12-31,,level shift with no Yahoo event,0.9725,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-01-04,,level shift with no Yahoo event,0.9911,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-01-07,,level shift with no Yahoo event,0.9944,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-01-11,,level shift with no Yahoo event,0.9902,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-01-13,,level shift with no Yahoo event,0.9950,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-01-15,,level shift with no Yahoo event,1.0111,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-01-22,,level shift with no Yahoo event,1.0151,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-01-25,,level shift with no Yahoo event,1.0360,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-01-26,,level shift with no Yahoo event,1.0504,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-01-27,,level shift with no Yahoo event,1.0550,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-01-28,,level shift with no Yahoo event,1.0573,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-01-29,,level shift with no Yahoo event,1.0497,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-02-01,,level shift with no Yahoo event,1.0460,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-02-02,,level shift with no Yahoo event,1.0460,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-02-03,,level shift with no Yahoo event,1.0440,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-02-08,,level shift with no Yahoo event,0.9797,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-02-09,,level shift with no Yahoo event,0.9632,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-02-10,,level shift with no Yahoo event,0.9590,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-02-11,,level shift with no Yahoo event,0.9537,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-02-12,,level shift with no Yahoo event,0.9537,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-02-16,,level shift with no Yahoo event,0.9529,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-02-17,,level shift with no Yahoo event,0.9537,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-02-18,,level shift with no Yahoo event,0.9545,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-02-22,,level shift with no Yahoo event,0.9869,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-02-23,,level shift with no Yahoo event,0.9960,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-03-03,,level shift with no Yahoo event,0.9952,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-03-04,,level shift with no Yahoo event,0.9952,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-03-05,,level shift with no Yahoo event,0.9952,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-03-08,,level shift with no Yahoo event,0.9947,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-03-10,,level shift with no Yahoo event,0.9902,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-03-11,,level shift with no Yahoo event,0.9902,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-03-12,,level shift with no Yahoo event,0.9911,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-03-17,,level shift with no Yahoo event,1.0083,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-03-18,,level shift with no Yahoo event,1.0233,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-03-19,,level shift with no Yahoo event,1.0458,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-03-22,,level shift with no Yahoo event,1.0557,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-03-23,,level shift with no Yahoo event,1.0649,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-03-24,,level shift with no Yahoo event,1.0696,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-03-25,,level shift with no Yahoo event,1.0696,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-03-26,,level shift with no Yahoo event,1.0696,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-03-30,,level shift with no Yahoo event,1.0618,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-04-01,,level shift with no Yahoo event,0.9947,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-04-05,,level shift with no Yahoo event,0.9699,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-04-06,,level shift with no Yahoo event,0.9595,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-04-07,,level shift with no Yahoo event,0.9525,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-04-08,,level shift with no Yahoo event,0.9462,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-04-09,,level shift with no Yahoo event,0.9442,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-04-12,,level shift with no Yahoo event,0.9442,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-04-14,,level shift with no Yahoo event,0.9453,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-04-16,,level shift with no Yahoo event,0.9892,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-04-20,,level shift with no Yahoo event,0.9911,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-04-21,,level shift with no Yahoo event,0.9955,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-04-30,,level shift with no Yahoo event,0.9898,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-05-14,,level shift with no Yahoo event,1.0089,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-05-19,,level shift with no Yahoo event,0.9951,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-05-24,,level shift with no Yahoo event,0.9929,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-05-25,,level shift with no Yahoo event,0.9906,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-05-26,,level shift with no Yahoo event,0.9906,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-05-27,,level shift with no Yahoo event,0.9889,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-06-01,,level shift with no Yahoo event,1.0082,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-06-04,,level shift with no Yahoo event,1.0176,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-06-07,,level shift with no Yahoo event,1.0196,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-06-09,,level shift with no Yahoo event,1.0170,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-06-10,,level shift with no Yahoo event,1.0152,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-06-11,,level shift with no Yahoo event,1.0152,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-06-16,,level shift with no Yahoo event,0.9893,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-06-17,,level shift with no Yahoo event,0.9825,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-06-18,,level shift with no Yahoo event,0.9910,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-06-21,,level shift with no Yahoo event,0.9910,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-06-22,,level shift with no Yahoo event,0.9912,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-06-23,,level shift with no Yahoo event,0.9879,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-06-24,,level shift with no Yahoo event,0.9821,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-06-25,,level shift with no Yahoo event,0.9813,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-06-28,,level shift with no Yahoo event,0.9783,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-06-30,,level shift with no Yahoo event,0.9831,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-07-01,,level shift with no Yahoo event,0.9899,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-07-02,,level shift with no Yahoo event,0.9784,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-07-06,,level shift with no Yahoo event,0.9784,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-07-07,,level shift with no Yahoo event,0.9827,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-07-08,,level shift with no Yahoo event,0.9860,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-07-13,,level shift with no Yahoo event,1.0162,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-07-15,,level shift with no Yahoo event,1.0227,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-07-16,,level shift with no Yahoo event,1.0227,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-07-19,,level shift with no Yahoo event,1.0259,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-07-20,,level shift with no Yahoo event,1.0243,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-07-21,,level shift with no Yahoo event,1.0222,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-07-22,,level shift with no Yahoo event,1.0203,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-07-23,,level shift with no Yahoo event,1.0107,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-07-26,,level shift with no Yahoo event,1.0121,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-08-04,,level shift with no Yahoo event,0.9948,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-08-05,,level shift with no Yahoo event,0.9911,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-08-06,,level shift with no Yahoo event,0.9899,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-08-10,,level shift with no Yahoo event,0.9812,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-08-11,,level shift with no Yahoo event,0.9792,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-08-12,,level shift with no Yahoo event,0.9792,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-08-13,,level shift with no Yahoo event,0.9792,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-08-16,,level shift with no Yahoo event,0.9810,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-08-17,,level shift with no Yahoo event,0.9916,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-08-19,,level shift with no Yahoo event,1.0095,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-08-20,,level shift with no Yahoo event,1.0131,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-08-23,,level shift with no Yahoo event,1.0197,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-08-24,,level shift with no Yahoo event,1.0197,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-08-25,,level shift with no Yahoo event,1.0197,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-08-26,,level shift with no Yahoo event,1.0183,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-08-27,,level shift with no Yahoo event,1.0163,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-09-07,,level shift with no Yahoo event,0.9923,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-09-08,,level shift with no Yahoo event,0.9902,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-09-15,,level shift with no Yahoo event,0.9940,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-09-16,,level shift with no Yahoo event,0.9935,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-09-17,,level shift with no Yahoo event,0.9929,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-09-23,,level shift with no Yahoo event,0.9913,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-09-28,,level shift with no Yahoo event,0.9950,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-10-05,,level shift with no Yahoo event,1.0043,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-10-06,,level shift with no Yahoo event,1.0075,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-10-08,,level shift with no Yahoo event,1.0040,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-10-14,,level shift with no Yahoo event,1.0043,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-10-20,,level shift with no Yahoo event,0.9939,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-10-21,,level shift with no Yahoo event,0.9955,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-10-27,,level shift with no Yahoo event,1.0060,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-10-28,,level shift with no Yahoo event,1.0067,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-10-29,,level shift with no Yahoo event,1.0062,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-11-01,,level shift with no Yahoo event,1.0104,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-11-04,,level shift with no Yahoo event,1.0161,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-11-08,,level shift with no Yahoo event,1.0155,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-11-09,,level shift with no Yahoo event,1.0089,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-11-10,,level shift with no Yahoo event,1.0048,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-11-18,,level shift with no Yahoo event,0.9749,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-11-19,,level shift with no Yahoo event,0.9708,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-11-22,,level shift with no Yahoo event,0.9708,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-11-23,,level shift with no Yahoo event,0.9792,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-11-26,,level shift with no Yahoo event,0.9785,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-11-29,,level shift with no Yahoo event,0.9925,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-12-01,,level shift with no Yahoo event,1.0159,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-12-02,,level shift with no Yahoo event,1.0297,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-12-03,,level shift with no Yahoo event,1.0297,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-12-06,,level shift with no Yahoo event,1.0340,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-12-07,,level shift with no Yahoo event,1.0340,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-12-08,,level shift with no Yahoo event,1.0248,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-12-09,,level shift with no Yahoo event,1.0248,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-12-13,,level shift with no Yahoo event,1.0066,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-12-15,,level shift with no Yahoo event,0.9930,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-12-16,,level shift with no Yahoo event,0.9858,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-12-17,,level shift with no Yahoo event,0.9825,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-12-20,,level shift with no Yahoo event,0.9832,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-12-21,,level shift with no Yahoo event,0.9832,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-12-22,,level shift with no Yahoo event,0.9865,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-12-23,,level shift with no Yahoo event,0.9858,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-12-27,,level shift with no Yahoo event,0.9891,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-12-28,,level shift with no Yahoo event,0.9869,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-12-29,,level shift with no Yahoo event,0.9762,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2021-12-30,,level shift with no Yahoo event,0.9814,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-01-05,,level shift with no Yahoo event,0.9773,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-01-06,,level shift with no Yahoo event,0.9786,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-01-10,,level shift with no Yahoo event,0.9770,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-01-11,,level shift with no Yahoo event,0.9791,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-01-12,,level shift with no Yahoo event,0.9863,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-01-14,,level shift with no Yahoo event,0.9866,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-01-19,,level shift with no Yahoo event,1.0176,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-01-20,,level shift with no Yahoo event,1.0390,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-01-21,,level shift with no Yahoo event,1.0565,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-01-24,,level shift with no Yahoo event,1.0616,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-01-25,,level shift with no Yahoo event,1.0645,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-01-26,,level shift with no Yahoo event,1.0645,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-01-27,,level shift with no Yahoo event,1.0641,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-01-28,,level shift with no Yahoo event,1.0641,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-01-31,,level shift with no Yahoo event,1.0641,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-02-01,,level shift with no Yahoo event,1.0482,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-02-02,,level shift with no Yahoo event,1.0227,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-02-03,,level shift with no Yahoo event,1.0054,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-02-04,,level shift with no Yahoo event,0.9848,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-02-07,,level shift with no Yahoo event,0.9752,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-02-08,,level shift with no Yahoo event,0.9752,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-02-09,,level shift with no Yahoo event,0.9689,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-02-10,,level shift with no Yahoo event,0.9671,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-02-11,,level shift with no Yahoo event,0.9671,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-02-14,,level shift with no Yahoo event,0.9642,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-02-15,,level shift with no Yahoo event,0.9713,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-02-16,,level shift with no Yahoo event,0.9731,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-02-17,,level shift with no Yahoo event,0.9731,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-02-18,,level shift with no Yahoo event,0.9687,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-02-22,,level shift with no Yahoo event,0.9606,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-02-23,,level shift with no Yahoo event,0.9606,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-02-24,,level shift with no Yahoo event,0.9798,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-02-25,,level shift with no Yahoo event,0.9943,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-02-28,,level shift with no Yahoo event,0.9943,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-03-01,,level shift with no Yahoo event,1.0137,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-03-02,,level shift with no Yahoo event,1.0179,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-03-03,,level shift with no Yahoo event,1.0277,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-03-04,,level shift with no Yahoo event,1.0274,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-03-07,,level shift with no Yahoo event,1.0451,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-03-08,,level shift with no Yahoo event,1.0590,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-03-09,,level shift with no Yahoo event,1.0590,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-03-10,,level shift with no Yahoo event,1.0363,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-03-11,,level shift with no Yahoo event,1.0198,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-03-14,,level shift with no Yahoo event,1.0168,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-03-15,,level shift with no Yahoo event,0.9937,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-03-16,,level shift with no Yahoo event,0.9848,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-03-18,,level shift with no Yahoo event,0.9762,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-03-21,,level shift with no Yahoo event,0.9667,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-03-22,,level shift with no Yahoo event,0.9578,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-03-24,,level shift with no Yahoo event,0.9483,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-03-25,,level shift with no Yahoo event,0.9458,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-03-28,,level shift with no Yahoo event,0.9486,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-03-29,,level shift with no Yahoo event,0.9549,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-03-30,,level shift with no Yahoo event,0.9595,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-03-31,,level shift with no Yahoo event,0.9727,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-04-01,,level shift with no Yahoo event,0.9823,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-04-05,,level shift with no Yahoo event,1.0166,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-04-06,,level shift with no Yahoo event,1.0246,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-04-07,,level shift with no Yahoo event,1.0354,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-04-08,,level shift with no Yahoo event,1.0419,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-04-11,,level shift with no Yahoo event,1.0419,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-04-12,,level shift with no Yahoo event,1.0356,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-04-13,,level shift with no Yahoo event,1.0314,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-04-14,,level shift with no Yahoo event,1.0209,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-04-18,,level shift with no Yahoo event,1.0097,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-04-20,,level shift with no Yahoo event,0.9861,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-04-21,,level shift with no Yahoo event,0.9861,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-04-22,,level shift with no Yahoo event,0.9866,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-04-26,,level shift with no Yahoo event,0.9866,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-04-28,,level shift with no Yahoo event,0.9958,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-04-29,,level shift with no Yahoo event,0.9938,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-05-10,,level shift with no Yahoo event,1.0068,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-05-11,,level shift with no Yahoo event,1.0112,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-05-13,,level shift with no Yahoo event,1.0191,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-05-16,,level shift with no Yahoo event,1.0197,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-05-17,,level shift with no Yahoo event,1.0241,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-05-18,,level shift with no Yahoo event,1.0241,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-05-19,,level shift with no Yahoo event,1.0277,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-05-20,,level shift with no Yahoo event,1.0301,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-05-23,,level shift with no Yahoo event,1.0305,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-05-24,,level shift with no Yahoo event,1.0248,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-05-25,,level shift with no Yahoo event,1.0202,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-05-26,,level shift with no Yahoo event,1.0202,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-05-27,,level shift with no Yahoo event,1.0153,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-05-31,,level shift with no Yahoo event,1.0149,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-06-02,,level shift with no Yahoo event,1.0169,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-06-03,,level shift with no Yahoo event,1.0112,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-06-06,,level shift with no Yahoo event,1.0079,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-06-10,,level shift with no Yahoo event,1.0051,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-06-13,,level shift with no Yahoo event,1.0079,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-06-14,,level shift with no Yahoo event,1.0094,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-06-15,,level shift with no Yahoo event,1.0089,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-06-16,,level shift with no Yahoo event,1.0040,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-06-21,,level shift with no Yahoo event,1.0109,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-06-22,,level shift with no Yahoo event,1.0138,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-06-24,,level shift with no Yahoo event,1.0174,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-06-28,,level shift with no Yahoo event,1.0089,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-06-29,,level shift with no Yahoo event,1.0067,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-06-30,,level shift with no Yahoo event,1.0048,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-07-08,,level shift with no Yahoo event,1.0047,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-07-12,,level shift with no Yahoo event,1.0057,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-07-13,,level shift with no Yahoo event,1.0042,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-07-14,,level shift with no Yahoo event,1.0094,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-07-15,,level shift with no Yahoo event,1.0168,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-07-19,,level shift with no Yahoo event,1.0314,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-07-20,,level shift with no Yahoo event,1.0372,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-07-21,,level shift with no Yahoo event,1.0494,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-07-22,,level shift with no Yahoo event,1.0559,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-07-25,,level shift with no Yahoo event,1.0669,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-07-26,,level shift with no Yahoo event,1.0689,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-07-27,,level shift with no Yahoo event,1.0764,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-07-28,,level shift with no Yahoo event,1.0708,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-07-29,,level shift with no Yahoo event,1.0640,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-08-01,,level shift with no Yahoo event,1.0531,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-08-02,,level shift with no Yahoo event,1.0346,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-08-03,,level shift with no Yahoo event,0.9956,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-08-04,,level shift with no Yahoo event,0.9398,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-08-09,,level shift with no Yahoo event,0.9058,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-08-10,,level shift with no Yahoo event,0.8935,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-08-12,,level shift with no Yahoo event,0.8999,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-08-16,,level shift with no Yahoo event,0.9008,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-08-17,,level shift with no Yahoo event,0.9212,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-08-18,,level shift with no Yahoo event,0.9563,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-08-19,,level shift with no Yahoo event,0.9592,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-08-22,,level shift with no Yahoo event,0.9604,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-08-23,,level shift with no Yahoo event,0.9638,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-08-25,,level shift with no Yahoo event,0.9672,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-08-26,,level shift with no Yahoo event,0.9604,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-08-29,,level shift with no Yahoo event,0.9672,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-08-30,,level shift with no Yahoo event,0.9768,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-08-31,,level shift with no Yahoo event,0.9860,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-09-06,,level shift with no Yahoo event,1.0119,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-09-07,,level shift with no Yahoo event,1.0119,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-09-08,,level shift with no Yahoo event,1.0174,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-09-09,,level shift with no Yahoo event,1.0092,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-09-12,,level shift with no Yahoo event,1.0092,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-09-13,,level shift with no Yahoo event,1.0092,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-09-14,,level shift with no Yahoo event,1.0092,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-09-15,,level shift with no Yahoo event,1.0160,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-09-16,,level shift with no Yahoo event,1.0221,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-09-19,,level shift with no Yahoo event,1.0241,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-09-20,,level shift with no Yahoo event,1.0214,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-09-21,,level shift with no Yahoo event,1.0316,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-09-22,,level shift with no Yahoo event,1.0377,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-09-23,,level shift with no Yahoo event,1.0531,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-09-26,,level shift with no Yahoo event,1.0556,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-09-28,,level shift with no Yahoo event,1.0564,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-09-29,,level shift with no Yahoo event,1.0445,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-10-03,,level shift with no Yahoo event,1.0341,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-10-04,,level shift with no Yahoo event,1.0281,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-10-05,,level shift with no Yahoo event,1.0157,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-10-06,,level shift with no Yahoo event,1.0065,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-10-07,,level shift with no Yahoo event,0.9949,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-10-11,,level shift with no Yahoo event,0.9856,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-10-12,,level shift with no Yahoo event,0.9887,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-10-14,,level shift with no Yahoo event,0.9938,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-10-19,,level shift with no Yahoo event,1.0120,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-10-20,,level shift with no Yahoo event,1.0144,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-10-21,,level shift with no Yahoo event,1.0217,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-10-24,,level shift with no Yahoo event,1.0301,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-10-25,,level shift with no Yahoo event,1.0416,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-10-27,,level shift with no Yahoo event,1.0421,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-10-28,,level shift with no Yahoo event,1.0421,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-10-31,,level shift with no Yahoo event,1.0309,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-11-04,,level shift with no Yahoo event,0.9802,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-11-08,,level shift with no Yahoo event,0.9193,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-11-09,,level shift with no Yahoo event,0.9101,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-11-10,,level shift with no Yahoo event,0.9101,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-11-11,,level shift with no Yahoo event,0.9101,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-11-14,,level shift with no Yahoo event,0.9113,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-11-15,,level shift with no Yahoo event,0.9474,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-11-16,,level shift with no Yahoo event,0.9888,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-11-17,,level shift with no Yahoo event,0.9948,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-11-18,,level shift with no Yahoo event,1.0186,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-11-22,,level shift with no Yahoo event,1.0722,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-11-23,,level shift with no Yahoo event,1.0722,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-11-25,,level shift with no Yahoo event,1.0665,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-11-28,,level shift with no Yahoo event,1.0643,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-11-29,,level shift with no Yahoo event,1.0655,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-11-30,,level shift with no Yahoo event,1.0357,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-12-05,,level shift with no Yahoo event,0.9841,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-12-06,,level shift with no Yahoo event,0.9803,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-12-09,,level shift with no Yahoo event,0.9597,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-12-13,,level shift with no Yahoo event,0.9606,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-12-14,,level shift with no Yahoo event,0.9586,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-12-15,,level shift with no Yahoo event,0.9614,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-12-20,,level shift with no Yahoo event,0.9814,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-12-21,,level shift with no Yahoo event,0.9904,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-12-23,,level shift with no Yahoo event,1.0207,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-12-28,,level shift with no Yahoo event,1.0312,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2022-12-29,,level shift with no Yahoo event,1.0346,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-01-03,,level shift with no Yahoo event,1.0386,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-01-04,,level shift with no Yahoo event,1.0386,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-01-05,,level shift with no Yahoo event,1.0320,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-01-06,,level shift with no Yahoo event,1.0282,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-01-11,,level shift with no Yahoo event,1.0042,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-01-13,,level shift with no Yahoo event,1.0048,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-01-18,,level shift with no Yahoo event,0.9940,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-01-20,,level shift with no Yahoo event,1.0044,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-01-23,,level shift with no Yahoo event,1.0078,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-01-25,,level shift with no Yahoo event,1.0151,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-01-26,,level shift with no Yahoo event,1.0151,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-01-27,,level shift with no Yahoo event,1.0116,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-01-30,,level shift with no Yahoo event,1.0057,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-01-31,,level shift with no Yahoo event,1.0112,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-02-01,,level shift with no Yahoo event,1.0127,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-02-02,,level shift with no Yahoo event,1.0069,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-02-06,,level shift with no Yahoo event,0.9956,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-02-07,,level shift with no Yahoo event,0.9956,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-02-08,,level shift with no Yahoo event,0.9904,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-02-10,,level shift with no Yahoo event,0.9778,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-02-13,,level shift with no Yahoo event,0.9751,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-02-15,,level shift with no Yahoo event,0.9684,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-02-16,,level shift with no Yahoo event,0.9684,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-02-17,,level shift with no Yahoo event,0.9684,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-02-21,,level shift with no Yahoo event,0.9715,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-02-22,,level shift with no Yahoo event,0.9740,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-02-23,,level shift with no Yahoo event,0.9813,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-02-24,,level shift with no Yahoo event,0.9884,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-03-07,,level shift with no Yahoo event,0.9806,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-03-09,,level shift with no Yahoo event,0.9747,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-03-10,,level shift with no Yahoo event,0.9747,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-03-13,,level shift with no Yahoo event,0.9769,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-03-14,,level shift with no Yahoo event,0.9816,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-03-15,,level shift with no Yahoo event,0.9859,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-03-16,,level shift with no Yahoo event,0.9953,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-03-17,,level shift with no Yahoo event,1.0127,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-03-20,,level shift with no Yahoo event,1.0221,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-03-21,,level shift with no Yahoo event,1.0259,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-03-23,,level shift with no Yahoo event,1.0272,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-03-24,,level shift with no Yahoo event,1.0245,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-03-27,,level shift with no Yahoo event,1.0222,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-03-28,,level shift with no Yahoo event,1.0176,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-03-29,,level shift with no Yahoo event,1.0132,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-03-30,,level shift with no Yahoo event,1.0080,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-03-31,,level shift with no Yahoo event,1.0050,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-04-10,,level shift with no Yahoo event,1.0079,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-04-11,,level shift with no Yahoo event,1.0116,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-04-12,,level shift with no Yahoo event,1.0125,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-04-13,,level shift with no Yahoo event,1.0125,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-04-14,,level shift with no Yahoo event,1.0141,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-04-17,,level shift with no Yahoo event,1.0129,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-04-18,,level shift with no Yahoo event,1.0123,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-04-25,,level shift with no Yahoo event,0.9958,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-04-26,,level shift with no Yahoo event,0.9937,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-04-27,,level shift with no Yahoo event,0.9937,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-05-01,,level shift with no Yahoo event,0.9905,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-05-02,,level shift with no Yahoo event,0.9911,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-05-03,,level shift with no Yahoo event,0.9922,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-05-04,,level shift with no Yahoo event,0.9945,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-05-05,,level shift with no Yahoo event,0.9957,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-05-08,,level shift with no Yahoo event,0.9952,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-05-16,,level shift with no Yahoo event,0.9935,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-05-17,,level shift with no Yahoo event,0.9896,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-05-18,,level shift with no Yahoo event,0.9782,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-05-23,,level shift with no Yahoo event,0.9739,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-05-24,,level shift with no Yahoo event,0.9761,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-05-26,,level shift with no Yahoo event,0.9769,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-05-30,,level shift with no Yahoo event,0.9774,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-05-31,,level shift with no Yahoo event,0.9850,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-06-01,,level shift with no Yahoo event,0.9953,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-06-02,,level shift with no Yahoo event,1.0107,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-06-05,,level shift with no Yahoo event,1.0112,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-06-07,,level shift with no Yahoo event,1.0179,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-06-08,,level shift with no Yahoo event,1.0186,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-06-09,,level shift with no Yahoo event,1.0178,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-06-12,,level shift with no Yahoo event,1.0178,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-06-13,,level shift with no Yahoo event,1.0178,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-06-14,,level shift with no Yahoo event,1.0156,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-06-15,,level shift with no Yahoo event,1.0080,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-06-26,,level shift with no Yahoo event,0.9902,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-06-27,,level shift with no Yahoo event,0.9925,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-06-28,,level shift with no Yahoo event,0.9913,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-06-29,,level shift with no Yahoo event,0.9902,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-06-30,,level shift with no Yahoo event,0.9912,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-07-05,,level shift with no Yahoo event,0.9851,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-07-06,,level shift with no Yahoo event,0.9851,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-07-18,,level shift with no Yahoo event,1.0103,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-07-20,,level shift with no Yahoo event,1.0127,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-07-21,,level shift with no Yahoo event,1.0059,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-08-08,,level shift with no Yahoo event,0.9945,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-08-09,,level shift with no Yahoo event,0.9960,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-08-21,,level shift with no Yahoo event,1.0047,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-08-22,,level shift with no Yahoo event,1.0053,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-08-29,,level shift with no Yahoo event,0.9906,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-08-30,,level shift with no Yahoo event,0.9904,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-08-31,,level shift with no Yahoo event,0.9893,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-09-01,,level shift with no Yahoo event,0.9877,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-09-05,,level shift with no Yahoo event,0.9813,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-09-06,,level shift with no Yahoo event,0.9826,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-09-08,,level shift with no Yahoo event,0.9912,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-09-11,,level shift with no Yahoo event,0.9935,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-09-13,,level shift with no Yahoo event,1.0040,our close / Yahoo close changes level here
+CRH,01 Equities & indices,2023-09-20,,level shift with no Yahoo event,1.0061,our close / Yahoo close changes level here
+CRWD,01 Equities & indices,2026-07-02,4,split,1.0000,our close IS adjusted for it
+CSGP,01 Equities & indices,2021-06-28,10,split,1.0000,our close IS adjusted for it
+CSX,01 Equities & indices,2021-06-29,3,split,1.0000,our close IS adjusted for it
+CTAS,01 Equities & indices,2024-09-12,4,split,1.0000,our close IS adjusted for it
+CVNA,01 Equities & indices,2026-05-08,5,split,1.0000,our close IS adjusted for it
+DD,01 Equities & indices,2019-04-02,1.487,spin-off or other adjustment,0.9979,unclear
+DD,01 Equities & indices,2019-06-03,0.4725,spin-off or other adjustment,1.4175,unclear
+DD,01 Equities & indices,2025-11-03,2.39,spin-off or other adjustment,0.9861,unclear
+DD,01 Equities & indices,2026-06-24,0.333333,split,1.0000,our close IS adjusted for it
+DECK,01 Equities & indices,2024-09-17,6,split,1.0000,our close IS adjusted for it
+DELL,01 Equities & indices,2018-12-28,1.806,spin-off or other adjustment,0.9461,unclear
+DELL,01 Equities & indices,2021-11-02,1.973,spin-off or other adjustment,1.0025,unclear
+DHR,01 Equities & indices,2023-10-02,1.128,spin-off or other adjustment,0.9958,unclear
+DOV,01 Equities & indices,2018-05-09,1.238,spin-off or other adjustment,1.0037,unclear
+DTE,01 Equities & indices,2021-07-01,1.175,spin-off or other adjustment,1.0091,unclear
+DXCM,01 Equities & indices,2022-06-13,4,split,1.0000,our close IS adjusted for it
+ECHO,01 Equities & indices,2019-09-11,1.234,spin-off or other adjustment,1.2340,our close is NOT adjusted for it
+EQT,01 Equities & indices,2018-11-13,1.837,spin-off or other adjustment,1.0018,our close IS adjusted for it
+ETR,01 Equities & indices,2024-12-13,2,split,1.0000,our close IS adjusted for it
+EW,01 Equities & indices,2020-06-01,3,split,1.0000,our close IS adjusted for it
+EXC,01 Equities & indices,2022-02-02,1.402,spin-off or other adjustment,0.9954,unclear
+FAST,01 Equities & indices,2019-05-23,2,split,1.0000,our close IS adjusted for it
+FAST,01 Equities & indices,2025-05-22,2,split,1.0000,our close IS adjusted for it
+FDX,01 Equities & indices,2026-06-01,1.241,spin-off or other adjustment,0.9796,unclear
+FERG,01 Equities & indices,2018-06-11,0.947,spin-off or other adjustment,,cannot tell (too few days around the event)
+FISV,01 Equities & indices,2018-03-20,2,split,1.0000,our close IS adjusted for it
+FLEX,01 Equities & indices,2024-01-03,1.327,spin-off or other adjustment,0.9653,unclear
+FSPHX,02 ETFs & mutual funds,2018-08-10,10,split,1.0000,our close IS adjusted for it
+FSPTX,02 ETFs & mutual funds,2018-08-10,10,split,1.0000,our close IS adjusted for it
+FTNT,01 Equities & indices,2022-06-23,5,split,1.0000,our close IS adjusted for it
+FTV,01 Equities & indices,2020-10-09,1.195,spin-off or other adjustment,1.0227,unclear
+FTV,01 Equities & indices,2025-06-30,1.327,spin-off or other adjustment,0.9647,unclear
+GE,01 Equities & indices,2019-02-26,1.04,spin-off or other adjustment,1.0366,our close is NOT adjusted for it
+GE,01 Equities & indices,2021-08-02,0.125,split,1.0000,our close IS adjusted for it
+GE,01 Equities & indices,2023-01-04,1.281,spin-off or other adjustment,1.0312,unclear
+GE,01 Equities & indices,2024-04-02,1.253,spin-off or other adjustment,1.0041,unclear
+GLDM,06 Gold & commodities,2022-02-23,0.5,split,1.0000,our close IS adjusted for it
+GOOG,01 Equities & indices,2022-07-18,20,split,1.0000,our close IS adjusted for it
+GOOGL,01 Equities & indices,2022-07-18,20,split,1.0000,our close IS adjusted for it
+HDV,02 ETFs & mutual funds,2026-04-29,5,split,1.0000,our close IS adjusted for it
+HLT,01 Equities & indices,2017-01-04,0.487329,spin-off or other adjustment,,cannot tell (too few days around the event)
+HON,01 Equities & indices,2018-10-01,1.011,spin-off or other adjustment,1.0235,unclear
+HON,01 Equities & indices,2018-10-29,1.032,spin-off or other adjustment,1.0310,our close is NOT adjusted for it
+HON,01 Equities & indices,2025-10-30,1.061,spin-off or other adjustment,1.0057,unclear
+HON,01 Equities & indices,2026-06-29,0.9535,spin-off or other adjustment,1.9070,unclear
+HPE,01 Equities & indices,2017-04-03,1.3348,spin-off or other adjustment,1.0138,unclear
+HPE,01 Equities & indices,2017-09-01,1.289,spin-off or other adjustment,1.0085,unclear
+HSIC,01 Equities & indices,2017-09-15,2,split,1.0000,our close IS adjusted for it
+HSIC,01 Equities & indices,2019-02-08,1.275,spin-off or other adjustment,0.9891,unclear
+HWM,01 Equities & indices,2020-02-05,,level shift with no Yahoo event,1.0066,our close / Yahoo close changes level here
+HWM,01 Equities & indices,2020-04-01,,level shift with no Yahoo event,1.3040,our close / Yahoo close changes level here
+IAU,06 Gold & commodities,2021-05-24,0.5,split,1.0000,our close IS adjusted for it
+IBKR,01 Equities & indices,2025-06-18,4,split,1.0000,our close IS adjusted for it
+IBKR,01 Equities & indices,2018-10-08,,level shift with no Yahoo event,0.9546,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-10-09,,level shift with no Yahoo event,0.9398,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-10-10,,level shift with no Yahoo event,0.9236,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-10-11,,level shift with no Yahoo event,0.9143,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-10-12,,level shift with no Yahoo event,0.9143,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-10-15,,level shift with no Yahoo event,0.9076,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-10-16,,level shift with no Yahoo event,0.8975,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-10-17,,level shift with no Yahoo event,0.8974,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-10-18,,level shift with no Yahoo event,0.9097,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-10-22,,level shift with no Yahoo event,0.9263,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-10-23,,level shift with no Yahoo event,0.9409,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-10-24,,level shift with no Yahoo event,0.9574,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-10-25,,level shift with no Yahoo event,0.9917,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-10-26,,level shift with no Yahoo event,1.0427,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-10-29,,level shift with no Yahoo event,1.0835,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-10-30,,level shift with no Yahoo event,1.0986,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-10-31,,level shift with no Yahoo event,1.1148,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-11-01,,level shift with no Yahoo event,1.1164,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-11-02,,level shift with no Yahoo event,1.1164,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-11-05,,level shift with no Yahoo event,1.1138,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-11-06,,level shift with no Yahoo event,1.1106,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-11-07,,level shift with no Yahoo event,1.1002,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-11-08,,level shift with no Yahoo event,1.0707,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-11-09,,level shift with no Yahoo event,1.0163,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-11-12,,level shift with no Yahoo event,0.9824,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-11-13,,level shift with no Yahoo event,0.9757,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-11-14,,level shift with no Yahoo event,0.9702,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-11-15,,level shift with no Yahoo event,0.9702,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-11-16,,level shift with no Yahoo event,0.9702,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-11-19,,level shift with no Yahoo event,0.9724,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-11-20,,level shift with no Yahoo event,0.9952,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-11-21,,level shift with no Yahoo event,1.0309,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-11-26,,level shift with no Yahoo event,1.0351,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-11-27,,level shift with no Yahoo event,1.0400,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-11-28,,level shift with no Yahoo event,1.0471,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-11-29,,level shift with no Yahoo event,1.0185,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-11-30,,level shift with no Yahoo event,0.9906,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-12-03,,level shift with no Yahoo event,0.9906,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-12-04,,level shift with no Yahoo event,0.9906,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-12-06,,level shift with no Yahoo event,0.9707,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-12-07,,level shift with no Yahoo event,0.9460,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-12-10,,level shift with no Yahoo event,0.9411,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-12-12,,level shift with no Yahoo event,0.9468,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-12-13,,level shift with no Yahoo event,0.9465,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-12-17,,level shift with no Yahoo event,1.0132,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-12-18,,level shift with no Yahoo event,1.0132,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-12-19,,level shift with no Yahoo event,1.0059,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-12-24,,level shift with no Yahoo event,1.0060,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-12-26,,level shift with no Yahoo event,1.0070,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-12-27,,level shift with no Yahoo event,0.9936,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-12-28,,level shift with no Yahoo event,0.9912,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2018-12-31,,level shift with no Yahoo event,0.9858,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-01-02,,level shift with no Yahoo event,0.9750,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-01-03,,level shift with no Yahoo event,0.9739,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-01-04,,level shift with no Yahoo event,0.9810,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-01-07,,level shift with no Yahoo event,0.9810,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-01-09,,level shift with no Yahoo event,0.9795,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-01-10,,level shift with no Yahoo event,0.9795,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-01-11,,level shift with no Yahoo event,0.9809,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-01-14,,level shift with no Yahoo event,0.9813,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-01-15,,level shift with no Yahoo event,0.9796,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-01-16,,level shift with no Yahoo event,0.9728,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-01-17,,level shift with no Yahoo event,0.9697,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-01-18,,level shift with no Yahoo event,0.9667,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-01-22,,level shift with no Yahoo event,0.9645,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-01-23,,level shift with no Yahoo event,0.9681,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-01-24,,level shift with no Yahoo event,0.9731,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-01-25,,level shift with no Yahoo event,0.9731,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-01-28,,level shift with no Yahoo event,0.9770,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-01-29,,level shift with no Yahoo event,0.9823,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-01-30,,level shift with no Yahoo event,0.9843,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-01-31,,level shift with no Yahoo event,0.9956,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-02-01,,level shift with no Yahoo event,1.0054,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-02-04,,level shift with no Yahoo event,1.0113,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-02-05,,level shift with no Yahoo event,1.0176,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-02-06,,level shift with no Yahoo event,1.0344,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-02-07,,level shift with no Yahoo event,1.0470,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-02-08,,level shift with no Yahoo event,1.0507,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-02-11,,level shift with no Yahoo event,1.0666,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-02-12,,level shift with no Yahoo event,1.0774,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-02-13,,level shift with no Yahoo event,1.0883,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-02-15,,level shift with no Yahoo event,1.0908,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-02-19,,level shift with no Yahoo event,1.0880,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-02-21,,level shift with no Yahoo event,1.0661,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-02-22,,level shift with no Yahoo event,1.0481,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-02-25,,level shift with no Yahoo event,1.0342,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-02-26,,level shift with no Yahoo event,1.0064,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-02-27,,level shift with no Yahoo event,0.9889,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-02-28,,level shift with no Yahoo event,0.9785,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-03-01,,level shift with no Yahoo event,0.9728,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-03-04,,level shift with no Yahoo event,0.9700,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-03-05,,level shift with no Yahoo event,0.9700,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-03-08,,level shift with no Yahoo event,0.9746,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-03-11,,level shift with no Yahoo event,0.9842,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-03-14,,level shift with no Yahoo event,0.9695,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-03-18,,level shift with no Yahoo event,0.9593,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-03-19,,level shift with no Yahoo event,0.9593,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-03-20,,level shift with no Yahoo event,0.9573,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-03-21,,level shift with no Yahoo event,0.9573,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-03-22,,level shift with no Yahoo event,0.9605,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-03-25,,level shift with no Yahoo event,0.9685,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-03-26,,level shift with no Yahoo event,0.9849,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-03-28,,level shift with no Yahoo event,1.0246,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-04-01,,level shift with no Yahoo event,1.0391,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-04-02,,level shift with no Yahoo event,1.0391,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-04-03,,level shift with no Yahoo event,1.0391,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-04-04,,level shift with no Yahoo event,1.0413,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-04-09,,level shift with no Yahoo event,1.0212,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-04-10,,level shift with no Yahoo event,1.0154,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-04-12,,level shift with no Yahoo event,1.0187,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-04-15,,level shift with no Yahoo event,1.0174,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-04-16,,level shift with no Yahoo event,1.0174,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-04-17,,level shift with no Yahoo event,1.0174,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-04-18,,level shift with no Yahoo event,1.0177,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-04-24,,level shift with no Yahoo event,1.0124,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-04-25,,level shift with no Yahoo event,1.0229,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-04-26,,level shift with no Yahoo event,1.0260,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-04-29,,level shift with no Yahoo event,1.0297,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-04-30,,level shift with no Yahoo event,1.0274,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-05-01,,level shift with no Yahoo event,1.0274,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-05-02,,level shift with no Yahoo event,1.0274,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-05-03,,level shift with no Yahoo event,1.0250,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-05-06,,level shift with no Yahoo event,1.0200,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-05-07,,level shift with no Yahoo event,1.0138,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-05-08,,level shift with no Yahoo event,1.0067,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-05-09,,level shift with no Yahoo event,0.9904,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-05-10,,level shift with no Yahoo event,0.9751,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-05-13,,level shift with no Yahoo event,0.9650,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-05-14,,level shift with no Yahoo event,0.9626,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-05-15,,level shift with no Yahoo event,0.9612,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-05-16,,level shift with no Yahoo event,0.9602,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-05-17,,level shift with no Yahoo event,0.9559,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-05-20,,level shift with no Yahoo event,0.9534,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-05-23,,level shift with no Yahoo event,0.9555,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-05-24,,level shift with no Yahoo event,0.9644,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-05-28,,level shift with no Yahoo event,0.9710,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-05-29,,level shift with no Yahoo event,0.9734,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-06-03,,level shift with no Yahoo event,1.0130,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-06-04,,level shift with no Yahoo event,1.0237,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-06-06,,level shift with no Yahoo event,1.0378,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-06-07,,level shift with no Yahoo event,1.0391,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-06-12,,level shift with no Yahoo event,1.0384,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-06-13,,level shift with no Yahoo event,1.0313,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-06-14,,level shift with no Yahoo event,1.0047,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-06-17,,level shift with no Yahoo event,0.9887,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-06-18,,level shift with no Yahoo event,0.9815,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-06-19,,level shift with no Yahoo event,0.9742,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-06-21,,level shift with no Yahoo event,0.9725,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-06-24,,level shift with no Yahoo event,0.9693,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-06-25,,level shift with no Yahoo event,0.9770,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-06-26,,level shift with no Yahoo event,0.9770,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-06-27,,level shift with no Yahoo event,0.9770,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-06-28,,level shift with no Yahoo event,0.9878,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-07-01,,level shift with no Yahoo event,0.9849,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-07-02,,level shift with no Yahoo event,0.9890,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-07-03,,level shift with no Yahoo event,0.9927,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-07-05,,level shift with no Yahoo event,0.9861,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-07-08,,level shift with no Yahoo event,0.9718,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-07-09,,level shift with no Yahoo event,0.9571,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-07-10,,level shift with no Yahoo event,0.9408,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-07-11,,level shift with no Yahoo event,0.9378,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-07-12,,level shift with no Yahoo event,0.9378,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-07-15,,level shift with no Yahoo event,0.9385,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-07-16,,level shift with no Yahoo event,0.9455,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-07-17,,level shift with no Yahoo event,0.9458,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-07-18,,level shift with no Yahoo event,0.9495,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-07-19,,level shift with no Yahoo event,0.9593,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-07-22,,level shift with no Yahoo event,0.9737,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-07-23,,level shift with no Yahoo event,0.9919,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-07-25,,level shift with no Yahoo event,1.0049,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-07-26,,level shift with no Yahoo event,1.0049,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-07-29,,level shift with no Yahoo event,0.9891,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-07-30,,level shift with no Yahoo event,0.9753,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-07-31,,level shift with no Yahoo event,0.9712,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-08-01,,level shift with no Yahoo event,0.9628,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-08-02,,level shift with no Yahoo event,0.9510,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-08-05,,level shift with no Yahoo event,0.9383,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-08-07,,level shift with no Yahoo event,0.9295,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-08-08,,level shift with no Yahoo event,0.9295,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-08-09,,level shift with no Yahoo event,0.9278,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-08-12,,level shift with no Yahoo event,0.9403,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-08-13,,level shift with no Yahoo event,0.9535,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-08-14,,level shift with no Yahoo event,0.9475,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-08-16,,level shift with no Yahoo event,0.9687,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-08-19,,level shift with no Yahoo event,0.9815,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-08-20,,level shift with no Yahoo event,0.9815,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-08-26,,level shift with no Yahoo event,1.0151,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-08-27,,level shift with no Yahoo event,1.0163,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-08-28,,level shift with no Yahoo event,1.0370,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-08-29,,level shift with no Yahoo event,1.0550,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-08-30,,level shift with no Yahoo event,1.0577,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-09-05,,level shift with no Yahoo event,1.1038,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-09-06,,level shift with no Yahoo event,1.1125,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-09-10,,level shift with no Yahoo event,1.0954,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-09-11,,level shift with no Yahoo event,1.0941,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-09-12,,level shift with no Yahoo event,1.0836,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-09-13,,level shift with no Yahoo event,1.0651,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-09-16,,level shift with no Yahoo event,1.0590,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-09-18,,level shift with no Yahoo event,1.0305,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-09-24,,level shift with no Yahoo event,0.9844,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-09-26,,level shift with no Yahoo event,1.0132,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-09-27,,level shift with no Yahoo event,1.0354,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-09-30,,level shift with no Yahoo event,1.0554,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-10-01,,level shift with no Yahoo event,1.0751,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-10-02,,level shift with no Yahoo event,1.0780,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-10-03,,level shift with no Yahoo event,1.0780,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-10-04,,level shift with no Yahoo event,1.0806,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-10-07,,level shift with no Yahoo event,1.0949,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-10-08,,level shift with no Yahoo event,1.0949,our close / Yahoo close changes level here
+IBKR,01 Equities & indices,2019-10-09,,level shift with no Yahoo event,1.0806,our close / Yahoo close changes level here
+IBM,01 Equities & indices,2021-11-04,1.046,spin-off or other adjustment,1.0124,unclear
+ICF,08 Real estate (listed REIT / fund),2020-12-07,2,split,1.0000,our close IS adjusted for it
+IDU,02 ETFs & mutual funds,2020-12-07,2,split,1.0000,our close IS adjusted for it
+IJH,02 ETFs & mutual funds,2024-02-22,5,split,1.0000,our close IS adjusted for it
+IJJ,02 ETFs & mutual funds,2020-10-19,2,split,1.0000,our close IS adjusted for it
+IJK,02 ETFs & mutual funds,2020-10-19,4,split,1.0000,our close IS adjusted for it
+IJR,02 ETFs & mutual funds,2017-01-19,2,split,1.0000,our close IS adjusted for it
+IJS,02 ETFs & mutual funds,2020-10-19,2,split,1.0000,our close IS adjusted for it
+IJT,02 ETFs & mutual funds,2020-10-19,2,split,1.0000,our close IS adjusted for it
+ILMN,01 Equities & indices,2024-06-25,1.028,spin-off or other adjustment,1.0093,unclear
+IMCG,02 ETFs & mutual funds,2021-04-19,6,split,1.0000,our close IS adjusted for it
+IMCV,02 ETFs & mutual funds,2021-04-19,3,split,1.0000,our close IS adjusted for it
+IP,01 Equities & indices,2021-10-01,1.056,spin-off or other adjustment,1.0065,unclear
+ISRG,01 Equities & indices,2017-10-06,3,split,1.0000,our close IS adjusted for it
+ISRG,01 Equities & indices,2021-10-05,3,split,1.0000,our close IS adjusted for it
+IVW,02 ETFs & mutual funds,2020-10-19,4,split,1.0000,our close IS adjusted for it
+IWF,02 ETFs & mutual funds,2026-04-29,4,split,1.0000,our close IS adjusted for it
+IWP,02 ETFs & mutual funds,2020-12-07,2,split,1.0000,our close IS adjusted for it
+IWR,02 ETFs & mutual funds,2018-10-26,4,split,1.0000,our close IS adjusted for it
+IYC,02 ETFs & mutual funds,2020-12-07,4,split,1.0000,our close IS adjusted for it
+IYF,02 ETFs & mutual funds,2020-12-07,2,split,1.0000,our close IS adjusted for it
+IYH,02 ETFs & mutual funds,2024-03-07,5,split,1.0000,our close IS adjusted for it
+IYJ,02 ETFs & mutual funds,2020-12-07,2,split,1.0000,our close IS adjusted for it
+IYK,02 ETFs & mutual funds,2024-03-07,3,split,1.0000,our close IS adjusted for it
+IYW,02 ETFs & mutual funds,2020-12-07,4,split,1.0000,our close IS adjusted for it
+J,01 Equities & indices,2024-09-30,1.197,spin-off or other adjustment,1.0096,unclear
+J,01 Equities & indices,2025-05-16,1.01,spin-off or other adjustment,1.0066,our close is NOT adjusted for it
+KLAC,01 Equities & indices,2026-06-12,10,split,1.0000,our close IS adjusted for it
+LEN,01 Equities & indices,2017-11-09,1.017,spin-off or other adjustment,1.0170,our close is NOT adjusted for it
+LEN,01 Equities & indices,2025-01-21,1.033,spin-off or other adjustment,0.9926,unclear
+LH,01 Equities & indices,2023-07-03,1.164,spin-off or other adjustment,0.9943,unclear
+LRCX,01 Equities & indices,2024-10-03,10,split,1.0000,our close IS adjusted for it
+MCHP,01 Equities & indices,2021-10-13,2,split,1.0000,our close IS adjusted for it
+MDYG,02 ETFs & mutual funds,2018-06-13,3,split,1.0000,our close IS adjusted for it
+MDYV,02 ETFs & mutual funds,2018-06-13,2,split,1.0000,our close IS adjusted for it
+MET,01 Equities & indices,2017-08-07,1.122,spin-off or other adjustment,1.0024,unclear
+MKC,01 Equities & indices,2020-12-01,2,split,1.0000,our close IS adjusted for it
+MMM,01 Equities & indices,2024-04-01,1.196,spin-off or other adjustment,1.0266,unclear
+MNST,01 Equities & indices,2016-11-10,3,split,,cannot tell (too few days around the event)
+MNST,01 Equities & indices,2023-03-28,2,split,1.0000,our close IS adjusted for it
+MNST,01 Equities & indices,2026-08-11,2,split,1.0000,our close IS adjusted for it
+MRK,01 Equities & indices,2021-06-03,1.048,spin-off or other adjustment,1.0114,unclear
+MSTR,01 Equities & indices,2024-08-08,10,split,1.0000,our close IS adjusted for it
+MTUM,02 ETFs & mutual funds,2026-11-05,4,split,,cannot tell (too few days around the event)
+NDAQ,01 Equities & indices,2022-08-29,3,split,1.0000,our close IS adjusted for it
+NEE,01 Equities & indices,2020-10-27,4,split,1.0000,our close IS adjusted for it
+NFLX,01 Equities & indices,2025-11-17,10,split,1.0000,our close IS adjusted for it
+NOBL,02 ETFs & mutual funds,2026-05-28,2,split,1.0000,our close IS adjusted for it
+NOW,01 Equities & indices,2025-12-18,5,split,1.0000,our close IS adjusted for it
+NVDA,01 Equities & indices,2021-07-20,4,split,1.0000,our close IS adjusted for it
+NVDA,01 Equities & indices,2024-06-10,10,split,1.0000,our close IS adjusted for it
+O,08 Real estate (listed REIT / fund),2021-11-15,1.032,spin-off or other adjustment,1.0126,unclear
+ODFL,01 Equities & indices,2020-03-25,1.5,spin-off or other adjustment,1.0000,our close IS adjusted for it
+ODFL,01 Equities & indices,2024-03-28,2,split,1.0000,our close IS adjusted for it
+ONEQ,02 ETFs & mutual funds,2021-04-08,10,split,1.0000,our close IS adjusted for it
+ORLY,01 Equities & indices,2025-06-10,15,split,1.0000,our close IS adjusted for it
+PANW,01 Equities & indices,2022-09-14,3,split,1.0000,our close IS adjusted for it
+PANW,01 Equities & indices,2024-12-16,2,split,1.0000,our close IS adjusted for it
+PCAR,01 Equities & indices,2023-02-08,1.5,spin-off or other adjustment,1.0000,our close IS adjusted for it
+PFE,01 Equities & indices,2020-11-17,1.054,spin-off or other adjustment,1.0303,unclear
+PNR,01 Equities & indices,2018-05-01,1.489,spin-off or other adjustment,1.0008,our close IS adjusted for it
+QQQE,02 ETFs & mutual funds,2017-05-01,2,split,1.0000,our close IS adjusted for it
+QUAL,02 ETFs & mutual funds,2026-11-05,4,split,,cannot tell (too few days around the event)
+RJF,01 Equities & indices,2021-09-22,1.5,spin-off or other adjustment,1.0000,our close IS adjusted for it
+ROL,01 Equities & indices,2018-12-11,1.5,spin-off or other adjustment,1.0000,our close IS adjusted for it
+ROL,01 Equities & indices,2020-12-11,1.5,spin-off or other adjustment,1.0000,our close IS adjusted for it
+RTX,01 Equities & indices,2020-04-03,1.589,spin-off or other adjustment,0.9422,unclear
+SCHA,02 ETFs & mutual funds,2022-03-11,2,split,1.0000,our close IS adjusted for it
+SCHA,02 ETFs & mutual funds,2024-10-11,2,split,1.0000,our close IS adjusted for it
+SCHB,02 ETFs & mutual funds,2022-03-11,2,split,1.0000,our close IS adjusted for it
+SCHB,02 ETFs & mutual funds,2024-10-11,3,split,1.0000,our close IS adjusted for it
+SCHD,02 ETFs & mutual funds,2024-10-11,3,split,1.0000,our close IS adjusted for it
+SCHG,02 ETFs & mutual funds,2022-03-11,2,split,1.0000,our close IS adjusted for it
+SCHG,02 ETFs & mutual funds,2024-10-11,4,split,1.0000,our close IS adjusted for it
+SCHH,08 Real estate (listed REIT / fund),2022-03-11,2,split,1.0000,our close IS adjusted for it
+SCHM,02 ETFs & mutual funds,2024-10-11,3,split,1.0000,our close IS adjusted for it
+SCHP,04 TIPS,2024-10-11,2,split,1.0000,our close IS adjusted for it
+SCHV,02 ETFs & mutual funds,2024-10-11,3,split,1.0000,our close IS adjusted for it
+SCHX,02 ETFs & mutual funds,2022-03-11,2,split,1.0000,our close IS adjusted for it
+SCHX,02 ETFs & mutual funds,2024-10-11,3,split,1.0000,our close IS adjusted for it
+SGOL,06 Gold & commodities,2019-11-04,10,split,1.0000,our close IS adjusted for it
+SHOP,01 Equities & indices,2022-06-29,10,split,1.0000,our close IS adjusted for it
+SHW,01 Equities & indices,2021-04-01,3,split,1.0000,our close IS adjusted for it
+SKYD,01 Equities & indices,2026-10-14,,level shift with no Yahoo event,0.8198,our close / Yahoo close changes level here
+SLYG,02 ETFs & mutual funds,2018-06-13,4,split,1.0000,our close IS adjusted for it
+SLYV,02 ETFs & mutual funds,2018-06-13,2,split,1.0000,our close IS adjusted for it
+SMCI,01 Equities & indices,2024-10-01,10,split,1.0000,our close IS adjusted for it
+SMH,02 ETFs & mutual funds,2023-05-05,2,split,1.0000,our close IS adjusted for it
+SOXX,02 ETFs & mutual funds,2024-03-07,3,split,1.0000,our close IS adjusted for it
+SOXX,02 ETFs & mutual funds,2026-11-05,3,split,,cannot tell (too few days around the event)
+SPGI,01 Equities & indices,2026-07-01,1.057,spin-off or other adjustment,1.0371,unclear
+SPMD,02 ETFs & mutual funds,2017-10-16,3,split,1.0000,our close IS adjusted for it
+SPSM,02 ETFs & mutual funds,2017-10-16,3,split,1.0000,our close IS adjusted for it
+SPTM,02 ETFs & mutual funds,2017-10-16,6,split,1.0000,our close IS adjusted for it
+SPYG,02 ETFs & mutual funds,2017-10-16,4,split,1.0000,our close IS adjusted for it
+SPYM,02 ETFs & mutual funds,2017-10-16,4,split,1.0000,our close IS adjusted for it
+SPYV,02 ETFs & mutual funds,2017-10-16,4,split,1.0000,our close IS adjusted for it
+SRE,01 Equities & indices,2023-08-22,2,split,1.0000,our close IS adjusted for it
+SWLVX,02 ETFs & mutual funds,2025-08-15,4,split,1.0000,our close IS adjusted for it
+SWMCX,02 ETFs & mutual funds,2025-08-15,5,split,1.0000,our close IS adjusted for it
+SWPPX,02 ETFs & mutual funds,2025-08-15,6,split,1.0000,our close IS adjusted for it
+T,01 Equities & indices,2022-04-11,1.324,spin-off or other adjustment,1.0361,unclear
+TECH,01 Equities & indices,2022-11-30,4,split,1.0000,our close IS adjusted for it
+TJX,01 Equities & indices,2018-11-07,2,split,1.0000,our close IS adjusted for it
+TPL,01 Equities & indices,2024-03-27,3,split,1.0000,our close IS adjusted for it
+TPL,01 Equities & indices,2025-12-23,3,split,1.0000,our close IS adjusted for it
+TRI,01 Equities & indices,2023-06-23,0.963,spin-off or other adjustment,,cannot tell (too few days around the event)
+TRI,01 Equities & indices,2026-05-04,,level shift with no Yahoo event,1.0157,our close / Yahoo close changes level here
+TSCO,01 Equities & indices,2024-12-20,5,split,1.0000,our close IS adjusted for it
+TSLA,01 Equities & indices,2020-08-31,5,split,1.0000,our close IS adjusted for it
+TSLA,01 Equities & indices,2022-08-25,3,split,1.0000,our close IS adjusted for it
+TT,01 Equities & indices,2020-03-02,1.289,spin-off or other adjustment,1.0049,unclear
+VGT,02 ETFs & mutual funds,2026-04-21,8,split,1.0000,our close IS adjusted for it
+VIOG,02 ETFs & mutual funds,2023-03-14,2,split,1.0000,our close IS adjusted for it
+VIOO,02 ETFs & mutual funds,2023-03-14,2,split,1.0000,our close IS adjusted for it
+VIOV,02 ETFs & mutual funds,2023-03-14,2,split,1.0000,our close IS adjusted for it
+VO,02 ETFs & mutual funds,2026-04-21,4,split,1.0000,our close IS adjusted for it
+VONG,02 ETFs & mutual funds,2021-04-20,4,split,1.0000,our close IS adjusted for it
+VONV,02 ETFs & mutual funds,2021-04-20,2,split,1.0000,our close IS adjusted for it
+VOOG,02 ETFs & mutual funds,2026-04-21,6,split,1.0000,our close IS adjusted for it
+VTWO,02 ETFs & mutual funds,2021-04-20,2,split,1.0000,our close IS adjusted for it
+VUG,02 ETFs & mutual funds,2026-04-21,6,split,1.0000,our close IS adjusted for it
+WDC,01 Equities & indices,2025-02-24,1.323,spin-off or other adjustment,1.0131,unclear
+WMT,01 Equities & indices,2024-02-26,3,split,1.0000,our close IS adjusted for it
+WRB,01 Equities & indices,2019-04-03,1.5,spin-off or other adjustment,1.0000,our close IS adjusted for it
+WRB,01 Equities & indices,2022-03-24,1.5,spin-off or other adjustment,1.0000,our close IS adjusted for it
+WRB,01 Equities & indices,2024-07-11,1.5,spin-off or other adjustment,1.0000,our close IS adjusted for it
+WSM,01 Equities & indices,2024-07-09,2,split,1.0000,our close IS adjusted for it
+XLB,02 ETFs & mutual funds,2025-12-05,2,split,1.0000,our close IS adjusted for it
+XLE,02 ETFs & mutual funds,2025-12-05,2,split,1.0000,our close IS adjusted for it
+XLK,02 ETFs & mutual funds,2025-12-05,2,split,1.0000,our close IS adjusted for it
+XLU,02 ETFs & mutual funds,2025-12-05,2,split,1.0000,our close IS adjusted for it
+XLY,02 ETFs & mutual funds,2025-12-05,2,split,1.0000,our close IS adjusted for it
+ZBH,01 Equities & indices,2022-03-01,1.03,spin-off or other adjustment,1.0104,unclear

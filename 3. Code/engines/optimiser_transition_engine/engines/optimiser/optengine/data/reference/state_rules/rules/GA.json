@@ -1,0 +1,135 @@
+{
+ "year_basis": 2026,
+ "std": {
+  "single": 15000,
+  "mfj": 30000,
+  "hoh": 15000.0
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 0,
+  "mfj": 0,
+  "dependent": 4000
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 0
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "exclusion",
+  "ira": "exclusion",
+  "tiers": [
+   {
+    "min_age": 62,
+    "per_person": 35000
+   },
+   {
+    "min_age": 65,
+    "per_person": 65000
+   }
+  ],
+  "covers": [
+   "pension",
+   "ira",
+   "investment"
+  ],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-GA-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "rate": [
+   "https://dor.georgia.gov/taxes/important-tax-updates ('2026 Income Tax Changes': flat rate 4.99%)",
+   "https://gov.georgia.gov/press-releases/2026-05-11/gov-kemp-signs-legislation-lowering-taxes-and-supporting-economic-growth (HB 463)"
+  ],
+  "std": [
+   "https://dor.georgia.gov/taxes/important-tax-updates ($15,000 single, $30,000 joint, 2026)"
+  ],
+  "retirement": [
+   "https://dor.georgia.gov/retirement-income-exclusion (62+; pensions, annuities, interest, dividends, rental, capital gains, up to $5,000 earned income)",
+   "data ST-05 2025 loop: $35,000 age 62-64, $65,000 age 65+"
+  ],
+  "dependent": [
+   "data ST-02 2025 loop: $4,000 per dependent"
+  ],
+  "std_hoh": [
+   "data L-B0046-V00010 (2026)"
+  ]
+ },
+ "unverified": [],
+ "notes": [
+  "HB 463 raises the exclusion to $70,000 from 2027 (not 2026)."
+ ],
+ "state": "GA",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0,
+    0.0499
+   ]
+  ],
+  "mfj": [
+   [
+    0,
+    0.0499
+   ]
+  ],
+  "hoh": [
+   [
+    0,
+    0.0499
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.0499
+    ]
+   ]
+  },
+  "mfj": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.0499
+    ]
+   ]
+  },
+  "hoh": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.0499
+    ]
+   ],
+   "note": "hoh uses the single override"
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": []
+}

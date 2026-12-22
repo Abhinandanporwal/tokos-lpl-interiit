@@ -1,0 +1,11 @@
+# Shared implementation interfaces
+
+All project source material must be read only from Desktop/annual_tax_engine/{CI_PI,Persona,TAX_DATA_STANDARD}. Never browse, fetch recorded URLs, read other project work, reuse archived engine code or invent client records or schema fields. Fresh Python only.
+
+Core interfaces are in annual_tax/core.py. Each stage accepts Context and returns Component with status complete/provisional/needs_input/unsupported, values, Issue objects, trace and assumptions. Missing amounts are None, never 0. Stage functions: inputs.validate(persona,portfolio,policy)->Component; realizations.determine(ctx)->Component; federal.assemble_income(ctx)->Component; federal.calculate(ctx)->Component; jurisdictions.calculate_state(ctx)->Component and calculate_local(ctx)->Component; health.calculate(ctx)->Component. Each module may expose typed internal numeric helpers for parameter-derived boundary tests. They do not create new external input contracts.
+
+Policy interface owned by orchestrator: Policy(root) where root is TAX_DATA_STANDARD;.rows is a list of all main facts including rules_text;.find(**equal_filters)->list[dict];.evidence(fact_or_id)->dict;.reference(row)->dict includes full fact, evidence linkage, actual source year, fallback and verification..snapshot->dict with hashes. No hidden source ranking: modules must explain selection/conflicts and never take an arbitrary first row when materially different values compete.
+
+Input validation owner: inputs.py, realizations.py, related docs/tests. Federal owner: federal.py, related docs/tests. Jurisdiction/health owner: jurisdictions.py, health.py, related docs/tests. Orchestrator owns core.py, policy.py, engine.py, CLI, packaging and integration. Put docs per component in separate files. Shared files require coordination. Do not build personas by filling schema defaults: examples are source-derived fragments explicitly invalid/incomplete when no full records are supplied.
+
+Income values use ledger list (character, amount Decimal or None, owner, jurisdiction, input_path, provenance), gross_income, agi, ordinary_income, preferential_income, tax_exempt_interest, issues. Downstream must gate dependencies on availability and status. Snapshot current-law year is always 2026 even if scenario tax_year differs. No inflation/growth extrapolation without rules/units.

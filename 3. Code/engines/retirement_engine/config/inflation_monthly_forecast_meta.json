@@ -1,0 +1,43 @@
+{
+ "built_by": "tools/build_monthly_inflation_forecast.py",
+ "data": "ASSET_DATA_V2 teammate table monthly CPI-U (CUUR0000SA0 not seasonally adjusted, CUSR0000SA0 seasonally adjusted); no external data",
+ "last_observation": "2026-09",
+ "estimation_start": "1947-03",
+ "interpolated_missing_months": [
+  "2025-10"
+ ],
+ "csv": "config/inflation_monthly_forecast.csv",
+ "csv_sha256_after_crlf_to_lf": "7079ee1a46fe95d785653910b3c95556c11b35de987998f87be691903ab5c007",
+ "long_run_pct_yearly_cpi_w": 2.4,
+ "long_run_log_pct": 2.3716526617316065,
+ "model": {
+  "mu_log_pct": 3.6020739291268735,
+  "phi_slow_monthly": 0.9676086440068388,
+  "phi_slow_annual": 0.6735919262974304,
+  "phi_fast_monthly": 0.31085051869950814,
+  "sd_slow": 0.6607642599111292,
+  "sd_fast": 2.9990336211393305,
+  "sd_noise": 0.001
+ },
+ "filtered_state_at_last_observation": {
+  "slow": 0.38494814808484557,
+  "fast": 3.7704255452981594,
+  "fitted_inflation_now_log_pct": 7.757447622509879,
+  "trailing_12_month_log_pct": 3.64982687802744
+ },
+ "seasonal_factors_annualised_log_pct_jan_to_dec": [
+  2.3296107917772586,
+  2.4002531290376825,
+  3.3430685222148457,
+  1.8508283357406685,
+  1.6985674154420667,
+  0.4880857616700154,
+  -1.0869055539868278,
+  -0.9718517451991165,
+  -0.6805025493849823,
+  -2.0545977822949775,
+  -3.7589137084014643,
+  -3.557642616615168
+ ],
+ "seasonal_from_year": 2010
+}

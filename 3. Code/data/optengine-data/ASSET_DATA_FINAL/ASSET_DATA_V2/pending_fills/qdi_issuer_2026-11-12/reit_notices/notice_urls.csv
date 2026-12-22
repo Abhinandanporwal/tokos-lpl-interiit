@@ -1,0 +1,33 @@
+ticker,label,url,source_note
+O,2025,https://www.realtyincome.com/sites/realty-income/files/1%2029%2026%20Realty%20Income%20Announces%202025%20Dividend%20Tax%20Allocation.pdf,company site (from web search)
+O,2024,https://www.realtyincome.com/investors/press-releases/realty-income-announces-2024-dividend-tax-allocation-realty-income,company site (from web search)
+O,2023,https://prnewswire.com/news-releases/realty-income-announces-2023-dividend-tax-allocation-for-realty-income-corporation-and-spirit-realty-capital-inc-302045959.html,PR Newswire copy of the company release (from web search)
+CUBE,2012,https://investors.cubesmart.com/news/news-details/2013/CubeSmart-Announces-Tax-Allocations-of-2012-Dividend-Distributions-01-18-2013/default.aspx,company site (from web search)
+CUBE,2014,https://investors.cubesmart.com/news/news-details/2015/CubeSmart-Announces-Tax-Allocations-of-2014-Distributions-01-20-2015/default.aspx,company site (from web search)
+CUBE,2017,https://investors.cubesmart.com/news/news-details/2018/CubeSmart-Announces-Tax-Allocations-of-2017-Distributions-01-18-2018/default.aspx,company site (from web search)
+CUBE,2019,https://investors.cubesmart.com/news/news-details/2020/CubeSmart-Announces-Tax-Allocations-of-2019-Distributions-01-22-2020/default.aspx,company site (from web search)
+EXR,2025,https://s205.q4cdn.com/976395199/files/doc_news/Extra-Space-Storage-Inc--Announces-Tax-Reporting-Information-for-2025-Distributions-2026.pdf,company site (from web search)
+EXR,2024,https://s205.q4cdn.com/976395199/files/doc_news/Extra-Space-Storage-Inc.-Announces-Tax-Reporting-Information-for-2024-Distributions-2025.pdf,company site (from web search)
+WELL,2025,https://welltower.com/wp-content/uploads/2026/01/2025-WELL-Annual-Common-Tax-Notice-Final.pdf,company site (from web search)
+WELL,2024,https://wtwebtest.welltower.com/wp-content/uploads/2025/02/2024-WELL-Annual-Common-Tax-Notice-Final.pdf,company test host (from web search)
+WELL,2023,https://welltower.com/wp-content/uploads/2024/01/2023-WELL-Annual-Common-Tax-Notice-Final.pdf,company site (from web search)
+WELL,2022,https://wtwebtest.welltower.com/wp-content/uploads/2024/11/2022-WELL-Annual-Common-Tax-Notice-FINAL.pdf,company test host (from web search)
+WELL,2020,https://welltower.com/wp-content/uploads/2021/01/2020-WELL-Annual-Common-Tax-Notice-Final.pdf,company site (from web search)
+WELL,2017,https://welltower.com/wp-content/uploads/2018/01/2017_HCN_annual_Common_Tax_Notice_1.15.18.pdf,company site (from web search)
+WELL,2016,https://welltower.com/wp-content/uploads/2017/04/2016-HCN-annual-Common-Tax-Notice-FINAL-1.16.17.pdf,company site (from web search)
+WELL,2015,https://welltower.com/wp-content/uploads/2016/02/2015-HCN-Annual-Common-Tax-Notice.pdf,company site (from web search)
+AMT,2018,https://americantower.gcs-web.com/node/21616,company site (from web search)
+AMT,2019,https://americantower.gcs-web.com/node/22371,company site (from web search)
+AMT,2020,https://americantower.gcs-web.com/node/23441,company site (from web search)
+AMT,year-unknown-A,https://americantower.gcs-web.com/node/25826/pdf,company site; year not shown in search result
+AMT,year-unknown-B,https://americantower.gcs-web.com/node/28566/pdf,company site; year not shown in search result
+AMT,year-unknown-C,https://americantower.gcs-web.com/node/26776/pdf,company site; year not shown in search result
+AMT,year-unknown-D,https://americantower.gcs-web.com/node/24876/pdf,company site; year not shown in search result
+AMT,year-unknown-E,https://americantower.gcs-web.com/node/20676/pdf,company site; year not shown in search result
+DLR,2024,https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-announces-tax-treatment-2024-dividends,company site (from web search)
+DLR,2022,https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-announces-tax-treatment-2022-dividends,company site (from web search)
+DLR,2023,https://digitalrealty.com/about/newsroom/press-releases/123245/digital-realty-announces-tax-treatment-of-2023-dividends,company site (from web search)
+DLR,year-unknown,https://investor.digitalrealty.com/node/6451/pdf,company site; year not shown in search result
+SPG,2025,https://investors.simon.com/node/24051/pdf,company site (from web search)
+SPG,year-unknown-A,https://investors.simon.com/node/6636/pdf,company site; year not shown in search result
+SPG,year-unknown-B,https://investors.simon.com/node/6461/pdf,company site; year not shown in search result

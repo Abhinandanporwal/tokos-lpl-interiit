@@ -1,0 +1,199 @@
+{
+ "year_basis": 2025,
+ "std": {
+  "single": 13960.0,
+  "mfj": 25840.0,
+  "hoh": 17520.0
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 700,
+  "mfj": 1400,
+  "dependent": 700
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 250
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "exclusion",
+  "ira": "exclusion",
+  "tiers": [
+   {
+    "min_age": 67,
+    "per_person": 24000
+   }
+  ],
+  "covers": [
+   "pension",
+   "ira"
+  ],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "exclude_pct",
+  "pct": 0.3
+ },
+ "muni": {
+  "in_state_taxable": true,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-WI-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "retirement": [
+   "https://www.revenue.wi.gov/WisconsinTaxBulletin/230-07-31-WTB.pdf (2025 Act 15: 67+ up to $24,000 each of qualified-plan and IRA income)"
+  ],
+  "cg": [
+   "https://www.revenue.wi.gov/TaxForms2025/2025-ScheduleWD-Inst.pdf (30% of net LTCG excluded)"
+  ],
+  "personal": [
+   "data ST-02 2025 loop: $700 per exemption, $250 per 65+ exemption"
+  ],
+  "ss": [
+   "https://www.revenue.wi.gov/DOR%20Publications/pb106.pdf (Pub 106 Jan 2026: SS not taxable; 65+ additional exemption $250)"
+  ],
+  "std_hoh": [
+   "data L-B0092-V00048 (2025)"
+  ],
+  "updates": [
+   "TAX_DATA_FINAL tax/ENGINE/current_values.csv (rows listed in notes)"
+  ]
+ },
+ "unverified": [
+  "standard deduction modelled at its maximum (sliding-scale phase-out not modelled)",
+  "muni: most Wisconsin municipal interest is taxable"
+ ],
+ "notes": [
+  "Claiming the subtraction bars Wisconsin credits; credits are not modelled.",
+  "V1.1 update (S1 (std) / S3 (hoh schedule), owner 15 Nov 2026): std/mfj = 25840.0 from TAX_DATA_FINAL rows E018546 (tier 1)",
+  "V1.1 update (S1 (std) / S3 (hoh schedule), owner 15 Nov 2026): std/single = 13960.0 from TAX_DATA_FINAL rows E018547 (tier 1)",
+  "V1.1 update (S1 (std) / S3 (hoh schedule), owner 15 Nov 2026): brackets/hoh = [[0.0, 0.035], [15110.0, 0.044], [51950.0, 0.053], [332720.0, 0.0765]] from TAX_DATA_FINAL rows E016140,E016142,E016144,E016146,E016148,E016150,E016152,E016154,E016156,E016158,E016160 (tier 1)"
+ ],
+ "state": "WI",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.035
+   ],
+   [
+    15110.0,
+    0.044000000000000004
+   ],
+   [
+    51950.0,
+    0.053
+   ],
+   [
+    332720.0,
+    0.0765
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.035
+   ],
+   [
+    20150.0,
+    0.044000000000000004
+   ],
+   [
+    69260.0,
+    0.053
+   ],
+   [
+    443630.0,
+    0.0765
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.035
+   ],
+   [
+    15110.0,
+    0.044
+   ],
+   [
+    51950.0,
+    0.053
+   ],
+   [
+    332720.0,
+    0.0765
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-WI-2026-ordinary_income-single-01-bracket_rate",
+    "T-brackets-BR-WI-2026-ordinary_income-single-01-bracket_lower",
+    "T-brackets-BR-WI-2026-ordinary_income-single-02-bracket_rate",
+    "T-brackets-BR-WI-2026-ordinary_income-single-02-bracket_lower",
+    "T-brackets-BR-WI-2026-ordinary_income-single-03-bracket_rate",
+    "T-brackets-BR-WI-2026-ordinary_income-single-03-bracket_lower",
+    "T-brackets-BR-WI-2026-ordinary_income-single-04-bracket_rate",
+    "T-brackets-BR-WI-2026-ordinary_income-single-04-bracket_lower"
+   ],
+   "notes": []
+  },
+  "mfj": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-WI-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+    "T-brackets-BR-WI-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+    "T-brackets-BR-WI-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+    "T-brackets-BR-WI-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+    "T-brackets-BR-WI-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+    "T-brackets-BR-WI-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+    "T-brackets-BR-WI-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+    "T-brackets-BR-WI-2026-ordinary_income-married_filing_jointly-04-bracket_lower"
+   ],
+   "notes": []
+  },
+  "hoh": {
+   "source": "loop",
+   "tax_year": 2025,
+   "fact_ids": [
+    "L-B0092-V00006",
+    "L-B0092-V00004",
+    "L-B0092-V00012",
+    "L-B0092-V00010",
+    "L-B0092-V00018",
+    "L-B0092-V00016",
+    "L-B0092-V00022",
+    "L-B0092-V00021"
+   ],
+   "notes": []
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": [
+  {
+   "state": "WI",
+   "fs": "hoh",
+   "check": "bracket year",
+   "result": "OLDER",
+   "detail": "newest valid schedule is 2025 (loop)"
+  }
+ ]
+}

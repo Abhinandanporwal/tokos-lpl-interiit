@@ -1,0 +1,226 @@
+{
+ "year_basis": 2025,
+ "std": {
+  "single": 16100.0,
+  "mfj": 32200.0,
+  "hoh": 24150.0
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 0,
+  "mfj": 0,
+  "dependent": 0
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 1600,
+  "per_person_single": 2000
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "taxable",
+  "ira": "taxable",
+  "tiers": [],
+  "covers": [],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-DC-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "std": [
+   "https://otr.cfo.dc.gov/sites/default/files/dc/sites/otr/publication/attachments/2025_D40_Book_082026_v1.pdf (2025: DC decoupled; $15,000 single, $30,000 joint; additional $1,600 / $2,000 single if 65+)"
+  ],
+  "ss": [
+   "data ST-06 / D-40 booklet: SS excluded"
+  ],
+  "std_hoh": [
+   "data L-B0458-V00017 (2026)"
+  ],
+  "updates": [
+   "TAX_DATA_FINAL tax/ENGINE/current_values.csv (rows listed in notes)"
+  ]
+ },
+ "unverified": [
+  "2026 standard deduction (2025 value used; data shows 16,100/32,200 from a 2026 estimate worksheet that predates decoupling)"
+ ],
+ "notes": [
+  "DC/federal government survivor-benefit exclusion (62+) not modelled.",
+  "V1.1 update (S1, owner 15 Nov 2026): std/mfj = 32200.0 from TAX_DATA_FINAL rows E002855 (tier 1)",
+  "V1.1 update (S1, owner 15 Nov 2026): std/single = 16100.0 from TAX_DATA_FINAL rows E002859 (tier 1)"
+ ],
+ "state": "DC",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.04
+   ],
+   [
+    10000.0,
+    0.06
+   ],
+   [
+    40000.0,
+    0.065
+   ],
+   [
+    60000.0,
+    0.085
+   ],
+   [
+    250000.0,
+    0.0925
+   ],
+   [
+    500000.0,
+    0.0975
+   ],
+   [
+    1000000.0,
+    0.1075
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.04
+   ],
+   [
+    10000.0,
+    0.06
+   ],
+   [
+    40000.0,
+    0.065
+   ],
+   [
+    60000.0,
+    0.085
+   ],
+   [
+    250000.0,
+    0.0925
+   ],
+   [
+    500000.0,
+    0.0975
+   ],
+   [
+    1000000.0,
+    0.1075
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.04
+   ],
+   [
+    10000.0,
+    0.06
+   ],
+   [
+    40000.0,
+    0.065
+   ],
+   [
+    60000.0,
+    0.085
+   ],
+   [
+    250000.0,
+    0.0925
+   ],
+   [
+    500000.0,
+    0.0975
+   ],
+   [
+    1000000.0,
+    0.1075
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "loop",
+   "tax_year": 2026,
+   "fact_ids": [
+    "L-B0043-V00030",
+    "L-B0043-V00028",
+    "L-B0043-V00034",
+    "L-B0043-V00032",
+    "L-B0043-V00038",
+    "L-B0043-V00036",
+    "L-B0043-V00042",
+    "L-B0043-V00040",
+    "L-B0043-V00046",
+    "L-B0043-V00044",
+    "L-B0043-V00049",
+    "L-B0043-V00048",
+    "L-B0043-V00027"
+   ],
+   "notes": []
+  },
+  "mfj": {
+   "source": "loop",
+   "tax_year": 2026,
+   "fact_ids": [
+    "L-B0043-V00030",
+    "L-B0043-V00028",
+    "L-B0043-V00034",
+    "L-B0043-V00032",
+    "L-B0043-V00038",
+    "L-B0043-V00036",
+    "L-B0043-V00042",
+    "L-B0043-V00040",
+    "L-B0043-V00046",
+    "L-B0043-V00044",
+    "L-B0043-V00049",
+    "L-B0043-V00048",
+    "L-B0043-V00027"
+   ],
+   "notes": []
+  },
+  "hoh": {
+   "source": "loop",
+   "tax_year": 2026,
+   "fact_ids": [
+    "L-B0043-V00030",
+    "L-B0043-V00028",
+    "L-B0043-V00034",
+    "L-B0043-V00032",
+    "L-B0043-V00038",
+    "L-B0043-V00036",
+    "L-B0043-V00042",
+    "L-B0043-V00040",
+    "L-B0043-V00046",
+    "L-B0043-V00044",
+    "L-B0043-V00049",
+    "L-B0043-V00048",
+    "L-B0043-V00027"
+   ],
+   "notes": []
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": []
+}

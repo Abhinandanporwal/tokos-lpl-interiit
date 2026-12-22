@@ -1,0 +1,279 @@
+{
+  "_about": "Values generated to fill gaps in the provided persona / CI / PI files and in the data folders. Each is labelled SYNTHETIC and must be disclosed (PS: synthetic data only where real data is unavailable, clearly labelled).",
+  "vfifx_proxy_weights": {
+    "label": "SYNTHETIC",
+    "value": {
+      "VTI": 0.54,
+      "VXUS": 0.36,
+      "BND": 0.1
+    },
+    "unit": "weights",
+    "reason": "VFIFX (Target Retirement 2050, held in the CI 401(k)) has no price or distribution data in ASSET_DATA_STANDARD; its returns are modelled as a fixed blend of funds that do.",
+    "replace_with": "VFIFX NAV and distribution history, or the fund's published glide-path allocation",
+    "used_by": "M1, M2",
+    "status_note": "v4 check 14 Nov 2026: reason text describes the sample household (ASSET_DATA_STANDARD era, holding H03); the rule itself is general and still used"
+  },
+  "cash_sweep_proxy": {
+    "label": "SYNTHETIC",
+    "value": {
+      "return_series": "SGOV",
+      "expense_ratio": 0.0
+    },
+    "unit": "mapping",
+    "reason": "CI holding H03 (High Yield Cash Sweep) has no ticker; its return is modelled with the T-bill ETF series. It is held but not buyable; new cash is bought as SGOV.",
+    "replace_with": "the sweep's actual yield history",
+    "used_by": "M1, M2, M3",
+    "status_note": "v4 check 14 Nov 2026: reason text describes the sample household (ASSET_DATA_STANDARD era, holding H03); the rule itself is general and still used"
+  },
+  "sgov_history_splice": {
+    "label": "SYNTHETIC",
+    "value": {
+      "before": "2020-06-30",
+      "use": "BIL"
+    },
+    "unit": "splice",
+    "reason": "SGOV starts 2020-05-26; months before June 2020 use BIL (also a T-bill ETF) so every fund has the same 2016-11 to 2026-10 window.",
+    "replace_with": "none needed if the window is shortened",
+    "used_by": "M2"
+  },
+  "distribution_character_shares": {
+    "label": "SYNTHETIC",
+    "value": {
+      "us_equity": {
+        "qualified_share_of_income": 0.95
+      },
+      "intl_equity": {
+        "qualified_share_of_income": 0.7
+      },
+      "reit": {
+        "qualified_share_of_income": 0.1
+      },
+      "us_bonds": {
+        "qualified_share_of_income": 0.0
+      },
+      "tips": {
+        "qualified_share_of_income": 0.0
+      },
+      "cash": {
+        "qualified_share_of_income": 0.0
+      },
+      "muni_bonds": {
+        "tax_exempt_share_of_income": 1.0
+      },
+      "gold": {
+        "qualified_share_of_income": 0.0
+      },
+      "single_stock": {
+        "qualified_share_of_income": 1.0
+      },
+      "multi_asset": {
+        "qualified_share_of_income": 0.45
+      },
+      "commodities": {
+        "qualified_share_of_income": 0.0
+      },
+      "currency": {
+        "qualified_share_of_income": 0.0
+      },
+      "crypto": {
+        "qualified_share_of_income": 0.0
+      },
+      "capital_gain_distribution_yield_index_etf": 0.0
+    },
+    "unit": "share",
+    "reason": "distributions.csv has amounts but no qualified / ordinary split for most of these funds (qualified_income blank). Shares are applied to the data's 12-month income yield.",
+    "replace_with": "funds' annual tax-character (Form 1099-DIV) reports",
+    "used_by": "M2"
+  },
+  "treasury_interest_share": {
+    "label": "SYNTHETIC",
+    "value": {
+      "SGOV": 1.0,
+      "BIL": 1.0,
+      "BND": 0.0,
+      "CASH_SWEEP": 0.0,
+      "sleeve:tips": 1.0,
+      "sleeve:treasury_short": 1.0,
+      "sleeve:treasury_intermediate": 1.0,
+      "sleeve:treasury_long": 1.0
+    },
+    "unit": "share of income distributions",
+    "reason": "TAX_DATA_STANDARD ST-04 (IL) exempts US Treasury interest from state tax. Fund-level shares of income that come from Treasury obligations are not in the data: SGOV (T-bills) and SCHP (TIPS) are set to 100%, as are all Treasury and TIPS funds (by sleeve); BND and other mixed bond funds are conservatively 0%; money-market funds and the bank sweep are 0%.",
+    "replace_with": "funds' annual 'US government obligations' percentage notices",
+    "used_by": "M2, M4"
+  },
+  "market_risk_premium": {
+    "label": "SYNTHETIC",
+    "value": 0.05,
+    "unit": "per year",
+    "reason": "Sets the risk-aversion coefficient lambda in Black-Litterman.",
+    "replace_with": "team decision documented with a source (e.g. long-run equity premium from the Shiller file)",
+    "used_by": "M2"
+  },
+  "bl_views": {
+    "label": "SYNTHETIC",
+    "value": {
+      "us_real_earnings_growth": 0.018,
+      "intl_minus_us_excess_return": 0.01,
+      "confidence": {
+        "BND": 0.6,
+        "SCHP": 0.6,
+        "VTI": 0.5,
+        "VXUS_minus_VTI": 0.3
+      }
+    },
+    "unit": "per year / share",
+    "reason": "Views combine data and assumptions: BND view = 5-yr Treasury yield - 3-mo T-bill (DATA); SCHP view = 5-yr real yield + 5-yr breakeven - T-bill (DATA); VTI view = dividend yield (DATA) + real earnings growth (SYNTHETIC) + breakeven inflation (DATA) - T-bill; relative international-vs-US view and all confidences are SYNTHETIC.",
+    "replace_with": "views.csv agreed by the team (building blocks or one published capital-market assumption set)",
+    "used_by": "M2"
+  },
+  "ibit_history_splice": {
+    "label": "SYNTHETIC",
+    "value": {
+      "fund": "IBIT",
+      "use": "BTC"
+    },
+    "unit": "splice",
+    "reason": "USER DECISION (12 Nov 2026): IBIT (spot bitcoin ETF, launched Jan 2024) has 33 months of data; months before its first full month use spot BTC returns from 07_Bitcoin_and_Ethereum so it passes the 36-month screen.",
+    "replace_with": "none (a longer IBIT history does not exist)",
+    "used_by": "M1, M2"
+  },
+  "stock_dividend_return": {
+    "label": "SYNTHETIC",
+    "value": {
+      "method": "monthly total return = price return + trailing 12-month dividend yield / 12"
+    },
+    "unit": "method",
+    "reason": "01_Equities_and_indices holds split-adjusted prices only (no dividend rows, no adjusted close). Dividends are added as a constant monthly yield from the S&P 500 financials file (Yahoo data via GitHub, retrieved 12 Nov 2026).",
+    "replace_with": "adjusted-close or dividend history per stock",
+    "used_by": "M1, M2",
+    "status": "UNUSED_V4",
+    "status_note": "v4 check 14 Nov 2026: no code in lpl_step4, tools or testbench reads this entry; kept for the record, not used"
+  },
+  "trading_cost_per_dollar": {
+    "label": "SYNTHETIC",
+    "value": 0.001,
+    "unit": "fraction of dollars traded",
+    "reason": "Product_Cost_Dataset/transaction_costs.csv is empty (header only). Applied to ETF and stock trades in the taxable account.",
+    "replace_with": "broker commission + bid-ask spread data",
+    "used_by": "M3",
+    "status": "UNUSED_V4",
+    "status_note": "v4 check 14 Nov 2026: no code in lpl_step4, tools or testbench reads this entry; kept for the record, not used (replaced by COSTS_V2 (spreads, SAM tickets, exit charges))"
+  },
+  "advisory_fee": {
+    "label": "SYNTHETIC",
+    "value": 0.0,
+    "unit": "fraction per year",
+    "reason": "Neither the CI nor the PI states an advisory fee and advisory_fee_schedules.csv is empty; 0 is used so the comparison is fee-neutral. Change it here to test an advisory program.",
+    "replace_with": "advisory fee schedule (team decision)",
+    "used_by": "M2, M3",
+    "status": "UNUSED_V4",
+    "status_note": "v4 check 14 Nov 2026: no code in lpl_step4, tools or testbench reads this entry; kept for the record, not used (replaced by COSTS_V2 rule A01 (1.00% base) and the client's recorded fee)"
+  },
+  "muni_interest_state_taxable_fraction": {
+    "label": "SYNTHETIC",
+    "value": 1.0,
+    "unit": "fraction",
+    "reason": "Fallback only: used when TAX_DATA_STANDARD ST-04 has no 'municipal_bond_out_of_state' row for the persona's state (v3.1 reads ST-04 first). National muni funds hold mostly out-of-state bonds. Federal: exempt.",
+    "replace_with": "state ST-04 rule for municipal interest",
+    "used_by": "M2, M4",
+    "status": "UNUSED_V4",
+    "status_note": "v4 check 14 Nov 2026: no code in lpl_step4, tools or testbench reads this entry; kept for the record, not used (state tax rule files decide muni treatment)"
+  },
+  "persona_gaps": {
+    "label": "SYNTHETIC",
+    "value": {
+      "risk.max_tolerable_loss": {
+        "value_used": 0.2,
+        "note": "listed in unknown_fields; mapped from 'moderate'"
+      },
+      "new_investment_from_income.amount": {
+        "value_used": 0.0,
+        "note": "null in persona"
+      },
+      "investment_income_on_taxable_holdings": {
+        "note": "estimated from 12-month distribution yields x CI values"
+      }
+    },
+    "unit": "various",
+    "reason": "Persona fields that are null or placeholders but needed by M0-M4.",
+    "replace_with": "client answers",
+    "used_by": "M0, M3, M4"
+  },
+  "m5_m6_persona_gaps": {
+    "label": "SYNTHETIC",
+    "value": {
+      "essential_spending_share": 0.6,
+      "survivor_spending_fraction": 0.7,
+      "checkpoint_ages": [
+        67,
+        75
+      ]
+    },
+    "unit": "share / ages",
+    "reason": "USER DECISION (13 Nov 2026): the persona has essential_spending_share = null, survivor_spending_fraction = null and checkpoint_ages = []; M5 guardrails need a spending floor, M6 needs the survivor fraction after the first death and checkpoint ages (the horizon age is always added).",
+    "replace_with": "client answers",
+    "used_by": "M5, M6",
+    "status_note": "v4 check 14 Nov 2026: checkpoint_ages here (67/75) is only a last fallback; config checkpoints_default 60/70/80/90 (problem statement) is used first"
+  },
+  "state_capital_gains_treatment": {
+    "label": "SYNTHETIC",
+    "value": {
+      "IL": "as_ordinary_income"
+    },
+    "unit": "rule",
+    "reason": "TAX_DATA_STANDARD ST-03 has no IL rows; Illinois taxes capital gains at its flat income-tax rate.",
+    "replace_with": "an IL ST-03 fact with evidence",
+    "used_by": "M4",
+    "status": "UNUSED_V4",
+    "status_note": "v4 check 14 Nov 2026: no code in lpl_step4, tools or testbench reads this entry; kept for the record, not used (state tax rule files decide capital-gains treatment)"
+  },
+  "milp_min_trade_usd": {
+    "label": "SYNTHETIC",
+    "value": 250.0,
+    "unit": "USD",
+    "used_by": "M3 (v4 MILP finish)",
+    "reason": "minimum size of a partial sale or a buy; no source in COSTS_V2",
+    "replace_with": "LPL minimum trade rule if published",
+    "config": "v4.milp_min_trade_usd"
+  },
+  "a4_gamma": {
+    "label": "SYNTHETIC",
+    "value": 2.0,
+    "unit": "risk aversion",
+    "used_by": "M3 allocator A4 upside",
+    "reason": "A1 objective at the middle of gamma_grid, m = 1 for the upside sleeve",
+    "replace_with": "owner decision",
+    "config": "v4.a4_gamma"
+  },
+  "emergency_reserve_months": {
+    "label": "SYNTHETIC",
+    "value": {
+      "retired": 6,
+      "working": 3
+    },
+    "unit": "months of spending",
+    "used_by": "M0/M3 liquidity reserve",
+    "reason": "v3.2 assumption: kept liquid in reserve sleeves",
+    "replace_with": "persona liquidity.emergency_reserve when stated",
+    "config": "emergency_reserve_months"
+  },
+  "other_income_taxable_fraction_when_null": {
+    "label": "SYNTHETIC",
+    "value": 1.0,
+    "unit": "fraction",
+    "used_by": "M6 (v4 other income)",
+    "reason": "persona other_income.taxable_fraction is null: taxed in full (conservative); all 54 V2 records have amount 0",
+    "replace_with": "owner decision / taxable_fraction in the record",
+    "config": "v4.other_income_taxable_fraction_when_null"
+  },
+  "m3_less_dispersion_factor": {
+    "label": "SYNTHETIC",
+    "value": 0.9,
+    "unit": "ratio of mean absolute deviation (candidate / CI)",
+    "used_by": "M3 (v4 D1 direction constraint, risk answer 'less')",
+    "reason": "the team rule needs volatility strictly below the CI's; M3 targets 10% less scenario-wealth dispersion so that M7's bootstrap 'wholly below 0' test can pass",
+    "replace_with": "owner decision",
+    "config": "v4.m3_less_dispersion_factor"
+  }
+}

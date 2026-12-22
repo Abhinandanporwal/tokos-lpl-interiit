@@ -1,0 +1,8 @@
+product_id,yahoo_name,payments,off_rhythm_payments,mean_payment_pct_of_price,mean_exdate_move_pct,share_of_payment_the_price_fell_by,verdict,examples
+CME,CME Group Inc.,49,9,1.945,-1.793,0.92,price falls: real extra payments (special / variable dividends),16-12-23:3.25 17-12-27:3.5 18-12-27:1.75 19-12-26:2.5 20-12-24:2.5 21-12-27:3.25 22-12-27:4.5 23-12-27:5.25 24-12-27:5.8
+COP,ConocoPhillips,47,8,0.637,1.314,-2.06,cannot tell,21-12-31:0.2 22-03-30:0.3 22-06-27:0.7 22-09-28:1.4 22-12-23:0.7 23-03-28:0.6 23-06-26:0.6 23-09-27:0.6
+COR,"Cencora, Inc.",52,12,1.278,0.234,-0.18,price does NOT fall on these dates: likely not this company's payments,19-03-28:1.1 19-06-27:1.22 19-09-27:1.22 19-12-30:1.22 20-03-30:1.22 20-06-29:1.22 20-09-29:1.22 20-12-30:1.23 21-03-30:1.23 21-06-29:1.27
+EOG,"EOG Resources, Inc.",47,7,1.295,-0.867,0.67,price falls: real extra payments (special / variable dividends),21-12-14:2 22-03-14:1 22-06-14:1.8 22-09-14:1.5 22-12-14:1.5 23-03-15:1 23-12-14:1.5
+PCAR,PACCAR Inc,51,10,2.131,-2.291,1.07,price falls: real extra payments (special / variable dividends),16-12-14:0.4 17-12-13:0.8 18-12-13:1.33333 19-12-19:1.53333 20-12-17:0.466667 21-12-16:1 22-12-15:1.86667 23-12-14:3.2 24-12-20:3 25-12-19:1.4
+WMT,Walmart Inc.,40,6,0.334,-0.087,0.26,cannot tell,20-05-07:0.18 21-05-06:0.183333 22-05-05:0.186667 23-05-04:0.19 25-05-09:0.235 26-05-08:0.248
+WY,Weyerhaeuser Company,41,4,1.979,-1.898,0.96,price falls: real extra payments (special / variable dividends),21-10-04:0.5 22-02-17:1.45 23-02-14:0.9 24-02-15:0.14

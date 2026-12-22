@@ -1,0 +1,29 @@
+ticker,tax_year,payments,source,max_abs_error_ordinary_fraction,max_abs_error_capital_gain_fraction,max_abs_error_return_of_capital_fraction,file
+AMT,2017,4,notice,0.0000,0.0000,0.0000,American Tower Corporation Announces Tax Reporting Information for 2017 Distributions.pdf
+AMT,2018,4,notice,0.0000,0.0000,0.0000,AMT_2018.html
+AMT,2019,4,notice,0.0000,0.0000,0.0000,AMT_2019.html
+AMT,2020,3,notice,0.0000,0.0000,0.0000,AMT_2020.html
+AMT,2021,5,notice,0.1251,0.1251,0.0000,American Tower Corporation Announces Tax Reporting Information for 2021 Distributions.pdf
+AMT,2022,3,notice,0.0000,0.0000,0.0000,American Tower Corporation Announces Tax Reporting Information for 2022 Distributions.pdf
+AMT,2023,4,notice,0.0000,0.0000,0.0000,American Tower Corporation Announces Tax Reporting Information for 2023 Distributions.pdf
+AMT,2025,4,notice,0.0000,0.0000,0.0000,American Tower Corporation Announces Tax Reporting Information for 2025 Distributions.pdf
+CUBE,2012,4,notice,0.0000,0.0000,0.0000,CUBE_2012.html
+CUBE,2014,4,notice,0.0586,0.0586,0.0000,CUBE_2014.html
+CUBE,2017,4,notice,0.0000,0.0000,0.0000,CUBE_2017.html
+CUBE,2019,4,notice,0.0000,0.0000,0.0000,CUBE_2019.html
+DLR,2022,3,notice,0.0000,0.0000,0.0000,DLR_2022.html
+DLR,2024,3,notice,0.0000,0.0000,0.0000,DLR_2024.html
+EXR,2024,4,notice,0.0000,0.0000,0.0000,EXR_2024.pdf
+EXR,2025,4,notice,0.0000,0.0000,0.0000,EXR_2025.pdf
+PSA,2021,4,company table,0.0002,0.0002,0.0000,PSA 10-K classification table
+PSA,2022,5,company table,0.6029,0.6029,0.0000,PSA 10-K classification table
+PSA,2023,4,company table,0.0000,0.0000,0.0000,PSA 10-K classification table
+PSA,2024,4,company table,0.0000,0.0000,0.0000,PSA 10-K classification table
+PSA,2025,4,company table,0.0000,0.0000,0.0000,PSA 10-K classification table
+SPG,2019,4,notice,0.0000,0.0000,0.0000,Simon Property Group Announces Reporting Information For 2019 Distributions.pdf
+SPG,2020,4,notice,0.0000,0.0000,0.0000,Simon Property Group Announces Reporting Information For 2020 Distributions.pdf
+WELL,2016,4,notice,0.0000,0.0000,0.0000,WELL_2016.pdf
+WELL,2017,4,notice,0.0000,0.0000,0.0000,WELL_2017.pdf
+WELL,2020,4,notice,0.0000,0.0000,0.0000,WELL_2020.pdf
+WELL,2023,4,notice,0.0000,0.0000,0.0000,WELL_2023.pdf
+WELL,2025,4,notice,0.0000,0.0000,0.0000,WELL_2025.pdf

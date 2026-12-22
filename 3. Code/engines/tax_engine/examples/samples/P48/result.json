@@ -1,0 +1,1977 @@
+{
+  "engine_version": "0.3.0",
+  "scenario_id": "P48_completion_template",
+  "scenario_tax_year": 2026,
+  "policy_snapshot": {
+    "target_year": 2026,
+    "snapshot_id": "2026-1e91779aa941c5e3b0bd8b28980f2eb3569196199af935e966d9906072a23b83",
+    "source_root": "annual_tax_engine\\TAX_DATA_STANDARD",
+    "files_sha256": {
+      "00_TAX_DATA_GUIDE.md": "9ee1ff26ddfaaf5ec4c4481eefcead4969dea59be44f04757c17f90ed9ce6e38",
+      "coverage/coverage_federal_topic.csv": "c14cb4c5a94d74d71d64714f278d0c4a9440832569871dbbbd833473a5315c94",
+      "coverage/coverage_state_topic.csv": "1407e695993a3d0a4f907e9fa2feb498cafea4451acf8f7203d2bf1589b00bd4",
+      "coverage/gaps_state_topic_no_2026.csv": "73b13e6f4f7323be565549ae92fac3e667988657feab80ad052097846387d926",
+      "docs/TAX_DATA_DECISIONS_AND_LIMITATIONS.md": "c9e5256479206afee00d34cc551b2bcb1b407257b971f916f625b2bfe77e2fc6",
+      "evidence/evidence_loop.csv": "bde58446e24fbf8e3cf74a9b2a2059609234166d40090a96dee98bd5532a3d98",
+      "evidence/evidence_taxteam_sources.csv": "823d01e0df491c34a5286c99beeb77f1a9cb6c1b47cd26008fd4b54cfde3a696",
+      "reference/filing_status_vocabulary.csv": "bbee846d756c4341df28d92fc83c44ddcb58eeb3a686dd32b05060dad99e55c9",
+      "reference/param_catalog.csv": "1b58b5e5bd7028138311ea8baaf9da2e1a598ea1318d7381d2a8f39b2552a9f0",
+      "reference/topics.csv": "d222ffda583a0c09acebee9fbfe7ae6dc62f6f5ec1dda86572c6282ffc350949",
+      "reference/unit_vocabulary.csv": "77ab35e797dcf0486ee6d4744096339e9293763bef8b25a8ec532d2158f289bf",
+      "schemas/evidence_loop.schema.json": "60609e0a2ba30f454d533f7f46636e21b2a0785ef9488cf825177bf4083c5dfb",
+      "schemas/facts.schema.json": "3d1cb67d8170298fe55217762934ca2dfeddfdca0a75946cf679b775b9e51df4",
+      "tables/federal_facts.csv": "691773afb407dffad7ec5c31b37052ec75bf30ecc853a64e0b93676137908199",
+      "tables/law_index.csv": "67d77a5efafe1654971d165cfc4d85af2e433144f42ddc428e7d3213ac882bcc",
+      "tables/law_text_verbatim.csv": "1b9f18021f0f9ee41384adfd9b3e7387849ae276474b1f3fda2a5c6c01873e40",
+      "tables/local_facts.csv": "bd2165e1da9006f1ed05348d11c8912d6a012d0da92b64865ca9c1f1b610ef56",
+      "tables/local_property_census_acs.csv": "4786ecdbd10df725558c20200623f79c8219cd726600e1017351dc4229cf29de",
+      "tables/rmd_tables.csv": "c7fa596f031dba8764aa783a10269bfb1f19367c71506117a40e66157596825a",
+      "tables/rules_text.csv": "0b0052ad8fe6e7fca00ec5f44a5533cbc81aa96087ee9ba52a8d77cd83ae5298",
+      "tables/state_facts.csv": "065d0819d97bce4c2917411e4f9fb0c2ff591f5ec3079c15c59de6a152009066",
+      "verification/VERIFICATION_REPORT.md": "21d6a536578ff8cce6f01ee0bbd2558b74d52e8785e8cd91e9b7a3ead2c29af4",
+      "docs/team2/federal_2026_p2_06.json": "050be6068f6a41962f56c3262e3cd12cb6936314a6746193dc570a6758ec1c9a"
+    },
+    "selection_convention": "2026 law is selected independently of the event year. Earlier-source facts retain their evidence and source years; explicit prior-year bundle fallbacks are provisional. Covered federal facts use the selected sourced bundle; remaining rules use the supplied tables.",
+    "evidence_status": "Supplied verification preserved; no source URL accessed; build verification does not certify executable coverage.",
+    "policy_fallback_facts": [],
+    "input_contracts_sha256": {
+      "Persona/PERSONA_SCHEMA.md": "c29c722dd2e03ed088d8db910fd4fd324467ea5b81ce8501ff2ba40c14512155",
+      "CI_PI/ci/schema/ci.schema.json": "a5f6536d7d7c96d9793cee46cbe750a375bf2ab6ce93a12e04bcd121fa034a1c",
+      "Persona/PARAMETERS.md": "d7a9c9713335ef3d74f2276fb3ff7b099a1a48a7262f85417948b99aeaf28b52",
+      "CI_PI/ci/schema/CI_SCHEMA.md": "fcdd816c2f98ade47b3731726a1ba8befda86331e8d86e7c912cc19a9fb644db"
+    },
+    "selected_ci_contract": "CI_PI/ci/schema/ci.schema.json"
+  },
+  "finality_status": "needs_input",
+  "components": {
+    "validation": {
+      "status": "needs_input",
+      "values": {
+        "structural_valid": false,
+        "ages": {},
+        "jurisdictions": {},
+        "field_states": {},
+        "contract_source": "CI_PI/ci/schema/ci.schema.json",
+        "input_path": "persona_income_and_ci_0_1_0_snapshot"
+      },
+      "issues": [
+        {
+          "code": "schema_invalid",
+          "path": "/persona/estate_and_giving/annual_charitable_giving",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/estate_and_giving/beneficiary_relationship",
+          "message": "Value fails supplied schema constraint enum.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/estate_and_giving/expected_inheritance",
+          "message": "Value fails supplied schema constraint oneOf.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/estate_and_giving/has_trust",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/estate_and_giving/has_will",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/estate_and_giving/planned_annual_gifts",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/estate_and_giving/prior_taxable_gifts_total",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/estate_and_giving/qcd_or_daf_interest",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/estate_and_giving/spouse_is_sole_beneficiary",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/flags/business_sale_expected",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/flags/concentrated_position",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/flags/dependent_care",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/flags/employer_stock",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/flags/equity_compensation",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/flags/expected_inheritance",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/flags/foreign_income_or_assets",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/flags/health_driven_early_retirement",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/flags/phased_retirement",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/flags/planned_state_move",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/flags/short_life_expectancy",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/flags/widowed_or_divorced",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/generation/tier",
+          "message": "Value fails supplied schema constraint enum.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/other_state_income_states",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/other_state_residence_facts",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/planned_move",
+          "message": "Value fails supplied schema constraint oneOf.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/aotc_years_claimed",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/can_be_claimed_as_dependent",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/contributions/after_tax_401k",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/contributions/education_529",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/contributions/employer_match",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/contributions/health_fsa",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/contributions/hsa",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/contributions/nondeductible_ira",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/contributions/roth_401k",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/contributions/roth_ira",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/contributions/sep_or_solo_401k",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/contributions/simple_ira",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/contributions/taxable_savings",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/contributions/traditional_401k",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/contributions/traditional_ira",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/contributions/trump_account",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/covered_by_workplace_plan",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/date_of_birth",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/disabled_for_state_purposes",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/disabled_or_terminally_ill",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/earned_income/annual_gross",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/earned_income/real_growth_rate",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/earned_income/self_employed",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/five_percent_owner_of_employer",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/has_valid_ssn",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/health/coverage_before_medicare",
+          "message": "Value fails supplied schema constraint enum.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/health/enrolled_in_medicare",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/health/hsa_eligible",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/health/ltc_annual_premium",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/health/ltc_insurance_policy",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/is_blind",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/military_status",
+          "message": "Value fails supplied schema constraint enum.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/new_investment_from_income/basis",
+          "message": "Value fails supplied schema constraint enum.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/social_security/annual_benefit_at_claim_age",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary/social_security/claim_age",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/unmarried_partner",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/label",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/life_events",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/liquidity/cash_available_for_taxes",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/liquidity/emergency_reserve",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/liquidity/needs",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/origin",
+          "message": "Value fails supplied schema constraint enum.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/profile/exclusions",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/profile/guaranteed_income_preference",
+          "message": "Value fails supplied schema constraint enum.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/profile/investment_experience",
+          "message": "Value fails supplied schema constraint enum.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/profile/investment_objectives",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/retirement/health_costs/annual_after_medicare",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/retirement/health_costs/annual_before_medicare",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/retirement/income_need/annual_amount",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/retirement/legacy_goal_amount",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/retirement/legacy_importance",
+          "message": "Value fails supplied schema constraint enum.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/retirement/spending_pattern",
+          "message": "Value fails supplied schema constraint enum.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/risk/change_vs_current",
+          "message": "Value fails supplied schema constraint enum.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/risk/max_tolerable_loss",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/schema_version",
+          "message": "Value fails supplied schema constraint const.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/tax_inputs/above_the_line_adjustments",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/tax_inputs/adoption_expenses",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/tax_inputs/capital_loss_carryover_long_term",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/tax_inputs/capital_loss_carryover_short_term",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/tax_inputs/charitable_carryover",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/tax_inputs/dependent_care_expenses",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/tax_inputs/education_expenses_paid",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/tax_inputs/estimated_payments_made",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/tax_inputs/expected_withholding",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/tax_inputs/nol_carryover",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/tax_inputs/student_loan_interest_paid",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/tax_inputs/suspended_passive_losses",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/tax_inputs/tax_exempt_interest",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/transition_preferences/allow_next_year_realization",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/wealth/annual_property_tax",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/wealth/home_equity",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/wealth/home_main_home_periods",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/wealth/home_value",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/wealth/homestead_exemption_claimed",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/wealth/investable_wealth",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/wealth/mortgage_balance",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/wealth/other_assets",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/wealth/other_debts",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/wealth/plans_to_sell_home",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/accounts",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "CI_PI/ci/schema/ci.schema.json"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/ci_id",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "CI_PI/ci/schema/ci.schema.json"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/dollar_basis",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "CI_PI/ci/schema/ci.schema.json"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/generation/tier",
+          "message": "Value fails supplied schema constraint enum.",
+          "status": "needs_input",
+          "source": "CI_PI/ci/schema/ci.schema.json"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/origin",
+          "message": "Value fails supplied schema constraint enum.",
+          "status": "needs_input",
+          "source": "CI_PI/ci/schema/ci.schema.json"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/persona_schema_version",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "CI_PI/ci/schema/ci.schema.json"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/provenance",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "CI_PI/ci/schema/ci.schema.json"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/tax_year",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "CI_PI/ci/schema/ci.schema.json"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/total_value",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "CI_PI/ci/schema/ci.schema.json"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/unknown_fields",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "CI_PI/ci/schema/ci.schema.json"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/valuation_date",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "CI_PI/ci/schema/ci.schema.json"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/value_by_scope/held_away",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "CI_PI/ci/schema/ci.schema.json"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/value_by_scope/in_scope",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "CI_PI/ci/schema/ci.schema.json"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/value_by_scope/restricted",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "CI_PI/ci/schema/ci.schema.json"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/variant_id",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "CI_PI/ci/schema/ci.schema.json"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/wealth_reconciliation/difference",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "CI_PI/ci/schema/ci.schema.json"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/wealth_reconciliation/excluded_value",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "CI_PI/ci/schema/ci.schema.json"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/wealth_reconciliation/pass",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "CI_PI/ci/schema/ci.schema.json"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/wealth_reconciliation/persona_investable_wealth",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "CI_PI/ci/schema/ci.schema.json"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/wealth_reconciliation/tolerance",
+          "message": "Value fails supplied schema constraint type.",
+          "status": "needs_input",
+          "source": "CI_PI/ci/schema/ci.schema.json"
+        }
+      ],
+      "trace": [],
+      "assumptions": []
+    },
+    "realizations": {
+      "status": "needs_input",
+      "values": {
+        "taxable_events": null
+      },
+      "issues": [
+        {
+          "code": "validation_dependency",
+          "path": "/",
+          "message": "Resolve schema and cross-field validation errors before annual calculations.",
+          "status": "needs_input",
+          "source": ""
+        }
+      ],
+      "trace": [],
+      "assumptions": []
+    },
+    "income": {
+      "status": "needs_input",
+      "values": {
+        "gross_income": null,
+        "agi": null
+      },
+      "issues": [
+        {
+          "code": "validation_dependency",
+          "path": "/",
+          "message": "Resolve schema and cross-field validation errors before annual calculations.",
+          "status": "needs_input",
+          "source": ""
+        }
+      ],
+      "trace": [],
+      "assumptions": []
+    },
+    "federal": {
+      "status": "needs_input",
+      "values": {
+        "federal_total": null
+      },
+      "issues": [
+        {
+          "code": "validation_dependency",
+          "path": "/",
+          "message": "Resolve schema and cross-field validation errors before annual calculations.",
+          "status": "needs_input",
+          "source": ""
+        }
+      ],
+      "trace": [],
+      "assumptions": []
+    },
+    "state": {
+      "status": "needs_input",
+      "values": {
+        "annual_income_tax": null
+      },
+      "issues": [
+        {
+          "code": "validation_dependency",
+          "path": "/",
+          "message": "Resolve schema and cross-field validation errors before annual calculations.",
+          "status": "needs_input",
+          "source": ""
+        }
+      ],
+      "trace": [],
+      "assumptions": []
+    },
+    "local": {
+      "status": "needs_input",
+      "values": {
+        "annual_income_tax": null
+      },
+      "issues": [
+        {
+          "code": "validation_dependency",
+          "path": "/",
+          "message": "Resolve schema and cross-field validation errors before annual calculations.",
+          "status": "needs_input",
+          "source": ""
+        }
+      ],
+      "trace": [],
+      "assumptions": []
+    },
+    "health": {
+      "status": "needs_input",
+      "values": {
+        "annual_health_total": null
+      },
+      "issues": [
+        {
+          "code": "validation_dependency",
+          "path": "/",
+          "message": "Resolve schema and cross-field validation errors before annual calculations.",
+          "status": "needs_input",
+          "source": ""
+        }
+      ],
+      "trace": [],
+      "assumptions": []
+    }
+  },
+  "annual_income_tax_total": null,
+  "carryovers": {
+    "supplied": null,
+    "input_states": null,
+    "generated": null
+  },
+  "health_amounts": {
+    "annual_health_total": null
+  },
+  "expense_ratio_diagnostic": null,
+  "portfolio_costs": null,
+  "health_included_in_income_tax_total": false,
+  "effective_rate": null,
+  "effective_rate_definition": "Complete annual income tax total / annual gross taxable income before adjustments; unavailable when either dependency is unresolved or denominator is zero.",
+  "marginal_rate_definition": "Any component diagnostic rate describes only its stated income character and fixed other inputs; it is not an all-in annual marginal rate.",
+  "assumptions": [],
+  "cost_data_available": true,
+  "missing_inputs": [
+    {
+      "code": "schema_invalid",
+      "path": "/persona/estate_and_giving/annual_charitable_giving",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/estate_and_giving/beneficiary_relationship",
+      "message": "Value fails supplied schema constraint enum.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/estate_and_giving/expected_inheritance",
+      "message": "Value fails supplied schema constraint oneOf.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/estate_and_giving/has_trust",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/estate_and_giving/has_will",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/estate_and_giving/planned_annual_gifts",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/estate_and_giving/prior_taxable_gifts_total",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/estate_and_giving/qcd_or_daf_interest",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/estate_and_giving/spouse_is_sole_beneficiary",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/flags/business_sale_expected",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/flags/concentrated_position",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/flags/dependent_care",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/flags/employer_stock",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/flags/equity_compensation",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/flags/expected_inheritance",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/flags/foreign_income_or_assets",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/flags/health_driven_early_retirement",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/flags/phased_retirement",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/flags/planned_state_move",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/flags/short_life_expectancy",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/flags/widowed_or_divorced",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/generation/tier",
+      "message": "Value fails supplied schema constraint enum.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/other_state_income_states",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/other_state_residence_facts",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/planned_move",
+      "message": "Value fails supplied schema constraint oneOf.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/aotc_years_claimed",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/can_be_claimed_as_dependent",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/contributions/after_tax_401k",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/contributions/education_529",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/contributions/employer_match",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/contributions/health_fsa",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/contributions/hsa",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/contributions/nondeductible_ira",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/contributions/roth_401k",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/contributions/roth_ira",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/contributions/sep_or_solo_401k",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/contributions/simple_ira",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/contributions/taxable_savings",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/contributions/traditional_401k",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/contributions/traditional_ira",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/contributions/trump_account",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/covered_by_workplace_plan",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/date_of_birth",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/disabled_for_state_purposes",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/disabled_or_terminally_ill",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/earned_income/annual_gross",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/earned_income/real_growth_rate",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/earned_income/self_employed",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/five_percent_owner_of_employer",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/has_valid_ssn",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/health/coverage_before_medicare",
+      "message": "Value fails supplied schema constraint enum.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/health/enrolled_in_medicare",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/health/hsa_eligible",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/health/ltc_annual_premium",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/health/ltc_insurance_policy",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/is_blind",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/military_status",
+      "message": "Value fails supplied schema constraint enum.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/new_investment_from_income/basis",
+      "message": "Value fails supplied schema constraint enum.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/social_security/annual_benefit_at_claim_age",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary/social_security/claim_age",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/unmarried_partner",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/label",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/life_events",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/liquidity/cash_available_for_taxes",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/liquidity/emergency_reserve",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/liquidity/needs",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/origin",
+      "message": "Value fails supplied schema constraint enum.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/profile/exclusions",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/profile/guaranteed_income_preference",
+      "message": "Value fails supplied schema constraint enum.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/profile/investment_experience",
+      "message": "Value fails supplied schema constraint enum.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/profile/investment_objectives",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/retirement/health_costs/annual_after_medicare",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/retirement/health_costs/annual_before_medicare",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/retirement/income_need/annual_amount",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/retirement/legacy_goal_amount",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/retirement/legacy_importance",
+      "message": "Value fails supplied schema constraint enum.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/retirement/spending_pattern",
+      "message": "Value fails supplied schema constraint enum.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/risk/change_vs_current",
+      "message": "Value fails supplied schema constraint enum.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/risk/max_tolerable_loss",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/schema_version",
+      "message": "Value fails supplied schema constraint const.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/tax_inputs/above_the_line_adjustments",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/tax_inputs/adoption_expenses",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/tax_inputs/capital_loss_carryover_long_term",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/tax_inputs/capital_loss_carryover_short_term",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/tax_inputs/charitable_carryover",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/tax_inputs/dependent_care_expenses",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/tax_inputs/education_expenses_paid",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/tax_inputs/estimated_payments_made",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/tax_inputs/expected_withholding",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/tax_inputs/nol_carryover",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/tax_inputs/student_loan_interest_paid",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/tax_inputs/suspended_passive_losses",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/tax_inputs/tax_exempt_interest",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/transition_preferences/allow_next_year_realization",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/wealth/annual_property_tax",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/wealth/home_equity",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/wealth/home_main_home_periods",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/wealth/home_value",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/wealth/homestead_exemption_claimed",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/wealth/investable_wealth",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/wealth/mortgage_balance",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/wealth/other_assets",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/wealth/other_debts",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/wealth/plans_to_sell_home",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/accounts",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "CI_PI/ci/schema/ci.schema.json"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/ci_id",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "CI_PI/ci/schema/ci.schema.json"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/dollar_basis",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "CI_PI/ci/schema/ci.schema.json"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/generation/tier",
+      "message": "Value fails supplied schema constraint enum.",
+      "status": "needs_input",
+      "source": "CI_PI/ci/schema/ci.schema.json"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/origin",
+      "message": "Value fails supplied schema constraint enum.",
+      "status": "needs_input",
+      "source": "CI_PI/ci/schema/ci.schema.json"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/persona_schema_version",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "CI_PI/ci/schema/ci.schema.json"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/provenance",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "CI_PI/ci/schema/ci.schema.json"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/tax_year",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "CI_PI/ci/schema/ci.schema.json"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/total_value",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "CI_PI/ci/schema/ci.schema.json"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/unknown_fields",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "CI_PI/ci/schema/ci.schema.json"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/valuation_date",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "CI_PI/ci/schema/ci.schema.json"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/value_by_scope/held_away",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "CI_PI/ci/schema/ci.schema.json"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/value_by_scope/in_scope",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "CI_PI/ci/schema/ci.schema.json"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/value_by_scope/restricted",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "CI_PI/ci/schema/ci.schema.json"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/variant_id",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "CI_PI/ci/schema/ci.schema.json"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/wealth_reconciliation/difference",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "CI_PI/ci/schema/ci.schema.json"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/wealth_reconciliation/excluded_value",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "CI_PI/ci/schema/ci.schema.json"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/wealth_reconciliation/pass",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "CI_PI/ci/schema/ci.schema.json"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/wealth_reconciliation/persona_investable_wealth",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "CI_PI/ci/schema/ci.schema.json"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/wealth_reconciliation/tolerance",
+      "message": "Value fails supplied schema constraint type.",
+      "status": "needs_input",
+      "source": "CI_PI/ci/schema/ci.schema.json"
+    },
+    {
+      "code": "validation_dependency",
+      "path": "/",
+      "message": "Resolve schema and cross-field validation errors before annual calculations.",
+      "status": "needs_input",
+      "source": ""
+    },
+    {
+      "code": "validation_dependency",
+      "path": "/",
+      "message": "Resolve schema and cross-field validation errors before annual calculations.",
+      "status": "needs_input",
+      "source": ""
+    },
+    {
+      "code": "validation_dependency",
+      "path": "/",
+      "message": "Resolve schema and cross-field validation errors before annual calculations.",
+      "status": "needs_input",
+      "source": ""
+    },
+    {
+      "code": "validation_dependency",
+      "path": "/",
+      "message": "Resolve schema and cross-field validation errors before annual calculations.",
+      "status": "needs_input",
+      "source": ""
+    },
+    {
+      "code": "validation_dependency",
+      "path": "/",
+      "message": "Resolve schema and cross-field validation errors before annual calculations.",
+      "status": "needs_input",
+      "source": ""
+    },
+    {
+      "code": "validation_dependency",
+      "path": "/",
+      "message": "Resolve schema and cross-field validation errors before annual calculations.",
+      "status": "needs_input",
+      "source": ""
+    }
+  ],
+  "unsupported_rules": [],
+  "trace": [],
+  "deferred_integrations": {
+    "status": "deferred",
+    "documentation": "docs/DEFERRED_INTEGRATIONS.md",
+    "modules": [
+      "unmodeled_or_unestablished_costs",
+      "fund_expense_history_and_performance",
+      "unreported_contract_charges",
+      "forfeited_annuity_guarantees",
+      "estate_gift_inheritance_transfers"
+    ],
+    "deduction_or_basis_effect_assumed": false
+  }
+}

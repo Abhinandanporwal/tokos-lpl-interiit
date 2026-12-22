@@ -1,0 +1,11 @@
+{
+  "checks": {
+    "structural_valid": true,
+    "annual_total_not_invented": true,
+    "new_contract_selected": true,
+    "retirement_refused": true,
+    "annuity_refused": true,
+    "prior_balance": true
+  },
+  "passed": true
+}

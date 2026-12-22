@@ -1,0 +1,11 @@
+﻿code,meaning
+single,single filer
+mfj,married filing jointly
+mfs,married filing separately
+hoh,head of household
+qss,qualifying surviving spouse
+estate,estates
+trust,trusts
+all,document says the figure applies to every filing status
+not_applicable,"no filing status applies (replaces the old 'n/a' code, which pandas reads as missing)"
+other,source value not in the vocabulary (kept in the original columns of the source)

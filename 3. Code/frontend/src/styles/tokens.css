@@ -1,0 +1,89 @@
+/* ---------------------------------------------------------------------------
+   Design tokens.
+
+   Swapping a theme = replacing the values in this block and nothing else.
+   The categorical series colours below were validated for colour-vision
+   deficiency, lightness band, chroma floor and contrast before use. Do not
+   substitute a series colour without re-running that check -- in particular,
+   green (#008300) against orange (#eb6834) FAILS CVD separation.
+--------------------------------------------------------------------------- */
+
+:root {
+  /* surfaces -- a cool light ground, not paper white. The content sits
+     directly on it; white is reserved for things that are literally raised. */
+  --page: #eef2f7;
+  --surface: #ffffff;
+  --surface-2: #f6f8fb;
+
+  /* ink -- navy-black rather than neutral black, so text, rail and accent all
+     sit on one hue family. Measured on --page: ink 15.5:1, ink-2 6.9:1,
+     muted 4.9:1 -- all pass AA for body text. --faint is 2.3:1 and is
+     therefore decorative only (placeholders, disabled glyphs), never prose. */
+  --ink: #0d1b2a;
+  --ink-2: #44546a;
+  --muted: #5b6a7d;
+  --faint: #93a1b3;
+
+  /* rules */
+  --rule: rgba(13, 27, 42, 0.08);
+  --rule-2: rgba(13, 27, 42, 0.15);
+
+  /* the hairline under a section heading -- decorative, so the 2.97:1 of
+     --accent-line is allowed here and nowhere that carries meaning. */
+  --accent-line: #1a9e86;
+
+  /* display face. Kept as a token so a licensed face can replace it without
+     touching a component. */
+  --font-display: var(--font-serif), Cambria, Georgia, "Times New Roman", serif;
+
+  /* navigation (dark anchor).
+     Contrast against --nav, measured: ink 14.4:1, muted 6.3:1,
+     nav-accent 4.9:1, nav-ok 5.3:1 -- all pass AA for text.
+     The page-level --ok (#006300) and --accent (#2a78d6) are NOT usable here;
+     they measure 2.4:1 and 4.0:1 on this surface. Use the nav-* steps below. */
+  --nav: #0a1f33;
+  --nav-2: #10304d;
+  --nav-ink: #e6edf5;
+  --nav-muted: #8fa3bb;
+  --nav-line: #1b3a59;
+  --nav-accent: #3fb8a0;
+  --nav-ok: #2fbd8f;
+  --nav-gradient: linear-gradient(180deg, #123a5c 0%, #0a1f33 55%, #06141f 100%);
+
+  /* brand mark only -- logo tile background, never text or a chart series.
+     #76b900 measures ~2.2:1 against white, so white text on it FAILS contrast;
+     the glyph on the mark is near-black, which passes at ~9:1. */
+  --brand: #76b900;
+  --brand-ink: #0d5c42;
+
+  /* accent -- interactive things: links, focus rings, primary buttons.
+     A deep teal-green, NOT the brand green: measured 4.70:1 as text on
+     --page and 5.29:1 for white text on it, so it can carry both a link and
+     a filled button. #76b900 manages 2.2:1 and can do neither. */
+  --accent: #0a7a62;
+  --accent-ink: #085c4a;
+  --accent-soft: #e4f1ed;
+
+  /* status -- reserved. Never reuse as a series colour. Always icon + label. */
+  --ok: #006300;
+  --warn: #8a5e00;
+  --warn-soft: #fdf6e6;
+  --crit: #b3251f;
+
+  /* categorical series, fixed order. Assign by entity, never by rank. */
+  --c1: #2a78d6; /* blue    -- current investment */
+  --c2: #eb6834; /* orange  -- recommended / proposed */
+  --c3: #1baf7a; /* aqua    */
+  --c4: #eda100; /* yellow  */
+  --c5: #e87ba4; /* magenta */
+
+  /* chart chrome */
+  --grid: #dde5ef;
+  --axis: #b0bfd1;
+
+  /* semantic aliases used by charts */
+  --ci: var(--c1);
+  --rec: var(--c2);
+  --pos: var(--c1);
+  --neg: #e34948;
+}

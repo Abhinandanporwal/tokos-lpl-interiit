@@ -1,0 +1,18 @@
+Integrate 2026 portfolio cost data with provisional annual tax calculations
+
+Apply 2026 law to historical events and expose explicitly labeled prior-data
+fallbacks. Read supplied cost/asset data, calculate guarded trading and recurring
+fees, separate stay/switch costs, and reconcile eligible sale fees exactly once.
+
+Add arithmetic, input, provenance, CLI and Git-export regression coverage.
+The final full regression run passed 340 tests with no failures or errors.
+
+Handle existing Git line-ending differences without accepting source-content
+changes; preserve hashed datasets and enable long paths in Git test fixtures.
+
+This is scoped integration work, not a production-complete tax return engine.
+Complete annual ledgers, remaining federal/state/local rules, independently
+reviewed tax results and data packaging still require follow-up.
+
+Exclude local-only downloads, unapproved asset tables, caches and generated
+outputs. Required asset metadata is provisioned locally and remains ignored.

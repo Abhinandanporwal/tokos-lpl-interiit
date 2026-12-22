@@ -1,0 +1,140 @@
+{
+ "year_basis": 2025,
+ "std": "federal",
+ "personal": {
+  "kind": "deduction",
+  "single": 0,
+  "mfj": 0,
+  "dependent": 0
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 0
+ },
+ "ss": {
+  "mode": "age_test",
+  "full_age": 65,
+  "young_age": 55,
+  "agi_below_young": {
+   "single": 75000,
+   "mfj": 95000
+  },
+  "young_cap": 20000
+ },
+ "retirement": {
+  "pension": "exclusion",
+  "ira": "exclusion",
+  "tiers": [
+   {
+    "min_age": 55,
+    "per_person": 20000
+   },
+   {
+    "min_age": 65,
+    "per_person": 24000
+   }
+  ],
+  "covers": [
+   "pension",
+   "ira"
+  ],
+  "agi_limit": null,
+  "shares_cap_with_ss": true
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-CO-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "rate": [
+   "https://tax.colorado.gov/individual-income-tax-guide (2025: 4.4%)"
+  ],
+  "ss": [
+   "https://tax.colorado.gov/income-tax-topics-social-security-pensions-and-annuities (65+: entire SS; 55-64: entire if AGI <= $75,000 single / $95,000 joint, else cap $20,000)"
+  ],
+  "retirement": [
+   "https://tax.colorado.gov/sites/default/files/documents/Book104_2025.pdf (line 4: $24,000 / $20,000 minus the SS subtraction on line 3)"
+  ],
+  "std": [
+   "Colorado starts from federal taxable income (Book 104), so the federal deduction applies"
+  ]
+ },
+ "unverified": [
+  "high-income deduction add-back (AGI > $300,000) not modelled"
+ ],
+ "notes": [
+  "Under 65 the SS subtraction and the pension subtraction share the $20,000 cap; at 65+ SS is fully subtracted and the pension cap is $24,000 minus the SS subtraction."
+ ],
+ "state": "CO",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.044000000000000004
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.044000000000000004
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.044
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-CO-2026-ordinary_income-single-01-bracket_rate",
+    "T-brackets-BR-CO-2026-ordinary_income-single-01-bracket_lower"
+   ],
+   "notes": []
+  },
+  "mfj": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-CO-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+    "T-brackets-BR-CO-2026-ordinary_income-married_filing_jointly-01-bracket_lower"
+   ],
+   "notes": []
+  },
+  "hoh": {
+   "source": "loop",
+   "tax_year": 2025,
+   "fact_ids": [
+    "L-B0041-V00001"
+   ],
+   "notes": []
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": [
+  {
+   "state": "CO",
+   "fs": "hoh",
+   "check": "bracket year",
+   "result": "OLDER",
+   "detail": "newest valid schedule is 2025 (loop)"
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+[
+ {
+  "account_id": "\u00b7\u00b7\u00b7\u00b74471",
+  "account_type": "taxable_brokerage",
+  "tax_bucket": "taxable",
+  "owner": "joint",
+  "scope": "in_scope",
+  "value": "1165000",
+  "facts": [],
+  "holdings": [
+   {
+    "holding_id": "H1",
+    "holding_name": "Vanguard Total Stock Market",
+    "ticker": "VTI",
+    "product_type": "etf",
+    "market_value": "680000",
+    "lots": [
+     {
+      "lot_id": "L1",
+      "acquisition_date": "2014-03-12",
+      "how_acquired": "purchase",
+      "units": "1200",
+      "market_value": "255000",
+      "basis_total": "96000",
+      "basis_status": "known"
+     },
+     {
+      "lot_id": "L2",
+      "acquisition_date": "2017-08-01",
+      "how_acquired": "purchase",
+      "units": "900",
+      "market_value": "191250",
+      "basis_total": "121500",
+      "basis_status": "known"
+     },
+     {
+      "lot_id": "L3",
+      "acquisition_date": "2021-11-19",
+      "how_acquired": "reinvested_dividends",
+      "units": "700",
+      "market_value": "148750",
+      "basis_total": "154000",
+      "basis_status": "known"
+     },
+     {
+      "lot_id": "L4",
+      "acquisition_date": "2026-02-03",
+      "how_acquired": "purchase",
+      "units": "400",
+      "market_value": "85000",
+      "basis_total": "108000",
+      "basis_status": "known"
+     }
+    ]
+   },
+   {
+    "holding_id": "H2",
+    "holding_name": "iShares Core US Aggregate Bond",
+    "ticker": "AGG",
+    "product_type": "etf",
+    "market_value": "320000",
+    "lots": [
+     {
+      "lot_id": "L5",
+      "acquisition_date": null,
+      "how_acquired": "purchase",
+      "units": null,
+      "market_value": "320000",
+      "basis_total": null,
+      "basis_status": "unknown"
+     }
+    ]
+   },
+   {
+    "holding_id": "H3",
+    "holding_name": "Cash & money market",
+    "ticker": null,
+    "product_type": "money_market_fund",
+    "market_value": "165000",
+    "lots": [
+     {
+      "lot_id": "L6",
+      "acquisition_date": null,
+      "how_acquired": "purchase",
+      "units": null,
+      "market_value": "165000",
+      "basis_total": "165000",
+      "basis_status": "known"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "account_id": "employer plan",
+  "account_type": "plan_401k_traditional",
+  "tax_bucket": "tax_deferred",
+  "owner": "primary",
+  "scope": "in_scope",
+  "value": "540000",
+  "facts": [
+   [
+    "after_tax_basis",
+    "$0"
+   ],
+   [
+    "prior_year_end_balance",
+    "$498,000"
+   ],
+   [
+    "separation_date",
+    "null"
+   ]
+  ],
+  "holdings": [
+   {
+    "holding_id": "H4",
+    "holding_name": "Fidelity Freedom Index 2040",
+    "ticker": "FBIFX",
+    "product_type": "mutual_fund",
+    "market_value": "540000",
+    "lots": [
+     {
+      "lot_id": "L7",
+      "acquisition_date": null,
+      "how_acquired": "employer_plan",
+      "units": null,
+      "market_value": "540000",
+      "basis_total": null,
+      "basis_status": "not_applicable"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "account_id": "\u00b7\u00b7\u00b7\u00b78812",
+  "account_type": "roth_ira",
+  "tax_bucket": "tax_free",
+  "owner": "primary",
+  "scope": "in_scope",
+  "value": "185000",
+  "facts": [
+   [
+    "first_contribution_year",
+    "2012"
+   ],
+   [
+    "conversions[]",
+    "none"
+   ]
+  ],
+  "holdings": [
+   {
+    "holding_id": "H5",
+    "holding_name": "Vanguard S&P 500",
+    "ticker": "VOO",
+    "product_type": "etf",
+    "market_value": "185000",
+    "lots": [
+     {
+      "lot_id": "L8",
+      "acquisition_date": null,
+      "how_acquired": "purchase",
+      "units": null,
+      "market_value": "185000",
+      "basis_total": null,
+      "basis_status": "not_applicable"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "account_id": "contract A-7741",
+  "account_type": "annuity_nonqualified",
+  "tax_bucket": "after_tax_deferred_growth",
+  "owner": "primary",
+  "scope": "in_scope",
+  "value": "310000",
+  "facts": [
+   [
+    "annuity_type",
+    "fixed"
+   ],
+   [
+    "qualified",
+    "false"
+   ],
+   [
+    "investment_in_contract",
+    "$210,000"
+   ],
+   [
+    "annuitised",
+    "false"
+   ],
+   [
+    "exit_terms.kind",
+    "surrender_charge"
+   ],
+   [
+    "exit_terms.schedule[]",
+    "unknown"
+   ]
+  ],
+  "holdings": [
+   {
+    "holding_id": "H6",
+    "holding_name": "Deferred fixed annuity",
+    "ticker": null,
+    "product_type": "fixed_annuity",
+    "market_value": "310000",
+    "lots": [
+     {
+      "lot_id": "L9",
+      "acquisition_date": "2019-06-01",
+      "how_acquired": "purchase",
+      "units": null,
+      "market_value": "310000",
+      "basis_total": null,
+      "basis_status": "not_applicable"
+     }
+    ]
+   }
+  ]
+ }
+]

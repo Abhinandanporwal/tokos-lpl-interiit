@@ -1,0 +1,132 @@
+{
+ "year_basis": 2025,
+ "std": "federal",
+ "personal": {
+  "kind": "deduction",
+  "single": 0,
+  "mfj": 0,
+  "dependent": 0
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 0
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "taxable",
+  "ira": "taxable",
+  "tiers": [],
+  "covers": [],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-ID-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "rate": [
+   "https://tax.idaho.gov/pressrelease/whats-new-for-2025-income-tax-returns/ (5.3% from 1 Jan 2025)",
+   "compiled tax_team 2026 schedule: 0% to $4,811 / $9,622, then 5.3%"
+  ],
+  "std": [
+   "same page: Idaho conforms; standard deduction matches federal"
+  ],
+  "retirement": [
+   "https://tax.idaho.gov/taxes/income-tax/individual-income/popular-credits-and-deductions/idaho-retirement-benefits-deduction/ (only certain government/police/firefighter pensions qualify)"
+  ],
+  "ss": [
+   "https://tax.idaho.gov/taxes/income-tax/individual-income/specific-guidance-for-individual-income-tax/specific-guidance-for-individuals-seniors-and-retirees/ (SS not taxable in Idaho)"
+  ]
+ },
+ "unverified": [],
+ "notes": [
+  "Food tax credit ($155/person) is a sales-tax offset and is not modelled."
+ ],
+ "state": "ID",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    4811.0,
+    0.053
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    9622.0,
+    0.053
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.053
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-ID-2026-ordinary_income-single-01-bracket_rate",
+    "T-brackets-BR-ID-2026-ordinary_income-single-01-bracket_lower"
+   ],
+   "notes": [
+    "0% first band added below 4,811 (data omits zero-rate bands)"
+   ]
+  },
+  "mfj": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-ID-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+    "T-brackets-BR-ID-2026-ordinary_income-married_filing_jointly-01-bracket_lower"
+   ],
+   "notes": [
+    "0% first band added below 9,622 (data omits zero-rate bands)"
+   ]
+  },
+  "hoh": {
+   "source": "loop",
+   "tax_year": 2025,
+   "fact_ids": [
+    "L-B0049-V00002"
+   ],
+   "notes": []
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": [
+  {
+   "state": "ID",
+   "fs": "hoh",
+   "check": "bracket year",
+   "result": "OLDER",
+   "detail": "newest valid schedule is 2025 (loop)"
+  }
+ ]
+}

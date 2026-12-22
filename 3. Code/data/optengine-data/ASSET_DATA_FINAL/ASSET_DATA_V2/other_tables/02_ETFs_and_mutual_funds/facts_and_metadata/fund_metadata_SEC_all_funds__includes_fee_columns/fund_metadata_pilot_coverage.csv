@@ -1,0 +1,81 @@
+ticker,field,status,dera_tag_or_source,note
+AGG,expense_ratio_gross,value,ExpensesOverAssets,dcml=4
+AGG,expense_ratio_net,value,NetExpensesOverAssets,dcml=4
+AGG,effective_date,value,sub.pdate,sub.pdate (prospectus date); XBRL DocumentEffectiveDate not tagged and sub.effdate blank
+AGG,front_load,not_tagged_in_filing,MaximumSalesChargeImposedOnPurchasesOverOfferingPrice,tag exists in the DERA taxonomy but this filing does not tag it
+AGG,cdsc_max,not_tagged_in_filing,MaximumDeferredSalesChargeOverOfferingPrice/Other,tag exists in the DERA taxonomy but this filing does not tag it
+AGG,cdsc_schedule,not_in_dera_data_model,,DERA has only a single maximum-CDSC tag; a year-by-year schedule is never structured data
+AGG,fee_12b1,not_tagged_in_filing,DistributionAndService12b1FeesOverAssets,tag exists in the DERA taxonomy but this filing does not tag it
+AGG,redemption_fee_pct,not_tagged_in_filing,RedemptionFeeOverRedemption,tag exists in the DERA taxonomy but this filing does not tag it
+AGG,portfolio_turnover,value,PortfolioTurnoverRate,dcml=4
+AGG,minimum_investment,not_in_dera_data_model,,"no account-minimum tag in the DERA tables (ExpenseBreakpointMinimumInvestmentRequiredAmount is a fee breakpoint, not used)"
+AGG,category,not_in_dera_data_model,,no fund-category field in the DERA tables (Morningstar or Lipper category is not SEC data)
+AGG,benchmark_tracked,value,StrategyNarrativeTextBlock,pattern=1
+AGG,perf_table_index,value,AvgAnnlRtrPct measure,label from TXT AverageAnnualReturnLabel or LAB
+AGG,legal_structure,not_in_dera_data_model,,"no legal-structure field (trust, corporation, ETF, mutual fund); not inferred from names or form types"
+AGG,tax_reporting_form,not_in_dera_data_model,,no tax-form field (1099 or K-1); not in the DERA tables
+AGG,sec_30day_yield,not_tagged_in_filing,ThirtyDayYield,tag exists in the DERA taxonomy but this filing does not tag it
+BND,expense_ratio_gross,value,ExpensesOverAssets,dcml=4
+BND,expense_ratio_net,not_tagged_in_filing,NetExpensesOverAssets,tag exists in the DERA taxonomy but this filing does not tag it
+BND,effective_date,value,sub.pdate,sub.pdate (prospectus date); XBRL DocumentEffectiveDate not tagged and sub.effdate blank
+BND,front_load,not_tagged_in_filing,MaximumSalesChargeImposedOnPurchasesOverOfferingPrice,tag exists in the DERA taxonomy but this filing does not tag it
+BND,cdsc_max,not_tagged_in_filing,MaximumDeferredSalesChargeOverOfferingPrice/Other,tag exists in the DERA taxonomy but this filing does not tag it
+BND,cdsc_schedule,not_in_dera_data_model,,DERA has only a single maximum-CDSC tag; a year-by-year schedule is never structured data
+BND,fee_12b1,tagged_zero,DistributionAndService12b1FeesOverAssets,dcml=4
+BND,redemption_fee_pct,not_tagged_in_filing,RedemptionFeeOverRedemption,tag exists in the DERA taxonomy but this filing does not tag it
+BND,portfolio_turnover,value,PortfolioTurnoverRate,dcml=4
+BND,minimum_investment,not_in_dera_data_model,,"no account-minimum tag in the DERA tables (ExpenseBreakpointMinimumInvestmentRequiredAmount is a fee breakpoint, not used)"
+BND,category,not_in_dera_data_model,,no fund-category field in the DERA tables (Morningstar or Lipper category is not SEC data)
+BND,benchmark_tracked,value,StrategyNarrativeTextBlock,pattern=1
+BND,perf_table_index,not_attributable_to_series,AvgAnnlRtrPct measure + AverageAnnualReturnLabel/LAB,index facts of multi-series documents carry no series id
+BND,legal_structure,not_in_dera_data_model,,"no legal-structure field (trust, corporation, ETF, mutual fund); not inferred from names or form types"
+BND,tax_reporting_form,not_in_dera_data_model,,no tax-form field (1099 or K-1); not in the DERA tables
+BND,sec_30day_yield,not_tagged_in_filing,ThirtyDayYield,tag exists in the DERA taxonomy but this filing does not tag it
+VFIAX,expense_ratio_gross,value,ExpensesOverAssets,dcml=4
+VFIAX,expense_ratio_net,not_tagged_in_filing,NetExpensesOverAssets,tag exists in the DERA taxonomy but this filing does not tag it
+VFIAX,effective_date,value,sub.pdate,sub.pdate (prospectus date); XBRL DocumentEffectiveDate not tagged and sub.effdate blank
+VFIAX,front_load,tagged_zero,MaximumSalesChargeImposedOnPurchasesOverOfferingPrice,dcml=4
+VFIAX,cdsc_max,not_tagged_in_filing,MaximumDeferredSalesChargeOverOfferingPrice/Other,tag exists in the DERA taxonomy but this filing does not tag it
+VFIAX,cdsc_schedule,not_in_dera_data_model,,DERA has only a single maximum-CDSC tag; a year-by-year schedule is never structured data
+VFIAX,fee_12b1,tagged_zero,DistributionAndService12b1FeesOverAssets,dcml=4
+VFIAX,redemption_fee_pct,tagged_zero,RedemptionFeeOverRedemption,dcml=4
+VFIAX,portfolio_turnover,value,PortfolioTurnoverRate,dcml=4
+VFIAX,minimum_investment,not_in_dera_data_model,,"no account-minimum tag in the DERA tables (ExpenseBreakpointMinimumInvestmentRequiredAmount is a fee breakpoint, not used)"
+VFIAX,category,not_in_dera_data_model,,no fund-category field in the DERA tables (Morningstar or Lipper category is not SEC data)
+VFIAX,benchmark_tracked,value,StrategyNarrativeTextBlock,pattern=1
+VFIAX,perf_table_index,not_attributable_to_series,AvgAnnlRtrPct measure + AverageAnnualReturnLabel/LAB,index facts of multi-series documents carry no series id
+VFIAX,legal_structure,not_in_dera_data_model,,"no legal-structure field (trust, corporation, ETF, mutual fund); not inferred from names or form types"
+VFIAX,tax_reporting_form,not_in_dera_data_model,,no tax-form field (1099 or K-1); not in the DERA tables
+VFIAX,sec_30day_yield,not_tagged_in_filing,ThirtyDayYield,tag exists in the DERA taxonomy but this filing does not tag it
+FXAIX,expense_ratio_gross,value,ExpensesOverAssets,dcml=6
+FXAIX,expense_ratio_net,not_tagged_in_filing,NetExpensesOverAssets,tag exists in the DERA taxonomy but this filing does not tag it
+FXAIX,effective_date,missing_pdate_blank,sub.pdate,sub.pdate blank in this filing; DocumentEffectiveDate not tagged; ddate not used
+FXAIX,front_load,not_tagged_in_filing,MaximumSalesChargeImposedOnPurchasesOverOfferingPrice,tag exists in the DERA taxonomy but this filing does not tag it
+FXAIX,cdsc_max,not_tagged_in_filing,MaximumDeferredSalesChargeOverOfferingPrice/Other,tag exists in the DERA taxonomy but this filing does not tag it
+FXAIX,cdsc_schedule,not_in_dera_data_model,,DERA has only a single maximum-CDSC tag; a year-by-year schedule is never structured data
+FXAIX,fee_12b1,tagged_zero,DistributionAndService12b1FeesOverAssets,dcml=6
+FXAIX,redemption_fee_pct,not_tagged_in_filing,RedemptionFeeOverRedemption,tag exists in the DERA taxonomy but this filing does not tag it
+FXAIX,portfolio_turnover,value,PortfolioTurnoverRate,dcml=4
+FXAIX,minimum_investment,not_in_dera_data_model,,"no account-minimum tag in the DERA tables (ExpenseBreakpointMinimumInvestmentRequiredAmount is a fee breakpoint, not used)"
+FXAIX,category,not_in_dera_data_model,,no fund-category field in the DERA tables (Morningstar or Lipper category is not SEC data)
+FXAIX,benchmark_tracked,value,StrategyNarrativeTextBlock,pattern=2
+FXAIX,perf_table_index,value,AvgAnnlRtrPct measure,label from TXT AverageAnnualReturnLabel or LAB
+FXAIX,legal_structure,not_in_dera_data_model,,"no legal-structure field (trust, corporation, ETF, mutual fund); not inferred from names or form types"
+FXAIX,tax_reporting_form,not_in_dera_data_model,,no tax-form field (1099 or K-1); not in the DERA tables
+FXAIX,sec_30day_yield,not_tagged_in_filing,ThirtyDayYield,tag exists in the DERA taxonomy but this filing does not tag it
+QQQM,expense_ratio_gross,not_available_in_fetched_quarters,ExpensesOverAssets,filing in the two fetched quarters is a 497 supplement without fee facts
+QQQM,expense_ratio_net,not_available_in_fetched_quarters,NetExpensesOverAssets,filing in the two fetched quarters is a 497 supplement without fee facts
+QQQM,effective_date,not_available_in_fetched_quarters,sub.pdate,"no fee table in this 497 supplement; its sub.pdate is the prospectus date it supplements (shared with a second trust), kept in prospectus_date only"
+QQQM,front_load,not_available_in_fetched_quarters,MaximumSalesChargeImposedOnPurchasesOverOfferingPrice,filing in the two fetched quarters is a 497 supplement without fee facts
+QQQM,cdsc_max,not_available_in_fetched_quarters,MaximumDeferredSalesChargeOverOfferingPrice/Other,filing in the two fetched quarters is a 497 supplement without fee facts
+QQQM,cdsc_schedule,not_in_dera_data_model,,DERA has only a single maximum-CDSC tag; a year-by-year schedule is never structured data
+QQQM,fee_12b1,not_available_in_fetched_quarters,DistributionAndService12b1FeesOverAssets,filing in the two fetched quarters is a 497 supplement without fee facts
+QQQM,redemption_fee_pct,not_available_in_fetched_quarters,RedemptionFeeOverRedemption,filing in the two fetched quarters is a 497 supplement without fee facts
+QQQM,portfolio_turnover,not_available_in_fetched_quarters,PortfolioTurnoverRate,filing in the two fetched quarters is a 497 supplement without fee facts
+QQQM,minimum_investment,not_in_dera_data_model,,"no account-minimum tag in the DERA tables (ExpenseBreakpointMinimumInvestmentRequiredAmount is a fee breakpoint, not used)"
+QQQM,category,not_in_dera_data_model,,no fund-category field in the DERA tables (Morningstar or Lipper category is not SEC data)
+QQQM,benchmark_tracked,value,StrategyNarrativeTextBlock,pattern=3
+QQQM,perf_table_index,not_available_in_fetched_quarters,AvgAnnlRtrPct measure + AverageAnnualReturnLabel/LAB,filing in the two fetched quarters is a 497 supplement without fee facts
+QQQM,legal_structure,not_in_dera_data_model,,"no legal-structure field (trust, corporation, ETF, mutual fund); not inferred from names or form types"
+QQQM,tax_reporting_form,not_in_dera_data_model,,no tax-form field (1099 or K-1); not in the DERA tables
+QQQM,sec_30day_yield,not_available_in_fetched_quarters,ThirtyDayYield,filing in the two fetched quarters is a 497 supplement without fee facts

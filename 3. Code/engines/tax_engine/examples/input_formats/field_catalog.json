@@ -1,0 +1,5340 @@
+{
+  "persona": [
+    {
+      "path": "/",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "One record per client household. Money is in US dollars, today's dollars unless stated. Ages are in years and refer to the PRIMARY person on the valuation_date unless a field says otherwise. Rates are decimals (0.04 = 4%). Cross-field rules that need arithmetic are enforced by validators, not here. The schema checks structure and physical limits only, not realism. The persona holds NO personally identifying data: no name, SSN, account number or address."
+    },
+    {
+      "path": "/schema_version",
+      "required_in_parent": true,
+      "type": null,
+      "enum": null,
+      "const": "0.12.0",
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/persona_id",
+      "required_in_parent": true,
+      "type": "string",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/label",
+      "required_in_parent": true,
+      "type": "string",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Short human label, e.g. 'Near-retiree couple, large IRA'. Not a name."
+    },
+    {
+      "path": "/origin",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "realistic",
+        "curated",
+        "stress",
+        "boundary"
+      ],
+      "const": null,
+      "format": null,
+      "description": "realistic = a member of the realistic pool; curated = a realistic-pool member picked for the showcase coverage set; stress = drawn independently across the whole allowed range of every parameter, realism NOT required (synthetic); boundary = synthetic case that pushes one rule across a tax or age boundary (synthetic)."
+    },
+    {
+      "path": "/generation",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "How the record was produced. Hand-specified records (e.g. the PS reference scenario) carry null where a value does not apply. The stress and boundary tiers are for later rounds."
+    },
+    {
+      "path": "/generation/tier",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "realistic_pool",
+        "stress_pool",
+        "boundary_set",
+        "hand_specified"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/generation/log_density",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Log-probability of the draw under the realistic generator (also computed for stress and boundary records, to show how unrealistic they are)."
+    },
+    {
+      "path": "/generation/density_percentile",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Percentile of log_density within the realistic pool; low = unusual."
+    },
+    {
+      "path": "/generation/passes_realism_checklist",
+      "required_in_parent": true,
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/generation/coverage_cell",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Binned levels used by the coverage selection, e.g. 'age55-64|joint|wealth500k-1m'."
+    },
+    {
+      "path": "/seed",
+      "required_in_parent": true,
+      "type": [
+        "integer",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Random seed that produced the record; null for hand-specified records (e.g. the PS reference scenario)."
+    },
+    {
+      "path": "/valuation_date",
+      "required_in_parent": true,
+      "type": "string",
+      "enum": null,
+      "const": null,
+      "format": "date",
+      "description": "Date at which ages and balances are stated."
+    },
+    {
+      "path": "/tax_year",
+      "required_in_parent": true,
+      "type": "integer",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/filing_status",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "single",
+        "married_joint",
+        "married_separate",
+        "head_of_household",
+        "qualifying_surviving_spouse"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/state",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "AL",
+        "AK",
+        "AZ",
+        "AR",
+        "CA",
+        "CO",
+        "CT",
+        "DE",
+        "DC",
+        "FL",
+        "GA",
+        "HI",
+        "ID",
+        "IL",
+        "IN",
+        "IA",
+        "KS",
+        "KY",
+        "LA",
+        "ME",
+        "MD",
+        "MA",
+        "MI",
+        "MN",
+        "MS",
+        "MO",
+        "MT",
+        "NE",
+        "NV",
+        "NH",
+        "NJ",
+        "NM",
+        "NY",
+        "NC",
+        "ND",
+        "OH",
+        "OK",
+        "OR",
+        "PA",
+        "RI",
+        "SC",
+        "SD",
+        "TN",
+        "TX",
+        "UT",
+        "VT",
+        "VA",
+        "WA",
+        "WV",
+        "WI",
+        "WY"
+      ],
+      "const": null,
+      "format": null,
+      "description": "All 50 states plus DC are valid values. Which of them the tool actually supports is a separate configuration (the supported-state list)."
+    },
+    {
+      "path": "/household/retirement_state",
+      "required_in_parent": true,
+      "type": null,
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "State of residence in retirement if different from state; null = same."
+    },
+    {
+      "path": "/household/primary",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/date_of_birth",
+      "required_in_parent": true,
+      "type": "string",
+      "enum": null,
+      "const": null,
+      "format": "date",
+      "description": ""
+    },
+    {
+      "path": "/household/primary/retirement_age",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Age at which this person stops full-time work. At or below current age means already retired."
+    },
+    {
+      "path": "/household/primary/earned_income",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/earned_income/annual_gross",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Current annual earned income before tax; 0 if retired."
+    },
+    {
+      "path": "/household/primary/earned_income/real_growth_rate",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Annual growth above inflation until retirement."
+    },
+    {
+      "path": "/household/primary/earned_income/self_employed",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/social_security",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/social_security/claim_age",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/social_security/annual_benefit_at_claim_age",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Expected annual benefit at the claim age, today's dollars; 0 if not eligible."
+    },
+    {
+      "path": "/household/primary/social_security/benefit_at_full_retirement_age",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Annual benefit at full retirement age (basis for spousal and survivor benefits)."
+    },
+    {
+      "path": "/household/primary/contributions",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Annual contributions until retirement, today's dollars; all zero if already retired. health_fsa: the employee's health flexible spending arrangement election (a salary reduction). trump_account: what the person puts into a Trump account for a child (federal rows trump_account_*)."
+    },
+    {
+      "path": "/household/primary/contributions/traditional_401k",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/contributions/roth_401k",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/contributions/after_tax_401k",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/contributions/traditional_ira",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/contributions/roth_ira",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/contributions/taxable_savings",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/contributions/employer_match",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/contributions/sep_or_solo_401k",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/contributions/simple_ira",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/contributions/hsa",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/contributions/education_529",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/contributions/nondeductible_ira",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/contributions/health_fsa",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/contributions/trump_account",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/new_investment_from_income",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "The part of this person's income that the client gives us to invest each year. It is separate from the client's own workplace and IRA contribution lines. The client fixes how much; the engine decides where it goes each year. Zero once retired."
+    },
+    {
+      "path": "/household/primary/new_investment_from_income/basis",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "fixed_dollars",
+        "percent_of_earned_income"
+      ],
+      "const": null,
+      "format": null,
+      "description": "fixed_dollars: amount in today's dollars per year. percent_of_earned_income: amount is a share (0 to 1) of the person's gross earned income."
+    },
+    {
+      "path": "/household/primary/new_investment_from_income/amount",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Null = asked but not answered (listed in unknown_fields). With the percent basis the value must not exceed 1 (validator)."
+    },
+    {
+      "path": "/household/primary/tax_residency_status",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "us_citizen",
+        "resident_alien",
+        "nonresident_alien",
+        "dual_status"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/employment_status",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "employee",
+        "self_employed",
+        "business_owner",
+        "part_time",
+        "retired",
+        "unemployed"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/is_blind",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/can_be_claimed_as_dependent",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/has_valid_ssn",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Has a valid taxpayer number for deductions and credits (the number is never collected)."
+    },
+    {
+      "path": "/household/primary/covered_by_workplace_plan",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Active participant in an employer retirement plan (traditional IRA deduction phase-out)."
+    },
+    {
+      "path": "/household/primary/plan_features",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Workplace plan features that decide where new money can go. Both false when the person is not covered by a workplace plan; null = asked and unknown."
+    },
+    {
+      "path": "/household/primary/plan_features/allows_after_tax_contributions",
+      "required_in_parent": true,
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Plan accepts after-tax (non-Roth) employee contributions."
+    },
+    {
+      "path": "/household/primary/plan_features/accepts_incoming_rollovers",
+      "required_in_parent": true,
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Plan accepts rollovers from IRAs and other plans."
+    },
+    {
+      "path": "/household/primary/prior_year_fica_wages",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Prior-year wages subject to Social Security tax from the employer that sponsors the plan (mandatory Roth catch-up test)."
+    },
+    {
+      "path": "/household/primary/separation_from_service_age",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Age at separation from the employer sponsoring a plan, if separated."
+    },
+    {
+      "path": "/household/primary/disabled_or_terminally_ill",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/military_status",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "none",
+        "active_duty",
+        "veteran",
+        "military_retiree"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/five_percent_owner_of_employer",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/business_entity_type",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "sole_proprietor",
+        "partnership",
+        "s_corp",
+        "c_corp",
+        "other",
+        null
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/qbi_eligible",
+      "required_in_parent": true,
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/last_indirect_rollover_date",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": "date",
+      "description": "Date of the last indirect IRA rollover (one per 12 months)."
+    },
+    {
+      "path": "/household/primary/rmd_taken_this_year",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Required minimum distribution already taken this year."
+    },
+    {
+      "path": "/household/primary/health",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/health/coverage_before_medicare",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "employer",
+        "aca_marketplace",
+        "cobra",
+        "retiree_plan",
+        "none",
+        "not_applicable"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/health/enrolled_in_medicare",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/health/hsa_eligible",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/health/ltc_insurance_policy",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/health/ltc_annual_premium",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/primary/work_locality",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "City or county where the person works, if it taxes income by work location; null = not asked or unknown."
+    },
+    {
+      "path": "/household/primary/disabled_for_state_purposes",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "The person meets the state's own definition of disabled (for example permanently and totally disabled, or certified by the state). Not the federal early-withdrawal meaning of `disabled_or_terminally_ill`. Used by state disability exclusions, credits and property-tax relief rows."
+    },
+    {
+      "path": "/household/primary/service_connected_disability_rating",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "A veteran's service-connected disability rating in percent; null = no rating or not a veteran. Used by the disabled-veteran exemption and credit rows of several states."
+    },
+    {
+      "path": "/household/primary/aotc_years_claimed",
+      "required_in_parent": true,
+      "type": "integer",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Tax years in which the American Opportunity Credit was already claimed for this student (the credit is limited to four tax years per student); 0 if none or not a student."
+    },
+    {
+      "path": "/household/spouse",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Required for married_joint; must be null for single, head_of_household and qualifying_surviving_spouse; optional for married_separate."
+    },
+    {
+      "path": "/household/spouse/date_of_birth",
+      "required_in_parent": true,
+      "type": "string",
+      "enum": null,
+      "const": null,
+      "format": "date",
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/retirement_age",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Age at which this person stops full-time work. At or below current age means already retired."
+    },
+    {
+      "path": "/household/spouse/earned_income",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/earned_income/annual_gross",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Current annual earned income before tax; 0 if retired."
+    },
+    {
+      "path": "/household/spouse/earned_income/real_growth_rate",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Annual growth above inflation until retirement."
+    },
+    {
+      "path": "/household/spouse/earned_income/self_employed",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/social_security",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/social_security/claim_age",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/social_security/annual_benefit_at_claim_age",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Expected annual benefit at the claim age, today's dollars; 0 if not eligible."
+    },
+    {
+      "path": "/household/spouse/social_security/benefit_at_full_retirement_age",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Annual benefit at full retirement age (basis for spousal and survivor benefits)."
+    },
+    {
+      "path": "/household/spouse/contributions",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Annual contributions until retirement, today's dollars; all zero if already retired. health_fsa: the employee's health flexible spending arrangement election (a salary reduction). trump_account: what the person puts into a Trump account for a child (federal rows trump_account_*)."
+    },
+    {
+      "path": "/household/spouse/contributions/traditional_401k",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/contributions/roth_401k",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/contributions/after_tax_401k",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/contributions/traditional_ira",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/contributions/roth_ira",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/contributions/taxable_savings",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/contributions/employer_match",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/contributions/sep_or_solo_401k",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/contributions/simple_ira",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/contributions/hsa",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/contributions/education_529",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/contributions/nondeductible_ira",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/contributions/health_fsa",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/contributions/trump_account",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/new_investment_from_income",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "The part of this person's income that the client gives us to invest each year. It is separate from the client's own workplace and IRA contribution lines. The client fixes how much; the engine decides where it goes each year. Zero once retired."
+    },
+    {
+      "path": "/household/spouse/new_investment_from_income/basis",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "fixed_dollars",
+        "percent_of_earned_income"
+      ],
+      "const": null,
+      "format": null,
+      "description": "fixed_dollars: amount in today's dollars per year. percent_of_earned_income: amount is a share (0 to 1) of the person's gross earned income."
+    },
+    {
+      "path": "/household/spouse/new_investment_from_income/amount",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Null = asked but not answered (listed in unknown_fields). With the percent basis the value must not exceed 1 (validator)."
+    },
+    {
+      "path": "/household/spouse/tax_residency_status",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "us_citizen",
+        "resident_alien",
+        "nonresident_alien",
+        "dual_status"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/employment_status",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "employee",
+        "self_employed",
+        "business_owner",
+        "part_time",
+        "retired",
+        "unemployed"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/is_blind",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/can_be_claimed_as_dependent",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/has_valid_ssn",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Has a valid taxpayer number for deductions and credits (the number is never collected)."
+    },
+    {
+      "path": "/household/spouse/covered_by_workplace_plan",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Active participant in an employer retirement plan (traditional IRA deduction phase-out)."
+    },
+    {
+      "path": "/household/spouse/plan_features",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Workplace plan features that decide where new money can go. Both false when the person is not covered by a workplace plan; null = asked and unknown."
+    },
+    {
+      "path": "/household/spouse/plan_features/allows_after_tax_contributions",
+      "required_in_parent": true,
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Plan accepts after-tax (non-Roth) employee contributions."
+    },
+    {
+      "path": "/household/spouse/plan_features/accepts_incoming_rollovers",
+      "required_in_parent": true,
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Plan accepts rollovers from IRAs and other plans."
+    },
+    {
+      "path": "/household/spouse/prior_year_fica_wages",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Prior-year wages subject to Social Security tax from the employer that sponsors the plan (mandatory Roth catch-up test)."
+    },
+    {
+      "path": "/household/spouse/separation_from_service_age",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Age at separation from the employer sponsoring a plan, if separated."
+    },
+    {
+      "path": "/household/spouse/disabled_or_terminally_ill",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/military_status",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "none",
+        "active_duty",
+        "veteran",
+        "military_retiree"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/five_percent_owner_of_employer",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/business_entity_type",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "sole_proprietor",
+        "partnership",
+        "s_corp",
+        "c_corp",
+        "other",
+        null
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/qbi_eligible",
+      "required_in_parent": true,
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/last_indirect_rollover_date",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": "date",
+      "description": "Date of the last indirect IRA rollover (one per 12 months)."
+    },
+    {
+      "path": "/household/spouse/rmd_taken_this_year",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Required minimum distribution already taken this year."
+    },
+    {
+      "path": "/household/spouse/health",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/health/coverage_before_medicare",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "employer",
+        "aca_marketplace",
+        "cobra",
+        "retiree_plan",
+        "none",
+        "not_applicable"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/health/enrolled_in_medicare",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/health/hsa_eligible",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/health/ltc_insurance_policy",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/health/ltc_annual_premium",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse/work_locality",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "City or county where the person works, if it taxes income by work location; null = not asked or unknown."
+    },
+    {
+      "path": "/household/spouse/disabled_for_state_purposes",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "The person meets the state's own definition of disabled (for example permanently and totally disabled, or certified by the state). Not the federal early-withdrawal meaning of `disabled_or_terminally_ill`. Used by state disability exclusions, credits and property-tax relief rows."
+    },
+    {
+      "path": "/household/spouse/service_connected_disability_rating",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "A veteran's service-connected disability rating in percent; null = no rating or not a veteran. Used by the disabled-veteran exemption and credit rows of several states."
+    },
+    {
+      "path": "/household/spouse/aotc_years_claimed",
+      "required_in_parent": true,
+      "type": "integer",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Tax years in which the American Opportunity Credit was already claimed for this student (the credit is limited to four tax years per student); 0 if none or not a student."
+    },
+    {
+      "path": "/household/dependents",
+      "required_in_parent": true,
+      "type": "array",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "One record per dependant; empty array = none."
+    },
+    {
+      "path": "/household/dependents/*",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/dependents/*/age",
+      "required_in_parent": true,
+      "type": "integer",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/dependents/*/relationship",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "child",
+        "parent",
+        "other"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/dependents/*/annual_support_cost",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Yearly cost of supporting this dependant, today's dollars."
+    },
+    {
+      "path": "/household/dependents/*/supported_until_age",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "The dependant's own age until which support continues; null = ongoing."
+    },
+    {
+      "path": "/household/dependents/*/special_needs",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Disability or special-needs dependant."
+    },
+    {
+      "path": "/household/dependents/*/claimed_as_tax_dependent",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/dependents/*/months_lived_with_client",
+      "required_in_parent": true,
+      "type": "integer",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/dependents/*/full_time_student",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/dependents/*/own_gross_income",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/dependents/*/us_citizen_or_resident",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Citizen or resident with a valid taxpayer number (the number itself is never collected)."
+    },
+    {
+      "path": "/household/dependents/*/custody_nights_per_year",
+      "required_in_parent": true,
+      "type": [
+        "integer",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/dependents/*/aotc_years_claimed",
+      "required_in_parent": true,
+      "type": "integer",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Tax years in which the American Opportunity Credit was already claimed for this student (the credit is limited to four tax years per student); 0 if none or not a student."
+    },
+    {
+      "path": "/household/full_year_state_resident",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Lived in the state of residence for the whole tax year."
+    },
+    {
+      "path": "/household/local_jurisdiction",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "City, county or municipality of residence with a local income tax, or null."
+    },
+    {
+      "path": "/household/school_district",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "School district of residence in a state with school-district income taxes (OH, PA, IA), or null."
+    },
+    {
+      "path": "/household/other_state_income_states",
+      "required_in_parent": true,
+      "type": "array",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "States, other than the state of residence, that source any of the household's income."
+    },
+    {
+      "path": "/household/other_state_income_states/*",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "AL",
+        "AK",
+        "AZ",
+        "AR",
+        "CA",
+        "CO",
+        "CT",
+        "DE",
+        "DC",
+        "FL",
+        "GA",
+        "HI",
+        "ID",
+        "IL",
+        "IN",
+        "IA",
+        "KS",
+        "KY",
+        "LA",
+        "ME",
+        "MD",
+        "MA",
+        "MI",
+        "MN",
+        "MS",
+        "MO",
+        "MT",
+        "NE",
+        "NV",
+        "NH",
+        "NJ",
+        "NM",
+        "NY",
+        "NC",
+        "ND",
+        "OH",
+        "OK",
+        "OR",
+        "PA",
+        "RI",
+        "SC",
+        "SD",
+        "TN",
+        "TX",
+        "UT",
+        "VT",
+        "VA",
+        "WA",
+        "WV",
+        "WI",
+        "WY"
+      ],
+      "const": null,
+      "format": null,
+      "description": "All 50 states plus DC are valid values. Which of them the tool actually supports is a separate configuration (the supported-state list)."
+    },
+    {
+      "path": "/household/planned_move",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Planned change of residence; null = none."
+    },
+    {
+      "path": "/household/planned_move/year",
+      "required_in_parent": true,
+      "type": "integer",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/planned_move/new_state",
+      "required_in_parent": true,
+      "type": null,
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/planned_move/new_country",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/spouse_death_year",
+      "required_in_parent": true,
+      "type": [
+        "integer",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Year the spouse died, if widowed (qualifying surviving spouse status lasts two years)."
+    },
+    {
+      "path": "/household/mfs_facts",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Required when filing_status is married_separate; otherwise null."
+    },
+    {
+      "path": "/household/mfs_facts/lived_apart_all_year",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/mfs_facts/spouse_itemizes",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/unmarried_partner",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Lives with an unmarried partner (no joint filing, no spousal rollover)."
+    },
+    {
+      "path": "/household/other_state_residence_facts",
+      "required_in_parent": true,
+      "type": "array",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "One entry per state other than the state of residence in which the client keeps a home or spends time: days spent there this year and whether the client keeps a permanent place of abode there. The statutory-residency tests of several states (183 days plus an abode) can make the client a resident of that state. Empty list = no such state."
+    },
+    {
+      "path": "/household/other_state_residence_facts/*",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/other_state_residence_facts/*/state",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "AL",
+        "AK",
+        "AZ",
+        "AR",
+        "CA",
+        "CO",
+        "CT",
+        "DE",
+        "DC",
+        "FL",
+        "GA",
+        "HI",
+        "ID",
+        "IL",
+        "IN",
+        "IA",
+        "KS",
+        "KY",
+        "LA",
+        "ME",
+        "MD",
+        "MA",
+        "MI",
+        "MN",
+        "MS",
+        "MO",
+        "MT",
+        "NE",
+        "NV",
+        "NH",
+        "NJ",
+        "NM",
+        "NY",
+        "NC",
+        "ND",
+        "OH",
+        "OK",
+        "OR",
+        "PA",
+        "RI",
+        "SC",
+        "SD",
+        "TN",
+        "TX",
+        "UT",
+        "VT",
+        "VA",
+        "WA",
+        "WV",
+        "WI",
+        "WY"
+      ],
+      "const": null,
+      "format": null,
+      "description": "All 50 states plus DC are valid values. Which of them the tool actually supports is a separate configuration (the supported-state list)."
+    },
+    {
+      "path": "/household/other_state_residence_facts/*/days_in_state_this_year",
+      "required_in_parent": true,
+      "type": "integer",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/household/other_state_residence_facts/*/maintains_abode",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/retirement",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/retirement/withdrawal_start_age",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Primary person's age when portfolio withdrawals start."
+    },
+    {
+      "path": "/retirement/withdrawal_rate",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "First-year withdrawal as a share of investable wealth at the start of withdrawals."
+    },
+    {
+      "path": "/retirement/income_need",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/retirement/income_need/annual_amount",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Spending the client wants per year in retirement, today's dollars."
+    },
+    {
+      "path": "/retirement/income_need/basis",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "pre_tax",
+        "after_tax"
+      ],
+      "const": null,
+      "format": null,
+      "description": "Whether annual_amount is before or after income tax; withdrawals and need must be compared on the same basis."
+    },
+    {
+      "path": "/retirement/checkpoint_ages",
+      "required_in_parent": true,
+      "type": "array",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Primary person's ages at which outcomes are reported, for example the probability that the money lasts to that age. Empty = none preset; the full year-by-year path is always produced."
+    },
+    {
+      "path": "/retirement/checkpoint_ages/*",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/retirement/spending_pattern",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "constant_real",
+        "declining"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/retirement/legacy_goal_amount",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Amount the client wants to leave, today's dollars; 0 = none."
+    },
+    {
+      "path": "/retirement/other_income",
+      "required_in_parent": true,
+      "type": "array",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Pension, rental, business, annuity, part-time work or other income streams. Social Security lives in each person record."
+    },
+    {
+      "path": "/retirement/other_income/*",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/retirement/other_income/*/type",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "pension",
+        "rental",
+        "business",
+        "annuity",
+        "part_time",
+        "interest",
+        "ordinary_dividends",
+        "qualified_dividends",
+        "tax_exempt_interest",
+        "royalties",
+        "alimony",
+        "unemployment",
+        "trust_distribution",
+        "other"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/retirement/other_income/*/owner",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "primary",
+        "spouse",
+        "joint"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/retirement/other_income/*/annual_amount",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Today's dollars."
+    },
+    {
+      "path": "/retirement/other_income/*/start_age",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Primary person's age when the stream starts."
+    },
+    {
+      "path": "/retirement/other_income/*/end_age",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Primary person's age when it ends; null = lifelong."
+    },
+    {
+      "path": "/retirement/other_income/*/inflation_indexed",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/retirement/other_income/*/taxable_fraction",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/retirement/other_income/*/after_tax_basis",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/retirement/other_income/*/source_state",
+      "required_in_parent": true,
+      "type": null,
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/retirement/other_income/*/foreign_source_country",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/retirement/other_income/*/sponsor_type",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "private",
+        "federal",
+        "state_local_government",
+        "military",
+        "railroad",
+        null
+      ],
+      "const": null,
+      "format": null,
+      "description": "railroad = Railroad Retirement Board benefits (Tier II pension; Tier I is treated as Social Security)."
+    },
+    {
+      "path": "/retirement/other_income/*/material_participation",
+      "required_in_parent": true,
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/retirement/other_income/*/personal_use_days",
+      "required_in_parent": true,
+      "type": [
+        "integer",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/retirement/other_income/*/qualified",
+      "required_in_parent": true,
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/retirement/other_income/*/state_exempt",
+      "required_in_parent": true,
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/retirement/other_income/*/withholding",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/retirement/health_costs",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Yearly out-of-pocket health costs in retirement (including premiums), today's dollars."
+    },
+    {
+      "path": "/retirement/health_costs/annual_before_medicare",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Per year, until Medicare starts."
+    },
+    {
+      "path": "/retirement/health_costs/annual_after_medicare",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Per year, once Medicare has started."
+    },
+    {
+      "path": "/retirement/legacy_importance",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "none",
+        "nice_to_have",
+        "essential"
+      ],
+      "const": null,
+      "format": null,
+      "description": "How important leaving a legacy is to the client."
+    },
+    {
+      "path": "/retirement/pension_lump_sum_offered",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/retirement/survivor_spending_fraction",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Share of the couple's spending need that continues after one spouse dies."
+    },
+    {
+      "path": "/retirement/essential_spending_share",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Share of spending that is essential rather than discretionary."
+    },
+    {
+      "path": "/wealth",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/wealth/investable_wealth",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Total in the portfolio under review (the CI will add up to this)."
+    },
+    {
+      "path": "/wealth/home_equity",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/wealth/mortgage_balance",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/wealth/other_debts",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/wealth/other_assets",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Assets outside the review (cash outside the portfolio, 529, HSA, and so on)."
+    },
+    {
+      "path": "/wealth/home_value",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/wealth/annual_property_tax",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/wealth/mortgage_interest_rate",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/wealth/mortgage_payoff_year",
+      "required_in_parent": true,
+      "type": [
+        "integer",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/wealth/homestead_exemption_claimed",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/wealth/plans_to_sell_home",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/wealth/home_purchase_date",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": "date",
+      "description": "Purchase date of the home; asked only if plans_to_sell_home."
+    },
+    {
+      "path": "/wealth/home_cost_basis",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Purchase price plus improvements; asked only if plans_to_sell_home."
+    },
+    {
+      "path": "/wealth/home_main_home_periods",
+      "required_in_parent": true,
+      "type": "array",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Periods lived in the home as the main home (to = null: still living there); empty = none or not asked."
+    },
+    {
+      "path": "/wealth/home_main_home_periods/*",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/wealth/home_main_home_periods/*/from",
+      "required_in_parent": true,
+      "type": "string",
+      "enum": null,
+      "const": null,
+      "format": "date",
+      "description": ""
+    },
+    {
+      "path": "/wealth/home_main_home_periods/*/to",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": "date",
+      "description": ""
+    },
+    {
+      "path": "/wealth/home_exclusion_last_used",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": "date",
+      "description": "Date a home-sale gain exclusion was last used, or null."
+    },
+    {
+      "path": "/wealth/other_debts_interest_rate",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/wealth/annual_rent_paid",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Rent paid in a year, today's dollars, by a client who does not own the home they live in (null = not a renter, or unknown if listed in unknown_fields). Used by the state renters' income-tax credits."
+    },
+    {
+      "path": "/risk",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/risk/change_vs_current",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "less",
+        "same",
+        "more"
+      ],
+      "const": null,
+      "format": null,
+      "description": "Does the client want less, the same or more risk than the current investment (CI) they hold? Replaces the five-level risk tolerance of 0.5.0. How each answer is applied (volatility ceiling with a bootstrap tolerance, hard cap on the worst fall) is set in the portfolio-optimisation stage; see PARAMETERS.md. Risk capacity is derived separately."
+    },
+    {
+      "path": "/risk/max_tolerable_loss",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Largest peak-to-trough fall in the portfolio the client says they can accept (0.25 = 25%). Required from 0.6.0; no default (it was defaulted from the five-level label before)."
+    },
+    {
+      "path": "/liquidity",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/liquidity/needs",
+      "required_in_parent": true,
+      "type": "array",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Known lump-sum cash needs; empty array = none."
+    },
+    {
+      "path": "/liquidity/needs/*",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/liquidity/needs/*/amount",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/liquidity/needs/*/years_from_now",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/liquidity/needs/*/purpose",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "home_repair",
+        "education",
+        "medical",
+        "home_purchase",
+        "family_support",
+        "business",
+        "other"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/liquidity/emergency_reserve",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Cash held outside the portfolio under review."
+    },
+    {
+      "path": "/liquidity/max_lockup_years",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Longest the client accepts money being tied up (annuity surrender periods, lock-ups); null = no stated limit."
+    },
+    {
+      "path": "/liquidity/cash_available_for_taxes",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Cash held outside the portfolio under review that can pay taxes arising from a transition (for example on a Roth conversion)."
+    },
+    {
+      "path": "/tax_inputs",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/deduction_method",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "standard",
+        "itemized"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/itemized_amount",
+      "required_in_parent": true,
+      "type": null,
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Required when deduction_method is itemized; null otherwise."
+    },
+    {
+      "path": "/tax_inputs/capital_loss_carryover_short_term",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/capital_loss_carryover_long_term",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/itemized_components",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/itemized_components/mortgage_interest",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/itemized_components/state_local_taxes_paid",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/itemized_components/charitable_gifts",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/itemized_components/medical_expenses",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/itemized_components/investment_interest",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/itemized_components/other",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/above_the_line_adjustments",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/magi_current_year_estimate",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/magi_prior_year",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/magi_two_years_ago",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/tax_exempt_interest",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/prior_year_agi",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/prior_year_total_tax",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/expected_withholding",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/estimated_payments_made",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/suspended_passive_losses",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/nol_carryover",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/charitable_carryover",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/student_loan_interest_paid",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/education_expenses_paid",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/dependent_care_expenses",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/tax_inputs/adoption_expenses",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Qualified adoption expenses paid this year (federal adoption credit rows); 0 if none."
+    },
+    {
+      "path": "/flags",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/flags/employer_stock",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/flags/concentrated_position",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Any single position over 20% of the portfolio under review."
+    },
+    {
+      "path": "/flags/expected_inheritance",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/flags/dependent_care",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/flags/widowed_or_divorced",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/flags/health_driven_early_retirement",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/flags/phased_retirement",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/flags/planned_state_move",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/flags/short_life_expectancy",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/flags/business_sale_expected",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/flags/equity_compensation",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/flags/foreign_income_or_assets",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/derived",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Computed fields, never typed in. null until the step that computes them has run. Tax-profile outputs stay null until the tax step exists."
+    },
+    {
+      "path": "/derived/risk_capacity",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        null
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/derived/required_withdrawal_age",
+      "required_in_parent": true,
+      "type": [
+        "integer",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Age at which required minimum distributions start, from birth year (73 or 75)."
+    },
+    {
+      "path": "/derived/marginal_federal_bracket",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/derived/capital_gains_rate",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/derived/niit_exposed",
+      "required_in_parent": true,
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/derived/state_marginal_rate",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/derived/risk_profile_conflict",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "none",
+        "willingness_above_capacity",
+        "capacity_above_willingness",
+        null
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/provenance",
+      "required_in_parent": true,
+      "type": "array",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "One entry per sourced value or assumption."
+    },
+    {
+      "path": "/provenance/*",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/provenance/*/field",
+      "required_in_parent": true,
+      "type": "string",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "JSON pointer to the field, e.g. /retirement/withdrawal_rate"
+    },
+    {
+      "path": "/provenance/*/source_type",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "client_input",
+        "lpl_reported",
+        "lpl_rule",
+        "research_benchmark",
+        "derived",
+        "public_proxy",
+        "team_assumption",
+        "synthetic"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/provenance/*/source",
+      "required_in_parent": true,
+      "type": "string",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Document, dataset, table and year; or 'team assumption'."
+    },
+    {
+      "path": "/provenance/*/note",
+      "required_in_parent": true,
+      "type": "string",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/provenance/*/confidence",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/profile",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/profile/investment_experience",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/profile/investment_objectives",
+      "required_in_parent": true,
+      "type": "array",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "What the client wants from the portfolio. Descriptive only; empty = not stated."
+    },
+    {
+      "path": "/profile/investment_objectives/*",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "income",
+        "growth",
+        "capital_preservation",
+        "tax_efficiency",
+        "liquidity",
+        "legacy",
+        "low_cost"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/profile/exclusions",
+      "required_in_parent": true,
+      "type": "array",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Asset classes or product types the client wants excluded, named as in the tool's asset-class list; empty = none."
+    },
+    {
+      "path": "/profile/exclusions/*",
+      "required_in_parent": true,
+      "type": "string",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/profile/guaranteed_income_preference",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "none",
+        "some",
+        "strong"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/profile/client_inflation_rate",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Client's own yearly inflation rate for a what-if run, as a decimal. Null = no client scenario (only the baseline run); it is not 0%. The baseline inflation is a backend assumption, not a persona field."
+    },
+    {
+      "path": "/estate_and_giving",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/estate_and_giving/has_will",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/estate_and_giving/has_trust",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/estate_and_giving/prior_taxable_gifts_total",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/estate_and_giving/planned_annual_gifts",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/estate_and_giving/beneficiary_relationship",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "spouse",
+        "child",
+        "other_individual",
+        "estate",
+        "charity",
+        "trust",
+        "none_designated"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/estate_and_giving/beneficiary_age",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/estate_and_giving/spouse_is_sole_beneficiary",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "True when the spouse is the sole beneficiary of the household's retirement accounts (the field's original scope: the beneficiary of retirement accounts or annuities). Together with the spouse being more than 10 years younger (from the two dates of birth) it is the input for deciding whether the Joint and Last Survivor Table is used for a required distribution. It is one household-level yes/no: it does not say whose accounts, so it cannot describe each spouse's own accounts separately. false is the default and, for a record that lists this path in `unknown_fields`, stands for 'not known': the engine must not read it as a client answer. Which table the engine uses when the fact is unknown is left for the engine loop."
+    },
+    {
+      "path": "/estate_and_giving/expected_inheritance",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/estate_and_giving/expected_inheritance/amount",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/estate_and_giving/expected_inheritance/year",
+      "required_in_parent": true,
+      "type": "integer",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/estate_and_giving/annual_charitable_giving",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/estate_and_giving/qcd_or_daf_interest",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/estate_and_giving/heirs_expected_marginal_rate",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Heirs' expected marginal tax rate (matters for Roth conversions and step-up)."
+    },
+    {
+      "path": "/life_events",
+      "required_in_parent": true,
+      "type": "array",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Dated planned or recent events that trigger tax re-evaluation; empty = none."
+    },
+    {
+      "path": "/life_events/*",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/life_events/*/type",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "move_state",
+        "move_abroad",
+        "marriage",
+        "divorce",
+        "spouse_death",
+        "business_sale",
+        "home_sale",
+        "inheritance",
+        "large_purchase",
+        "start_social_security",
+        "start_withdrawals",
+        "ltc_event",
+        "retirement",
+        "other"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/life_events/*/year",
+      "required_in_parent": true,
+      "type": "integer",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/life_events/*/amount",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/transition_preferences",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/transition_preferences/max_wait_days",
+      "required_in_parent": true,
+      "type": [
+        "integer",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/transition_preferences/allow_next_year_realization",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/transition_preferences/max_tax_this_year",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/unknown_fields",
+      "required_in_parent": true,
+      "type": "array",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "JSON pointers of fields the client could not provide. A null or defaulted value listed here is UNKNOWN, never zero."
+    },
+    {
+      "path": "/unknown_fields/*",
+      "required_in_parent": true,
+      "type": "string",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    }
+  ],
+  "ci": [
+    {
+      "path": "/",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/schema_version",
+      "required_in_parent": true,
+      "type": null,
+      "enum": null,
+      "const": "0.1.0",
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/ci_id",
+      "required_in_parent": true,
+      "type": "string",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/persona_id",
+      "required_in_parent": true,
+      "type": "string",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/persona_schema_version",
+      "required_in_parent": true,
+      "type": "string",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/variant_id",
+      "required_in_parent": true,
+      "type": "string",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/origin",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "realistic",
+        "curated",
+        "stress",
+        "boundary"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/generation",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/generation/tier",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "realistic_pool",
+        "stress_pool",
+        "boundary_set",
+        "hand_specified"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/generation/seed",
+      "required_in_parent": true,
+      "type": [
+        "integer",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/generation/generator_version",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/generation/plausibility_score",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/generation/plausibility_percentile",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/generation/coverage_cell",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/valuation_date",
+      "required_in_parent": true,
+      "type": "string",
+      "enum": null,
+      "const": null,
+      "format": "date",
+      "description": ""
+    },
+    {
+      "path": "/tax_year",
+      "required_in_parent": true,
+      "type": "integer",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/dollar_basis",
+      "required_in_parent": true,
+      "type": "string",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Same dollars as the persona record (2026_usd)."
+    },
+    {
+      "path": "/total_value",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Sum of all accounts (held-away and restricted value counts). total_value + wealth_reconciliation.excluded_value must equal the persona's wealth.investable_wealth within wealth_reconciliation.tolerance (0 unless a decision loosens it)."
+    },
+    {
+      "path": "/wealth_reconciliation",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/wealth_reconciliation/persona_investable_wealth",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/wealth_reconciliation/excluded_value",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Part of the persona's investable wealth that is not in this CI because we hold no data for it (whole-life cash value, trusts, savings bonds, other financial assets, pension lump sums, an indexed annuity whose terms the client does not supply). Not an account, not modelled."
+    },
+    {
+      "path": "/wealth_reconciliation/difference",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "total_value + excluded_value - persona_investable_wealth."
+    },
+    {
+      "path": "/wealth_reconciliation/tolerance",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/wealth_reconciliation/pass",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/value_by_scope",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/value_by_scope/in_scope",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/value_by_scope/held_away",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/value_by_scope/restricted",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/aggregates",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/aggregates/prior_year_end_traditional_balance",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "All traditional, SEP and SIMPLE IRA balances of each person at the prior year end (pro-rata rule). Computed, not typed."
+    },
+    {
+      "path": "/aggregates/prior_year_end_traditional_balance/primary",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/aggregates/prior_year_end_traditional_balance/spouse",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts",
+      "required_in_parent": true,
+      "type": "array",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "One account. The wrapper (account type) decides the tax rules applied to the return of what it holds."
+    },
+    {
+      "path": "/accounts/*/account_id",
+      "required_in_parent": true,
+      "type": "string",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/account_type",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "taxable_brokerage",
+        "traditional_ira",
+        "roth_ira",
+        "rollover_ira",
+        "sep_ira",
+        "simple_ira",
+        "plan_401k_traditional",
+        "plan_401k_roth",
+        "plan_403b",
+        "plan_457b_governmental",
+        "plan_457b_nongovernmental",
+        "annuity_qualified",
+        "annuity_nonqualified",
+        "hsa",
+        "education_529",
+        "able",
+        "utma_ugma",
+        "inherited_ira",
+        "inherited_roth_ira",
+        "bank_deposit",
+        "equity_compensation"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/tax_bucket",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "taxable",
+        "tax_deferred",
+        "tax_free",
+        "after_tax_deferred_growth"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/owner",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "primary",
+        "spouse",
+        "joint",
+        "trust"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/registration",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "individual",
+        "joint",
+        "community_property",
+        "trust"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/scope",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "in_scope",
+        "held_away",
+        "restricted"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/custodian_other_firm",
+      "required_in_parent": true,
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/transferable_in_kind",
+      "required_in_parent": true,
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/advisory_fee",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Advisory or wrap fee already being paid on this account (rate), and which account pays it. This is the client's existing fee; the proposed side's fee is a backend assumption (COSTS_V2) and is never written here."
+    },
+    {
+      "path": "/accounts/*/advisory_fee/rate",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/advisory_fee/paid_from_account_id",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/plan_fee",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "The workplace plan's own yearly fee on this account (record-keeping, administration, per-participant charges), as a money amount a year or as a rate of the balance; null means unknown and is never read as zero. It is not the funds' expense ratios and not the advisory fee. Only for employer-plan account types (401(k), 403(b), 457(b)); the cost data holds no public figure for it, so it comes from the client's plan statement."
+    },
+    {
+      "path": "/accounts/*/plan_fee/annual_amount",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/plan_fee/rate",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/value",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/account_facts",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Type-specific facts. A block is an object for the account types that need it (see allOf below) and null otherwise."
+    },
+    {
+      "path": "/accounts/*/account_facts/retirement",
+      "required_in_parent": true,
+      "type": [
+        "object",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Traditional IRA, rollover IRA, SEP, SIMPLE, 401(k), 403(b), 457(b)."
+    },
+    {
+      "path": "/accounts/*/account_facts/roth",
+      "required_in_parent": true,
+      "type": [
+        "object",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Roth IRA and Roth 401(k)."
+    },
+    {
+      "path": "/accounts/*/account_facts/annuity",
+      "required_in_parent": true,
+      "type": [
+        "object",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Surrender schedule, free-withdrawal share and market-value adjustment are in the holding's exit_terms, not here. Income it pays: annual_income_amount (per year, in the contract's own dollars) from income_start_age (the age of the annuitant; annuitant says whose age, and may differ from the account owner) or income_start_date; payout_option, period_certain_years and survivor_percent say how long and to whom it is paid; income_cola says whether it grows. A rider's terms: income_rider_value (benefit base), rider_rollup_rate and rider_rollup_end_age, payout_rate_by_age (the contract's table of payout rates by the age at which income starts); guaranteed_payout_rate is the rate that applies at the income start. The engine reads the income of an annuity held in the CI from this block; an annuity outside the portfolio under review is a persona income stream (retirement.other_income, type annuity), and the same contract is never in both."
+    },
+    {
+      "path": "/accounts/*/account_facts/bank",
+      "required_in_parent": true,
+      "type": [
+        "object",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Bank deposit accounts and CDs."
+    },
+    {
+      "path": "/accounts/*/account_facts/hsa",
+      "required_in_parent": true,
+      "type": [
+        "object",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/account_facts/education_or_custodial",
+      "required_in_parent": true,
+      "type": [
+        "object",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "529, ABLE, UTMA/UGMA."
+    },
+    {
+      "path": "/accounts/*/account_facts/inherited_ira",
+      "required_in_parent": true,
+      "type": [
+        "object",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/account_facts/equity_compensation",
+      "required_in_parent": true,
+      "type": [
+        "object",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings",
+      "required_in_parent": true,
+      "type": "array",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "One product inside one account. Cost, exit and income terms live here; tax treatment comes from the account; basis and dates live on the lots."
+    },
+    {
+      "path": "/accounts/*/holdings/*/holding_id",
+      "required_in_parent": true,
+      "type": "string",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/holding_name",
+      "required_in_parent": true,
+      "type": "string",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/product_type",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "stock",
+        "etf",
+        "mutual_fund",
+        "money_market_fund",
+        "individual_treasury",
+        "bank_deposit",
+        "cd",
+        "crypto_spot",
+        "gold_spot",
+        "fixed_annuity",
+        "variable_annuity",
+        "income_annuity",
+        "indexed_annuity"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/exposure_class",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "individual_stock",
+        "us_large_cap",
+        "us_growth_nasdaq",
+        "us_total_mid_small",
+        "international_equity",
+        "bonds_nominal",
+        "tips",
+        "cash_and_t_bills",
+        "balanced_target_date",
+        "real_estate_listed",
+        "gold_and_commodities",
+        "crypto",
+        "annuity",
+        "bank_deposit_cd"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/data_domain",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "equities_and_indices",
+        "etfs_and_mutual_funds",
+        "bonds_nominal_treasuries",
+        "tips",
+        "cash_and_t_bills",
+        "gold_and_commodities",
+        "bitcoin_ethereum",
+        "real_estate_listed",
+        "annuities"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/product_ref",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/product_ref/ticker",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/product_ref/cusip",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/product_ref/catalog_id",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/market_value",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/units",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/performance_source",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Where this holding's back-test return comes from: a price series in ASSET_DATA_V2 (series_ref, first_date), a labelled proxy (proxy_label names it; proxy_reason says why it was chosen), or a crediting or deposit rate. Every holding has one: assets with no data are not in the CI (exception, user-approved 15 Nov: an indexed annuity, a labelled proxy whose reason says 'return not modelled from data'). distribution_data_tier is the asset-data tier 1-4; data_tier_label is the asset-class PDF's Tier A (real), B (proxy), C (assumption)."
+    },
+    {
+      "path": "/accounts/*/holdings/*/performance_source/kind",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "price_series",
+        "labelled_proxy",
+        "crediting_rate",
+        "deposit_rate"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/performance_source/series_ref",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/performance_source/first_date",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": "date",
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/performance_source/proxy_label",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/performance_source/proxy_reason",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/performance_source/distribution_data_tier",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        1,
+        2,
+        3,
+        4,
+        null
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/performance_source/data_tier_label",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "A",
+        "B",
+        "C",
+        null
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/costs",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Ongoing and selling costs of the product. The 12b-1 fee is informational (it is inside the expense ratio). front_load matters only for purchases (PI). The expense ratio is for display: fund prices and distributions already contain it, so it is never deducted again (ASSET_DATA_V2/NOTE_expense_ratio_do_not_double_count.md); spreads, commissions and account fees are in COSTS_V2."
+    },
+    {
+      "path": "/accounts/*/holdings/*/costs/expense_ratio_gross",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/costs/expense_ratio_net",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/costs/fee_12b1",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/costs/front_load",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/costs/cost_to_sell_per_trade",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/costs/cost_to_sell_pct",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/costs/expense_source",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "sec_fund_metadata",
+        "issuer_page",
+        "cost_dataset",
+        "team_assumption",
+        "client_input",
+        "unknown"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/exit_terms",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Redemption fee, deferred sales charge, surrender charge or early-withdrawal penalty. Dates anchor the schedule; nothing here is a PS example value."
+    },
+    {
+      "path": "/accounts/*/holdings/*/exit_terms/kind",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "none",
+        "redemption_fee",
+        "deferred_sales_charge",
+        "surrender_charge",
+        "early_withdrawal_penalty"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/exit_terms/applies_to",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "sale",
+        "withdrawal",
+        "both",
+        null
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/exit_terms/anchor_date",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": "date",
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/exit_terms/end_date",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": "date",
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/exit_terms/schedule",
+      "required_in_parent": true,
+      "type": "array",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Charge by year counted from anchor_date (year 1 = first year after the anchor date). Empty when kind is none."
+    },
+    {
+      "path": "/accounts/*/holdings/*/exit_terms/schedule/*",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/exit_terms/schedule/*/from_year",
+      "required_in_parent": true,
+      "type": "integer",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/exit_terms/schedule/*/rate",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/exit_terms/free_withdrawal_pct",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/exit_terms/market_value_adjustment",
+      "required_in_parent": true,
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/income",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Share of each distribution by tax character (shares of the distribution, summing to at most 1). The catalog is the normal source; per-holding values are overrides. null = unknown."
+    },
+    {
+      "path": "/accounts/*/holdings/*/income/trailing_yield",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/income/ordinary_interest",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/income/ordinary_dividend",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/income/qualified_dividend",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/income/tax_exempt_interest",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/income/tax_exempt_issuer_state",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/income/treasury_interest",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/income/reit_dividend",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/income/capital_gain_distribution",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/income/return_of_capital",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/income/character_source",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "per_payment_data",
+        "annual_fund_percentages",
+        "assumption",
+        "unknown"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/liquidity",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/liquidity/sellable",
+      "required_in_parent": true,
+      "type": "boolean",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/liquidity/days_to_sell",
+      "required_in_parent": true,
+      "type": [
+        "integer",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/liquidity/lockup_end_date",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": "date",
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/liquidity/redemption_frequency",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "daily",
+        "monthly",
+        "quarterly",
+        "other",
+        null
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/tax_flags",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "null = unknown. Fund-level facts (K-1 versus 1099, collectible treatment of a gold trust) come from the catalog with a source; they are not assigned here from memory."
+    },
+    {
+      "path": "/accounts/*/holdings/*/tax_flags/qsbs",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/tax_flags/qsbs/flag",
+      "required_in_parent": true,
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/tax_flags/qsbs/issue_date",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": "date",
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/tax_flags/qsbs/issuer_gross_assets_at_issue",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/tax_flags/qof",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Qualified opportunity fund: the gain that was deferred by investing in the fund and the date it was invested (the 180-day reinvestment window and the basis step-ups are federal rows, topic CAP-05). null = unknown."
+    },
+    {
+      "path": "/accounts/*/holdings/*/tax_flags/qof/flag",
+      "required_in_parent": true,
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/tax_flags/qof/deferred_gain",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/tax_flags/qof/investment_date",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": "date",
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/tax_flags/k1_reporting",
+      "required_in_parent": true,
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/tax_flags/collectible",
+      "required_in_parent": true,
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/tax_flags/foreign_tax_paid",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/tax_flags/purchased_within_30_days",
+      "required_in_parent": true,
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/lots",
+      "required_in_parent": true,
+      "type": "array",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/lots/*",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "One tax lot. Taxable accounts: one or more lots with basis. Every other account type: exactly one lot with basis_status not_applicable (basis there is an account fact)."
+    },
+    {
+      "path": "/accounts/*/holdings/*/lots/*/lot_id",
+      "required_in_parent": true,
+      "type": "string",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/lots/*/acquisition_date",
+      "required_in_parent": true,
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": "date",
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/lots/*/units",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/lots/*/market_value",
+      "required_in_parent": true,
+      "type": "number",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/lots/*/basis_total",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/lots/*/basis_status",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "known",
+        "unknown",
+        "not_applicable"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/lots/*/how_acquired",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "purchase",
+        "gift",
+        "inheritance",
+        "reinvested_dividends",
+        "employer_plan",
+        "exchange_1035",
+        "rollover",
+        "other",
+        null
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/lots/*/donor_basis",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/lots/*/gift_date_value",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/accounts/*/holdings/*/lots/*/date_of_death_value",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/derived",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "Computed by the engine, null until then. Metrics never live in the CI proper."
+    },
+    {
+      "path": "/derived/after_tax_liquidation_value",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/derived/embedded_gain_short_term",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/derived/embedded_gain_long_term",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/derived/exit_charges_total",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/derived/max_position_share",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/derived/blended_expense_ratio",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/derived/effective_fee_drag",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/derived/equity_share",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/derived/income_yield",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/derived/guaranteed_income_at_start_age",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/derived/annualised_volatility",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/derived/worst_backtest_fall",
+      "required_in_parent": true,
+      "type": [
+        "number",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/derived/tax_bucket_shares",
+      "required_in_parent": true,
+      "type": [
+        "object",
+        "null"
+      ],
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/provenance",
+      "required_in_parent": true,
+      "type": "array",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/provenance/*",
+      "required_in_parent": true,
+      "type": "object",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/provenance/*/field",
+      "required_in_parent": true,
+      "type": "string",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/provenance/*/source_type",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "client_input",
+        "lpl_reported",
+        "lpl_rule",
+        "research_benchmark",
+        "derived",
+        "public_proxy",
+        "team_assumption",
+        "synthetic",
+        "catalog",
+        "scf_calibration"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/provenance/*/confidence",
+      "required_in_parent": true,
+      "type": null,
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ],
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/provenance/*/source",
+      "required_in_parent": true,
+      "type": "string",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/provenance/*/note",
+      "required_in_parent": true,
+      "type": "string",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    },
+    {
+      "path": "/unknown_fields",
+      "required_in_parent": true,
+      "type": "array",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": "JSON pointers of fields whose value is unknown (null or a flagged default). Unknown is never zero."
+    },
+    {
+      "path": "/unknown_fields/*",
+      "required_in_parent": true,
+      "type": "string",
+      "enum": null,
+      "const": null,
+      "format": null,
+      "description": ""
+    }
+  ],
+  "note": "Extracted types and descriptions; cross-field conditions remain in original schemas and Markdown."
+}

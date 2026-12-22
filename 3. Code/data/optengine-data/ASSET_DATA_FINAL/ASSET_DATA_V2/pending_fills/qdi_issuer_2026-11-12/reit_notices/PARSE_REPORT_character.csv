@@ -1,0 +1,29 @@
+file,ticker,year,result,note
+AMT_2018.html,AMT,2018,rows read,4 payment rows
+AMT_2019.html,AMT,2019,rows read,4 payment rows
+AMT_2020.html,AMT,2020,rows read,3 payment rows
+American Tower Corporation Announces Tax Reporting Information for 2017 Distributions.pdf,AMT,2017,rows read,4 payment rows
+American Tower Corporation Announces Tax Reporting Information for 2021 Distributions.pdf,AMT,2021,rows read,5 payment rows
+American Tower Corporation Announces Tax Reporting Information for 2022 Distributions.pdf,AMT,2022,rows read,3 payment rows
+American Tower Corporation Announces Tax Reporting Information for 2023 Distributions.pdf,AMT,2023,rows read,4 payment rows
+American Tower Corporation Announces Tax Reporting Information for 2025 Distributions.pdf,AMT,2025,rows read,4 payment rows
+DLR_2022.html,DLR,2022,rows read,4 payment rows
+DLR_2024.html,DLR,2024,rows read,4 payment rows
+Simon Property Group Announces Reporting Information For 2019 Distributions.pdf,SPG,2019,rows read,4 payment rows
+Simon Property Group Announces Reporting Information For 2020 Distributions.pdf,SPG,2020,rows read,4 payment rows
+CUBE_2012.html,CUBE,2012,rows read,4 payment rows
+CUBE_2014.html,CUBE,2014,rows read,4 payment rows
+CUBE_2017.html,CUBE,2017,rows read,4 payment rows
+CUBE_2019.html,CUBE,2019,rows read,4 payment rows
+DLR_2023.html,DLR,2023,NOT PARSED,0 payment rows
+EXR_2024.pdf,EXR,2024,rows read,4 payment rows
+EXR_2025.pdf,EXR,2025,rows read,4 payment rows
+O_2023.html,O,2023,rows read,0 payment rows
+O_2024.html,O,2024,rows read,0 payment rows
+O_2025.pdf,O,2025,rows read,0 payment rows
+WELL_2015.pdf,WELL,2015,NOT PARSED,0 payment rows
+WELL_2016.pdf,WELL,2016,rows read,4 payment rows
+WELL_2017.pdf,WELL,2017,rows read,4 payment rows
+WELL_2020.pdf,WELL,2020,rows read,4 payment rows
+WELL_2023.pdf,WELL,2023,rows read,4 payment rows
+WELL_2025.pdf,WELL,2025,rows read,4 payment rows

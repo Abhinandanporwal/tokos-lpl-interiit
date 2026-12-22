@@ -1,0 +1,56 @@
+{
+  "schema_version": "0.1.0",
+  "ci_id": null,
+  "persona_id": "P04",
+  "persona_schema_version": null,
+  "variant_id": null,
+  "origin": null,
+  "generation": {
+    "tier": null,
+    "seed": null,
+    "generator_version": null,
+    "plausibility_score": null,
+    "plausibility_percentile": null,
+    "coverage_cell": null
+  },
+  "valuation_date": null,
+  "tax_year": null,
+  "dollar_basis": null,
+  "total_value": null,
+  "wealth_reconciliation": {
+    "persona_investable_wealth": null,
+    "excluded_value": null,
+    "difference": null,
+    "tolerance": null,
+    "pass": null
+  },
+  "value_by_scope": {
+    "in_scope": null,
+    "held_away": null,
+    "restricted": null
+  },
+  "aggregates": {
+    "prior_year_end_traditional_balance": {
+      "primary": null,
+      "spouse": null
+    }
+  },
+  "accounts": null,
+  "derived": {
+    "after_tax_liquidation_value": null,
+    "embedded_gain_short_term": null,
+    "embedded_gain_long_term": null,
+    "exit_charges_total": null,
+    "max_position_share": null,
+    "blended_expense_ratio": null,
+    "effective_fee_drag": null,
+    "equity_share": null,
+    "income_yield": null,
+    "guaranteed_income_at_start_age": null,
+    "annualised_volatility": null,
+    "worst_backtest_fall": null,
+    "tax_bucket_shares": null
+  },
+  "provenance": null,
+  "unknown_fields": null
+}

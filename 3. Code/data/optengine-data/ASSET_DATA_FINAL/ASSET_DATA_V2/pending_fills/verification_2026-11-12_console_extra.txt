@@ -1,0 +1,33 @@
+﻿=== H. price level: our close / Yahoo close, per product ===
+    ('fund/other', 'spin-off / other corporate action not applied in our closes') 1
+    ('fund/other', 'split not applied in our closes') 5
+    ('stock', 'slow drift') 1
+    ('stock', 'spin-off / other corporate action not applied in our closes') 35
+   stocks affected: 36 ; size of the cumulative difference (our level at the start of the window vs at the end): median 1.8%, over 5%: 9, over 20%: 4
+   largest (stocks): [('HON', '1.9881', '2018-10-01 x1.0108 (Yahoo event ratio 1.011); 2018-10-29 x1.0255 (Yaho'), ('DD', '1.3949', '2019-06-03 x1.4175 (Yahoo event ratio 0.4725); 2025-11-03 x0.9861 (Yah'), ('HWM', '1.3126', '2020-02-05 x1.0066; 2020-04-01 x1.3040'), ('ECHO', '1.2340', '2019-09-10 x1.2340 (Yahoo event ratio 1.234)'), ('SKYD', '0.8198', '2026-10-14 x0.8198'), ('APTV', '0.8809', '2017-12-05 x1.0167 (Yahoo event ratio 1.193); 2026-04-01 x0.8664'), ('GE', '1.0734', '2019-02-26 x1.0366 (Yahoo event ratio 1.04); 2023-01-04 x1.0312 (Yahoo'), ('BIIB', '0.9363', '2017-02-02 x0.9363'), ('RTX', '0.9422', '2020-04-03 x0.9422 (Yahoo event ratio 1.589)'), ('FER', '1.0466', ''), ('SPGI', '1.0371', '2026-07-01 x1.0371 (Yahoo event ratio 1.057)'), ('T', '1.0361', '2022-04-11 x1.0361 (Yahoo event ratio 1.324)'), ('FLEX', '0.9653', '2024-01-02 x0.9653 (Yahoo event ratio 1.327)'), ('PFE', '1.0303', '2020-11-17 x1.0303 (Yahoo event ratio 1.054)')]
+   funds/other: [('FSPHX', '10.0000', '2018-08-10 x10.0000 (Yahoo event ratio 10)'), ('FSPTX', '10.0000', '2018-08-10 x10.0000 (Yahoo event ratio 10)'), ('O', '1.0126', '2021-11-15 x1.0126 (Yahoo event ratio 1.032)'), ('SWLVX', '4.0000', '2025-08-15 x4.0000 (Yahoo event ratio 4)'), ('SWMCX', '5.0000', '2025-08-15 x5.0000 (Yahoo event ratio 5)'), ('SWPPX', '6.0000', '2025-08-15 x6.0000 (Yahoo event ratio 6)')]
+
+=== I. stocks: payments that break the stock's own rhythm ===
+    COP ConocoPhillips | payments 47 odd 8 | mean odd payment 0.637% move 1.314% -> fell by -2.06 of it | cannot tell | 21-12-31:0.2 22-03-30:0.3 22-06-27:0.7 22-09-28:1.4 22-12-23:0.7 23-03-28:0.6 23-06-26:0.6
+    COR Cencora, Inc. | payments 52 odd 12 | mean odd payment 1.278% move 0.234% -> fell by -0.18 of it | price does NOT fall on these dates: likely not this company's payments | 19-03-28:1.1 19-06-27:1.22 19-09-27:1.22 19-12-30:1.22 20-03-30:1.22 20-06-29:1.22 20-09-2
+    WMT Walmart Inc. | payments 40 odd 6 | mean odd payment 0.334% move -0.087% -> fell by 0.26 of it | cannot tell | 20-05-07:0.18 21-05-06:0.183333 22-05-05:0.186667 23-05-04:0.19 25-05-09:0.235 26-05-08:0.
+    EOG EOG Resources, Inc. | payments 47 odd 7 | mean odd payment 1.295% move -0.867% -> fell by 0.67 of it | price falls: real extra payments (special / variable dividends) | 21-12-14:2 22-03-14:1 22-06-14:1.8 22-09-14:1.5 22-12-14:1.5 23-03-15:1 23-12-14:1.5
+    CME CME Group Inc. | payments 49 odd 9 | mean odd payment 1.945% move -1.793% -> fell by 0.92 of it | price falls: real extra payments (special / variable dividends) | 16-12-23:3.25 17-12-27:3.5 18-12-27:1.75 19-12-26:2.5 20-12-24:2.5 21-12-27:3.25 22-12-27:
+    WY Weyerhaeuser Company | payments 41 odd 4 | mean odd payment 1.979% move -1.898% -> fell by 0.96 of it | price falls: real extra payments (special / variable dividends) | 21-10-04:0.5 22-02-17:1.45 23-02-14:0.9 24-02-15:0.14
+    PCAR PACCAR Inc | payments 51 odd 10 | mean odd payment 2.131% move -2.291% -> fell by 1.07 of it | price falls: real extra payments (special / variable dividends) | 16-12-14:0.4 17-12-13:0.8 18-12-13:1.33333 19-12-19:1.53333 20-12-17:0.466667 21-12-16:1 2
+
+=== J. funds already in our SEC table (class matches the ticker): fund-years=76 funds=13 ===
+   BND    03 Bonds / nominal Treas years= 6 | Yahoo vs SEC: median   +0.0% worst    +8.2% within 2%:  5 | ours vs SEC: median   -0.0% worst    -0.0% within 2%:  6
+   FNBGX  03 Bonds / nominal Treas years= 5 | Yahoo vs SEC: median   +0.0% worst   -57.2% within 2%:  4 | ours vs SEC: median   +0.0% worst   -57.2% within 2%:  4
+   FUAMX  03 Bonds / nominal Treas years= 5 | Yahoo vs SEC: median   -0.0% worst   -55.2% within 2%:  4 | ours vs SEC: median  -97.5% worst  -100.0% within 2%:  0
+   VAIPX  04 TIPS                  years= 5 | Yahoo vs SEC: median   +0.0% worst    +0.1% within 2%:  5 | ours vs SEC: median   -0.0% worst    -0.1% within 2%:  5
+   VBIAX  02 ETFs & mutual funds   years= 5 | Yahoo vs SEC: median   +0.0% worst    +0.1% within 2%:  5 | ours vs SEC: median   +0.0% worst    +0.1% within 2%:  5
+   VBIRX  03 Bonds / nominal Treas years= 6 | Yahoo vs SEC: median   +0.0% worst    -0.3% within 2%:  6 | ours vs SEC: median   +0.0% worst    -2.3% within 2%:  5
+   VBTLX  03 Bonds / nominal Treas years= 6 | Yahoo vs SEC: median   +0.4% worst    +1.0% within 2%:  6 | ours vs SEC: median   +0.0% worst    -7.1% within 2%:  5
+   VFITX  03 Bonds / nominal Treas years= 7 | Yahoo vs SEC: median   +0.0% worst    +2.4% within 2%:  6 | ours vs SEC: median   +0.0% worst    +2.4% within 2%:  6
+   VLGSX  03 Bonds / nominal Treas years= 6 | Yahoo vs SEC: median   +0.2% worst    +0.3% within 2%:  6 | ours vs SEC: median   +0.1% worst    +8.2% within 2%:  4
+   VTAPX  04 TIPS                  years= 5 | Yahoo vs SEC: median   -0.1% worst    -0.1% within 2%:  5 | ours vs SEC: median   -0.0% worst    -0.1% within 2%:  5
+   VUSTX  03 Bonds / nominal Treas years= 7 | Yahoo vs SEC: median   +0.0% worst    +0.8% within 2%:  7 | ours vs SEC: median   +0.1% worst    +0.7% within 2%:  7
+   VWAHX  03 Bonds / nominal Treas years= 6 | Yahoo vs SEC: median   +0.2% worst    +0.3% within 2%:  6 | ours vs SEC: median   +0.0% worst    +0.3% within 2%:  6
+   VWEHX  03 Bonds / nominal Treas years= 7 | Yahoo vs SEC: median   +0.0% worst    +0.6% within 2%:  7 | ours vs SEC: median   +0.1% worst    +0.4% within 2%:  7
+   ALL: Yahoo within 1%: 93%, within 2%: 95%, within 5%: 96% of 76 fund-years; median abs diff 0.10%

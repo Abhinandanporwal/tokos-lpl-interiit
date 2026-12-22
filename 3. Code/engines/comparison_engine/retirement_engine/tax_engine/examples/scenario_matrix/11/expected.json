@@ -1,0 +1,10 @@
+{
+  "validation": "complete",
+  "annual_income_tax_total": null,
+  "scope": "Supported numeric diagnostic or explicitly expected coverage refusal.",
+  "monthly_partb_adjustment": {
+    "amount": "0.0",
+    "fact_id": "L-B0757-V00005",
+    "condition": "single, prior MAGI 109000, full Part B conditional lookup"
+  }
+}

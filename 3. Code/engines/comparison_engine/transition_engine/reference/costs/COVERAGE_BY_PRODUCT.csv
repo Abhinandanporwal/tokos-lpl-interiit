@@ -1,0 +1,274 @@
+product_id,domain,kind,expense_ratio_status,expense_ratio_source,expense_ratio_percent,note,adv_usd_median,adv_status
+AGG,03 Bonds / nominal Treasuries,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-275730,0.0300,,869053737,ok
+AMT,08 Real estate (listed REIT / fund),not a fund,not applicable,,,"listed REIT stock: no fund fee, trading costs only",520459473,ok
+AOK,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-25-291438,0.2000,,6230888,ok
+AOM,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-25-291438,0.2000,,7022068,ok
+AOR,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-25-291438,0.2000,,24026658,ok
+BAR,06 Gold & commodities,fund,HAVE (SEC filing),cost_observations O029 / S11,0.1749,fiscal year ends June 30,13710239,ok
+BIL,05 Cash & T-bills,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-25-250041,0.1400,,842905564,ok
+BKLC,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000030146-26-000083,0.0000,,15193590,ok
+BND,03 Bonds / nominal Treasuries,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000794105-26-000106,0.0300,,610083277,ok
+BNDX,03 Bonds / nominal Treasuries,fund,HAVE (SEC filing),cost_observations O041 / S23,0.07,ETF Shares,205121526,ok
+BSV,03 Bonds / nominal Treasuries,fund,HAVE (SEC filing),cost_observations O042 / S24,0.03,ETF Shares,189501336,ok
+BTC,07 Bitcoin & Ethereum,not a fund,not applicable,,,spot token,,
+BTCUSDT,07 Bitcoin & Ethereum,not a fund,not applicable,,,spot token pair,,
+CUBE,08 Real estate (listed REIT / fund),not a fund,not applicable,,,"listed REIT stock: no fund fee, trading costs only",82769741,ok
+DBC,06 Gold & commodities,fund,"PARTIAL (management fee only, not total expenses)",cost_observations O033 / S15,0.85,management fee only; brokerage commissions and other fund costs are additional and were no,22319154,ok
+DGRO,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-361232,0.0800,,116540199,ok
+DIA,02 ETFs & mutual funds,fund,HAVE (SEC filing),cost_observations O037 / S19,0.16,same basis as O036,2292910558,ok
+DLR,08 Real estate (listed REIT / fund),not a fund,not applicable,,,"listed REIT stock: no fund fee, trading costs only",362116531,ok
+DOC,08 Real estate (listed REIT / fund),not a fund,not applicable,,,"listed REIT stock: no fund fee, trading costs only",125970959,ok
+DVY,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-361232,0.3800,,57500967,ok
+EEM,02 ETFs & mutual funds,fund,HAVE (SEC filing),cost_observations O044 / S26,0.72,"management fees 0.72%, 12b-1 none, other 0.00%, total 0.72%",1617218417,ok
+EFA,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-25-291438,0.3200,,1517932575,ok
+EQIX,08 Real estate (listed REIT / fund),not a fund,not applicable,,,"listed REIT stock: no fund fee, trading costs only",522551283,ok
+ETH,07 Bitcoin & Ethereum,not a fund,not applicable,,,spot token,,
+ETHUSDT,07 Bitcoin & Ethereum,not a fund,not applicable,,,spot token pair,,
+EUSA,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-25-336352,0.0900,,4189092,ok
+EXR,08 Real estate (listed REIT / fund),not a fund,not applicable,,,"listed REIT stock: no fund fee, trading costs only",162052639,ok
+FAGIX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000225322-26-000117,0.8800,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FBALX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000081205-25-000229,0.4600,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FBGRX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000754510-26-000231,0.7200,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FBIFX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000880195-26-000372,0.1200,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FBTC,07 Bitcoin & Ethereum,fund,HAVE (SEC filing),cost_observations O032 / S14,0.25,unified fee,291336868,ok
+FCOM,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000945908-25-000707,0.0800,,9284706,ok
+FCPVX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000754510-26-000231,0.7500,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FDIS,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000945908-25-000707,0.0800,,7853997,ok
+FECGX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000035315-26-000470,0.0500,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FENY,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000945908-25-000707,0.0800,,67407355,ok
+FHIGX,03 Bonds / nominal Treasuries,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000035373-26-000021,0.4300,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FHLC,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000945908-25-000707,0.0800,,12757908,ok
+FIDU,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000945908-25-000707,0.0800,,8085292,ok
+FIMVX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000035315-26-000470,0.0500,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FIPDX,04 TIPS,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000035315-26-000090,0.0500,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FIPFX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000880195-26-000372,0.1200,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FISVX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000035315-26-000470,0.0500,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FJRLX,03 Bonds / nominal Treasuries,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000795422-25-000115,0.3000,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FLCOX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000035315-26-000387,0.0300,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FMAT,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000945908-25-000707,0.0800,,2373668,ok
+FMDGX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000035315-26-000470,0.0500,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FNBGX,03 Bonds / nominal Treasuries,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000035315-26-000229,0.0300,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FNCL,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000945908-25-000707,0.0800,,7963386,ok
+FNCMX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000819118-26-000018,0.2900,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FPADX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000035315-25-001299,0.0800,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FPURX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000081205-25-000229,0.4700,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FREL,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000945908-25-000707,0.0800,,7176625,ok
+FRESX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000320351-26-000426,0.6200,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FSENX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000320351-26-000241,0.6500,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FSHBX,03 Bonds / nominal Treasuries,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000035315-25-001072,0.3000,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FSMDX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000035315-26-000387,0.0300,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FSMVX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000035341-26-000087,0.8400,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FSPGX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000035315-26-000387,0.0300,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FSPHX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000320351-26-000241,0.6200,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FSPTX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000320351-26-000241,0.6100,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FSRNX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000035315-26-000594,0.0700,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FSSNX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000035315-26-000387,0.0300,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FSTA,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000945908-25-000707,0.0800,,7508334,ok
+FSTGX,03 Bonds / nominal Treasuries,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000751199-25-000293,0.4500,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FTABX,03 Bonds / nominal Treasuries,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000035315-26-000167,0.4300,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FTEC,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000945908-25-000707,0.0800,,79551583,ok
+FTIHX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000035315-25-001299,0.0600,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FUAMX,03 Bonds / nominal Treasuries,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000035315-26-000229,0.0300,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FUTY,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000945908-25-000707,0.0800,,17386535,ok
+FXAIX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000819118-26-000072,0.0100,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+FXNAX,03 Bonds / nominal Treasuries,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000035315-25-001071,0.0300,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+GLD,06 Gold & commodities,fund,HAVE (SEC filing),cost_observations O022 / S05,0.4,Sponsor fee pays all ordinary trust expenses,3724429038,ok
+GLDM,06 Gold & commodities,fund,HAVE (SEC filing),cost_observations O023 / S06,0.1,,423501536,ok
+GOLD_PRICE,06 Gold & commodities,not a fund,not applicable,,,"a gold price series, not a product",,
+HDV,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-361232,0.0800,,82808876,ok
+HYG,03 Bonds / nominal Treasuries,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-275730,0.4900,,3054528511,ok
+IAU,06 Gold & commodities,fund,HAVE (SEC filing),cost_observations O024 / S07,0.25,,535315166,ok
+IBIT,07 Bitcoin & Ethereum,fund,HAVE (SEC filing),cost_observations O031 / S13,0.25,an earlier waiver to 0.12% for the first $5bn ended 2025-01-10 per the same filing,1997411392,ok
+ICF,08 Real estate (listed REIT / fund),fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-361232,0.3200,,7970512,ok
+IDU,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-361232,0.3700,,9912332,ok
+IEF,03 Bonds / nominal Treasuries,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-275730,0.1500,,720415149,ok
+IJH,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.0500,,570487338,ok
+IJJ,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.1800,,20133656,ok
+IJK,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.1600,,24174851,ok
+IJR,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.0600,,572484570,ok
+IJS,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.1800,,26748404,ok
+IJT,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.1800,,16975852,ok
+IMCG,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-361232,0.0600,,9671257,ok
+IMCV,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-361232,0.0600,,2049370,ok
+ITOT,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.0300,,308469170,ok
+IUSG,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.0400,,91109432,ok
+IUSV,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.0400,,71030357,ok
+IVE,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.1800,,155323920,ok
+IVV,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.0300,,4551825613,ok
+IVV_2,02 ETFs & mutual funds,not a fund,not applicable,,,duplicate listing of IVV (takes IVV's figures),,
+IVW,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.1800,,270453876,ok
+IWB,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.1500,,303766046,ok
+IWD,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.1800,,519880168,ok
+IWF,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.1800,,667644033,ok
+IWM,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.1900,,7833153891,ok
+IWN,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.2400,,130942157,ok
+IWO,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.2400,,144769788,ok
+IWP,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.2300,,105888044,ok
+IWR,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.1800,,193589179,ok
+IWS,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.2300,,55733063,ok
+IWV,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.2000,,75755825,ok
+IYC,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-361232,0.3700,,10366049,ok
+IYE,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-361232,0.3700,,61529627,ok
+IYF,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-361232,0.3700,,31260961,ok
+IYH,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-361232,0.3700,,36181734,ok
+IYJ,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-361232,0.3700,,8624915,ok
+IYK,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-361232,0.3700,,17860238,ok
+IYM,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-361232,0.3700,,15912817,ok
+IYR,08 Real estate (listed REIT / fund),fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.3700,,587933940,ok
+IYW,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-361232,0.3700,,171926301,ok
+LQD,03 Bonds / nominal Treasuries,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-275730,0.1400,,3093507504,ok
+MAA,08 Real estate (listed REIT / fund),not a fund,not applicable,,,"listed REIT stock: no fund fee, trading costs only",126807799,ok
+MDY,02 ETFs & mutual funds,fund,HAVE (SEC filing),cost_observations O038 / S20,0.23,same basis as O036,475955600,ok
+MDYG,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-25-250041,0.1500,,7712192,ok
+MDYV,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-25-250041,0.1500,,6504650,ok
+MGC,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000052848-26-000628,0.0500,,25798662,ok
+MTUM,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-25-291438,0.1500,,256784379,ok
+MUB,03 Bonds / nominal Treasuries,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-275730,0.0500,,498319322,ok
+NNN,08 Real estate (listed REIT / fund),not a fund,not applicable,,,"listed REIT stock: no fund fee, trading costs only",66439623,ok
+NOBL,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001174610-26-000755,0.3500,,63073388,ok
+O,08 Real estate (listed REIT / fund),not a fund,not applicable,,,"listed REIT stock: no fund fee, trading costs only",361517793,ok
+OEF,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.2000,,129535650,ok
+ONEQ,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000205323-26-000014,0.2100,,29569380,ok
+PDBC,06 Gold & commodities,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001104659-26-020374,0.7400,,91244636,ok
+PLD,08 Real estate (listed REIT / fund),not a fund,not applicable,,,"listed REIT stock: no fund fee, trading costs only",457243697,ok
+PRDSX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001999371-26-004100,0.8000,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+PSA,08 Real estate (listed REIT / fund),not a fund,not applicable,,,"listed REIT stock: no fund fee, trading costs only",280921177,ok
+PSLV,06 Gold & commodities,fund,"PARTIAL (management fee only, not total expenses)",cost_observations O030 / S12,0.45,plus applicable Canadian taxes; other trust expenses are separate (not extracted),186148460,ok
+QNDX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-277771,0.1000,,12444137,ok
+QQQ,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001104659-25-123273,0.1800,,30066737095,ok
+QQQE,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-088794,0.3500,,19625092,ok
+QQQM,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001104659-25-122454,0.1500,,1059696523,ok
+QUAL,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-25-291438,0.1500,,257126904,ok
+REG,08 Real estate (listed REIT / fund),not a fund,not applicable,,,"listed REIT stock: no fund fee, trading costs only",96835156,ok
+REZ,08 Real estate (listed REIT / fund),fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.4800,,4304438,ok
+RPMGX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001999371-26-004102,0.7700,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+RSP,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001104659-26-102475,0.2000,,2147330052,ok
+RWR,08 Real estate (listed REIT / fund),fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-25-250041,0.2500,,27271699,ok
+SCHA,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000884546-26-000250,0.0300,,90020614,ok
+SCHB,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001104659-25-123308,0.0300,,238524051,ok
+SCHD,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001104659-25-123308,0.0600,,677575056,ok
+SCHG,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001104659-25-123308,0.0400,,322309137,ok
+SCHH,08 Real estate (listed REIT / fund),fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000884546-26-000298,0.0700,,172058866,ok
+SCHM,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000884546-26-000250,0.0300,,39412952,ok
+SCHP,04 TIPS,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000884546-26-000170,0.0300,,118923179,ok
+SCHV,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001104659-25-123308,0.0400,,109677766,ok
+SCHX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001104659-25-123308,0.0300,,407780708,ok
+SDY,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-25-250041,0.3500,,32510052,ok
+SFENX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000884546-26-000041,0.3900,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+SGOL,06 Gold & commodities,fund,HAVE (SEC filing),cost_observations O026 / S09,0.17,sponsor may waive temporarily,138987214,ok
+SGOV,05 Cash & T-bills,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-275730,0.0900,,2012543787,ok
+SHY,03 Bonds / nominal Treasuries,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-275730,0.1500,,283598839,ok
+SIVR,06 Gold & commodities,fund,HAVE (SEC filing),cost_observations O027 / S10,0.45,contractual rate; see O028 for the voluntary waiver,122642634,ok
+SLV,06 Gold & commodities,fund,HAVE (SEC filing),cost_observations O025 / S08,0.5,,1359825462,ok
+SLYG,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-25-250041,0.1500,,12443280,ok
+SLYV,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-25-250041,0.1500,,17776677,ok
+SMH,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001137360-26-000029,0.3500,,3963589441,ok
+SOXX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-318131,0.3300,,3322220360,ok
+SPAXX,05 Cash & T-bills,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000917286-26-000089,0.4200,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+SPG,08 Real estate (listed REIT / fund),not a fund,not applicable,,,"listed REIT stock: no fund fee, trading costs only",275867982,ok
+SPHIX,03 Bonds / nominal Treasuries,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000225322-26-000117,0.6900,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+SPLV,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001104659-25-122454,0.2500,,205381227,ok
+SPMD,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-25-250041,0.0300,,121623978,ok
+SPSM,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-25-250041,0.0300,,86938182,ok
+SPTM,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-25-250041,0.0300,,44775801,ok
+SPY,02 ETFs & mutual funds,fund,HAVE (SEC filing),cost_observations O036 / S18,0.0945,"trust ordinary operating expenses as a share of average net assets (trustee, S&P licence, ",41648514658,ok
+SPYD,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-25-250041,0.0700,,57007238,ok
+SPYG,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-25-250041,0.0400,,325990261,ok
+SPYM,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-25-250041,0.0200,,865999861,ok
+SPYV,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-25-250041,0.0400,,142124899,ok
+SWAGX,03 Bonds / nominal Treasuries,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001104659-25-123309,0.0400,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+SWISX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000884546-26-000041,0.0600,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+SWLVX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000884546-26-000041,0.0300,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+SWMCX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000884546-26-000041,0.0400,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+SWPPX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000884546-26-000041,0.0200,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+SWSSX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000884546-26-000041,0.0400,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+SWVXX,05 Cash & T-bills,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000884546-26-000169,0.3500,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+TIP,04 TIPS,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-064179,0.1800,,194734246,ok
+TLT,03 Bonds / nominal Treasuries,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-275730,0.1500,,2384893399,ok
+UDN,02 ETFs & mutual funds,fund,"PARTIAL (management fee only, not total expenses)",cost_observations O035 / S17,0.75,management fee only; see O033,1909228,ok
+USDT,07 Bitcoin & Ethereum,not a fund,not applicable,,,stablecoin token,,
+USMV,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-25-291438,0.1500,,193791661,ok
+USRT,08 Real estate (listed REIT / fund),fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-361232,0.0800,,29026277,ok
+UUP,02 ETFs & mutual funds,fund,"PARTIAL (management fee only, not total expenses)",cost_observations O034 / S16,0.75,management fee only; see O033,44644141,ok
+VAIPX,04 TIPS,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000794105-26-000106,0.1000,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+VAW,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000052848-26-000628,0.0900,,12268499,ok
+VB,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000036405-26-000181,0.0300,,157187567,ok
+VBIAX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000889519-26-000039,0.0700,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+VBIRX,03 Bonds / nominal Treasuries,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000794105-26-000106,0.0600,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+VBK,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000036405-26-000181,0.0500,,66310298,ok
+VBR,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000036405-26-000181,0.0500,,63728892,ok
+VBTLX,03 Bonds / nominal Treasuries,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000794105-26-000106,0.0400,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+VCIT,03 Bonds / nominal Treasuries,fund,HAVE (SEC filing),cost_observations O043 / S25,0.03,ETF Shares,750521247,ok
+VCR,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000052848-26-000628,0.0900,,19097086,ok
+VDC,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000052848-26-000628,0.0900,,32837124,ok
+VDE,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000052848-26-000628,0.0900,,95882291,ok
+VEA,02 ETFs & mutual funds,fund,HAVE (SEC filing),cost_observations O039 / S21,0.03,ETF Shares,838130626,ok
+VEMAX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-077485,0.1300,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+VFH,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000052848-26-000628,0.0900,,70884540,ok
+VFIAX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000036405-26-000181,0.0400,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+VFITX,03 Bonds / nominal Treasuries,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000106444-26-000213,0.2000,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+VGK,02 ETFs & mutual funds,fund,HAVE (SEC filing),cost_observations O040 / S22,0.06,ETF Shares,233962553,ok
+VGSLX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000734383-26-000129,0.1300,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+VGT,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000052848-26-000628,0.0900,,434308412,ok
+VHT,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000052848-26-000628,0.0900,,64540349,ok
+VICI,08 Real estate (listed REIT / fund),not a fund,not applicable,,,"listed REIT stock: no fund fee, trading costs only",245148724,ok
+VIG,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000734383-26-000129,0.0400,,271819111,ok
+VIGAX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000036405-26-000181,0.0500,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+VIMAX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000036405-26-000181,0.0500,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+VIOG,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000891190-26-000222,0.1000,,2657026,ok
+VIOO,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000891190-26-000222,0.0700,,10012463,ok
+VIOV,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000891190-26-000222,0.1000,,4810106,ok
+VIS,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000052848-26-000628,0.0900,,26191082,ok
+VLGSX,03 Bonds / nominal Treasuries,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001021882-26-000437,0.0600,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+VLUE,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-25-291438,0.1500,,114834381,ok
+VMFXX,05 Cash & T-bills,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000106830-26-000008,0.1100,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+VMGMX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000036405-26-000181,0.0700,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+VMVAX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000036405-26-000181,0.0700,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+VNQ,08 Real estate (listed REIT / fund),fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000734383-26-000129,0.1300,,325668608,ok
+VNQI,08 Real estate (listed REIT / fund),fund,HAVE (SEC filing),cost_observations O050 / S31,0.12,ETF Shares,12242176,ok
+VO,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000036405-26-000181,0.0300,,201670940,ok
+VOE,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000036405-26-000181,0.0500,,57339468,ok
+VONE,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001021882-26-000437,0.0600,,27467645,ok
+VONG,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001021882-26-000437,0.0600,,168041832,ok
+VONV,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001021882-26-000437,0.0600,,75934862,ok
+VOO,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000036405-26-000181,0.0300,,4754942481,ok
+VOOG,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000891190-26-000222,0.0700,,105920832,ok
+VOOV,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000891190-26-000222,0.0700,,15925788,ok
+VOT,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000036405-26-000181,0.0500,,59489859,ok
+VOX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000052848-26-000628,0.0900,,40229608,ok
+VPU,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000052848-26-000628,0.0900,,46357976,ok
+VSGAX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000036405-26-000181,0.0700,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+VSIAX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000036405-26-000181,0.0700,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+VSMAX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000036405-26-000181,0.0500,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+VTAPX,04 TIPS,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-024963,0.0600,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+VTHR,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001021882-26-000437,0.0600,,8470599,ok
+VTHRX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-024962,0.0800,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+VTI,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000036405-26-000181,0.0300,,1224309109,ok
+VTIAX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-077488,0.0900,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+VTR,08 Real estate (listed REIT / fund),not a fund,not applicable,,,"listed REIT stock: no fund fee, trading costs only",267326563,ok
+VTV,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000036405-26-000181,0.0300,,653852774,ok
+VTWG,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001021882-26-000437,0.0600,,4427175,ok
+VTWO,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001021882-26-000437,0.0600,,233886958,ok
+VTWV,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001021882-26-000437,0.0600,,4109512,ok
+VUG,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000036405-26-000181,0.0300,,592719922,ok
+VUSTX,03 Bonds / nominal Treasuries,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000106444-26-000213,0.2000,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+VV,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000036405-26-000181,0.0300,,85537515,ok
+VVIAX,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000036405-26-000181,0.0500,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+VWAHX,03 Bonds / nominal Treasuries,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-077486,0.1700,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+VWEHX,03 Bonds / nominal Treasuries,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0000106444-26-000213,0.2200,,,no exchange price / volume in our data (NAV-only or too few days): no ADV tier
+VWO,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-077485,0.0600,,481176789,ok
+VXUS,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-077488,0.0500,,481598440,ok
+VYM,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-077482,0.0400,,197610846,ok
+WELL,08 Real estate (listed REIT / fund),not a fund,not applicable,,,"listed REIT stock: no fund fee, trading costs only",603372588,ok
+XLB,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-027312,0.0800,,611133393,ok
+XLC,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-027312,0.0800,,661774082,ok
+XLE,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-027312,0.0800,,1999764355,ok
+XLF,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-027312,0.0800,,2010026710,ok
+XLI,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-027312,0.0800,,1494075645,ok
+XLK,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-027312,0.0800,,1896377603,ok
+XLP,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-027312,0.0800,,1091262908,ok
+XLRE,08 Real estate (listed REIT / fund),fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-027312,0.0800,,273286418,ok
+XLU,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-027312,0.0800,,959133983,ok
+XLV,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-027312,0.0800,,1711852401,ok
+XLY,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-26-027312,0.0800,,950494941,ok
+XSD,02 ETFs & mutual funds,fund,"HAVE (SEC fee file, gross)",fund_metadata.csv 0001193125-25-250041,0.3500,,30890463,ok

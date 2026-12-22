@@ -1,0 +1,14 @@
+﻿unit_std,meaning
+usd,US dollars
+fraction,a rate as a fraction: 0.0475 = 4.75 percent
+years,years
+age,age in years
+months,months
+days,days
+count,a count
+ratio,a ratio or divisor
+multiplier,a multiplier
+date,a date as printed
+bool,true / false
+text,text: the fact is in value_raw
+other,not standardised: see unit_raw

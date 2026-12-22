@@ -1,0 +1,163 @@
+{
+  "_note": "Inputs of the FIXED-RATE price model (one hand-checkable path). Yearly returns ABOVE inflation per asset class. These are the borrowed long-run averages of RE-36, which the user has NOT confirmed; gold and crypto are 0 under O-16, also not confirmed. Change any value freely.",
+  "real_return": {
+    "us_large_cap": 0.0692,
+    "us_growth_nasdaq": 0.0692,
+    "us_total_mid_small": 0.0692,
+    "international_equity": 0.0692,
+    "individual_stock": 0.0692,
+    "real_estate_listed": 0.0692,
+    "bonds_nominal": 0.0244,
+    "tips": 0.0263,
+    "cash_and_t_bills": 0.0196,
+    "bank_deposit_cd": 0.0196,
+    "balanced_target_date": 0.0513,
+    "gold_and_commodities": 0.01,
+    "crypto": null
+  },
+  "ten_year_window_real_return": {
+    "us_large_cap": 0.096,
+    "us_growth_nasdaq": 0.164,
+    "us_total_mid_small": 0.107,
+    "international_equity": 0.056,
+    "individual_stock": 0.096,
+    "real_estate_listed": 0.023,
+    "bonds_nominal": -0.018,
+    "tips": -0.009,
+    "cash_and_t_bills": -0.011,
+    "bank_deposit_cd": -0.011,
+    "balanced_target_date": 0.058,
+    "gold_and_commodities": 0.079,
+    "crypto": 0.501
+  },
+  "_ten_year_window_real_return": "Scratch calculation of 16 Nov 2026 from inputs/ASSET_DATA_V2: monthly returns above inflation with payments, one representative fund per class (VOO, QQQ, VTI, VXUS, VBIAX, BND, TIP, BIL, VNQ, GLD; bitcoin 88 months from 2019), December 2016 to October 2026, compounded to a yearly rate. Fund fees are already inside. individual_stock follows US large shares and bank_deposit_cd follows cash: ASSUMED. Evidence of what the window did, not a forecast.",
+  "_balanced_target_date": "0.6 x 0.0692 + 0.4 x 0.0244: a 60/40 split is ASSUMED for every balanced fund until each fund's own split is read (RE-36f).",
+  "_annuity": "An annuity holding is not in this table: it grows at its contract crediting rate (RE-64).",
+  "excluded_wealth_class": "cash_and_t_bills",
+  "_excluded_wealth_class": "RE-4 [User]: excluded wealth grows like cash.",
+  "income_yield": {},
+  "_income_yield": "Yearly income (dividends, interest) as a share of value, per asset class. EMPTY on purpose: no figure has been adopted. A holding uses its own income.trailing_yield from the portfolio record when that is filled; otherwise its whole return is treated as price growth and the run is flagged.",
+  "equilibrium_real_return": {
+    "us_large_cap": 0.067845,
+    "us_growth_nasdaq": 0.070501,
+    "us_total_mid_small": 0.0692,
+    "international_equity": 0.058868,
+    "balanced_target_date": 0.051924,
+    "bonds_nominal": 0.023808,
+    "tips": 0.025023,
+    "cash_and_t_bills": 0.0196,
+    "real_estate_listed": 0.05028,
+    "gold_and_commodities": 0.01,
+    "crypto": null,
+    "individual_stock": 0.067845,
+    "bank_deposit_cd": 0.0196
+  },
+  "_equilibrium": {
+    "method": "CAPM equilibrium on the generator's own paths (RE-168)",
+    "market_class": "us_total_mid_small",
+    "cash_class": "cash_and_t_bills",
+    "anchors": {
+      "market_compound_real": 0.0692,
+      "cash_compound_real": 0.0196,
+      "source": "RE-36a (US shares 1871-2023) and RE-36e (3-month Treasury less base inflation)"
+    },
+    "market_premium_arithmetic": 0.063884,
+    "paths": 1000,
+    "months": 240,
+    "seed": 20261130,
+    "calibration_sha256": "6e2488a63bd922d7bac5cccf3a8e316d76c65e7160377c601837f1081bc52267",
+    "generator_settings": "defaults",
+    "detail": {
+      "us_large_cap": {
+        "beta": 0.9659,
+        "arithmetic": 0.08145,
+        "compound": 0.067845,
+        "yearly_log_sd": 0.1576
+      },
+      "us_growth_nasdaq": {
+        "beta": 1.1273,
+        "arithmetic": 0.091762,
+        "compound": 0.070501,
+        "yearly_log_sd": 0.2052
+      },
+      "us_total_mid_small": {
+        "beta": 1.0001,
+        "arithmetic": 0.083629,
+        "compound": 0.0692,
+        "yearly_log_sd": 0.1616
+      },
+      "international_equity": {
+        "beta": 0.8345,
+        "arithmetic": 0.073055,
+        "compound": 0.058868,
+        "yearly_log_sd": 0.1627
+      },
+      "balanced_target_date": {
+        "beta": 0.5942,
+        "arithmetic": 0.057704,
+        "compound": 0.051924,
+        "yearly_log_sd": 0.0988
+      },
+      "bonds_nominal": {
+        "beta": 0.0932,
+        "arithmetic": 0.025696,
+        "compound": 0.023808,
+        "yearly_log_sd": 0.0724
+      },
+      "tips": {
+        "beta": 0.1184,
+        "arithmetic": 0.027307,
+        "compound": 0.025023,
+        "yearly_log_sd": 0.0699
+      },
+      "cash_and_t_bills": {
+        "beta": -0.001,
+        "arithmetic": 0.019745,
+        "compound": 0.0196,
+        "yearly_log_sd": 0.0169
+      },
+      "real_estate_listed": {
+        "beta": 0.8396,
+        "arithmetic": 0.073385,
+        "compound": 0.05028,
+        "yearly_log_sd": 0.2012
+      },
+      "gold_and_commodities": {
+        "beta": 0.1604,
+        "arithmetic": 0.029994,
+        "compound": 0.017512,
+        "yearly_log_sd": 0.1583
+      },
+      "crypto": {
+        "beta": 2.0267,
+        "arithmetic": 0.14922,
+        "compound": -0.314499,
+        "yearly_log_sd": 0.9837
+      },
+      "individual_stock": {
+        "beta": 0.9659,
+        "arithmetic": 0.08145,
+        "compound": 0.067845,
+        "yearly_log_sd": 0.1576,
+        "follows": "us_large_cap"
+      },
+      "bank_deposit_cd": {
+        "beta": -0.001,
+        "arithmetic": 0.019745,
+        "compound": 0.0196,
+        "yearly_log_sd": 0.0169,
+        "follows": "cash_and_t_bills"
+      }
+    },
+    "note": "RE-168: the DEFAULT table. Yearly compound real averages from the capital asset pricing model on the generator's own paths (retirement/equilibrium.py); anchors = the US market and cash figures of RE-36. Built by tools/build_equilibrium_returns.py; rebuild when the calibration changes."
+  },
+  "arithmetic_anchor": {
+    "crypto": {
+      "equals": "cash_and_t_bills",
+      "label": "SYNTHETIC",
+      "ref": "RE-36h"
+    }
+  },
+  "_arithmetic_anchor": "A class listed here has an expected return that is an ARITHMETIC mean (the average of its yearly returns across paths), equal to the return of the class named in `equals`. The generator turns it into the compound rate it implies for this model's own volatility: it subtracts ln E[exp(yearly log shock)] (config/arithmetic_anchor.json). All other classes keep the RE-36 reading: twelve months compound to the yearly average (RE-59).",
+  "_v18": "retirement_engine_V18 (30 Nov 2026): the equilibrium table of V16 for every class EXCEPT gold and crypto, which follow path generator V4 (RE-145, RE-146, RE-147): gold 1.0% a year real compound (the top of the 0-1% range of the sources; the equilibrium gave 1.75%), crypto's EXPECTED (arithmetic) real return equal to cash (no risk premium for an asset without cash flows), so a crypto sleeve can never add expected value through rebalancing (the 0%-compound reading credited a 1% sleeve with ~0.9x the client's wealth; the equilibrium reading gave an expected +14.9%). Its median path still falls fast because its swing is ~100% a year: a conservative reading, never an overstated one."
+}

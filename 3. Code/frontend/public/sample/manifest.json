@@ -1,0 +1,12 @@
+{
+ "run_id": "r_9ed8ff5f86cc783a",
+ "mode": "full",
+ "lane": "live",
+ "engine": "integrated-1.2.0",
+ "data_version": "unknown",
+ "completed_at": 1796221164.9488256,
+ "candidate_count": 12,
+ "proposal_count": 0,
+ "seconds": 1.4,
+ "assumed": {}
+}

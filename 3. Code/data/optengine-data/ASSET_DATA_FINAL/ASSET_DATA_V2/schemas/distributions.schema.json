@@ -1,0 +1,176 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "distributions",
+  "description": "One CSV row = one object; empty CSV cell = null/absent. Header row present, UTF-8, comma separated.",
+  "type": "object",
+  "properties": {
+    "product_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Ticker / product id exactly as the source names it (loop files: product_id column; teammates' files: file or ticker column, upper-case)."
+    },
+    "ex_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "ISO ex-dividend date (iShares file: the 'As Of' date of the row carrying the amount; Yahoo-format files: the 'date' column).",
+      "format": "date"
+    },
+    "record_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "ISO date or empty.",
+      "format": "date"
+    },
+    "payable_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "ISO date or empty (may lie after 2026-11-11).",
+      "format": "date"
+    },
+    "reinvest_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "ISO date or empty.",
+      "format": "date"
+    },
+    "reinvest_price": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Reinvestment NAV/price as printed, or empty."
+    },
+    "income": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Ordinary income / dividend component per share as printed."
+    },
+    "qualified_income": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Qualified-dividend component per share as printed. From 13 Nov 2026: filled per payment from the fund tax-character table where known (one row per source per payment); EMPTY means unknown, never zero; read it together with qualified_income_status."
+    },
+    "short_term_capital_gain": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Short-term capital-gain component per share as printed."
+    },
+    "long_term_capital_gain": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Long-term capital-gain component per share as printed."
+    },
+    "return_of_capital": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Return-of-capital component per share as printed."
+    },
+    "other": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Other component (e.g. Invesco 'Liquidation Distribution', Vanguard type '1250'); see type_as_published."
+    },
+    "capital_gain_unsplit": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Capital gain the source does not split into short/long term."
+    },
+    "total_per_share": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Total distribution per share ONLY where the source prints a total for that row (or a single-amount file: Yahoo/Digrin/iShares/manual). Never computed."
+    },
+    "total_for_ex_date_as_printed": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Fidelity workbook 'source_total_distribution': total of all rows with this ex date, repeated on each of them. Do not sum across rows."
+    },
+    "type_as_published": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Distribution type / source note as published (so single-amount sources can be told from component sources)."
+    },
+    "currency": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "As printed or empty."
+    },
+    "source_file": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Path of the source in ASSET_DATA_COMPILED (zip members: zip path + '::' + member)."
+    },
+    "source_row": {
+      "type": [
+        "integer"
+      ],
+      "description": "csv: record number after the header (1 = first data record); xlsx: sheet row number (header = row 1). Locates the exact source cell row."
+    },
+    "data_status": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Added in ASSET_DATA_V2 (12 Nov 2026). Empty = the row is exactly as in the frozen data. Otherwise the kind of correction, fill or exclusion (see README, section on data_status labels, and FILL_REGISTER.csv)."
+    },
+    "fill_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Added in ASSET_DATA_V2 (12 Nov 2026). Id of the row of FILL_REGISTER.csv that explains the correction or fill; empty for an unchanged row."
+    },
+    "qualified_income_status": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Added 13 Nov 2026 (register row P11-QUALIFIED-COLUMN). How the qualified_income cell of this row was obtained: as_collected (held before), per_payment_issuer, computed_from_year_share, zero_by_share (value present); unknown, on_another_row_of_this_payment, not_written_source_total_differs, not_assessed_single_stock (cell empty: NOT a zero)."
+    },
+    "qualified_income_basis": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Added 13 Nov 2026. The labelled basis of the value (copied from qualified_basis of other_tables/fund_tax_character/fund_payment_character.csv), e.g. share_x_components:nearest_published_year. Empty where no value is present."
+    }
+  },
+  "required": [
+    "source_file",
+    "source_row"
+  ]
+}

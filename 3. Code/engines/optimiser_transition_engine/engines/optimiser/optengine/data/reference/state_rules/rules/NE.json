@@ -1,0 +1,172 @@
+{
+ "year_basis": 2026,
+ "std": {
+  "single": 8850,
+  "mfj": 17700,
+  "hoh": 12600.0
+ },
+ "personal": {
+  "kind": "credit",
+  "single": 176,
+  "mfj": 352,
+  "dependent": 176
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 0
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "taxable",
+  "ira": "taxable",
+  "tiers": [],
+  "covers": [],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-NE-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "rate": [
+   "https://revenue.nebraska.gov/sites/default/files/doc/research/chronology/4-607table1.pdf (1 Jan 2026: 2.46 / 3.51 / 4.55%; exemption credit $176; standard deduction $8,850 / $17,700; brackets)",
+   "https://revenue.nebraska.gov/sites/default/files/doc/tax-forms/2026/2026_tax_calculation_schedule.pdf"
+  ],
+  "ss": [
+   "https://revenue.nebraska.gov/about/2022-nebraska-legislative-changes (LB 873: 100% of SS excluded from 2025)"
+  ],
+  "std_hoh": [
+   "data L-B0074-V00073 (2025)"
+  ],
+  "updates": [
+   "TAX_DATA_FINAL tax/ENGINE/current_values.csv (rows listed in notes)"
+  ]
+ },
+ "unverified": [
+  "65+ additional deduction not modelled"
+ ],
+ "notes": [
+  "V1.1 update (S3, owner 15 Nov 2026): brackets/hoh = [[0.0, 0.0246], [7700.0, 0.0351], [39620.0, 0.0455]] from TAX_DATA_FINAL rows E016823,E016824,E016825,E016826,E016827,E016828,E016829 (tier 2)"
+ ],
+ "state": "NE",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0,
+    0.0246
+   ],
+   [
+    4130,
+    0.0351
+   ],
+   [
+    24760,
+    0.0455
+   ]
+  ],
+  "mfj": [
+   [
+    0,
+    0.0246
+   ],
+   [
+    8250,
+    0.0351
+   ],
+   [
+    49530,
+    0.0455
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.0246
+   ],
+   [
+    7700.0,
+    0.0351
+   ],
+   [
+    39620.0,
+    0.0455
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.0246
+    ],
+    [
+     4130.0,
+     0.0351
+    ],
+    [
+     24760.0,
+     0.0455
+    ]
+   ]
+  },
+  "mfj": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.0246
+    ],
+    [
+     8250.0,
+     0.0351
+    ],
+    [
+     49530.0,
+     0.0455
+    ]
+   ]
+  },
+  "hoh": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.0246
+    ],
+    [
+     7510.0,
+     0.0351
+    ],
+    [
+     38590.0,
+     0.0501
+    ],
+    [
+     57630.0,
+     0.052
+    ]
+   ],
+   "note": "hoh uses the single override"
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": []
+}

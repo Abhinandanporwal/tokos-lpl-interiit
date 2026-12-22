@@ -1,0 +1,22 @@
+ticker,label,file,result,note
+CUBE,2012,CUBE_2012.html,not parsed,no qualified figure printed in this company's notice
+CUBE,2014,CUBE_2014.html,not parsed,no qualified figure printed in this company's notice
+CUBE,2017,CUBE_2017.html,not parsed,no qualified figure printed in this company's notice
+CUBE,2019,CUBE_2019.html,not parsed,no qualified figure printed in this company's notice
+DLR,2023,DLR_2023.html,handled elsewhere,read by parse_manual_reit_notices.py (see PARSE_REPORT_manual.csv)
+EXR,2024,EXR_2024.pdf,parsed,1b/1a = 0.1864
+EXR,2025,EXR_2025.pdf,parsed,1b/1a = 0.0930
+O,2023,O_2023.html,not parsed,no qualified figure printed in this company's notice
+O,2024,O_2024.html,not parsed,no qualified figure printed in this company's notice
+O,2025,O_2025.pdf,not parsed,no qualified figure printed in this company's notice
+WELL,2015,WELL_2015.pdf,not parsed,layout not recognised
+WELL,2016,WELL_2016.pdf,parsed,1b/1a = 0.0019
+WELL,2017,WELL_2017.pdf,parsed,1b/1a = 0.0021
+WELL,2020,WELL_2020.pdf,parsed,1b/1a = 0.0000
+WELL,2023,WELL_2023.pdf,parsed,1b/1a = 0.0000
+WELL,2025,WELL_2025.pdf,not parsed,no qualified-dividend line in the notice
+AMT,2018,AMT_2018.html,handled elsewhere,read by parse_manual_reit_notices.py (see PARSE_REPORT_manual.csv)
+AMT,2019,AMT_2019.html,handled elsewhere,read by parse_manual_reit_notices.py (see PARSE_REPORT_manual.csv)
+AMT,2020,AMT_2020.html,handled elsewhere,read by parse_manual_reit_notices.py (see PARSE_REPORT_manual.csv)
+DLR,2022,DLR_2022.html,handled elsewhere,read by parse_manual_reit_notices.py (see PARSE_REPORT_manual.csv)
+DLR,2024,DLR_2024.html,handled elsewhere,read by parse_manual_reit_notices.py (see PARSE_REPORT_manual.csv)

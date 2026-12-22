@@ -1,0 +1,56 @@
+ticker,security_name,exchange,currency,selected_start_date,selected_end_date,frequency,source_url
+FXAIX,Fidelity 500 Index,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/FXAIX/history/?filter=div&period1=974125800&period2=1794331133
+SWPPX,Schwab S&P 500 Index,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/SWPPX/history/?filter=div&period1=974125800&period2=1794331133
+FECGX,Fidelity Small Cap Growth Index,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/FECGX/history/?filter=div&period1=974125800&period2=1794331133
+FIMVX,Fidelity Mid Cap Value Index,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/FIMVX/history/?filter=div&period1=974125800&period2=1794331133
+FISVX,Fidelity Small Cap Value Index,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/FISVX/history/?filter=div&period1=974125800&period2=1794331133
+FMDGX,Fidelity Mid Cap Growth Index,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/FMDGX/history/?filter=div&period1=974125800&period2=1794331133
+FNCMX,Fidelity Nasdaq Composite Index,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/FNCMX/history/?filter=div&period1=974125800&period2=1794331133
+PRDSX,T. Rowe Price Integrated US Sm Gr Eq,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/PRDSX/history/?filter=div&period1=974125800&period2=1794331133
+RPMGX,T. Rowe Price Mid-Cap Growth,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/RPMGX/history/?filter=div&period1=974125800&period2=1794331133
+RWR,State Street SPDR Dow Jones REIT ETF,PCX,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/RWR/history/?filter=div&period1=974125800&period2=1794331133
+SFENX,Schwab Fundamental Emerging Mkts Eq Idx,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/SFENX/history/?filter=div&period1=974125800&period2=1794331133
+SWISX,Schwab International Index,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/SWISX/history/?filter=div&period1=974125800&period2=1794331133
+SWLVX,Schwab  US Large-Cap Value Index,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/SWLVX/history/?filter=div&period1=974125800&period2=1794331133
+SWMCX,Schwab  US Mid-Cap Index,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/SWMCX/history/?filter=div&period1=974125800&period2=1794331133
+SWSSX,Schwab Small Cap Index,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/SWSSX/history/?filter=div&period1=974125800&period2=1794331133
+DBC,Invesco DB Commodity Index Tracking Fund,PCX,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/DBC/history/?filter=div&period1=974125800&period2=1794331133
+FAGIX,Fidelity Capital & Income,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/FAGIX/history/?filter=div&period1=974125800&period2=1794331133
+FHIGX,Fidelity Municipal Income,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/FHIGX/history/?filter=div&period1=974125800&period2=1794331133
+FJRLX,Fidelity Limited Term Bond,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/FJRLX/history/?filter=div&period1=974125800&period2=1794331133
+FNBGX,Fidelity Long-Term Trs Bd Index,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/FNBGX/history/?filter=div&period1=974125800&period2=1794331133
+FSHBX,Fidelity Short-Term Bond,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/FSHBX/history/?filter=div&period1=974125800&period2=1794331133
+FTABX,Fidelity Tax-Free Bond,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/FTABX/history/?filter=div&period1=974125800&period2=1794331133
+FXNAX,Fidelity U.S. Bond Index,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/FXNAX/history/?filter=div&period1=974125800&period2=1794331133
+PDBC,Invesco Optimum Yield Diversified Commodity Strategy No K-1 ETF,NGM,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/PDBC/history/?filter=div&period1=974125800&period2=1794331133
+SCHP,Schwab U.S. TIPS ETF,PCX,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/SCHP/history/?filter=div&period1=974125800&period2=1794331133
+SPAXX,Fidelity Hereford Street Trust - Fidelity Government Money Market Fund,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/SPAXX/history/?filter=div&period1=974125800&period2=1794331133
+SPHIX,Fidelity High Income,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/SPHIX/history/?filter=div&period1=974125800&period2=1794331133
+SWAGX,Schwab US Aggregate Bond Index,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/SWAGX/history/?filter=div&period1=974125800&period2=1794331133
+SWVXX,The Charles Schwab Family of Funds - Schwab Value Advantage Money Fund,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/SWVXX/history/?filter=div&period1=974125800&period2=1794331133
+AMT,American Tower Corporation,NYQ,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/AMT/history/?filter=div&period1=974125800&period2=1794331133
+CUBE,CubeSmart,NYQ,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/CUBE/history/?filter=div&period1=974125800&period2=1794331133
+DLR,"Digital Realty Trust, Inc.",NYQ,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/DLR/history/?filter=div&period1=974125800&period2=1794331133
+DOC,"Healthpeak Properties, Inc.",NYQ,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/DOC/history/?filter=div&period1=974125800&period2=1794331133
+EQIX,"Equinix, Inc.",NMS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/EQIX/history/?filter=div&period1=974125800&period2=1794331133
+EXR,Extra Space Storage Inc.,NYQ,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/EXR/history/?filter=div&period1=974125800&period2=1794331133
+MAA,"Mid-America Apartment Communities, Inc.",NYQ,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/MAA/history/?filter=div&period1=974125800&period2=1794331133
+NNN,"NNN REIT, Inc.",NYQ,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/NNN/history/?filter=div&period1=974125800&period2=1794331133
+O,Realty Income Corporation,NYQ,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/O/history/?filter=div&period1=974125800&period2=1794331133
+PLD,"Prologis, Inc.",NYQ,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/PLD/history/?filter=div&period1=974125800&period2=1794331133
+PSA,Public Storage,NYQ,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/PSA/history/?filter=div&period1=974125800&period2=1794331133
+REG,Regency Centers Corporation,NMS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/REG/history/?filter=div&period1=974125800&period2=1794331133
+SPG,"Simon Property Group, Inc.",NYQ,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/SPG/history/?filter=div&period1=974125800&period2=1794331133
+VICI,VICI Properties Inc.,NYQ,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/VICI/history/?filter=div&period1=974125800&period2=1794331133
+VTR,"Ventas, Inc.",NYQ,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/VTR/history/?filter=div&period1=974125800&period2=1794331133
+WELL,Welltower Inc.,NYQ,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/WELL/history/?filter=div&period1=974125800&period2=1794331133
+VEA,Vanguard FTSE Developed Markets Index Fund ETF Shares,PCX,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/VEA/history/?filter=div&period1=974125800&period2=1794331133
+VGK,Vanguard FTSE Europe ETF,PCX,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/VGK/history/?filter=div&period1=974125800&period2=1794331133
+VNQI,Vanguard Global ex-U.S. Real Estate Index Fund ETF Shares,NGM,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/VNQI/history/?filter=div&period1=974125800&period2=1794331133
+VWO,Vanguard FTSE Emerging Markets Index Fund ETF Shares,PCX,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/VWO/history/?filter=div&period1=974125800&period2=1794331133
+VXUS,Vanguard Total International Stock Index Fund ETF Shares,NGM,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/VXUS/history/?filter=div&period1=974125800&period2=1794331133
+BND,Vanguard Total Bond Market Index Fund ETF Shares,NGM,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/BND/history/?filter=div&period1=974125800&period2=1794331133
+BNDX,Vanguard Total International Bond Index Fund ETF Shares,NGM,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/BNDX/history/?filter=div&period1=974125800&period2=1794331133
+BSV,Vanguard Short-Term Bond Index Fund ETF Shares,PCX,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/BSV/history/?filter=div&period1=974125800&period2=1794331133
+VCIT,Vanguard Intermediate-Term Corporate Bond Index Fund ETF Shares,NGM,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/VCIT/history/?filter=div&period1=974125800&period2=1794331133
+VMFXX,Vanguard Money Market Reserves - Vanguard Federal Money Market Fund,NAS,USD,2000-11-13,2026-11-10,Daily,https://finance.yahoo.com/quote/VMFXX/history/?filter=div&period1=974125800&period2=1794331133

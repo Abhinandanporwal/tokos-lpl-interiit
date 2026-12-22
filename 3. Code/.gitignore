@@ -1,0 +1,26 @@
+# Node / Next
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Python
+__pycache__/
+*.pyc
+.venv*/
+.pytest_cache/
+
+# Local configuration. `.env.local.example` is committed; the real one is not.
+.env
+.env.local
+
+# Run artifacts: one folder per analysis, written at runtime. Regenerable,
+# sometimes large, and they hold a client's portfolio.
+backend/jobs/
+backend/jobs-*/
+backend/results.xlsx
+
+# Scratch
+*.log
+*.bak

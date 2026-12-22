@@ -1,0 +1,123 @@
+{
+ "year_basis": 2026,
+ "std": {
+  "single": 12838,
+  "mfj": 25676,
+  "hoh": 25676
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 0,
+  "mfj": 0,
+  "dependent": 0
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 0
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "exclusion",
+  "ira": "exclusion",
+  "tiers": [
+   {
+    "min_age": 65,
+    "per_person": 12324
+   }
+  ],
+  "covers": [
+   "pension",
+   "ira"
+  ],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-LA-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "rate": [
+   "https://revenue.louisiana.gov/individuals/general-resources/individual-income-tax/ (2025 and after: 3%)"
+  ],
+  "retirement": [
+   "https://revenue.louisiana.gov/tax-education-and-faqs/faqs/income-tax-reform/did-the-annual-retirement-exemption-change/ (65+: $12,000 from 2025, CPI-indexed)",
+   "https://revenue.louisiana.gov/tax-education-and-faqs/faqs/individual-income-tax/is-there-a-list-of-retirement-system-benefits-that-may-be-excluded-from-louisiana-income-tax/ (each spouse 65+ up to $12,000; SS excluded)"
+  ],
+  "std": [
+   "data ST-02 2026 loop: $12,838 / $25,676 (CPI-adjusted); ST-05 2026 loop: 65+ exemption $12,324"
+  ]
+ },
+ "unverified": [],
+ "notes": [
+  "Federal and Louisiana public pensions are fully exempt (not modelled separately)."
+ ],
+ "state": "LA",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0,
+    0.03
+   ]
+  ],
+  "mfj": [
+   [
+    0,
+    0.03
+   ]
+  ],
+  "hoh": [
+   [
+    0,
+    0.03
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.03
+    ]
+   ]
+  },
+  "mfj": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.03
+    ]
+   ]
+  },
+  "hoh": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.03
+    ]
+   ],
+   "note": "hoh uses the single override"
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": []
+}

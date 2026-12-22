@@ -1,0 +1,115 @@
+{
+ "year_basis": 2026,
+ "std": {
+  "single": 12750,
+  "mfj": 25500,
+  "hoh": 19125.0
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 0,
+  "mfj": 0,
+  "dependent": 0
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 0
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "taxable",
+  "ira": "taxable",
+  "tiers": [],
+  "covers": [],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-NC-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "rate": [
+   "https://ncseaonline.com/images/downloads/2026_Files_Sent_to_Attendees/2026_ncsea_presentation___ncdor_annual_update.pdf (NCDOR: 2025 4.25%, 2026 3.99%; standard deduction $12,750 / $25,500)"
+  ],
+  "retirement": [
+   "https://www.ncdor.gov/taxes-forms/individual-income-tax/filing-topics/bailey-decision-concerning-federal-state-and-local-retirement-benefits (only Bailey-vested government plans excluded)"
+  ],
+  "ss": [
+   "https://www.ncdor.gov/taxes-forms/individual-income-tax/filing-topics/social-security-and-railroad-retirement-benefits (taxable SS deducted, Schedule S line 19)"
+  ],
+  "std_hoh": [
+   "data L-B0486-V00005 (2025)"
+  ]
+ },
+ "unverified": [],
+ "notes": [],
+ "state": "NC",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0,
+    0.0399
+   ]
+  ],
+  "mfj": [
+   [
+    0,
+    0.0399
+   ]
+  ],
+  "hoh": [
+   [
+    0,
+    0.0399
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.0399
+    ]
+   ]
+  },
+  "mfj": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.0399
+    ]
+   ]
+  },
+  "hoh": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.0399
+    ]
+   ],
+   "note": "hoh uses the single override"
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": []
+}

@@ -1,0 +1,52 @@
+{
+  "case": "02",
+  "title": "Married joint: two wages, interest and qualified dividends",
+  "passed": true,
+  "checks": {
+    "validation_matches_expected": true,
+    "unresolved_annual_total_not_zero": true,
+    "annual_fields_not_confused_with_diagnostics": true,
+    "gross": true,
+    "deduction": true,
+    "taxable": true,
+    "regular_tax": true,
+    "fallback_year_label_preserved": true,
+    "texas_tax_zero": true
+  },
+  "expected": {
+    "validation": "complete",
+    "annual_income_tax_total": null,
+    "scope": "Supported numeric diagnostic or explicitly expected coverage refusal.",
+    "gross": "262000",
+    "deduction": "32200.0",
+    "taxable": "229800.0",
+    "regular_tax": "37180.000",
+    "policy_fact_ids": [
+      "T-parameters-21-standard_deduction",
+      "T-parameters-1..1.0-ordinary_brackets.rate",
+      "T-parameters-1..2.0-ordinary_brackets.rate",
+      "T-parameters-1..3.0-ordinary_brackets.rate",
+      "T-parameters-1..4.0-ordinary_brackets.rate",
+      "T-parameters-1..5.0-ordinary_brackets.rate",
+      "T-parameters-1..6.0-ordinary_brackets.rate",
+      "T-parameters-1..7.0-ordinary_brackets.rate",
+      "T-parameters-1..1.1-ordinary_brackets.up_to_taxable_income",
+      "T-parameters-1..2.1-ordinary_brackets.up_to_taxable_income",
+      "T-parameters-1..3.1-ordinary_brackets.up_to_taxable_income",
+      "T-parameters-1..4.1-ordinary_brackets.up_to_taxable_income",
+      "T-parameters-1..5.1-ordinary_brackets.up_to_taxable_income",
+      "T-parameters-1..6.1-ordinary_brackets.up_to_taxable_income",
+      "L-B0391-V00010",
+      "L-B0391-V00016",
+      "L-B0438-V00015",
+      "L-B0438-V00028",
+      "L-B0450-V00031",
+      "L-B0438-V00031",
+      "L-B0450-V00032"
+    ]
+  },
+  "actual_regular_tax": "37180.00",
+  "validation": "complete",
+  "finality": "unsupported",
+  "scope": "Expected calculations/refusals only; annual tax coverage remains incomplete."
+}

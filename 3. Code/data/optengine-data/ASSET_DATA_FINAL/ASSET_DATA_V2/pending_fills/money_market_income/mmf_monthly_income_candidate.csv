@@ -1,0 +1,361 @@
+product_id,month,income_per_share_usd,basis,source
+SPAXX,2016-11,0.00008,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2016-12,0.00011,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2017-01,0.00013,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2017-02,0.00013,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2017-03,0.00018,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2017-04,0.00020,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2017-05,0.00041,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2017-06,0.00047,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2017-07,0.00055,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2017-08,0.00055,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2017-09,0.00056,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2017-10,0.00056,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2017-11,0.00062,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2017-12,0.00068,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2018-01,0.00074,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2018-02,0.00078,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2018-03,0.00093,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2018-04,0.00094,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2018-05,0.00118,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2018-06,0.00125,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2018-07,0.00131,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2018-08,0.00134,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2018-09,0.00141,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2018-10,0.00150,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2018-11,0.00154,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2018-12,0.00164,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2019-01,0.00166,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2019-02,0.00168,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2019-03,0.00170,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2019-04,0.00168,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2019-05,0.00176,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2019-06,0.00164,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2019-07,0.00159,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2019-08,0.00153,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2019-09,0.00146,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2019-10,0.00127,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2019-11,0.00117,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2019-12,0.00114,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2020-01,0.00113,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2020-02,0.00116,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2020-03,0.00027,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2020-04,0.00008,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2020-05,0.00001,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2020-06,0.00001,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2020-07,0.00001,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2020-08,0.00001,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2020-09,0.00001,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2020-10,0.00001,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2020-11,0.00001,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2020-12,0.00001,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2021-01,0.00001,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2021-02,0.00000,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2021-03,0.00000,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2021-04,0.00000,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2021-05,0.00000,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2021-06,0.00000,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2021-07,0.00001,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2021-08,0.00000,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2021-09,0.00001,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2021-10,0.00001,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2021-11,0.00001,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2021-12,0.00000,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2022-01,0.00001,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2022-02,0.00000,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2022-03,0.00002,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2022-04,0.00003,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2022-05,0.00026,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2022-06,0.00058,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2022-07,0.00098,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2022-08,0.00149,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2022-09,0.00170,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2022-10,0.00221,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2022-11,0.00268,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2022-12,0.00308,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2023-01,0.00334,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2023-02,0.00323,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2023-03,0.00367,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2023-04,0.00370,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2023-05,0.00402,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2023-06,0.00392,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2023-07,0.00408,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2023-08,0.00424,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2023-09,0.00411,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2023-10,0.00425,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2023-11,0.00412,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2023-12,0.00426,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2024-01,0.00425,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2024-02,0.00396,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2024-03,0.00423,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2024-04,0.00409,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2024-05,0.00423,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2024-06,0.00409,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2024-07,0.00424,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2024-08,0.00423,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2024-09,0.00397,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2024-10,0.00385,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2024-11,0.00356,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2024-12,0.00357,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2025-01,0.00343,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2025-02,0.00308,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2025-03,0.00339,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2025-04,0.00328,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2025-05,0.00336,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2025-06,0.00325,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2025-07,0.00338,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2025-08,0.00338,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2025-09,0.00322,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2025-10,0.00322,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2025-11,0.00298,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2025-12,0.00295,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2026-01,0.00286,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2026-02,0.00288,proxy_sec_annual_total_tbill_timing,"Fidelity Government Money Market Fund (retail class), 'Total Return', N-CSR filed 2017-06-27, 2022-06-21, 2026-06-22 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SPAXX,2026-03,0.00281,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2026-04,0.00271,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2026-05,0.00277,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2026-06,0.00271,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2026-07,0.00281,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2026-08,0.00283,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2026-09,0.00280,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SPAXX,2026-10,0.00300,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2016-11,0.00024,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2016-12,0.00035,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2017-01,0.00040,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2017-02,0.00039,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2017-03,0.00053,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2017-04,0.00060,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2017-05,0.00057,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2017-06,0.00067,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2017-07,0.00077,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2017-08,0.00078,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2017-09,0.00079,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2017-10,0.00079,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2017-11,0.00087,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2017-12,0.00096,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2018-01,0.00105,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2018-02,0.00112,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2018-03,0.00132,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2018-04,0.00134,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2018-05,0.00138,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2018-06,0.00146,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2018-07,0.00153,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2018-08,0.00157,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2018-09,0.00165,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2018-10,0.00176,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2018-11,0.00180,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2018-12,0.00192,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2019-01,0.00196,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2019-02,0.00198,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2019-03,0.00200,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2019-04,0.00198,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2019-05,0.00195,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2019-06,0.00181,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2019-07,0.00175,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2019-08,0.00169,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2019-09,0.00162,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2019-10,0.00141,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2019-11,0.00129,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2019-12,0.00127,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2020-01,0.00155,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2020-02,0.00160,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2020-03,0.00037,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2020-04,0.00011,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2020-05,0.00010,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2020-06,0.00013,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2020-07,0.00011,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2020-08,0.00008,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2020-09,0.00009,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2020-10,0.00009,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2020-11,0.00009,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2020-12,0.00008,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2021-01,0.00006,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2021-02,0.00003,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2021-03,0.00002,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2021-04,0.00001,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2021-05,0.00001,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2021-06,0.00002,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2021-07,0.00004,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2021-08,0.00003,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2021-09,0.00004,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2021-10,0.00004,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2021-11,0.00006,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2021-12,0.00003,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2022-01,0.00004,proxy_sec_annual_total_tbill_timing,"Schwab Value Advantage Money Fund, Investor Shares, 'Total return', N-CSR filed 2018-03-02, 2022-03-03, 2026-03-03 ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+SWVXX,2022-02,0.00002,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2022-03,0.00002,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2022-04,0.00006,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2022-05,0.00022,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2022-06,0.00050,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2022-07,0.00113,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2022-08,0.00148,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2022-09,0.00188,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2022-10,0.00242,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2022-11,0.00260,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2022-12,0.00524,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2023-01,0.00176,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2023-02,0.00348,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2023-03,0.00345,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2023-04,0.00421,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2023-05,0.00367,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2023-06,0.00382,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2023-07,0.00435,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2023-08,0.00408,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2023-09,0.00475,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2023-10,0.00418,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2023-11,0.00433,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2023-12,0.00682,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2024-01,0.00216,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2024-02,0.00431,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2024-03,0.00443,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2024-04,0.00412,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2024-05,0.00425,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2024-06,0.00467,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2024-07,0.00396,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2024-08,0.00439,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2024-09,0.00451,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2024-10,0.00586,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2024-11,0.00398,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2024-12,0.00372,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2025-01,0.00370,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2025-02,0.00322,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2025-03,0.00332,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2025-04,0.00344,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2025-05,0.00364,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2025-06,0.00330,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2025-07,0.00353,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2025-08,0.00353,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2025-09,0.00326,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2025-10,0.00361,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2025-11,0.00292,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2025-12,0.00320,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2026-01,0.00300,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2026-02,,no_data,
+SWVXX,2026-03,0.00288,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2026-04,0.00287,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2026-05,0.00294,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2026-06,0.00287,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2026-07,0.00316,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2026-08,0.00280,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2026-09,0.00297,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+SWVXX,2026-10,0.00328,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2016-11,0.00025,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2016-12,0.00036,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2017-01,0.00043,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2017-02,0.00041,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2017-03,0.00057,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2017-04,0.00064,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2017-05,0.00061,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2017-06,0.00071,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2017-07,0.00080,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2017-08,0.00080,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2017-09,0.00080,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2017-10,0.00080,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2017-11,0.00080,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2017-12,0.00100,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2018-01,0.00110,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2018-02,0.00100,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2018-03,0.00120,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2018-04,0.00130,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2018-05,0.00140,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2018-06,0.00150,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2018-07,0.00160,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2018-08,0.00160,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2018-09,0.00163,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2018-10,0.00180,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2018-11,0.00180,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2018-12,0.00190,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2019-01,0.00200,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2019-02,0.00180,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2019-03,0.00200,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2019-04,0.00190,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2019-05,0.00200,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2019-06,0.00190,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2019-07,0.00190,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2019-08,0.00180,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2019-09,0.00160,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2019-10,0.00160,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2019-11,0.00140,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2019-12,0.00130,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2020-01,0.00130,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2020-02,0.00120,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2020-03,0.00090,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2020-04,0.00040,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2020-05,0.00020,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2020-06,0.00010,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2020-07,0.00010,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2020-08,0.00010,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2020-09,0.00003,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2020-10,0.00003,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2020-11,0.00003,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2020-12,0.00002,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2021-01,0.00002,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2021-02,0.00001,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2021-03,0.00001,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2021-04,0.00001,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2021-05,0.00000,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2021-06,0.00001,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2021-07,0.00002,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2021-08,0.00001,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2021-09,0.00004,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2021-10,0.00004,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2021-11,0.00005,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2021-12,0.00003,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2022-01,0.00004,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2022-02,0.00003,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2022-03,0.00010,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2022-04,0.00020,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2022-05,0.00050,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2022-06,0.00090,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2022-07,0.00130,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2022-08,0.00180,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2022-09,0.00190,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2022-10,0.00240,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2022-11,0.00290,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2022-12,0.00340,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2023-01,0.00360,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2023-02,0.00340,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2023-03,0.00390,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2023-04,0.00390,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2023-05,0.00420,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2023-06,0.00410,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2023-07,0.00430,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2023-08,0.00450,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2023-09,0.00430,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2023-10,0.00450,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2023-11,0.00440,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2023-12,0.00450,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2024-01,0.00450,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2024-02,0.00420,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2024-03,0.00450,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2024-04,0.00430,sourced_payment_row,distributions.csv (Digrin file)
+VMFXX,2024-05,0.00450,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2024-06,0.00436,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2024-07,0.00451,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2024-08,0.00449,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2024-09,0.00419,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2024-10,0.00408,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2024-11,0.00382,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2024-12,0.00382,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2025-01,0.00365,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2025-02,0.00328,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2025-03,0.00361,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2025-04,0.00349,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2025-05,0.00359,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2025-06,0.00347,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2025-07,0.00360,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2025-08,0.00359,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2025-09,0.00342,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2025-10,0.00344,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2025-11,0.00321,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2025-12,0.00320,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2026-01,0.00310,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2026-02,0.00302,proxy_sec_annual_total_tbill_timing,"Vanguard Federal Money Market Fund, 'Dividends from Net Investment Income' per share, N-CSR (sec_annual_filings table) ; Daily Treasury Bill Rates (Treasury.gov) 4-week coupon equivalent"
+VMFXX,2026-03,0.00305,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2026-04,0.00295,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2026-05,0.00302,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2026-06,0.00294,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2026-07,0.00305,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2026-08,0.00308,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2026-09,0.00305,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)
+VMFXX,2026-10,0.00327,derived_from_adjusted_close,prices.csv adjusted_close / close (teammates' Yahoo-format file)

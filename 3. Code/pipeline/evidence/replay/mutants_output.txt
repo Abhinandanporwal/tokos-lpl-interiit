@@ -1,0 +1,14 @@
+BASELINE: replayed switches 65
+| mutant | replayed switches | verdicts changed | failing unit tests | outcome |
+|---|---|---|---|---|
+| status sign flipped (better<->worse) | 0 | 65 | 14: test_a_clear_risk_cut_still_switches; test_a_dominating_proposal_is_still_a_switch; test_a_lower_worst_fall_counts_for_a_client_who_asked_for_less_risk; test_a_portfolio_that_beats_the_other_every_month_has_better_growth_and_is_never_worse | KILLED |
+| money floor 1% -> 10% | 13 | 52 | 3: test_a_gain_above_one_percent_of_terminal_wealth_still_switches; test_a_gain_of_six_percent_is_a_switch; test_more_wealth_with_more_tax_is_a_switch | KILLED |
+| money floor 1% -> 0.1% | 84 | 25 | 4: test_a_gain_of_a_few_tenths_of_a_percent_is_kept_as_immaterial; test_a_near_copy_with_large_terminal_wealth_is_immaterial; test_a_spend_down_client_keeps_todays_base; test_a_tax_and_cost_only_worsening_is_no_longer_a_veto_LOOP_D026 | KILLED |
+| money floor 1% -> 0 | 125 | 71 | 6: test_a_gain_of_a_few_tenths_of_a_percent_is_kept_as_immaterial; test_a_near_copy_with_large_terminal_wealth_is_immaterial; test_a_risk_cut_under_a_point_is_immaterial; test_a_spend_down_client_keeps_todays_base | KILLED |
+| k_SE 1 -> 0 | 65 | 0 | 1: test_one_discordant_path_can_never_decide | KILLED |
+| k_SE 1 -> 10 | 65 | 0 | 19: test_a_clear_risk_cut_still_switches; test_a_default_keep_is_never_graded_high; test_a_dominating_proposal_is_still_a_switch; test_a_lower_worst_fall_counts_for_a_client_who_asked_for_less_risk | KILLED |
+| classify ignores 'worse' | 230 | 177 | 5: test_a_default_keep_is_never_graded_high; test_better_on_one_criterion_and_clearly_worse_on_another_is_a_trade_off_and_the_ci_is_kept_by_default; test_the_ci_that_breaks_a_gate_no_longer_forces_a_switch_to_a_trade_off; test_the_flip_sentence_names_what_is_gained_and_what_is_given_up | KILLED |
+| risk-route size removed | 69 | 4 | 0:  | KILLED |
+| income floor +1 point -> 0 | 65 | 0 | 0:  | SURVIVED |
+| gate_pass ignored | 65 | 0 | 2: test_no_proposal_that_passes_the_gates_and_a_ci_that_fails_one_is_kept_with_a_low_grade; test_when_the_ci_fails_too_it_is_kept_with_the_no_proposal_eligible_basis_V15 | KILLED |
+| risk route d > 2 SE -> d > 0 | 65 | 0 | 0:  | SURVIVED |

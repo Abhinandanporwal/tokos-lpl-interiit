@@ -1,0 +1,21 @@
+fiscal_year,ordinary_income_$,long_term_capital_gains_$,short_term_capital_gains_$,total_$,report
+FY2015,5685000.0,(no line),(no line),5685000.0,ONEQTR_2016-11-30_0001379491-17-000300_filing776.htm
+FY2016,7756000.0,(no line),(no line),7756000.0,ONEQTR_2017-11-30_0001379491-18-000267_filing776.htm
+FY2017,10143200.0,(no line),(no line),10143200.0,ONEQTR_2018-11-30_0001379491-19-000234_filing776.htm
+FY2018,16311200.0,(no line),(no line),16311200.0,ONEQTR_2019-11-30_0001379491-20-000195_filing776.htm
+FY2019,22429700.0,0.0,(no line),22429700.0,ONEQTR_2020-11-30_0001379491-21-000154_filing776.htm
+FY2020,24911230.0,18937000.0,(no line),43848230.0,ONEQTR_2021-11-30_0001379491-22-000218_filing776.htm
+FY2021,24172380.0,(no line),(no line),24172380.0,ONEQTR_2022-11-30_0000205323-23-000008_filing5381.htm
+FY2022,30404100.0,(no line),(no line),30404100.0,ONEQTR_2023-11-30_0000205323-24-000024_filing7226.htm
+FY2023,39030200.0,(no line),(no line),39030200.0,ONEQTR_2024-11-30_0000205323-25-000012_filing8329.htm
+FY2024,43405750.0,(no line),(no line),43405750.0,ONEQTR_2025-11-30_0000205323-26-000012_filing10675.htm
+FY2025,51225950.0,(no line),(no line),51225950.0,ONEQTR_2025-11-30_0000205323-26-000012_filing10675.htm
+
+summary,value
+fiscal years read from the notes,"[2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]"
+years with a long-term capital gain in the notes,[2020]
+years with a realized gain in the Financial Highlights,[2020]
+FY2020 note: ordinary / long-term / short-term line / total,24911230.0 / 18937000.0 / none printed / 43848230.0
+"informational: implied shares at the Dec 2019 record date (LTCG $ / 0.32 per share, post-split basis)",59178125
+"informational: shares outstanding Nov 30, 2019 (FY2019 report, pre-split basis)","6,460,000"
+RESULT,"PASS: the FY2020 realized gain is long-term (the note prints no short-term line) and no other year has a gain, in the notes and in the highlights"

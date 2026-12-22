@@ -1,0 +1,1439 @@
+{
+ "dataset_id": "state_retirement_rules_2026",
+ "format_version": 1,
+ "kinds": [
+  "private_pension",
+  "government_pension",
+  "military_pension",
+  "ira",
+  "employer_plan",
+  "annuity",
+  "roth_conversion",
+  "investment"
+ ],
+ "law_year": 2026,
+ "note": "Built by tools/apply_retirement_rules.py from TAX_DATA_FINAL/tax/ENGINE/current_values.csv. A layer excludes retirement income of the listed kinds; see the tool for the schema. Ages are in years at the end of the tax year; AGI tests use the federal AGI. Where a layer says provenance other than \"table\", part of it (an age, a covered kind, an amount) is not stated by a row of the table: the tool lists it under unsupported_by_table.",
+ "states": {
+  "AK": {
+   "layers": [],
+   "status": "no_income_tax"
+  },
+  "AL": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "unlimited"
+     },
+     "covers": [
+      "private_pension",
+      "government_pension",
+      "military_pension"
+     ],
+     "id": "al_db_pension",
+     "note": "the form lists benefits of a defined benefit plan, a government retirement system and military retirement pay among the income not to report",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E017017"
+     ]
+    },
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 6000
+     },
+     "covers": [
+      "ira",
+      "annuity",
+      "employer_plan"
+     ],
+     "id": "al_65_retirement",
+     "min_age": 65,
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E000040",
+      "E000042"
+     ]
+    }
+   ],
+   "status": "modelled"
+  },
+  "AR": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 6000
+     },
+     "covers": [
+      "private_pension",
+      "government_pension",
+      "ira",
+      "annuity",
+      "employer_plan"
+     ],
+     "id": "ar_retirement",
+     "min_age": 59.5,
+     "note": "the minimum age of 59.5 is the optimiser rule; the table rows state the 6,000 and its combined cap",
+     "pct": 1.0,
+     "provenance": "table_and_optimiser",
+     "rows": [
+      "E000161",
+      "E000163"
+     ]
+    }
+   ],
+   "status": "modelled",
+   "unsupported_by_table": [
+    "minimum age 59.5 (optimiser rule only)"
+   ]
+  },
+  "AZ": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 2500
+     },
+     "covers": [
+      "government_pension"
+     ],
+     "id": "az_government",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E000303"
+     ]
+    },
+    {
+     "amount": {
+      "kind": "unlimited"
+     },
+     "covers": [
+      "military_pension"
+     ],
+     "id": "az_military",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E000301"
+     ]
+    }
+   ],
+   "status": "modelled"
+  },
+  "CA": {
+   "layers": [
+    {
+     "agi": {
+      "limit": {
+       "hoh": 125000,
+       "mfj": 250000,
+       "mfs": 125000,
+       "qss": 250000,
+       "single": 125000
+      },
+      "mode": "cliff_at_or_below"
+     },
+     "amount": {
+      "kind": "per_person",
+      "value": 20000
+     },
+     "covers": [
+      "military_pension"
+     ],
+     "id": "ca_military",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E000518",
+      "E000522",
+      "E000520"
+     ]
+    }
+   ],
+   "status": "modelled"
+  },
+  "CO": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 20000
+     },
+     "covers": [
+      "private_pension",
+      "government_pension",
+      "ira",
+      "annuity",
+      "employer_plan"
+     ],
+     "id": "co_55_64",
+     "max_age": 65,
+     "min_age": 55,
+     "pct": 1.0,
+     "provenance": "table",
+     "reduced_by_ss": "subtracted",
+     "rows": [
+      "E000596"
+     ]
+    },
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 24000
+     },
+     "covers": [
+      "private_pension",
+      "government_pension",
+      "ira",
+      "annuity",
+      "employer_plan"
+     ],
+     "id": "co_65",
+     "min_age": 65,
+     "pct": 1.0,
+     "provenance": "table",
+     "reduced_by_ss": "subtracted",
+     "rows": [
+      "E000597"
+     ]
+    },
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 15000
+     },
+     "covers": [
+      "military_pension"
+     ],
+     "id": "co_military",
+     "max_age": 55,
+     "note": "a military retiree under 55 (the table row says 54 or younger)",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E000595"
+     ]
+    }
+   ],
+   "status": "modelled"
+  },
+  "CT": {
+   "layers": [
+    {
+     "agi": {
+      "limit": {
+       "hoh": 100000,
+       "mfj": 150000,
+       "mfs": 100000,
+       "qss": 150000,
+       "single": 100000
+      },
+      "mode": "cliff_below"
+     },
+     "amount": {
+      "kind": "unlimited"
+     },
+     "covers": [
+      "private_pension",
+      "government_pension",
+      "annuity",
+      "employer_plan"
+     ],
+     "id": "ct_pension",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E002759",
+      "E002765",
+      "E002763"
+     ]
+    },
+    {
+     "agi": {
+      "limit": {
+       "hoh": 100000,
+       "mfj": 150000,
+       "mfs": 100000,
+       "qss": 150000,
+       "single": 100000
+      },
+      "mode": "cliff_below"
+     },
+     "amount": {
+      "kind": "unlimited"
+     },
+     "covers": [
+      "ira",
+      "employer_plan"
+     ],
+     "id": "ct_ira",
+     "pct": 0.75,
+     "provenance": "table",
+     "rows": [
+      "E002758"
+     ]
+    }
+   ],
+   "status": "modelled",
+   "unsupported_by_table": [
+    "the optimiser phases the subtraction in between 75,000 and 100,000 (single); the 2025 instructions the table quotes state a limit at 100,000 / 150,000, which is what is used",
+    "employer_plan (401(k), 403(b), 457(b)) at 100 percent in the pension layer: the 2025 CT-1040 instructions (Line 48b) say so, no table row does"
+   ]
+  },
+  "DC": {
+   "layers": [],
+   "note": "no general pension exclusion in the table (only a survivor-annuity age)",
+   "status": "none"
+  },
+  "DE": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 2000
+     },
+     "covers": [
+      "private_pension",
+      "government_pension"
+     ],
+     "id": "de_under_60",
+     "max_age": 60,
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E003048"
+     ]
+    },
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 12500
+     },
+     "covers": [
+      "private_pension",
+      "government_pension",
+      "ira",
+      "annuity",
+      "investment",
+      "employer_plan"
+     ],
+     "id": "de_60_plus",
+     "min_age": 60,
+     "note": "investment income as eligible retirement income is the optimiser reading",
+     "pct": 1.0,
+     "provenance": "table_and_optimiser",
+     "rows": [
+      "E003047",
+      "E003046"
+     ]
+    }
+   ],
+   "status": "modelled",
+   "unsupported_by_table": [
+    "investment income counted as eligible retirement income (optimiser rule only)"
+   ]
+  },
+  "FL": {
+   "layers": [],
+   "status": "no_income_tax"
+  },
+  "GA": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 35000
+     },
+     "covers": [
+      "private_pension",
+      "government_pension",
+      "military_pension",
+      "ira",
+      "annuity",
+      "investment",
+      "employer_plan"
+     ],
+     "id": "ga_62_64",
+     "max_age": 65,
+     "min_age": 62,
+     "note": "interest, dividends and gains count as retirement income in Georgia (the optimiser rule); the 5,000 earned-income part is not modelled",
+     "pct": 1.0,
+     "provenance": "table_and_optimiser",
+     "rows": [
+      "E003234"
+     ]
+    },
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 65000
+     },
+     "covers": [
+      "private_pension",
+      "government_pension",
+      "military_pension",
+      "ira",
+      "annuity",
+      "investment",
+      "employer_plan"
+     ],
+     "id": "ga_65",
+     "min_age": 65,
+     "pct": 1.0,
+     "provenance": "table_and_optimiser",
+     "rows": [
+      "E003235"
+     ]
+    }
+   ],
+   "status": "modelled",
+   "unsupported_by_table": [
+    "which kinds are covered (the optimiser rule: pension, IRA and investment income)"
+   ]
+  },
+  "HI": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "unlimited"
+     },
+     "covers": [
+      "private_pension",
+      "government_pension",
+      "military_pension"
+     ],
+     "id": "hi_employer_pension",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E033664"
+     ]
+    }
+   ],
+   "note": "IRA and 401(k) distributions funded by employee contributions are taxed",
+   "status": "modelled"
+  },
+  "IA": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "unlimited"
+     },
+     "covers": [
+      "private_pension",
+      "government_pension",
+      "ira",
+      "annuity",
+      "military_pension",
+      "employer_plan"
+     ],
+     "id": "ia_55",
+     "min_age": 55,
+     "note": "in full from 2023: the optimiser rule; the table rows with 6,000 / 12,000 are of 2022",
+     "pct": 1.0,
+     "provenance": "table_and_optimiser",
+     "rows": [
+      "E003598"
+     ]
+    }
+   ],
+   "status": "modelled",
+   "unsupported_by_table": [
+    "the exemption in full (the table holds the age of 2025 and the capped amounts of 2022)"
+   ]
+  },
+  "ID": {
+   "layers": [
+    {
+     "amount": {
+      "by_status": {
+       "hoh": 48216,
+       "mfj": 72324,
+       "mfs": 48216,
+       "qss": 48216,
+       "single": 48216
+      },
+      "kind": "per_return"
+     },
+     "covers": [
+      "government_pension",
+      "military_pension"
+     ],
+     "id": "id_65",
+     "min_age": 65,
+     "pct": 1.0,
+     "provenance": "table",
+     "reduced_by_ss": "gross",
+     "rows": [
+      "E003753",
+      "E003752",
+      "E003766"
+     ]
+    }
+   ],
+   "status": "modelled"
+  },
+  "IL": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "unlimited"
+     },
+     "covers": [
+      "private_pension",
+      "government_pension",
+      "ira",
+      "annuity",
+      "military_pension",
+      "roth_conversion",
+      "employer_plan"
+     ],
+     "id": "il_all",
+     "note": "a non-qualified annuity is not eligible (the table row says so): it is not in `covers`",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E032387",
+      "E032388"
+     ]
+    }
+   ],
+   "status": "modelled"
+  },
+  "IN": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 16000
+     },
+     "covers": [
+      "government_pension"
+     ],
+     "id": "in_civil_service",
+     "min_age": 62,
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E003907",
+      "E003909"
+     ]
+    }
+   ],
+   "not_modelled": "the military retirement deduction (6,250 and 25 percent, a row of 2019) and the disability retirement deduction",
+   "status": "partial"
+  },
+  "KS": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "unlimited"
+     },
+     "covers": [
+      "government_pension",
+      "military_pension"
+     ],
+     "id": "ks_government",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E033665"
+     ]
+    }
+   ],
+   "status": "modelled"
+  },
+  "KY": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 31110
+     },
+     "covers": [
+      "private_pension",
+      "government_pension",
+      "ira",
+      "annuity",
+      "employer_plan"
+     ],
+     "id": "ky_pension",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E004072"
+     ]
+    }
+   ],
+   "status": "modelled"
+  },
+  "LA": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 12324
+     },
+     "covers": [
+      "private_pension",
+      "government_pension",
+      "ira",
+      "annuity",
+      "employer_plan"
+     ],
+     "id": "la_65",
+     "min_age": 65,
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E004194"
+     ]
+    }
+   ],
+   "status": "modelled"
+  },
+  "MA": {
+   "layers": [],
+   "note": "no pension exclusion in the table (Massachusetts exempts its own government pensions: not in the table)",
+   "status": "none"
+  },
+  "MD": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 41200
+     },
+     "covers": [
+      "private_pension",
+      "government_pension"
+     ],
+     "id": "md_65",
+     "min_age": 65,
+     "note": "the amount and the reduction are the optimiser rule: no row of the table states them",
+     "pct": 1.0,
+     "provenance": "optimiser",
+     "reduced_by_ss": "gross",
+     "rows": []
+    },
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 20000
+     },
+     "covers": [
+      "military_pension"
+     ],
+     "id": "md_military_55",
+     "min_age": 55,
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E004582"
+     ]
+    },
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 12500
+     },
+     "covers": [
+      "military_pension"
+     ],
+     "id": "md_military_under_55",
+     "max_age": 55,
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E004583"
+     ]
+    }
+   ],
+   "status": "modelled",
+   "unsupported_by_table": [
+    "the 41,200 pension exclusion and its reduction by Social Security (optimiser rule only)"
+   ]
+  },
+  "ME": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 49824
+     },
+     "covers": [
+      "private_pension",
+      "government_pension",
+      "ira",
+      "annuity",
+      "employer_plan"
+     ],
+     "id": "me_pension",
+     "note": "whether IRA distributions are covered is the optimiser reading",
+     "pct": 1.0,
+     "provenance": "table_and_optimiser",
+     "reduced_by_ss": "gross",
+     "rows": [
+      "E004785"
+     ]
+    }
+   ],
+   "status": "modelled",
+   "unsupported_by_table": [
+    "provenance other than the table in the layers: me_pension"
+   ]
+  },
+  "MI": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "unlimited"
+     },
+     "covers": [
+      "military_pension"
+     ],
+     "id": "mi_military",
+     "note": "Schedule 1 line 11: military (including National Guard) retirement benefits in full",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E034408"
+     ]
+    },
+    {
+     "amount": {
+      "by_status": {
+       "hoh": 65897,
+       "mfj": 131794,
+       "mfs": 65897,
+       "qss": 65897,
+       "single": 65897
+      },
+      "kind": "per_return"
+     },
+     "covers": [
+      "private_pension",
+      "ira",
+      "annuity",
+      "government_pension",
+      "employer_plan"
+     ],
+     "id": "mi_retirement",
+     "note": "Worksheet 3.3 (Section D) applied to every birth year at the tax year 2026 phase-in of 100 percent (Public Act 4 of 2023): public and private benefits together up to the maximum less the military and railroad amount",
+     "pct": 1.0,
+     "provenance": "table",
+     "reduced_by_layers": [
+      "mi_military"
+     ],
+     "rows": [
+      "E034403",
+      "E034407",
+      "E004881"
+     ]
+    }
+   ],
+   "status": "modelled",
+   "unsupported_by_table": [
+    "Section B of Form 4884 (born before 1946, 80 and older in 2026): public benefits in full are not modelled, the combined maximum is applied to them too",
+    "the 2026 indexed maximum (67,610 / 135,220 in secondary sources): the official 2025 figure is used"
+   ]
+  },
+  "MN": {
+   "layers": [
+    {
+     "agi": {
+      "mode": "step_reduction",
+      "rate": 0.1,
+      "start": {
+       "hoh": 86410,
+       "mfj": 110780,
+       "mfs": 55390,
+       "qss": 110780,
+       "single": 86410
+      },
+      "step": 2000
+     },
+     "amount": {
+      "by_status": {
+       "hoh": 13850,
+       "mfj": 27690,
+       "mfs": 13850,
+       "qss": 27690,
+       "single": 13850
+      },
+      "kind": "per_return"
+     },
+     "covers": [
+      "government_pension"
+     ],
+     "factor_after_cap": true,
+     "id": "mn_public",
+     "needs_statement": "service_without_social_security",
+     "note": "Schedule M1QPEN 2026 (final draft); the persona does not say whether the pension service earned Social Security credit (FERS, PERA after 1968 and TRA after 1960 are coordinated and do not qualify): applied only on the client's statement",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E005108",
+      "E005107",
+      "E034394",
+      "E034397",
+      "E034396",
+      "E034399",
+      "E034400"
+     ]
+    }
+   ],
+   "not_modelled": "the elderly credit of Schedule M1R (income tests only) and the military pension line 25",
+   "status": "partial"
+  },
+  "MO": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 48967
+     },
+     "covers": [
+      "government_pension"
+     ],
+     "id": "mo_public",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E005346"
+     ]
+    },
+    {
+     "agi": {
+      "mode": "reduce_dollar_for_dollar",
+      "start": {
+       "hoh": 25000,
+       "mfj": 32000,
+       "mfs": 16000,
+       "qss": 25000,
+       "single": 25000
+      }
+     },
+     "amount": {
+      "kind": "per_person",
+      "value": 6000
+     },
+     "covers": [
+      "private_pension"
+     ],
+     "id": "mo_private",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E005345",
+      "E005357",
+      "E005354",
+      "E005355"
+     ]
+    },
+    {
+     "amount": {
+      "kind": "unlimited"
+     },
+     "covers": [
+      "military_pension"
+     ],
+     "id": "mo_military",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E005344"
+     ]
+    }
+   ],
+   "status": "modelled"
+  },
+  "MS": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "unlimited"
+     },
+     "covers": [
+      "private_pension",
+      "government_pension",
+      "military_pension"
+     ],
+     "id": "ms_pension",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E033666"
+     ]
+    },
+    {
+     "amount": {
+      "kind": "unlimited"
+     },
+     "covers": [
+      "ira",
+      "annuity",
+      "roth_conversion",
+      "employer_plan"
+     ],
+     "id": "ms_ira",
+     "min_age": 59.5,
+     "note": "early distributions are not exempt (the table row); 59.5 as the age is the reading of the project",
+     "pct": 1.0,
+     "provenance": "table_and_optimiser",
+     "rows": [
+      "E033666"
+     ]
+    }
+   ],
+   "status": "modelled",
+   "unsupported_by_table": [
+    "the age 59.5 on IRA-type income (reading of \"except early\")"
+   ]
+  },
+  "MT": {
+   "layers": [],
+   "note": "the partial pension, annuity and IRA exemption was repealed from tax year 2024 (Montana Form 2 changes, read 20 Nov 2026); the table rows of 2016 to 2023 are superseded by it",
+   "status": "none"
+  },
+  "NC": {
+   "layers": [],
+   "note": "the Bailey exclusion of government pensions applies only to a person vested before 12 Aug 1989 (the table row states it as \"specified government pension\"): not applied to a general retiree",
+   "status": "none"
+  },
+  "ND": {
+   "layers": [],
+   "note": "no pension exclusion in the table",
+   "status": "none"
+  },
+  "NE": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "unlimited"
+     },
+     "covers": [
+      "military_pension"
+     ],
+     "id": "ne_military",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E006056"
+     ]
+    }
+   ],
+   "status": "modelled"
+  },
+  "NH": {
+   "layers": [],
+   "status": "no_income_tax"
+  },
+  "NJ": {
+   "layers": [
+    {
+     "agi": {
+      "above": 0.0,
+      "bands": [
+       {
+        "factor": 1.0,
+        "upto": 100000
+       },
+       {
+        "factor": 0.5,
+        "upto": 125000
+       },
+       {
+        "factor": 0.25,
+        "upto": 150000
+       }
+      ],
+      "mode": "bands"
+     },
+     "amount": {
+      "by_status": {
+       "hoh": 75000,
+       "mfj": 100000,
+       "mfs": 50000,
+       "qss": 75000,
+       "single": 75000
+      },
+      "kind": "per_return"
+     },
+     "covers": [
+      "private_pension",
+      "government_pension",
+      "ira",
+      "annuity",
+      "employer_plan"
+     ],
+     "id": "nj_62",
+     "min_age": 62,
+     "note": "the cap and the 150,000 limit are rows; the 50 and 25 percent steps are not rows",
+     "pct": 1.0,
+     "provenance": "table_and_statute_as_remembered",
+     "rows": [
+      "E006423",
+      "E006420",
+      "E006421",
+      "E006424"
+     ]
+    }
+   ],
+   "status": "modelled",
+   "unsupported_by_table": [
+    "the 50 and 25 percent steps of the income bands (statute as remembered)"
+   ]
+  },
+  "NM": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 30000
+     },
+     "covers": [
+      "military_pension"
+     ],
+     "id": "nm_military",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E006649"
+     ]
+    }
+   ],
+   "status": "modelled"
+  },
+  "NV": {
+   "layers": [],
+   "status": "no_income_tax"
+  },
+  "NY": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "unlimited"
+     },
+     "covers": [
+      "government_pension",
+      "military_pension"
+     ],
+     "id": "ny_government",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E032952"
+     ]
+    },
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 20000
+     },
+     "covers": [
+      "private_pension",
+      "ira",
+      "annuity",
+      "employer_plan"
+     ],
+     "id": "ny_private",
+     "min_age": 59.5,
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E032935",
+      "E032940"
+     ]
+    }
+   ],
+   "status": "modelled"
+  },
+  "OH": {
+   "layers": [],
+   "not_modelled": "the retirement income credit, the lump-sum credits and the senior credit (credits against the tax; the senior credit is in the senior rules)",
+   "status": "partial"
+  },
+  "OK": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 10000
+     },
+     "covers": [
+      "private_pension",
+      "government_pension",
+      "ira",
+      "annuity",
+      "employer_plan"
+     ],
+     "id": "ok_pension",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E007196",
+      "E007198"
+     ]
+    },
+    {
+     "amount": {
+      "kind": "unlimited"
+     },
+     "covers": [
+      "military_pension"
+     ],
+     "id": "ok_military",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E007195"
+     ]
+    }
+   ],
+   "status": "modelled"
+  },
+  "OR": {
+   "layers": [],
+   "not_modelled": "the retirement income credit (a credit against the tax, with income limits and a Social Security limit)",
+   "status": "partial"
+  },
+  "PA": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "unlimited"
+     },
+     "covers": [
+      "private_pension",
+      "government_pension",
+      "military_pension",
+      "ira",
+      "annuity",
+      "roth_conversion",
+      "employer_plan"
+     ],
+     "id": "pa_retirement",
+     "min_age": 59.5,
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E033032",
+      "E033026"
+     ]
+    }
+   ],
+   "status": "modelled"
+  },
+  "RI": {
+   "layers": [
+    {
+     "agi": {
+      "limit": {
+       "hoh": 107000,
+       "mfj": 133750,
+       "mfs": 107000,
+       "qss": 133750,
+       "single": 107000
+      },
+      "mode": "cliff_at_or_below"
+     },
+     "amount": {
+      "kind": "per_person",
+      "value": 50000
+     },
+     "covers": [
+      "private_pension",
+      "government_pension",
+      "annuity",
+      "employer_plan"
+     ],
+     "id": "ri_fra",
+     "min_age": 67,
+     "note": "M-069 correction of V7: IRA distributions do NOT qualify (the 2025 guide and instructions) and the qualifying surviving spouse limit is the joint 133,750 (the instructions print it); the age is the full retirement age reached by the end of the tax year: 66 for a person born 1943 to 1954 rising to 67 from 1960, which equals age 67 at the end of every tax year from 2026 on (exact except for a person born on 1 January 1960); the same test as the Social Security modification",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E007712",
+      "E007711",
+      "E007708"
+     ]
+    }
+   ],
+   "note": "the 50,000 cap and the limits are the tax year 2025 figures; a federal AGI equal to the limit still qualifies (the instructions say less than or equal; the statute says less than)",
+   "status": "modelled"
+  },
+  "SC": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 3000
+     },
+     "covers": [
+      "private_pension",
+      "government_pension",
+      "ira",
+      "annuity",
+      "employer_plan"
+     ],
+     "id": "sc_under_65",
+     "max_age": 65,
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E008901"
+     ]
+    },
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 10000
+     },
+     "covers": [
+      "private_pension",
+      "government_pension",
+      "ira",
+      "annuity",
+      "employer_plan"
+     ],
+     "id": "sc_65",
+     "min_age": 65,
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E008900"
+     ]
+    }
+   ],
+   "note": "the age-65 deduction of 15,000 (senior rules) is reduced by the retirement deduction claimed: the caller passes retirement_deduction_claimed",
+   "status": "modelled"
+  },
+  "SD": {
+   "layers": [],
+   "status": "no_income_tax"
+  },
+  "TN": {
+   "layers": [],
+   "status": "no_income_tax"
+  },
+  "TX": {
+   "layers": [],
+   "status": "no_income_tax"
+  },
+  "UT": {
+   "layers": [],
+   "note": "Utah gives credits, not exclusions: the retirement credit (code 18), the Social Security benefits credit (AH) and the military retirement credit (AJ) are applied by the state calculator from state_special_rules_2026.json",
+   "status": "modelled"
+  },
+  "VA": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 40000
+     },
+     "covers": [
+      "military_pension"
+     ],
+     "id": "va_military",
+     "min_age": 55,
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E009131",
+      "E009132"
+     ]
+    }
+   ],
+   "not_modelled": "the age deduction of Virginia",
+   "status": "modelled"
+  },
+  "VT": {
+   "layers": [
+    {
+     "agi": {
+      "full_below": 125000,
+      "full_inclusive": true,
+      "mode": "linear_share",
+      "width": 50000,
+      "zero_at": 175000
+     },
+     "amount": {
+      "kind": "unlimited"
+     },
+     "covers": [
+      "military_pension"
+     ],
+     "id": "vt_military",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E009297",
+      "E009298",
+      "E034393"
+     ]
+    },
+    {
+     "agi": {
+      "full_below": {
+       "hoh": 55000,
+       "mfj": 70000,
+       "mfs": 55000,
+       "qss": 55000,
+       "single": 55000
+      },
+      "mode": "linear_share",
+      "width": 10000,
+      "zero_at": {
+       "hoh": 65000,
+       "mfj": 80000,
+       "mfs": 65000,
+       "qss": 65000,
+       "single": 65000
+      }
+     },
+     "alternative_to_ss": true,
+     "amount": {
+      "by_status": {
+       "hoh": 10000,
+       "mfj": 10000,
+       "mfs": 10000,
+       "qss": 10000,
+       "single": 10000
+      },
+      "kind": "per_return"
+     },
+     "covers": [
+      "government_pension"
+     ],
+     "factor_after_cap": true,
+     "id": "vt_government",
+     "needs_statement": "service_without_social_security",
+     "note": "the exemption of a pension of the US government or a state government based on earnings not covered by Social Security; the persona does not say: applied only on the client's statement; per return (the booklet does not say per person)",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E009299",
+      "E009311",
+      "E009308",
+      "E009316",
+      "E009313",
+      "E009317"
+     ]
+    }
+   ],
+   "not_modelled": "private pensions are not exempt in Vermont; the railroad retirement exemption (Tier 1 and 2)",
+   "status": "modelled"
+  },
+  "WA": {
+   "layers": [],
+   "status": "no_income_tax"
+  },
+  "WI": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 24000
+     },
+     "covers": [
+      "private_pension",
+      "government_pension",
+      "ira",
+      "annuity",
+      "military_pension",
+      "employer_plan"
+     ],
+     "id": "wi_67",
+     "min_age": 67,
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E009796",
+      "E009788"
+     ]
+    },
+    {
+     "agi": {
+      "limit": {
+       "hoh": 15000,
+       "mfj": 30000,
+       "mfs": 30000,
+       "qss": 15000,
+       "single": 15000
+      },
+      "mode": "cliff_below"
+     },
+     "amount": {
+      "kind": "per_person",
+      "value": 5000
+     },
+     "covers": [
+      "private_pension",
+      "government_pension",
+      "ira",
+      "annuity",
+      "military_pension",
+      "employer_plan"
+     ],
+     "id": "wi_65_66",
+     "max_age": 67,
+     "min_age": 65,
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E009794",
+      "E009790",
+      "E009800",
+      "E009798"
+     ]
+    }
+   ],
+   "status": "modelled"
+  },
+  "WV": {
+   "layers": [
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 2000
+     },
+     "covers": [
+      "government_pension"
+     ],
+     "id": "wv_government",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E009939",
+      "E009938"
+     ]
+    },
+    {
+     "amount": {
+      "kind": "per_person",
+      "value": 20000
+     },
+     "covers": [
+      "military_pension"
+     ],
+     "id": "wv_military",
+     "pct": 1.0,
+     "provenance": "table",
+     "rows": [
+      "E009933"
+     ]
+    }
+   ],
+   "status": "modelled"
+  },
+  "WY": {
+   "layers": [],
+   "status": "no_income_tax"
+  }
+ }
+}

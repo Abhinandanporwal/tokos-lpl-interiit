@@ -1,0 +1,322 @@
+{
+ "year_basis": 2025,
+ "std": {
+  "single": 3350,
+  "mfj": 6700,
+  "hoh": 6700.0
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 3200,
+  "mfj": 6400,
+  "dependent": 3200,
+  "phaseout": {
+   "start": {
+    "single": 100000,
+    "mfj": 150000
+   },
+   "end": {
+    "single": 150000,
+    "mfj": 200000
+   }
+  }
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 1000
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "exclusion",
+  "ira": "taxable",
+  "tiers": [
+   {
+    "min_age": 65,
+    "per_person": 41200
+   }
+  ],
+  "covers": [
+   "pension"
+  ],
+  "agi_limit": null,
+  "shares_cap_with_ss": true,
+  "cap_reduced_by_gross_ss": true
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-MD-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [
+  {
+   "over": {
+    "single": 350000,
+    "mfj": 350000
+   },
+   "rate": 0.02,
+   "base": "cg",
+   "test": "agi"
+  }
+ ],
+ "local": {
+  "mode": "statewide_default",
+  "base": "state_taxable"
+ },
+ "src": {
+  "std": [
+   "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/alerts/tax-alert-changes-to-standard-and-itemized-deductions-and-to-state-and-local-income-tax-rates-from-the-2025-legislative-session.pdf (2025: $3,350 / $6,700; local max 3.30%; +2% on net capital gain if FAGI > $350,000)"
+  ],
+  "personal": [
+   "https://services.marylandcomptroller.gov/taxes?id=kb_article_view&sysparm_article=KB0010023 ($3,200, phased out $100K-$150K / $150K-$200K joint; +$1,000 age/blind; pension exclusion $41,200 for 65+ in 2025)"
+  ],
+  "retirement": [
+   "https://mgaleg.maryland.gov/2025RS/Statute_Web/gtg/10-209.pdf (Tax-General 10-209: employee retirement systems only, IRAs/SEP excluded; cap = maximum SS benefit less SS received)"
+  ],
+  "std_hoh": [
+   "data L-B0056-V00294 (2025)"
+  ]
+ },
+ "unverified": [],
+ "notes": [],
+ "state": "MD",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.02
+   ],
+   [
+    1001.0,
+    0.03
+   ],
+   [
+    2001.0,
+    0.04
+   ],
+   [
+    3001.0,
+    0.0475
+   ],
+   [
+    100001.0,
+    0.05
+   ],
+   [
+    125001.0,
+    0.0525
+   ],
+   [
+    150001.0,
+    0.055
+   ],
+   [
+    250001.0,
+    0.0575
+   ],
+   [
+    500001.0,
+    0.0625
+   ],
+   [
+    1000000.0,
+    0.065
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.02
+   ],
+   [
+    1001.0,
+    0.03
+   ],
+   [
+    2001.0,
+    0.04
+   ],
+   [
+    3001.0,
+    0.0475
+   ],
+   [
+    150001.0,
+    0.05
+   ],
+   [
+    175001.0,
+    0.0525
+   ],
+   [
+    225001.0,
+    0.055
+   ],
+   [
+    300001.0,
+    0.0575
+   ],
+   [
+    600001.0,
+    0.0625
+   ],
+   [
+    1200000.0,
+    0.065
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.02
+   ],
+   [
+    1001.0,
+    0.03
+   ],
+   [
+    2001.0,
+    0.04
+   ],
+   [
+    3001.0,
+    0.0475
+   ],
+   [
+    150001.0,
+    0.05
+   ],
+   [
+    175001.0,
+    0.0525
+   ],
+   [
+    225001.0,
+    0.055
+   ],
+   [
+    300001.0,
+    0.0575
+   ],
+   [
+    600001.0,
+    0.0625
+   ],
+   [
+    1200000.0,
+    0.065
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "loop",
+   "tax_year": 2026,
+   "fact_ids": [
+    "L-B0056-V00288",
+    "L-B0056-V00287",
+    "L-B0056-V00235",
+    "L-B0056-V00233",
+    "L-B0056-V00241",
+    "L-B0056-V00239",
+    "L-B0056-V00247",
+    "L-B0056-V00245",
+    "L-B0056-V00253",
+    "L-B0056-V00251",
+    "L-B0056-V00259",
+    "L-B0056-V00257",
+    "L-B0056-V00265",
+    "L-B0056-V00263",
+    "L-B0056-V00271",
+    "L-B0056-V00269",
+    "L-B0056-V00277",
+    "L-B0056-V00275",
+    "L-B0056-V00283",
+    "L-B0056-V00281"
+   ],
+   "notes": [
+    "0% first band added below 1 (data omits zero-rate bands)"
+   ]
+  },
+  "mfj": {
+   "source": "loop",
+   "tax_year": 2026,
+   "fact_ids": [
+    "L-B0056-V00228",
+    "L-B0056-V00227",
+    "L-B0056-V00148",
+    "L-B0056-V00146",
+    "L-B0056-V00157",
+    "L-B0056-V00155",
+    "L-B0056-V00166",
+    "L-B0056-V00164",
+    "L-B0056-V00175",
+    "L-B0056-V00173",
+    "L-B0056-V00184",
+    "L-B0056-V00182",
+    "L-B0056-V00193",
+    "L-B0056-V00191",
+    "L-B0056-V00202",
+    "L-B0056-V00200",
+    "L-B0056-V00211",
+    "L-B0056-V00209",
+    "L-B0056-V00220",
+    "L-B0056-V00218"
+   ],
+   "notes": [
+    "0% first band added below 1 (data omits zero-rate bands)"
+   ]
+  },
+  "hoh": {
+   "source": "loop",
+   "tax_year": 2026,
+   "fact_ids": [
+    "L-B0056-V00230",
+    "L-B0056-V00229",
+    "L-B0056-V00151",
+    "L-B0056-V00149",
+    "L-B0056-V00160",
+    "L-B0056-V00158",
+    "L-B0056-V00169",
+    "L-B0056-V00167",
+    "L-B0056-V00178",
+    "L-B0056-V00176",
+    "L-B0056-V00187",
+    "L-B0056-V00185",
+    "L-B0056-V00196",
+    "L-B0056-V00194",
+    "L-B0056-V00205",
+    "L-B0056-V00203",
+    "L-B0056-V00214",
+    "L-B0056-V00212",
+    "L-B0056-V00223",
+    "L-B0056-V00221"
+   ],
+   "notes": [
+    "0% first band added below 1 (data omits zero-rate bands)"
+   ]
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": []
+}

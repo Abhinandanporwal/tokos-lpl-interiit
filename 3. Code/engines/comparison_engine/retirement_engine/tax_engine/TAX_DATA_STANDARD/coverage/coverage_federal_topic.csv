@@ -1,0 +1,44 @@
+﻿jurisdiction,topic_id,title,status,loop_newest_year,loop_facts,taxteam_newest_year,taxteam_facts
+FED,FED-01,Ordinary income rate schedules,2026,2026,136,2026,96
+FED,FED-02,"Standard deduction, age/blind additions, dependent standard deduction,",2026,2026,86,2026,39
+FED,FED-03,Capital gain / qualified dividend rate bands and special gain rates,2026,2026,85,2026,39
+FED,FED-05,Alternative Minimum Tax parameters,2026,2026,153,2026,14
+FED,FED-08,Qualified business income / REIT dividend deduction (s.199A) parameter,2026,2026,82,2026,8
+FED,FED-10,"Credit amounts and phase-outs that interact with income (CTC, ACTC, OD",2026,2026,793,2026,88
+FED,FED-12b,Indexed loss and business thresholds,2026,2026,64,,0
+FED,EST-01a,Estate / gift / GST amounts and trust & estate income-tax brackets,2026,2026,333,2026,13
+FED,HLT-03a,"Long-term-care premium deduction limits, per-diem exclusion, medical e",2026,2026,31,,0
+FED,RET-01,"Contribution limits, catch-ups, income phase-outs and plan limits",2026,2026,199,2026,71
+FED,FED-11,Payroll / SE tax parameters,2026,2026,34,2026,1
+FED,LAW-03,Social Security program parameters,2026,2026,96,2026,24
+FED,HLT-01,Medicare Part B/D premiums and IRMAA tables,2026,2026,293,2026,47
+FED,HLT-02,ACA premium tax credit and federal poverty guidelines,2026,2026,386,,0
+FED,HLT-03,"HSA and HDHP limits, medical-deduction rules",2026,2026,51,2026,31
+FED,FED-04,NIIT and Additional Medicare Tax rules,2026,2025,76,2026,13
+FED,FED-06,Itemized deduction rules and limits,2026,2026,81,2026,17
+FED,FED-07,Taxation of Social Security benefits (s.86),fallback_2025,2025,117,,0
+FED,FED-09,2025+ law changes (Pub. L. 119-21) that affect income-dependent deduct,2026,2026,39,,0
+FED,FED-12,"Passive activity, rental and at-risk rules",fallback_2025,2025,14,,0
+FED,FED-14,"Withholding, estimated tax and penalties",2026,2026,16,,0
+FED,FED-15,"Filing status, dependents and joint-return rules (structured condition",fallback_2025,2025,22,,0
+FED,FED-16,Applicable federal and s.7520 rates,2026,2026,32,,0
+FED,CAP-01,Gain/loss mechanics,fallback_2025,2025,82,,0
+FED,CAP-02,"Wash sales, constructive sales, straddles",fallback_2025,2025,49,,0
+FED,CAP-03,Cost basis rules and broker reporting,2026,2026,81,,0
+FED,CAP-04,Special-treatment assets,2026,2026,62,,0
+FED,CAP-05,"Dividend, interest and distribution character",2026,2026,61,,0
+FED,CAP-06,Asset-class x vehicle tax-treatment matrix,fallback_2025,2025,76,,0
+FED,CAP-07,Tax treatment of advisory fees and trading costs,2026,2026,24,,0
+FED,CAP-08,"529, ABLE, Coverdell, HSA, UTMA, Trump account rules",fallback_2025,2025,40,,0
+FED,RET-02,Required minimum distributions,2026,2026,5561,2026,53
+FED,RET-03,"Early distributions, Roth rules, rollovers, NUA",fallback_2025,2025,43,,0
+FED,RET-04,Charitable and special retirement provisions,2026,2026,34,,0
+FED,RET-05,Defined-benefit and pension-income taxation,fallback_undated,undated,30,,0
+FED,ANN-01,Annuity taxation (s.72),fallback_undated,undated,341,,0
+FED,ANN-02,s.1035 exchanges,fallback_undated,undated,29,,0
+FED,ANN-03,Life insurance taxation,fallback_2025,2025,37,,0
+FED,EST-01b,"Estate, gift and GST rules",2026,2026,19,,0
+FED,LAW-01,Tax-law change calendar 2016-2027+,2026,2026,62,,0
+FED,LAW-02,Inflation-indexing registry,2026,2026,27,,0
+FED,LAW-04,Official worked examples and calculation worksheets,2026,2026,127,,0
+FED,LAW-05,IRS Statistics of Income calibration tables,fallback_2022,2022,141,,0

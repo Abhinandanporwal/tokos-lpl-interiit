@@ -1,0 +1,279 @@
+{
+ "year_basis": 2025,
+ "std": {
+  "single": 5900.0,
+  "mfj": 11800.0,
+  "hoh": 11412.0
+ },
+ "personal": {
+  "kind": "credit",
+  "single": 153,
+  "mfj": 306,
+  "dependent": 475
+ },
+ "age65": {
+  "kind": "credit",
+  "per_person": 153
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "taxable",
+  "ira": "taxable",
+  "tiers": [],
+  "covers": [],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-CA-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [
+  {
+   "over": {
+    "single": 1000000,
+    "mfj": 1000000
+   },
+   "rate": 0.01,
+   "base": "taxable"
+  }
+ ],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "std": [
+   "https://www.ftb.ca.gov/file/personal/deductions/index.html (2025: $5,706 / $11,412)"
+  ],
+  "personal": [
+   "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2025/10.html (2025 personal credit $153 / $306, senior $153 per person, dependent $475)"
+  ],
+  "ss": [
+   "data ST-06 2025 tax_team: exempt"
+  ],
+  "surtax": [
+   "data ST-10 2025 loop behavioral_health_tax_rate 1% over $1,000,000"
+  ],
+  "std_hoh": [
+   "data L-B0040-V00131 (2025)"
+  ],
+  "updates": [
+   "TAX_DATA_FINAL tax/ENGINE/current_values.csv (rows listed in notes)"
+  ]
+ },
+ "unverified": [
+  "exemption-credit AGI phase-out (not modelled)"
+ ],
+ "notes": [
+  "Exemption credits phase out above ~$252K AGI (single); not modelled (overstates credits by at most $153-$306).",
+  "V1.1 update (S2, owner 15 Nov 2026): std/mfj = 11800.0 from TAX_DATA_FINAL rows E017221 (tier 1)",
+  "V1.1 update (S2, owner 15 Nov 2026): std/single = 5900.0 from TAX_DATA_FINAL rows E017222 (tier 1)"
+ ],
+ "state": "CA",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.01
+   ],
+   [
+    11456.0,
+    0.02
+   ],
+   [
+    27157.0,
+    0.04
+   ],
+   [
+    42861.0,
+    0.06
+   ],
+   [
+    59498.0,
+    0.08
+   ],
+   [
+    75197.0,
+    0.093
+   ],
+   [
+    384109.0,
+    0.103
+   ],
+   [
+    460927.0,
+    0.113
+   ],
+   [
+    768213.0,
+    0.123
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.01
+   ],
+   [
+    22912.0,
+    0.02
+   ],
+   [
+    54314.0,
+    0.04
+   ],
+   [
+    85722.0,
+    0.06
+   ],
+   [
+    118996.0,
+    0.08
+   ],
+   [
+    150394.0,
+    0.093
+   ],
+   [
+    768218.0,
+    0.103
+   ],
+   [
+    921854.0,
+    0.113
+   ],
+   [
+    1536426.0,
+    0.123
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.01
+   ],
+   [
+    22927.0,
+    0.02
+   ],
+   [
+    54316.0,
+    0.04
+   ],
+   [
+    70018.0,
+    0.06
+   ],
+   [
+    86654.0,
+    0.08
+   ],
+   [
+    102356.0,
+    0.093
+   ],
+   [
+    522385.0,
+    0.103
+   ],
+   [
+    626864.0,
+    0.113
+   ],
+   [
+    1044771.0,
+    0.123
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-CA-2026-ordinary_income-single-01-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-single-01-bracket_lower",
+    "T-brackets-BR-CA-2026-ordinary_income-single-02-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-single-02-bracket_lower",
+    "T-brackets-BR-CA-2026-ordinary_income-single-03-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-single-03-bracket_lower",
+    "T-brackets-BR-CA-2026-ordinary_income-single-04-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-single-04-bracket_lower",
+    "T-brackets-BR-CA-2026-ordinary_income-single-05-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-single-05-bracket_lower",
+    "T-brackets-BR-CA-2026-ordinary_income-single-06-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-single-06-bracket_lower",
+    "T-brackets-BR-CA-2026-ordinary_income-single-07-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-single-07-bracket_lower",
+    "T-brackets-BR-CA-2026-ordinary_income-single-08-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-single-08-bracket_lower",
+    "T-brackets-BR-CA-2026-ordinary_income-single-09-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-single-09-bracket_lower"
+   ],
+   "notes": []
+  },
+  "mfj": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+    "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+    "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+    "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-04-bracket_lower",
+    "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-05-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-05-bracket_lower",
+    "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-06-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-06-bracket_lower",
+    "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-07-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-07-bracket_lower",
+    "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-08-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-08-bracket_lower",
+    "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-09-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-09-bracket_lower"
+   ],
+   "notes": []
+  },
+  "hoh": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-CA-2026-ordinary_income-head_of_household-01-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-head_of_household-01-bracket_lower",
+    "T-brackets-BR-CA-2026-ordinary_income-head_of_household-02-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-head_of_household-02-bracket_lower",
+    "T-brackets-BR-CA-2026-ordinary_income-head_of_household-03-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-head_of_household-03-bracket_lower",
+    "T-brackets-BR-CA-2026-ordinary_income-head_of_household-04-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-head_of_household-04-bracket_lower",
+    "T-brackets-BR-CA-2026-ordinary_income-head_of_household-05-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-head_of_household-05-bracket_lower",
+    "T-brackets-BR-CA-2026-ordinary_income-head_of_household-06-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-head_of_household-06-bracket_lower",
+    "T-brackets-BR-CA-2026-ordinary_income-head_of_household-07-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-head_of_household-07-bracket_lower",
+    "T-brackets-BR-CA-2026-ordinary_income-head_of_household-08-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-head_of_household-08-bracket_lower",
+    "T-brackets-BR-CA-2026-ordinary_income-head_of_household-09-bracket_rate",
+    "T-brackets-BR-CA-2026-ordinary_income-head_of_household-09-bracket_lower"
+   ],
+   "notes": []
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": []
+}

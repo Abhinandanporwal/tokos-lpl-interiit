@@ -1,0 +1,153 @@
+{
+ "year_basis": 2025,
+ "std": {
+  "single": 0,
+  "mfj": 0,
+  "hoh": 0
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 4400,
+  "mfj": 8800,
+  "dependent": 1000,
+  "hoh": 6800
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 1700
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "taxable",
+  "ira": "taxable",
+  "tiers": [],
+  "covers": [],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "own_rate",
+  "st_rate": 0.085,
+  "lt_rate": 0.05
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-MA-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [
+  {
+   "over": {
+    "single": 1107750.0,
+    "mfj": 1107750.0
+   },
+   "rate": 0.04,
+   "base": "taxable"
+  }
+ ],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "rate": [
+   "https://www.mass.gov/info-details/massachusetts-tax-rates (5.00%; short-term gains 8.5%; 4% surtax above $1,083,150 in 2025)"
+  ],
+  "personal": [
+   "data ST-02 2025 loop: $4,400 single / $8,800 joint / $6,800 hoh; +$1,700 per person 65+; $1,000 per dependent"
+  ],
+  "updates": [
+   "TAX_DATA_FINAL tax/ENGINE/current_values.csv (rows listed in notes)"
+  ]
+ },
+ "unverified": [
+  "surtax threshold 2026 (2025 value used)"
+ ],
+ "notes": [
+  "Massachusetts public pensions are exempt; private pensions and IRAs taxable.",
+  "V1.1 update (S5, owner 15 Nov 2026): surtax/0/over/single = 1107750.0 from TAX_DATA_FINAL rows E015832 (tier 1)",
+  "V1.1 update (S5, owner 15 Nov 2026): surtax/0/over/mfj = 1107750.0 from TAX_DATA_FINAL rows E015832 (tier 1)"
+ ],
+ "state": "MA",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0,
+    0.05
+   ]
+  ],
+  "mfj": [
+   [
+    0,
+    0.05
+   ]
+  ],
+  "hoh": [
+   [
+    0,
+    0.05
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.05
+    ],
+    [
+     1083150.0,
+     0.09
+    ]
+   ]
+  },
+  "mfj": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.05
+    ],
+    [
+     1083150.0,
+     0.09
+    ]
+   ]
+  },
+  "hoh": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.05
+    ]
+   ],
+   "note": "hoh uses the single override"
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": [
+  {
+   "state": "MA",
+   "fs": "single",
+   "check": "override vs compiled 2026",
+   "result": "DIFFERS",
+   "detail": "override [[0, 0.05]] vs data tax_team [[0.0, 0.05], [1083150.0, 0.09]]"
+  },
+  {
+   "state": "MA",
+   "fs": "mfj",
+   "check": "override vs compiled 2026",
+   "result": "DIFFERS",
+   "detail": "override [[0, 0.05]] vs data tax_team [[0.0, 0.05], [1083150.0, 0.09]]"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+ticker,year,nav_total_return,market_price_total_return,income_return,capital_return,benchmark_total_return,source,tier,retrieved_on,quality_flag
+BND,2011,0.0771,0.0786,0.0336,0.0435,0.0792,"Vanguard fund profile page (served HTML, attribute data-vgn-funds-profile)",B,2026-11-07T01:44:50Z,issuer_published_as_of_2025-12-31
+BND,2012,0.0404,0.0399,0.0271,0.0134,0.0432,"Vanguard fund profile page (served HTML, attribute data-vgn-funds-profile)",B,2026-11-07T01:44:50Z,issuer_published_as_of_2025-12-31
+BND,2013,-0.0214,-0.0211,0.024,-0.0455,-0.0197,"Vanguard fund profile page (served HTML, attribute data-vgn-funds-profile)",B,2026-11-07T01:44:50Z,issuer_published_as_of_2025-12-31
+BND,2014,0.0596,0.0587,0.0265,0.0331,0.0585,"Vanguard fund profile page (served HTML, attribute data-vgn-funds-profile)",B,2026-11-07T01:44:50Z,issuer_published_as_of_2025-12-31
+BND,2015,0.0039,0.0049,0.0242,-0.0203,0.0044,"Vanguard fund profile page (served HTML, attribute data-vgn-funds-profile)",B,2026-11-07T01:44:50Z,issuer_published_as_of_2025-12-31
+BND,2016,0.0257,0.0254,0.0245,0.0012,0.0275,"Vanguard fund profile page (served HTML, attribute data-vgn-funds-profile)",B,2026-11-07T01:44:50Z,issuer_published_as_of_2025-12-31
+BND,2017,0.0362,0.0354,0.0256,0.0106,0.0363,"Vanguard fund profile page (served HTML, attribute data-vgn-funds-profile)",B,2026-11-07T01:44:50Z,issuer_published_as_of_2025-12-31
+BND,2018,-0.0004,-0.0008,0.0276,-0.028,-0.0008,"Vanguard fund profile page (served HTML, attribute data-vgn-funds-profile)",B,2026-11-07T01:44:50Z,issuer_published_as_of_2025-12-31
+BND,2019,0.0871,0.0882,0.0296,0.0575,0.0887,"Vanguard fund profile page (served HTML, attribute data-vgn-funds-profile)",B,2026-11-07T01:44:50Z,issuer_published_as_of_2025-12-31
+BND,2020,0.0771,0.0769,0.0238,0.0533,0.0775,"Vanguard fund profile page (served HTML, attribute data-vgn-funds-profile)",B,2026-11-07T01:44:50Z,issuer_published_as_of_2025-12-31
+BND,2021,-0.0166,-0.0185,0.0184,-0.0349,-0.0158,"Vanguard fund profile page (served HTML, attribute data-vgn-funds-profile)",B,2026-11-07T01:44:50Z,issuer_published_as_of_2025-12-31
+BND,2022,-0.1315,-0.1312,0.0206,-0.152,-0.1307,"Vanguard fund profile page (served HTML, attribute data-vgn-funds-profile)",B,2026-11-07T01:44:50Z,issuer_published_as_of_2025-12-31
+BND,2023,0.057,0.057,0.0328,0.0242,0.056,"Vanguard fund profile page (served HTML, attribute data-vgn-funds-profile)",B,2026-11-07T01:44:50Z,issuer_published_as_of_2025-12-31
+BND,2024,0.0134,0.0136,0.0361,-0.0227,0.0133,"Vanguard fund profile page (served HTML, attribute data-vgn-funds-profile)",B,2026-11-07T01:44:50Z,issuer_published_as_of_2025-12-31
+BND,2025,0.0711,0.0708,0.0408,0.0303,0.0721,"Vanguard fund profile page (served HTML, attribute data-vgn-funds-profile)",B,2026-11-07T01:44:50Z,issuer_published_as_of_2025-12-31

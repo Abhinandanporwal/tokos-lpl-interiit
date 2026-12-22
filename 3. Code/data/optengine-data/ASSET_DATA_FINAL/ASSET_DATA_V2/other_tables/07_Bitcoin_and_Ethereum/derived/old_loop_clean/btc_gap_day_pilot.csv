@@ -1,0 +1,2 @@
+date,open_usdt,high_usdt,low_usdt,close_usdt,volume_btc,trades,quote_asset,open_time_utc,close_time_utc,source,tier,retrieved_on,quality_flag
+2019-03-19,3987.83000000,4031.00000000,3970.00000000,4015.53000000,19893.74181500,147394,USDT,2019-03-19T00:00:00.000Z,2019-03-19T23:59:59.999Z,"Binance public bulk data (data.binance.vision) spot BTCUSDT 1d klines, UTC",B,2026-11-07T01:48:29Z,usdt_not_usd

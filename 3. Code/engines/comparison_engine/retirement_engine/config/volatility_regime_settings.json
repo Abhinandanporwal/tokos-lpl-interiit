@@ -1,0 +1,6 @@
+{
+ "_note": "Settings of the volatility regime (retirement_engine_V18). Each value carries its reason.",
+ "classes": {"value": ["crypto"], "reason": "The only class whose market changed structurally inside the calibration window: from a retail-traded asset (2017-2022 yearly volatility 64-94%) to one held through regulated spot ETFs (from January 2024), with three years of steadily lower volatility (2023-2026: 42-53%). For shares (recent/full 0.89) and gold (a single recent episode) the decade average stays the better long-run estimate."},
+ "recent_months": {"value": 36, "reason": "Three years: long enough to span a full rise and fall of the asset (2023-2026), the same length as the minimum track record used elsewhere in the stack."},
+ "only_lower": {"value": true, "reason": "The regime may only LOWER a class's risk below the decade it was fitted on; it never adds risk the data has not shown over a full decade."}
+}

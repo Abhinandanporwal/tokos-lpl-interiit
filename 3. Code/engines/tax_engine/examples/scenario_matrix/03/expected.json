@@ -1,0 +1,25 @@
+{
+  "validation": "complete",
+  "annual_income_tax_total": null,
+  "scope": "Supported numeric diagnostic or explicitly expected coverage refusal.",
+  "gross": "25000",
+  "deduction": "24150.0",
+  "taxable": "850.0",
+  "regular_tax": "85.00",
+  "policy_fact_ids": [
+    "T-parameters-23-standard_deduction",
+    "T-parameters-3..1.0-ordinary_brackets.rate",
+    "T-parameters-3..2.0-ordinary_brackets.rate",
+    "T-parameters-3..3.0-ordinary_brackets.rate",
+    "T-parameters-3..4.0-ordinary_brackets.rate",
+    "T-parameters-3..5.0-ordinary_brackets.rate",
+    "T-parameters-3..6.0-ordinary_brackets.rate",
+    "T-parameters-3..7.0-ordinary_brackets.rate",
+    "T-parameters-3..1.1-ordinary_brackets.up_to_taxable_income",
+    "T-parameters-3..2.1-ordinary_brackets.up_to_taxable_income",
+    "T-parameters-3..3.1-ordinary_brackets.up_to_taxable_income",
+    "T-parameters-3..4.1-ordinary_brackets.up_to_taxable_income",
+    "T-parameters-3..5.1-ordinary_brackets.up_to_taxable_income",
+    "T-parameters-3..6.1-ordinary_brackets.up_to_taxable_income"
+  ]
+}

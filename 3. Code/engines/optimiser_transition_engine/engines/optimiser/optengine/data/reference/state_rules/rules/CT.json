@@ -1,0 +1,265 @@
+{
+ "year_basis": 2026,
+ "std": {
+  "single": 0,
+  "mfj": 0,
+  "hoh": 0
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 15000,
+  "mfj": 24000,
+  "dependent": 0,
+  "phaseout": {
+   "start": {
+    "single": 30000,
+    "mfj": 48000
+   },
+   "end": {
+    "single": 45000,
+    "mfj": 72000
+   }
+  }
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 0
+ },
+ "ss": {
+  "mode": "agi_test",
+  "agi_below": {
+   "single": 75000,
+   "mfj": 100000
+  },
+  "above": "pct_taxable_above",
+  "pct_taxable_above": 0.25
+ },
+ "retirement": {
+  "pension": "exclusion",
+  "ira": "exclusion",
+  "pct": {
+   "pension": 1.0,
+   "ira": 0.75
+  },
+  "tiers": [],
+  "covers": [
+   "pension",
+   "ira"
+  ],
+  "agi_limit": null,
+  "agi_phase": {
+   "start": {
+    "single": 75000,
+    "mfj": 100000
+   },
+   "end": {
+    "single": 100000,
+    "mfj": 150000
+   }
+  },
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-CT-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "ss": [
+   "https://portal.ct.gov/drs/individuals/connecticut-tax-tips-for-senior-citizens (fully exempt below $75,000 / $100,000 AGI)",
+   "https://portal.ct.gov/-/media/drs/forms/2025/income/2025-ct-1040-instructions_1225.pdf (line 41 worksheet)"
+  ],
+  "retirement": [
+   "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf (2026: 100% of pension/annuity income below $75,000 / $100,000 AGI, phased out to $100,000 / $150,000; IRA: applies to 75% of IRA income)"
+  ],
+  "personal": [
+   "data ST-02 2025 loop personal_exemption_amount 15,000 / 24,000 (Table A)"
+  ]
+ },
+ "unverified": [
+  "personal.phaseout band (Table A thresholds read from data labels, not the table)",
+  "personal tax credit (Table E) and benefit recapture not modelled"
+ ],
+ "notes": [
+  "SS above the AGI test: at most 25% of benefits taxed (75% exempt)."
+ ],
+ "state": "CT",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.02
+   ],
+   [
+    10000.0,
+    0.045
+   ],
+   [
+    50000.0,
+    0.055
+   ],
+   [
+    100000.0,
+    0.06
+   ],
+   [
+    200000.0,
+    0.065
+   ],
+   [
+    250000.0,
+    0.069
+   ],
+   [
+    500000.0,
+    0.0699
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.02
+   ],
+   [
+    20000.0,
+    0.045
+   ],
+   [
+    100000.0,
+    0.055
+   ],
+   [
+    200000.0,
+    0.06
+   ],
+   [
+    400000.0,
+    0.065
+   ],
+   [
+    500000.0,
+    0.069
+   ],
+   [
+    1000000.0,
+    0.0699
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.02
+   ],
+   [
+    16000.0,
+    0.045
+   ],
+   [
+    80000.0,
+    0.055
+   ],
+   [
+    160000.0,
+    0.06
+   ],
+   [
+    320000.0,
+    0.065
+   ],
+   [
+    400000.0,
+    0.069
+   ],
+   [
+    800000.0,
+    0.0699
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-CT-2026-ordinary_income-single-01-bracket_rate",
+    "T-brackets-BR-CT-2026-ordinary_income-single-01-bracket_lower",
+    "T-brackets-BR-CT-2026-ordinary_income-single-02-bracket_rate",
+    "T-brackets-BR-CT-2026-ordinary_income-single-02-bracket_lower",
+    "T-brackets-BR-CT-2026-ordinary_income-single-03-bracket_rate",
+    "T-brackets-BR-CT-2026-ordinary_income-single-03-bracket_lower",
+    "T-brackets-BR-CT-2026-ordinary_income-single-04-bracket_rate",
+    "T-brackets-BR-CT-2026-ordinary_income-single-04-bracket_lower",
+    "T-brackets-BR-CT-2026-ordinary_income-single-05-bracket_rate",
+    "T-brackets-BR-CT-2026-ordinary_income-single-05-bracket_lower",
+    "T-brackets-BR-CT-2026-ordinary_income-single-06-bracket_rate",
+    "T-brackets-BR-CT-2026-ordinary_income-single-06-bracket_lower",
+    "T-brackets-BR-CT-2026-ordinary_income-single-07-bracket_rate",
+    "T-brackets-BR-CT-2026-ordinary_income-single-07-bracket_lower"
+   ],
+   "notes": []
+  },
+  "mfj": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+    "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+    "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+    "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+    "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+    "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+    "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+    "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-04-bracket_lower",
+    "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-05-bracket_rate",
+    "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-05-bracket_lower",
+    "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-06-bracket_rate",
+    "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-06-bracket_lower",
+    "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-07-bracket_rate",
+    "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-07-bracket_lower"
+   ],
+   "notes": []
+  },
+  "hoh": {
+   "source": "loop",
+   "tax_year": 2025,
+   "fact_ids": [
+    "L-B0042-V00106",
+    "L-B0042-V00103",
+    "L-B0042-V00114",
+    "L-B0042-V00111",
+    "L-B0042-V00118",
+    "L-B0042-V00115",
+    "L-B0042-V00122",
+    "L-B0042-V00119",
+    "L-B0042-V00110",
+    "L-B0042-V00107",
+    "L-B0042-V00125",
+    "L-B0042-V00123",
+    "L-B0042-V00102"
+   ],
+   "notes": []
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": [
+  {
+   "state": "CT",
+   "fs": "hoh",
+   "check": "bracket year",
+   "result": "OLDER",
+   "detail": "newest valid schedule is 2025 (loop)"
+  }
+ ]
+}

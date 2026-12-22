@@ -1,0 +1,122 @@
+{
+ "year_basis": 2026,
+ "std": {
+  "single": 3360,
+  "mfj": 3360,
+  "hoh": 3360
+ },
+ "personal": {
+  "kind": "credit",
+  "single": 0,
+  "mfj": 0,
+  "dependent": 0
+ },
+ "age65": {
+  "kind": "credit",
+  "per_person": 0
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "exclusion",
+  "ira": "exclusion",
+  "tiers": [
+   {
+    "min_age": 0,
+    "per_person": 31110
+   }
+  ],
+  "covers": [
+   "pension",
+   "ira"
+  ],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-KY-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "statewide_default",
+  "base": "wages"
+ },
+ "src": {
+  "rate": [
+   "https://revenue.ky.gov/Software-Developer/Documents/TY2026%20E-File%20HandBook%20Publication%201345%20v1.0.pdf (2026: 3.5%; standard deduction $3,360; SS exempt KRS 141.019(1)(e))",
+   "https://revenue.ky.gov/News/Pages/Kentucky-DOR-Announces-2026-Standard-Deduction.aspx"
+  ],
+  "retirement": [
+   "data ST-05 2025 loop: pension income exclusion $31,110"
+  ]
+ },
+ "unverified": [
+  "local: occupational license taxes have no rate data (0 used, flagged)"
+ ],
+ "notes": [
+  "Joint return: one $3,360 deduction (data; spouses filing separately on a combined return would get two)."
+ ],
+ "state": "KY",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0,
+    0.035
+   ]
+  ],
+  "mfj": [
+   [
+    0,
+    0.035
+   ]
+  ],
+  "hoh": [
+   [
+    0,
+    0.035
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.035
+    ]
+   ]
+  },
+  "mfj": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.035
+    ]
+   ]
+  },
+  "hoh": {
+   "source": "curated override (official 2026 source, see src.rate)",
+   "compiled": [
+    [
+     0.0,
+     0.035
+    ]
+   ],
+   "note": "hoh uses the single override"
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": []
+}

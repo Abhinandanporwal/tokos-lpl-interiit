@@ -1,0 +1,543 @@
+{
+ "dataset_id": "state_special_rules_2026",
+ "format_version": 1,
+ "law_year": 2026,
+ "note": "Built by tools/apply_special_state_rules.py from TAX_DATA_FINAL/tax/ENGINE/current_values.csv. Every figure is a data row (row_id, source_id, tax_year, tier); all are tax year 2025 figures except the Utah retirement credit threshold of a qualifying surviving spouse (tax year 2021, the same 32,000 as head of household and joint), flagged by the callers.",
+ "states": {
+  "AL": {
+   "dependent_exemption_by_state_agi": [
+    {
+     "agi_not_over": "50000",
+     "amount": "1000.0",
+     "row": {
+      "row_id": "E000029",
+      "source_id": "L-B0037-V00005",
+      "tax_year": "2025",
+      "tier": "3",
+      "unit": "usd",
+      "value": "1000.0"
+     }
+    },
+    {
+     "agi_not_over": "100000",
+     "amount": "500.0",
+     "row": {
+      "row_id": "E000030",
+      "source_id": "L-B0037-V00006",
+      "tax_year": "2025",
+      "tier": "3",
+      "unit": "usd",
+      "value": "500.0"
+     }
+    },
+    {
+     "agi_not_over": null,
+     "amount": "300.0",
+     "row": {
+      "row_id": "E000031",
+      "source_id": "L-B0037-V00007",
+      "tax_year": "2025",
+      "tier": "3",
+      "unit": "usd",
+      "value": "300.0"
+     }
+    }
+   ],
+   "federal_income_tax_deduction": {
+    "allowed": true,
+    "cap": null,
+    "evidence": {
+     "row_id": "E034391",
+     "source_id": "GAP-AL-ST-02-federal_income_tax_deduction",
+     "tax_year": "2025",
+     "tier": "3",
+     "unit": "text",
+     "value": "full_tax_after_credits_worksheet"
+    },
+    "reading": "Form 40 line 12: the federal income tax of Form 1040 line 22 plus the net investment income tax, less the refundable credits; no cap is printed"
+   },
+   "kind": "alabama",
+   "se_tax_deduction": {
+    "row_id": "E034409",
+    "source_id": "GAP-AL-ST-02-self_employment_tax_deduction_not_allowed",
+    "tax_year": "2025",
+    "tier": "3",
+    "unit": "text",
+    "value": "added_back"
+   },
+   "standard_deduction": {
+    "by_status": {
+     "hoh": {
+      "agi_step": {
+       "row_id": "E034388",
+       "source_id": "GAP-AL-ST-02-standard_deduction_chart_agi_step-hoh",
+       "tax_year": "2025",
+       "tier": "3",
+       "unit": "usd",
+       "value": "500"
+      },
+      "flat_up_to_agi": {
+       "row_id": "E034387",
+       "source_id": "GAP-AL-ST-02-standard_deduction_chart_flat_up_to_agi-hoh",
+       "tax_year": "2025",
+       "tier": "3",
+       "unit": "usd",
+       "value": "25999"
+      },
+      "floor": {
+       "row_id": "E034386",
+       "source_id": "GAP-AL-ST-02-standard_deduction_chart_floor-hoh",
+       "tax_year": "2025",
+       "tier": "3",
+       "unit": "usd",
+       "value": "2500"
+      },
+      "maximum": {
+       "row_id": "E034385",
+       "source_id": "GAP-AL-ST-02-standard_deduction_chart_maximum-hoh",
+       "tax_year": "2025",
+       "tier": "3",
+       "unit": "usd",
+       "value": "5200"
+      },
+      "reduction_per_step": {
+       "row_id": "E034389",
+       "source_id": "GAP-AL-ST-02-standard_deduction_chart_reduction_per_step-hoh",
+       "tax_year": "2025",
+       "tier": "3",
+       "unit": "usd",
+       "value": "135"
+      }
+     },
+     "mfj": {
+      "agi_step": {
+       "row_id": "E034378",
+       "source_id": "GAP-AL-ST-02-standard_deduction_chart_agi_step-mfj",
+       "tax_year": "2025",
+       "tier": "3",
+       "unit": "usd",
+       "value": "500"
+      },
+      "flat_up_to_agi": {
+       "row_id": "E034377",
+       "source_id": "GAP-AL-ST-02-standard_deduction_chart_flat_up_to_agi-mfj",
+       "tax_year": "2025",
+       "tier": "3",
+       "unit": "usd",
+       "value": "25999"
+      },
+      "floor": {
+       "row_id": "E034376",
+       "source_id": "GAP-AL-ST-02-standard_deduction_chart_floor-mfj",
+       "tax_year": "2025",
+       "tier": "3",
+       "unit": "usd",
+       "value": "5000"
+      },
+      "maximum": {
+       "row_id": "E034375",
+       "source_id": "GAP-AL-ST-02-standard_deduction_chart_maximum-mfj",
+       "tax_year": "2025",
+       "tier": "3",
+       "unit": "usd",
+       "value": "8500"
+      },
+      "reduction_per_step": {
+       "row_id": "E034379",
+       "source_id": "GAP-AL-ST-02-standard_deduction_chart_reduction_per_step-mfj",
+       "tax_year": "2025",
+       "tier": "3",
+       "unit": "usd",
+       "value": "175"
+      }
+     },
+     "mfs": {
+      "agi_step": {
+       "row_id": "E034383",
+       "source_id": "GAP-AL-ST-02-standard_deduction_chart_agi_step-mfs",
+       "tax_year": "2025",
+       "tier": "3",
+       "unit": "usd",
+       "value": "250"
+      },
+      "flat_up_to_agi": {
+       "row_id": "E034382",
+       "source_id": "GAP-AL-ST-02-standard_deduction_chart_flat_up_to_agi-mfs",
+       "tax_year": "2025",
+       "tier": "3",
+       "unit": "usd",
+       "value": "12999"
+      },
+      "floor": {
+       "row_id": "E034381",
+       "source_id": "GAP-AL-ST-02-standard_deduction_chart_floor-mfs",
+       "tax_year": "2025",
+       "tier": "3",
+       "unit": "usd",
+       "value": "2500"
+      },
+      "maximum": {
+       "row_id": "E034380",
+       "source_id": "GAP-AL-ST-02-standard_deduction_chart_maximum-mfs",
+       "tax_year": "2025",
+       "tier": "3",
+       "unit": "usd",
+       "value": "4250"
+      },
+      "reduction_per_step": {
+       "row_id": "E034384",
+       "source_id": "GAP-AL-ST-02-standard_deduction_chart_reduction_per_step-mfs",
+       "tax_year": "2025",
+       "tier": "3",
+       "unit": "usd",
+       "value": "88"
+      }
+     },
+     "single": {
+      "agi_step": {
+       "row_id": "E034373",
+       "source_id": "GAP-AL-ST-02-standard_deduction_chart_agi_step-single",
+       "tax_year": "2025",
+       "tier": "3",
+       "unit": "usd",
+       "value": "500"
+      },
+      "flat_up_to_agi": {
+       "row_id": "E034372",
+       "source_id": "GAP-AL-ST-02-standard_deduction_chart_flat_up_to_agi-single",
+       "tax_year": "2025",
+       "tier": "3",
+       "unit": "usd",
+       "value": "25999"
+      },
+      "floor": {
+       "row_id": "E034371",
+       "source_id": "GAP-AL-ST-02-standard_deduction_chart_floor-single",
+       "tax_year": "2025",
+       "tier": "3",
+       "unit": "usd",
+       "value": "2500"
+      },
+      "maximum": {
+       "row_id": "E034370",
+       "source_id": "GAP-AL-ST-02-standard_deduction_chart_maximum-single",
+       "tax_year": "2025",
+       "tier": "3",
+       "unit": "usd",
+       "value": "3000"
+      },
+      "reduction_per_step": {
+       "row_id": "E034374",
+       "source_id": "GAP-AL-ST-02-standard_deduction_chart_reduction_per_step-single",
+       "tax_year": "2025",
+       "tier": "3",
+       "unit": "usd",
+       "value": "25"
+      }
+     }
+    },
+    "kind": "chart_by_state_agi",
+    "qss": {
+     "row_id": "E034390",
+     "source_id": "GAP-AL-ST-02-standard_deduction_chart_filing_status_qss-qss",
+     "tax_year": "2025",
+     "tier": "3",
+     "unit": "text",
+     "value": "not_in_the_chart"
+    },
+    "reading": "Form 40 page 9: the maximum up to the flat Alabama AGI, then one reduction per AGI step, never below the floor; four columns (joint, separate, head of family, single)"
+   }
+  },
+  "MI": {
+   "deduction_against_income": "none",
+   "exemption_per_person": {
+    "row_id": "E004855",
+    "source_id": "L-B0481-V00002",
+    "tax_year": "2025",
+    "tier": "3",
+    "unit": "usd",
+    "value": "5800.0"
+   },
+   "kind": "michigan",
+   "reading": "MI-1040 2025: no standard deduction; 4.25 percent of (AGI + additions - subtractions - exemptions); exemptions = the exemption allowance per filer and dependent plus the special exemption per blind filer",
+   "special_exemption": {
+    "row_id": "E004858",
+    "source_id": "L-B0481-V00003",
+    "tax_year": "2025",
+    "tier": "3",
+    "unit": "usd",
+    "value": "3400.0"
+   },
+   "standard_deduction": {
+    "row_id": "E034402",
+    "source_id": "GAP-MI-ST-02-standard_deduction_none_by_law",
+    "tax_year": "2025",
+    "tier": "3",
+    "unit": "text",
+    "value": "none_by_law"
+   },
+   "tax_rate": {
+    "row_id": "E004836",
+    "source_id": "L-B0481-V00014",
+    "tax_year": "2026",
+    "tier": "1",
+    "unit": "fraction",
+    "value": "0.0425"
+   }
+  },
+  "UT": {
+   "deduction_against_income": "none",
+   "exemption_against_income": "none",
+   "kind": "utah",
+   "military_retirement_credit": {
+    "rate": {
+     "row_id": "E009038",
+     "source_id": "L-B0116-V00077",
+     "tax_year": "2025",
+     "tier": "3",
+     "unit": "fraction",
+     "value": "0.045"
+    }
+   },
+   "qualified_exempt_standard_deduction": {
+    "hoh": {
+     "row_id": "E009019",
+     "source_id": "L-B0088-V00012",
+     "tax_year": "2025",
+     "tier": "3",
+     "unit": "usd",
+     "value": "23625.0"
+    },
+    "mfj": {
+     "row_id": "E009020",
+     "source_id": "L-B0088-V00013",
+     "tax_year": "2025",
+     "tier": "3",
+     "unit": "usd",
+     "value": "31500.0"
+    },
+    "mfs": {
+     "row_id": "E009021",
+     "source_id": "L-B0088-V00014",
+     "tax_year": "2025",
+     "tier": "3",
+     "unit": "usd",
+     "value": "15750.0"
+    },
+    "qss": {
+     "row_id": "E009022",
+     "source_id": "L-B0088-V00015",
+     "tax_year": "2025",
+     "tier": "3",
+     "unit": "usd",
+     "value": "31500.0"
+    },
+    "single": {
+     "row_id": "E009023",
+     "source_id": "L-B0088-V00011",
+     "tax_year": "2025",
+     "tier": "3",
+     "unit": "usd",
+     "value": "15750.0"
+    }
+   },
+   "reading": "TC-40 2025: tax = the rate of the state record (4.5 percent) of the Utah taxable income; minus the taxpayer tax credit; minus the larger of the retirement credit and the Social Security plus military credits",
+   "retirement_credit": {
+    "birth_year_not_after": {
+     "row_id": "E034392",
+     "source_id": "GAP-UT-ST-06-retirement_credit_birth_year_not_after",
+     "tax_year": "2025",
+     "tier": "3",
+     "unit": "year",
+     "value": "1952"
+    },
+    "income_threshold": {
+     "hoh": {
+      "row_id": "E009041",
+      "source_id": "L-B0116-V00072",
+      "tax_year": "2025",
+      "tier": "3",
+      "unit": "usd",
+      "value": "32000.0"
+     },
+     "mfj": {
+      "row_id": "E009042",
+      "source_id": "L-B0116-V00071",
+      "tax_year": "2025",
+      "tier": "3",
+      "unit": "usd",
+      "value": "32000.0"
+     },
+     "mfs": {
+      "row_id": "E009043",
+      "source_id": "L-B0116-V00069",
+      "tax_year": "2025",
+      "tier": "3",
+      "unit": "usd",
+      "value": "16000.0"
+     },
+     "qss": {
+      "row_id": "E009044",
+      "source_id": "L-B0635-V00035",
+      "tax_year": "2021",
+      "tier": "3",
+      "unit": "usd",
+      "value": "32000.0"
+     },
+     "single": {
+      "row_id": "E009045",
+      "source_id": "L-B0116-V00070",
+      "tax_year": "2025",
+      "tier": "3",
+      "unit": "usd",
+      "value": "25000.0"
+     }
+    },
+    "maximum_per_person": {
+     "row_id": "E009039",
+     "source_id": "L-B0116-V00068",
+     "tax_year": "2025",
+     "tier": "3",
+     "unit": "usd",
+     "value": "450.0"
+    },
+    "reduction_rate": {
+     "row_id": "E009040",
+     "source_id": "L-B0116-V00073",
+     "tax_year": "2025",
+     "tier": "3",
+     "unit": "fraction",
+     "value": "0.025"
+    }
+   },
+   "social_security_credit": {
+    "income_threshold": {
+     "hoh": {
+      "row_id": "E034351",
+      "source_id": "GAP-UT-ST-06-social_security_credit_phaseout_start-hoh",
+      "tax_year": "2025",
+      "tier": "3",
+      "unit": "usd",
+      "value": "90000"
+     },
+     "mfj": {
+      "row_id": "E034349",
+      "source_id": "GAP-UT-ST-06-social_security_credit_phaseout_start-mfj",
+      "tax_year": "2025",
+      "tier": "3",
+      "unit": "usd",
+      "value": "90000"
+     },
+     "mfs": {
+      "row_id": "E034348",
+      "source_id": "GAP-UT-ST-06-social_security_credit_phaseout_start-mfs",
+      "tax_year": "2025",
+      "tier": "3",
+      "unit": "usd",
+      "value": "45000"
+     },
+     "qss": {
+      "row_id": "E034352",
+      "source_id": "GAP-UT-ST-06-social_security_credit_phaseout_start-qss",
+      "tax_year": "2025",
+      "tier": "3",
+      "unit": "usd",
+      "value": "90000"
+     },
+     "single": {
+      "row_id": "E034350",
+      "source_id": "GAP-UT-ST-06-social_security_credit_phaseout_start-single",
+      "tax_year": "2025",
+      "tier": "3",
+      "unit": "usd",
+      "value": "54000"
+     }
+    },
+    "rate": {
+     "row_id": "E034346",
+     "source_id": "GAP-UT-ST-06-social_security_credit_percentage",
+     "tax_year": "2025",
+     "tier": "3",
+     "unit": "fraction",
+     "value": "0.045"
+    },
+    "reduction_rate": {
+     "row_id": "E034347",
+     "source_id": "GAP-UT-ST-06-social_security_credit_phaseout_percentage",
+     "tax_year": "2025",
+     "tier": "3",
+     "unit": "fraction",
+     "value": "0.025"
+    }
+   },
+   "taxpayer_credit": {
+    "dependent_exemption": {
+     "row_id": "E008992",
+     "source_id": "L-B0088-V00003",
+     "tax_year": "2025",
+     "tier": "3",
+     "unit": "usd",
+     "value": "2111.0"
+    },
+    "phaseout_base": {
+     "hoh": {
+      "row_id": "E009000",
+      "source_id": "L-B0088-V00009",
+      "tax_year": "2025",
+      "tier": "3",
+      "unit": "usd",
+      "value": "27320.0"
+     },
+     "mfj": {
+      "row_id": "E009002",
+      "source_id": "L-B0088-V00007",
+      "tax_year": "2025",
+      "tier": "3",
+      "unit": "usd",
+      "value": "36426.0"
+     },
+     "mfs": {
+      "row_id": "E009004",
+      "source_id": "L-B0088-V00008",
+      "tax_year": "2025",
+      "tier": "3",
+      "unit": "usd",
+      "value": "18213.0"
+     },
+     "qss": {
+      "row_id": "E009006",
+      "source_id": "L-B0088-V00010",
+      "tax_year": "2025",
+      "tier": "3",
+      "unit": "usd",
+      "value": "36426.0"
+     },
+     "single": {
+      "row_id": "E009008",
+      "source_id": "L-B0088-V00006",
+      "tax_year": "2025",
+      "tier": "3",
+      "unit": "usd",
+      "value": "18213.0"
+     }
+    },
+    "phaseout_rate": {
+     "row_id": "E008997",
+     "source_id": "L-B0088-V00005",
+     "tax_year": "2025",
+     "tier": "3",
+     "unit": "fraction",
+     "value": "0.013"
+    },
+    "rate": {
+     "row_id": "E009026",
+     "source_id": "L-B0088-V00004",
+     "tax_year": "2025",
+     "tier": "3",
+     "unit": "fraction",
+     "value": "0.06"
+    }
+   }
+  }
+ }
+}

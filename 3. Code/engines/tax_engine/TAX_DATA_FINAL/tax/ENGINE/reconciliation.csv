@@ -1,0 +1,46 @@
+item,count
+rows loop,15639
+rows record_14nov,16224
+rows loop_postfreeze,9
+rows tax_team,1721
+rows gap_overlay,74
+rows base_rule_evidence,385
+rows base_rule,261
+tier 1 official 2026 document (final),17754
+"tier 2 official 2026 document, qualified: ESTIMATE, PRELIMINARY or WITHHOLDING document",367
+"tier 3 official, latest year found (older than 2026), or loop-verified undated",14132
+"tier 4 verified by an official statement / statute / date window (tax-team encoding), or a record of an undated official page",683
+tier 5 derived from a verified statement or schedule (weaker),730
+"tier 6 consistent with the latest official document, which is not a 2026 one",368
+"tier 7 tax team, SECONDARY source (Tax Foundation), unverified",73
+"tier 8 tax team, primary agency source cited, not checked",108
+"tier 9 tax team, source id not in the tax team's source list, unverified",8
+tier 10 ASSUMED by the project (user decision 14 Nov 2026): no source found; capital gains treated as ordinary income. Lowest rank; replace as soon as a source is read,36
+"tier 11 ASSUMED by the project (user decision 15 Nov 2026, Decision 42): this state's own document for the cell was not read; the method read in other states is applied. Lowest rank; replace as soon as the state's document is read",54
+"tax-team row dropped (represented, checked): VERIFIED_by_new_official",942
+"tax-team row dropped (represented, checked): CONTRADICTED_by_new_official",69
+"tax-team row dropped (represented, checked): VERIFIED_by_loop_2026",100
+"tax-team row dropped (represented, checked): VERIFIED_",290
+"tax-team row dropped (represented, checked): VERIFIED_via_duplicate_of",412
+"tax-team row dropped (represented, checked): CONTRADICTED_by_loop_2026",14
+"tax-team row dropped (represented, checked): VERIFIED_by_loop_record",1
+"tax-team row dropped (represented, checked): CONTRADICTED_use_the_verified",2
+tax-team row kept: VERIFIED_derived_from,590
+tax-team row kept: VERIFIED_by_statute,100
+tax-team row kept: VERIFIED_by_official,468
+tax-team row kept: CONSISTENT_with_loop,248
+tax-team row kept: UNVERIFIED_no_evidence,84
+tax-team row kept: REPLACED_by_loop,20
+tax-team row kept: NOT_IN_SELECTION,83
+tax-team row kept: CONSISTENT_with_latest,118
+tax-team row kept: VERIFIED_by_loop,7
+tax-team row kept: UNVERIFIED_text_hit,2
+tax-team row kept: PARTLY_VERIFIED_compound,1
+tax-team facts in the three tables,3551
+tax-team rows dropped,1830
+tax-team rows kept,1721
+rows with an empty value,0
+"duplicate (source_family, source_id)",0
+rows with a tax year after 2026,0
+superseded rows,316
+recommended rows,31818

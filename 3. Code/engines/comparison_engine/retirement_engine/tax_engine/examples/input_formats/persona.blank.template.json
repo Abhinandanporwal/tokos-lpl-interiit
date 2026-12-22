@@ -1,0 +1,299 @@
+{
+  "schema_version": "0.12.0",
+  "persona_id": null,
+  "label": null,
+  "origin": null,
+  "generation": {
+    "tier": null,
+    "log_density": null,
+    "density_percentile": null,
+    "passes_realism_checklist": null,
+    "coverage_cell": null
+  },
+  "seed": null,
+  "valuation_date": null,
+  "tax_year": null,
+  "household": {
+    "filing_status": null,
+    "state": null,
+    "retirement_state": null,
+    "primary": {
+      "date_of_birth": null,
+      "retirement_age": null,
+      "earned_income": {
+        "annual_gross": null,
+        "real_growth_rate": null,
+        "self_employed": null
+      },
+      "social_security": {
+        "claim_age": null,
+        "annual_benefit_at_claim_age": null,
+        "benefit_at_full_retirement_age": null
+      },
+      "contributions": {
+        "traditional_401k": null,
+        "roth_401k": null,
+        "after_tax_401k": null,
+        "traditional_ira": null,
+        "roth_ira": null,
+        "taxable_savings": null,
+        "employer_match": null,
+        "sep_or_solo_401k": null,
+        "simple_ira": null,
+        "hsa": null,
+        "education_529": null,
+        "nondeductible_ira": null,
+        "health_fsa": null,
+        "trump_account": null
+      },
+      "new_investment_from_income": {
+        "basis": null,
+        "amount": null
+      },
+      "tax_residency_status": null,
+      "employment_status": null,
+      "is_blind": null,
+      "can_be_claimed_as_dependent": null,
+      "has_valid_ssn": null,
+      "covered_by_workplace_plan": null,
+      "plan_features": {
+        "allows_after_tax_contributions": null,
+        "accepts_incoming_rollovers": null
+      },
+      "prior_year_fica_wages": null,
+      "separation_from_service_age": null,
+      "disabled_or_terminally_ill": null,
+      "military_status": null,
+      "five_percent_owner_of_employer": null,
+      "business_entity_type": null,
+      "qbi_eligible": null,
+      "last_indirect_rollover_date": null,
+      "rmd_taken_this_year": null,
+      "health": {
+        "coverage_before_medicare": null,
+        "enrolled_in_medicare": null,
+        "hsa_eligible": null,
+        "ltc_insurance_policy": null,
+        "ltc_annual_premium": null
+      },
+      "work_locality": null,
+      "disabled_for_state_purposes": null,
+      "service_connected_disability_rating": null,
+      "aotc_years_claimed": null
+    },
+    "spouse": {
+      "date_of_birth": null,
+      "retirement_age": null,
+      "earned_income": {
+        "annual_gross": null,
+        "real_growth_rate": null,
+        "self_employed": null
+      },
+      "social_security": {
+        "claim_age": null,
+        "annual_benefit_at_claim_age": null,
+        "benefit_at_full_retirement_age": null
+      },
+      "contributions": {
+        "traditional_401k": null,
+        "roth_401k": null,
+        "after_tax_401k": null,
+        "traditional_ira": null,
+        "roth_ira": null,
+        "taxable_savings": null,
+        "employer_match": null,
+        "sep_or_solo_401k": null,
+        "simple_ira": null,
+        "hsa": null,
+        "education_529": null,
+        "nondeductible_ira": null,
+        "health_fsa": null,
+        "trump_account": null
+      },
+      "new_investment_from_income": {
+        "basis": null,
+        "amount": null
+      },
+      "tax_residency_status": null,
+      "employment_status": null,
+      "is_blind": null,
+      "can_be_claimed_as_dependent": null,
+      "has_valid_ssn": null,
+      "covered_by_workplace_plan": null,
+      "plan_features": {
+        "allows_after_tax_contributions": null,
+        "accepts_incoming_rollovers": null
+      },
+      "prior_year_fica_wages": null,
+      "separation_from_service_age": null,
+      "disabled_or_terminally_ill": null,
+      "military_status": null,
+      "five_percent_owner_of_employer": null,
+      "business_entity_type": null,
+      "qbi_eligible": null,
+      "last_indirect_rollover_date": null,
+      "rmd_taken_this_year": null,
+      "health": {
+        "coverage_before_medicare": null,
+        "enrolled_in_medicare": null,
+        "hsa_eligible": null,
+        "ltc_insurance_policy": null,
+        "ltc_annual_premium": null
+      },
+      "work_locality": null,
+      "disabled_for_state_purposes": null,
+      "service_connected_disability_rating": null,
+      "aotc_years_claimed": null
+    },
+    "dependents": null,
+    "full_year_state_resident": null,
+    "local_jurisdiction": null,
+    "school_district": null,
+    "other_state_income_states": null,
+    "planned_move": {
+      "year": null,
+      "new_state": null,
+      "new_country": null
+    },
+    "spouse_death_year": null,
+    "mfs_facts": {
+      "lived_apart_all_year": null,
+      "spouse_itemizes": null
+    },
+    "unmarried_partner": null,
+    "other_state_residence_facts": null
+  },
+  "retirement": {
+    "withdrawal_start_age": null,
+    "withdrawal_rate": null,
+    "income_need": {
+      "annual_amount": null,
+      "basis": null
+    },
+    "checkpoint_ages": null,
+    "spending_pattern": null,
+    "legacy_goal_amount": null,
+    "other_income": null,
+    "health_costs": {
+      "annual_before_medicare": null,
+      "annual_after_medicare": null
+    },
+    "legacy_importance": null,
+    "pension_lump_sum_offered": null,
+    "survivor_spending_fraction": null,
+    "essential_spending_share": null
+  },
+  "wealth": {
+    "investable_wealth": null,
+    "home_equity": null,
+    "mortgage_balance": null,
+    "other_debts": null,
+    "other_assets": null,
+    "home_value": null,
+    "annual_property_tax": null,
+    "mortgage_interest_rate": null,
+    "mortgage_payoff_year": null,
+    "homestead_exemption_claimed": null,
+    "plans_to_sell_home": null,
+    "home_purchase_date": null,
+    "home_cost_basis": null,
+    "home_main_home_periods": null,
+    "home_exclusion_last_used": null,
+    "other_debts_interest_rate": null,
+    "annual_rent_paid": null
+  },
+  "risk": {
+    "change_vs_current": null,
+    "max_tolerable_loss": null
+  },
+  "liquidity": {
+    "needs": null,
+    "emergency_reserve": null,
+    "max_lockup_years": null,
+    "cash_available_for_taxes": null
+  },
+  "tax_inputs": {
+    "deduction_method": null,
+    "itemized_amount": null,
+    "capital_loss_carryover_short_term": null,
+    "capital_loss_carryover_long_term": null,
+    "itemized_components": {
+      "mortgage_interest": null,
+      "state_local_taxes_paid": null,
+      "charitable_gifts": null,
+      "medical_expenses": null,
+      "investment_interest": null,
+      "other": null
+    },
+    "above_the_line_adjustments": null,
+    "magi_current_year_estimate": null,
+    "magi_prior_year": null,
+    "magi_two_years_ago": null,
+    "tax_exempt_interest": null,
+    "prior_year_agi": null,
+    "prior_year_total_tax": null,
+    "expected_withholding": null,
+    "estimated_payments_made": null,
+    "suspended_passive_losses": null,
+    "nol_carryover": null,
+    "charitable_carryover": null,
+    "student_loan_interest_paid": null,
+    "education_expenses_paid": null,
+    "dependent_care_expenses": null,
+    "adoption_expenses": null
+  },
+  "flags": {
+    "employer_stock": null,
+    "concentrated_position": null,
+    "expected_inheritance": null,
+    "dependent_care": null,
+    "widowed_or_divorced": null,
+    "health_driven_early_retirement": null,
+    "phased_retirement": null,
+    "planned_state_move": null,
+    "short_life_expectancy": null,
+    "business_sale_expected": null,
+    "equity_compensation": null,
+    "foreign_income_or_assets": null
+  },
+  "derived": {
+    "risk_capacity": null,
+    "required_withdrawal_age": null,
+    "marginal_federal_bracket": null,
+    "capital_gains_rate": null,
+    "niit_exposed": null,
+    "state_marginal_rate": null,
+    "risk_profile_conflict": null
+  },
+  "provenance": null,
+  "profile": {
+    "investment_experience": null,
+    "investment_objectives": null,
+    "exclusions": null,
+    "guaranteed_income_preference": null,
+    "client_inflation_rate": null
+  },
+  "estate_and_giving": {
+    "has_will": null,
+    "has_trust": null,
+    "prior_taxable_gifts_total": null,
+    "planned_annual_gifts": null,
+    "beneficiary_relationship": null,
+    "beneficiary_age": null,
+    "spouse_is_sole_beneficiary": null,
+    "expected_inheritance": {
+      "amount": null,
+      "year": null
+    },
+    "annual_charitable_giving": null,
+    "qcd_or_daf_interest": null,
+    "heirs_expected_marginal_rate": null
+  },
+  "life_events": null,
+  "transition_preferences": {
+    "max_wait_days": null,
+    "allow_next_year_realization": null,
+    "max_tax_this_year": null
+  },
+  "unknown_fields": null
+}

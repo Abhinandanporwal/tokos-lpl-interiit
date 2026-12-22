@@ -1,0 +1,63 @@
+# Python, build and editor artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local credentials and machine configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.*
+.aws/
+.ssh/
+.codex/
+.agents/
+
+# Generated outputs; the source integrity baseline is required configuration
+/outputs/*
+!/outputs/source_material_manifest_current.json
+*.tmp
+*.bak
+*BACKUP*
+*backup*
+
+# Asset tables remain local: distribution permissions are unresolved.
+# Required metadata can be provisioned locally for tests, but is not pushed.
+/ASSET_DATA_V2/
+
+# Preserve existing remote source bundles; do not add archived source programs/docs.
+/TAX_DATA_STANDARD/archive/
+**/sources/raw/
+**/sources/manual/
+**/removed_products/
+
+# Cost DATA allowlist: no downloaded documents, build scripts or raw captures.
+/annual_tax/COSTS_V2/*
+!/annual_tax/COSTS_V2/COST_TIERS_RULES.csv
+!/annual_tax/COSTS_V2/COST_TABLE_BY_PRODUCT.csv
+!/annual_tax/COSTS_V2/cost_observations.csv
+!/annual_tax/COSTS_V2/source_register.csv
+!/annual_tax/COSTS_V2/RELEASE_MANIFEST.csv
+!/annual_tax/COSTS_V2/COSTS_STATUS_MATRIX.csv
+!/annual_tax/COSTS_V2/COVERAGE_BY_PRODUCT.csv
+!/annual_tax/COSTS_V2/README_COSTS_V2.md
+!/annual_tax/COSTS_V2/LIMITATIONS_AND_CONSTRAINTS.md
+!/annual_tax/COSTS_V2/NOTE_spread_and_commission_usage.md
+!/annual_tax/COSTS_V2/ZIP_STAY_OUT_RULE.md
+!/annual_tax/COSTS_V2/ZIP_STAY_OUT_LIST.csv

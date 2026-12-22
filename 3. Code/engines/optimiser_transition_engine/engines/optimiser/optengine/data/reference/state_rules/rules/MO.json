@@ -1,0 +1,260 @@
+{
+ "year_basis": 2025,
+ "std": "federal",
+ "personal": {
+  "kind": "deduction",
+  "single": 0,
+  "mfj": 0,
+  "dependent": 0
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 0
+ },
+ "fed_tax_deduction": {
+  "pct_by_agi": [
+   [
+    25000,
+    0.35
+   ],
+   [
+    50000,
+    0.25
+   ],
+   [
+    75000,
+    0.15
+   ],
+   [
+    100000,
+    0.1
+   ],
+   [
+    125000,
+    0.05
+   ],
+   [
+    1e+18,
+    0.0
+   ]
+  ],
+  "cap": {
+   "single": 5000,
+   "mfj": 10000
+  }
+ },
+ "ss": {
+  "mode": "exempt",
+  "min_age": 62
+ },
+ "retirement": {
+  "pension": "taxable",
+  "ira": "taxable",
+  "tiers": [],
+  "covers": [],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "exempt"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-MO-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "named_only",
+  "base": "wages"
+ },
+ "src": {
+  "cg": [
+   "https://dor.mo.gov/faq/taxation/individual/capital-gains-subtraction.html (100% of federally reported capital gains subtracted from 2025)",
+   "https://dor.mo.gov/news/newsitem/uuid/15044650-59dd-48f4-975a-01988d485255 (short- and long-term)"
+  ],
+  "rate": [
+   "https://dor.mo.gov/taxation/individual/tax-types/income/year-changes/documents/2025-Tax-Legislative-Changes.pdf (2025 top rate 4.7%)"
+  ],
+  "ss": [
+   "https://dor.mo.gov/faq/taxation/individual/pension.html (from 2024: 100% of SS exempt for individuals 62 or older; SSDI exempt)"
+  ]
+ },
+ "unverified": [
+  "private pension exemption ($6,000, income-limited) not modelled: taxable",
+  "federal tax deduction percentages by AGI"
+ ],
+ "notes": [
+  "Kansas City / St. Louis 1% earnings tax only when named."
+ ],
+ "state": "MO",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1348.0,
+    0.02
+   ],
+   [
+    2696.0,
+    0.025
+   ],
+   [
+    4044.0,
+    0.03
+   ],
+   [
+    5392.0,
+    0.035
+   ],
+   [
+    6740.0,
+    0.04
+   ],
+   [
+    8088.0,
+    0.045
+   ],
+   [
+    9436.0,
+    0.047
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1348.0,
+    0.02
+   ],
+   [
+    2696.0,
+    0.025
+   ],
+   [
+    4044.0,
+    0.03
+   ],
+   [
+    5392.0,
+    0.035
+   ],
+   [
+    6740.0,
+    0.04
+   ],
+   [
+    8088.0,
+    0.045
+   ],
+   [
+    9436.0,
+    0.047
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1348.0,
+    0.02
+   ],
+   [
+    2696.0,
+    0.025
+   ],
+   [
+    4044.0,
+    0.03
+   ],
+   [
+    5392.0,
+    0.035
+   ],
+   [
+    6740.0,
+    0.04
+   ],
+   [
+    8088.0,
+    0.045
+   ],
+   [
+    9436.0,
+    0.047
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-MO-2026-ordinary_income-single-01-bracket_rate",
+    "T-brackets-BR-MO-2026-ordinary_income-single-01-bracket_lower",
+    "T-brackets-BR-MO-2026-ordinary_income-single-02-bracket_rate",
+    "T-brackets-BR-MO-2026-ordinary_income-single-02-bracket_lower",
+    "T-brackets-BR-MO-2026-ordinary_income-single-03-bracket_rate",
+    "T-brackets-BR-MO-2026-ordinary_income-single-03-bracket_lower",
+    "T-brackets-BR-MO-2026-ordinary_income-single-04-bracket_rate",
+    "T-brackets-BR-MO-2026-ordinary_income-single-04-bracket_lower",
+    "T-brackets-BR-MO-2026-ordinary_income-single-05-bracket_rate",
+    "T-brackets-BR-MO-2026-ordinary_income-single-05-bracket_lower",
+    "T-brackets-BR-MO-2026-ordinary_income-single-06-bracket_rate",
+    "T-brackets-BR-MO-2026-ordinary_income-single-06-bracket_lower",
+    "T-brackets-BR-MO-2026-ordinary_income-single-07-bracket_rate",
+    "T-brackets-BR-MO-2026-ordinary_income-single-07-bracket_lower"
+   ],
+   "notes": [
+    "0% first band added below 1,348 (data omits zero-rate bands)"
+   ]
+  },
+  "mfj": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+    "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+    "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+    "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+    "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+    "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+    "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+    "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-04-bracket_lower",
+    "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-05-bracket_rate",
+    "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-05-bracket_lower",
+    "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-06-bracket_rate",
+    "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-06-bracket_lower",
+    "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-07-bracket_rate",
+    "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-07-bracket_lower"
+   ],
+   "notes": [
+    "0% first band added below 1,348 (data omits zero-rate bands)"
+   ]
+  },
+  "hoh": {
+   "source": "hoh schedule in data is 2024: single schedule of a newer year used"
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": [
+  {
+   "state": "MO",
+   "fs": "hoh",
+   "check": "hoh brackets",
+   "result": "FALLBACK",
+   "detail": "hoh schedule in data is 2024: single schedule of a newer year used"
+  }
+ ]
+}

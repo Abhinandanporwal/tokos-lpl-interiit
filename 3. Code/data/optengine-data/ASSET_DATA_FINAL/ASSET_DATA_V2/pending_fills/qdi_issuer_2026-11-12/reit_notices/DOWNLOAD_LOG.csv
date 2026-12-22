@@ -1,0 +1,56 @@
+ticker,label,url,status,bytes,sha256,fetched_utc
+O,2025,https://www.realtyincome.com/sites/realty-income/files/1%2029%2026%20Realty%20Income%20Announces%202025%20Dividend%20Tax%20Allocation.pdf,ok,175706,a39eab49f8288924099935c6d6065bb0c30b2bd58fe3d88f8bdb64968d21f8bb,2026-11-12T19:20:27Z
+O,2024,https://www.realtyincome.com/investors/press-releases/realty-income-announces-2024-dividend-tax-allocation-realty-income,ok,122637,579a0fec94d287d12fbe5c778e0f1bbe6ab2c120f8562f39df8029d5f3dc1819,2026-11-12T19:20:28Z
+O,2023,https://prnewswire.com/news-releases/realty-income-announces-2023-dividend-tax-allocation-for-realty-income-corporation-and-spirit-realty-capital-inc-302045959.html,ok,183674,d76eb026192cffad1a9c76b9ab1a1f2653f7ccb8ff73c67c24ce44da83c104b4,2026-11-12T19:20:32Z
+CUBE,2012,https://investors.cubesmart.com/news/news-details/2013/CubeSmart-Announces-Tax-Allocations-of-2012-Dividend-Distributions-01-18-2013/default.aspx,ok,93386,7bc29764d9cacc288d8b893bb1f7100fad4df2f30982273cbc9e0324f8e1a661,2026-11-12T19:20:35Z
+CUBE,2014,https://investors.cubesmart.com/news/news-details/2015/CubeSmart-Announces-Tax-Allocations-of-2014-Distributions-01-20-2015/default.aspx,ok,92897,5cc28e9990a87ed74759eb21348be1977ffb2748b1c85395daf41969db164fd2,2026-11-12T19:20:37Z
+CUBE,2017,https://investors.cubesmart.com/news/news-details/2018/CubeSmart-Announces-Tax-Allocations-of-2017-Distributions-01-18-2018/default.aspx,ok,105826,59d014d04b3088fdde619c1b51583f01ba6b290e40172d79009cf86586b6c129,2026-11-12T19:20:39Z
+CUBE,2019,https://investors.cubesmart.com/news/news-details/2020/CubeSmart-Announces-Tax-Allocations-of-2019-Distributions-01-22-2020/default.aspx,ok,104240,6e1fe744e3789317759ecc632e9a4c7f0eaccffb7d1a85b124848453a2f48dab,2026-11-12T19:20:41Z
+EXR,2025,https://s205.q4cdn.com/976395199/files/doc_news/Extra-Space-Storage-Inc--Announces-Tax-Reporting-Information-for-2025-Distributions-2026.pdf,ok,152094,4db84b07b5f2be9f28ac5da1bff5c3046c24f036dfeabaa085207e58b7a6f4c5,2026-11-12T19:20:44Z
+EXR,2024,https://s205.q4cdn.com/976395199/files/doc_news/Extra-Space-Storage-Inc.-Announces-Tax-Reporting-Information-for-2024-Distributions-2025.pdf,ok,150552,f3adb69f11f8726acfc576e7b0272bd96f0957e12bde0950fd77b7a85c366386,2026-11-12T19:20:46Z
+WELL,2025,https://welltower.com/wp-content/uploads/2026/01/2025-WELL-Annual-Common-Tax-Notice-Final.pdf,ok,271760,b6842728e9e65043b85414d6d9df2b4d9b00f3a272507173f66cb93caab0f690,2026-11-12T19:20:47Z
+WELL,2024,https://wtwebtest.welltower.com/wp-content/uploads/2025/02/2024-WELL-Annual-Common-Tax-Notice-Final.pdf,refused/failed: <urlopen error [Errno 11001] getaddrinfo failed>,0,,2026-11-12T19:20:49Z
+WELL,2023,https://welltower.com/wp-content/uploads/2024/01/2023-WELL-Annual-Common-Tax-Notice-Final.pdf,ok,274345,908c33d0e56bdf7587ee53624ed0e7f3e8969c96f0e494eae455514c1797b779,2026-11-12T19:20:51Z
+WELL,2022,https://wtwebtest.welltower.com/wp-content/uploads/2024/11/2022-WELL-Annual-Common-Tax-Notice-FINAL.pdf,refused/failed: <urlopen error [Errno 11001] getaddrinfo failed>,0,,2026-11-12T19:20:52Z
+WELL,2020,https://welltower.com/wp-content/uploads/2021/01/2020-WELL-Annual-Common-Tax-Notice-Final.pdf,ok,20392,18674cefac0f22d2152feb6bb9fa53a6e5b15604e1968ea9447885158a7b3f8d,2026-11-12T19:20:53Z
+WELL,2017,https://welltower.com/wp-content/uploads/2018/01/2017_HCN_annual_Common_Tax_Notice_1.15.18.pdf,ok,19769,4ec9a93d9dc3e7d056990a2b83fc3d617173d41ba9b3f7c5efd6e3b5ed1363b2,2026-11-12T19:20:55Z
+WELL,2016,https://welltower.com/wp-content/uploads/2017/04/2016-HCN-annual-Common-Tax-Notice-FINAL-1.16.17.pdf,ok,19442,961df7f15ff776bcff1a3047211a70af26b82ad325ae6c0d94b06a84758f17c7,2026-11-12T19:20:56Z
+WELL,2015,https://welltower.com/wp-content/uploads/2016/02/2015-HCN-Annual-Common-Tax-Notice.pdf,ok,21996,ccbcd1819263c96999a4462c294e0fdb418c454f0e8d24afb2a7e7240878e428,2026-11-12T19:20:59Z
+AMT,2018,https://americantower.gcs-web.com/node/21616,refused/failed: HTTP Error 403: Forbidden,0,,2026-11-12T19:21:00Z
+AMT,2019,https://americantower.gcs-web.com/node/22371,refused/failed: HTTP Error 403: Forbidden,0,,2026-11-12T19:21:01Z
+AMT,2020,https://americantower.gcs-web.com/node/23441,refused/failed: HTTP Error 403: Forbidden,0,,2026-11-12T19:21:03Z
+AMT,year-unknown-A,https://americantower.gcs-web.com/node/25826/pdf,refused/failed: HTTP Error 403: Forbidden,0,,2026-11-12T19:21:04Z
+AMT,year-unknown-B,https://americantower.gcs-web.com/node/28566/pdf,refused/failed: HTTP Error 403: Forbidden,0,,2026-11-12T19:21:05Z
+AMT,year-unknown-C,https://americantower.gcs-web.com/node/26776/pdf,refused/failed: HTTP Error 403: Forbidden,0,,2026-11-12T19:21:07Z
+AMT,year-unknown-D,https://americantower.gcs-web.com/node/24876/pdf,refused/failed: HTTP Error 403: Forbidden,0,,2026-11-12T19:21:08Z
+AMT,year-unknown-E,https://americantower.gcs-web.com/node/20676/pdf,refused/failed: HTTP Error 403: Forbidden,0,,2026-11-12T19:21:09Z
+DLR,2024,https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-announces-tax-treatment-2024-dividends,refused/failed: HTTP Error 403: Forbidden,0,,2026-11-12T19:21:11Z
+DLR,2022,https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-announces-tax-treatment-2022-dividends,refused/failed: HTTP Error 403: Forbidden,0,,2026-11-12T19:21:12Z
+DLR,2023,https://digitalrealty.com/about/newsroom/press-releases/123245/digital-realty-announces-tax-treatment-of-2023-dividends,ok,328189,d213be74e8b40654bb342f695efaa9d1fbb5dbf7d8388899f07a64da7a142e06,2026-11-12T19:21:17Z
+DLR,year-unknown,https://investor.digitalrealty.com/node/6451/pdf,refused/failed: HTTP Error 403: Forbidden,0,,2026-11-12T19:21:19Z
+SPG,2025,https://investors.simon.com/node/24051/pdf,refused/failed: HTTP Error 403: Forbidden,0,,2026-11-12T19:21:20Z
+SPG,year-unknown-A,https://investors.simon.com/node/6636/pdf,refused/failed: HTTP Error 403: Forbidden,0,,2026-11-12T19:21:22Z
+SPG,year-unknown-B,https://investors.simon.com/node/6461/pdf,refused/failed: HTTP Error 403: Forbidden,0,,2026-11-12T19:21:23Z
+WELL,2024,https://wtwebtest.welltower.com/wp-content/uploads/2025/02/2024-WELL-Annual-Common-Tax-Notice-Final.pdf,browser failed: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wtwebtest.welltower.com/wp-cont,0,,2026-11-12T19:31:46Z
+WELL,2022,https://wtwebtest.welltower.com/wp-content/uploads/2024/11/2022-WELL-Annual-Common-Tax-Notice-FINAL.pdf,browser failed: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wtwebtest.welltower.com/wp-cont,0,,2026-11-12T19:31:51Z
+AMT,2018,https://americantower.gcs-web.com/node/21616,ok (browser),31937,28e40deaa17b677fef24db0e24e05bb9943f57c43ab0b74426febb13223f8bcc,2026-11-12T19:31:58Z
+AMT,2019,https://americantower.gcs-web.com/node/22371,ok (browser),19060,1d0637bcabae382c0ac49df6fc3385198e0e1dbb9d3f6281f38c129bc1728373,2026-11-12T19:32:04Z
+AMT,2020,https://americantower.gcs-web.com/node/23441,ok (browser),18914,6d42ec272fd189893f39337db61d6a8a1f2c0af2c1ec55c336eb2e59c19f3b2f,2026-11-12T19:32:09Z
+AMT,year-unknown-A,https://americantower.gcs-web.com/node/25826/pdf,"browser failed: blocked, empty or captcha page (0 characters of text)",0,,2026-11-12T19:32:15Z
+AMT,year-unknown-B,https://americantower.gcs-web.com/node/28566/pdf,"browser failed: blocked, empty or captcha page (0 characters of text)",0,,2026-11-12T19:32:20Z
+AMT,year-unknown-C,https://americantower.gcs-web.com/node/26776/pdf,"browser failed: blocked, empty or captcha page (0 characters of text)",0,,2026-11-12T19:32:26Z
+AMT,year-unknown-D,https://americantower.gcs-web.com/node/24876/pdf,"browser failed: blocked, empty or captcha page (0 characters of text)",0,,2026-11-12T19:32:31Z
+AMT,year-unknown-E,https://americantower.gcs-web.com/node/20676/pdf,"browser failed: blocked, empty or captcha page (0 characters of text)",0,,2026-11-12T19:32:36Z
+DLR,2024,https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-announces-tax-treatment-2024-dividends,ok (browser),127699,330f3acabd1a89d411c2ebe76aea3cf2164bad4a0d50fc8542aa9a442d7dd3bd,2026-11-12T19:32:47Z
+DLR,2022,https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-announces-tax-treatment-2022-dividends,ok (browser),132236,b19e4de0fd831bff7bd0bbd386330682afd8ccbdb283f38cff66947b936f3ee2,2026-11-12T19:32:53Z
+DLR,year-unknown,https://investor.digitalrealty.com/node/6451/pdf,"browser failed: blocked, empty or captcha page (0 characters of text)",0,,2026-11-12T19:32:59Z
+SPG,2025,https://investors.simon.com/node/24051/pdf,"browser failed: blocked, empty or captcha page (0 characters of text)",0,,2026-11-12T19:33:05Z
+SPG,year-unknown-A,https://investors.simon.com/node/6636/pdf,"browser failed: blocked, empty or captcha page (0 characters of text)",0,,2026-11-12T19:33:10Z
+SPG,year-unknown-B,https://investors.simon.com/node/6461/pdf,"browser failed: blocked, empty or captcha page (0 characters of text)",0,,2026-11-12T19:33:15Z
+,,,"saved by user from the company site, URL not recorded: American Tower Corporation Announces Tax Reporting Information for 2017 Distributions.pdf",14086,986a0a152d077cc46003db40ebcf0dfaa9ac54d4cf24b31985a783902600326b,2026-11-12T19:37:11Z
+,,,"saved by user from the company site, URL not recorded: American Tower Corporation Announces Tax Reporting Information for 2021 Distributions.pdf",11508,8257b94c42b5c9fe756bdd7bcab8a2d429695deff32baa92be7f4b5370169fd9,2026-11-12T19:37:08Z
+,,,"saved by user from the company site, URL not recorded: American Tower Corporation Announces Tax Reporting Information for 2022 Distributions.pdf",9981,569f944940ca274e5722f818f79dd929c201df8a820e767728c166f924e68d8b,2026-11-12T19:36:58Z
+,,,"saved by user from the company site, URL not recorded: American Tower Corporation Announces Tax Reporting Information for 2023 Distributions.pdf",9811,f8578a4cc4af1f76af554145a78ab5b90724cb125dc0295323881ce86abdc38e,2026-11-12T19:37:05Z
+,,,"saved by user from the company site, URL not recorded: American Tower Corporation Announces Tax Reporting Information for 2025 Distributions.pdf",9813,c9193f2d0399fcac8df2ac6b6a2c896953fa4826a4151f1f78936fc3e35935da,2026-11-12T19:37:02Z
+,,,"saved by user from the company site, URL not recorded: Simon Property Group Announces Reporting Information For 2019 Distributions.pdf",27341,c69d94d54bab39b5fa047679d5f0262b044a529c01eb7e15aeab3ffcaa3a9648,2026-11-12T19:37:19Z
+,,,"saved by user from the company site, URL not recorded: Simon Property Group Announces Reporting Information For 2020 Distributions.pdf",29068,c5486384a0be467f5cf616c45c3af6d048fcf19b1bf15f2779e1aceccdc26dad,2026-11-12T19:37:22Z

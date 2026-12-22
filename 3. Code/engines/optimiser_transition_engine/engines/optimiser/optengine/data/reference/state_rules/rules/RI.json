@@ -1,0 +1,187 @@
+{
+ "year_basis": 2026,
+ "std": {
+  "single": 11200,
+  "mfj": 22400,
+  "phase": {
+   "start": {
+    "single": 261000,
+    "mfj": 261000
+   },
+   "end": {
+    "single": 290800,
+    "mfj": 290800
+   },
+   "to_zero": true
+  },
+  "hoh": 16800.0
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 5250,
+  "mfj": 10500,
+  "dependent": 5250,
+  "phaseout": {
+   "start": {
+    "single": 261000,
+    "mfj": 261000
+   },
+   "end": {
+    "single": 290800,
+    "mfj": 290800
+   }
+  }
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 0
+ },
+ "ss": {
+  "mode": "agi_test",
+  "agi_below": {
+   "single": 107000,
+   "mfj": 133750
+  },
+  "above": "federal",
+  "min_age": 67
+ },
+ "retirement": {
+  "pension": "exclusion",
+  "ira": "exclusion",
+  "tiers": [
+   {
+    "min_age": 67,
+    "per_person": 50000
+   }
+  ],
+  "covers": [
+   "pension",
+   "ira"
+  ],
+  "agi_limit": {
+   "single": 107000,
+   "mfj": 133750
+  },
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-RI-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "std": [
+   "https://tax.ri.gov/sites/g/files/xkgbur541/files/2025-11/ADV_2025_22_Inflation_Adjustments.pdf (2026: $11,200 / $22,400; exemption $5,250; phase-out $261,000-$290,800; 2025 SS limit $107,000 / $133,750)"
+  ],
+  "retirement": [
+   "https://tax.ri.gov/sites/g/files/xkgbur541/files/2026-02/PUB_2026-01_Retirement_Income_Guide.pdf (2025: up to $50,000 per person of pension/401(k)/annuity income at full retirement age, AGI below the threshold)"
+  ],
+  "std_hoh": [
+   "data L-B0083-V00028 (2026)"
+  ]
+ },
+ "unverified": [
+  "IRA distributions counted in the pension modification",
+  "full retirement age modelled as 67",
+  "2026 AGI thresholds (2025 values)"
+ ],
+ "notes": [],
+ "state": "RI",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.0375
+   ],
+   [
+    82050.0,
+    0.0475
+   ],
+   [
+    186450.0,
+    0.0599
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.0375
+   ],
+   [
+    82050.0,
+    0.0475
+   ],
+   [
+    186450.0,
+    0.0599
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.0375
+   ],
+   [
+    82050.0,
+    0.0475
+   ],
+   [
+    186450.0,
+    0.0599
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-RI-2026-ordinary_income-single-01-bracket_rate",
+    "T-brackets-BR-RI-2026-ordinary_income-single-01-bracket_lower",
+    "T-brackets-BR-RI-2026-ordinary_income-single-02-bracket_rate",
+    "T-brackets-BR-RI-2026-ordinary_income-single-02-bracket_lower",
+    "T-brackets-BR-RI-2026-ordinary_income-single-03-bracket_rate",
+    "T-brackets-BR-RI-2026-ordinary_income-single-03-bracket_lower"
+   ],
+   "notes": []
+  },
+  "mfj": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-RI-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+    "T-brackets-BR-RI-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+    "T-brackets-BR-RI-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+    "T-brackets-BR-RI-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+    "T-brackets-BR-RI-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+    "T-brackets-BR-RI-2026-ordinary_income-married_filing_jointly-03-bracket_lower"
+   ],
+   "notes": []
+  },
+  "hoh": {
+   "source": "no hoh schedule in data: single schedule used (conservative)"
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": [
+  {
+   "state": "RI",
+   "fs": "hoh",
+   "check": "hoh brackets",
+   "result": "FALLBACK",
+   "detail": "no hoh schedule in data: single schedule used (conservative)"
+  }
+ ]
+}

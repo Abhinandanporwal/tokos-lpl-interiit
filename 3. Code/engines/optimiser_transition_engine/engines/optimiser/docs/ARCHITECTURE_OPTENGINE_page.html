@@ -1,0 +1,371 @@
+<title>optengine  Architecture</title>
+<meta name="an AI assistant:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<script>
+window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] }, svg: { fontCache: 'global' } };
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.min.js" async></script>
+<style>
+/* Layout: one reading column (blueprint spec sheet) with a step "line" that runs down the pipeline section */
+:root {
+  --bg: #f6f7f5; --panel: #ffffff; --ink: #18211e; --muted: #5a6661; --line: #d9dfdc;
+  --accent: #2f6f5e; --accent-soft: #e3efe9; --warn: #9a5b12; --warn-soft: #f7ecdc; --code: #eef1ef;
+  --display: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", "Segoe UI", system-ui, sans-serif;
+  --mono: "JetBrains Mono", Consolas, "Courier New", monospace;
+}
+@media (prefers-color-scheme: dark) {:root:not([data-theme="light"]) {
+  --bg: #111614; --panel: #18201d; --ink: #e4ebe7; --muted: #9aa8a1; --line: #2b3632;
+  --accent: #6fbfa5; --accent-soft: #1f312a; --warn: #e3a95c; --warn-soft: #33281a; --code: #1d2622; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111614; --panel: #18201d; --ink: #e4ebe7; --muted: #9aa8a1; --line: #2b3632;
+  --accent: #6fbfa5; --accent-soft: #1f312a; --warn: #e3a95c; --warn-soft: #33281a; --code: #1d2622; color-scheme: dark }
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.6 var(--body); }
+.wrap { max-width: 980px; margin: 0 auto; padding-block: 28px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; line-height: 1.2; margin: 0; }
+h1 { font-size: clamp(28px, 4.4vw, 40px); letter-spacing: -0.01em; }
+h2 { font-size: 24px; margin-top: 48px; padding-top: 12px; border-top: 1px solid var(--line); }
+h3 { font-size: 17px; margin-top: 22px; }
+p { margin: 10px 0; max-width: 72ch; }
+.eyebrow { font: 600 12px/1 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+.lede { font-size: 17px; color: var(--muted); max-width: 70ch; }
+nav.toc { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 18px 0 0; font-size: 13px; }
+nav.toc a { color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; }
+nav.toc a:hover, nav.toc a:focus-visible { border-bottom-color: var(--accent); outline: none; }
+code, pre { font-family: var(--mono); font-size: 13px; }
+code { background: var(--code); padding: 1px 5px; border-radius: 4px; }
+pre { background: var(--code); padding: 14px 16px; border-radius: 8px; overflow-x: auto; line-height: 1.5; margin: 12px 0; }
+pre code { background: none; padding: 0; }
+.tbl { overflow-x: auto; margin: 12px 0; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); }
+table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font: 600 12px/1.3 var(--body); letter-spacing: 0.03em; color: var(--muted); background: var(--accent-soft); }
+tr:last-child td { border-bottom: none; }
+td code { white-space: nowrap; }
+.note { background: var(--warn-soft); border-left: 3px solid var(--warn); padding: 10px 14px; border-radius: 0 6px 6px 0; margin: 14px 0; font-size: 14px; }
+/* pipeline */
+.pipe { display: grid; gap: 0; margin: 18px 0 8px; }
+.io { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 4px 0 10px; }
+.chip { font: 500 12.5px/1 var(--mono); padding: 7px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); }
+.chip.out { border-color: var(--accent); color: var(--accent); }
+.step { display: grid; grid-template-columns: 52px 1fr; gap: 14px; position: relative; padding-bottom: 14px; }
+.step::before { content: ""; position: absolute; left: 25px; top: 44px; bottom: 0; width: 2px; background: var(--line); }
+.step:last-child::before { display: none; }
+.num { width: 50px; height: 44px; display: grid; place-items: center; border: 2px solid var(--accent); border-radius: 10px;
+  font: 700 18px/1 var(--display); color: var(--accent); background: var(--panel); z-index: 1; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; min-width: 0; }
+.card h3 { margin: 0; font-size: 16px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; }
+.card h3 code { font-size: 12.5px; color: var(--accent); background: var(--accent-soft); }
+.card p { margin: 6px 0 0; font-size: 14px; color: var(--muted); }
+.card.io2 { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; margin-top: 8px; font-size: 13px; }
+.card.io2 b { font: 600 11px/1.9 var(--mono); color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; }
+.badge { font: 600 11px/1 var(--mono); padding: 4px 7px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); letter-spacing: 0.04em; }
+.badge.w { background: var(--warn-soft); color: var(--warn); }
+.strat { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; margin-top: 10px; }
+.strat div { border: 1px dashed var(--line); border-radius: 8px; padding: 8px 10px; font-size: 13px; min-width: 0; }
+.strat code { font-size: 12px; }
+.math { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 6px 18px 14px; margin: 14px 0; overflow-x: auto; }
+.math h3 { margin-top: 14px; }
+.math p,.math li { font-size: 14.5px; }
+.math ul { padding-left: 20px; margin: 6px 0; }
+mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+footer { margin-top: 48px; color: var(--muted); font-size: 13px; }
+@media (max-width: 560px) {.step { grid-template-columns: 40px 1fr; }.num { width: 38px; height: 38px; font-size: 15px; }.step::before { left: 19px; top: 38px; } }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+</style>
+
+<div class="wrap">
+  <div class="eyebrow">Optimization Engine · design · 15 Nov 2026</div>
+  <h1>optengine </h1>
+  <p class="lede">A Python library: give it a client's persona and current investment (CI), call any strategy by name, and get back one or more proposed investments (PIs). Taxes, transition costs, simulation and back-testing plug in later through interfaces.</p>
+  <nav class="toc" aria-label="Sections">
+    <a href="#decisions">Decisions</a><a href="#pipeline">Pipeline</a><a href="#api">API</a><a href="#strategies">Strategies</a>
+    <a href="#layout">Package layout</a><a href="#interfaces">Interfaces</a><a href="#outputs">Outputs</a><a href="#build">Build order</a>
+    <a href="#maths">Maths: steps</a><a href="#maths-strat">Maths: strategies</a>
+  </nav>
+
+  <h2 id="decisions">Decisions</h2>
+  <p>Agreed with the owner on 15 Nov 2026, after a review of the draft by a second model (Fable).</p>
+  <div class="tbl"><table>
+    <tr><th>#</th><th>Decision</th></tr>
+    <tr><td>D1</td><td><b>Seven steps.</b> Universe screening is a step of its own, because the market model needs the shortlist and the tax rates.</td></tr>
+    <tr><td>D2</td><td>The library is called <code>optengine</code>.</td></tr>
+    <tr><td>D3</td><td><b>Tax and costs:</b> today's tax code (M4) and cost table (COSTS), behind <code>TaxModel</code> and <code>CostModel</code> interfaces. The team's engines replace them later.</td></tr>
+    <tr><td>D4</td><td><b>A1's solution grid is computed once and shared.</b> Staged transition and A6 can be called on their own.</td></tr>
+    <tr><td>D5</td><td><b>The risk rule marks PIs and never drops them.</b> Every PI comes back with <i>feasible</i> yes/no and the reason.</td></tr>
+    <tr><td>D6</td><td><b>Safe placement.</b> The optimiser decides per tax pot. A tested step then puts buys into real accounts, and cash never crosses between accounts or owners. Account-level optimising comes in.</td></tr>
+    <tr><td>D7</td><td><b>Every strategy is included, and <code>run_all</code> runs all of them.</b> The default finisher is relax-and-round; MILP is the alternative.</td></tr>
+    <tr><td>D8</td><td><b>A6 returns its Day-0 PI plus a versioned policy-map file.</b> The DP's own success estimate is labelled "internal".</td></tr>
+    <tr><td>D9</td><td><b>Deposit fix, in.</b> Each deposit or CD earns its own recorded rate until maturity, then the FDIC national rate for the same CD term. Savings accounts keep their own rate.</td></tr>
+  </table></div>
+  <div class="note"><b>Taken from the Fable review:</b>
+    <ul>
+      <li>The tax interface returns linear coefficients as well as exact prices, so the exact-tax loop still works with a new tax engine.</li>
+      <li>Frozen context objects, with no hidden caches inside the config.</li>
+      <li>One <code>check_book</code> re-check of every final book, after the finishers have run.</li>
+      <li>De-duplication that knows the candidate's kind (staged plans are never compared with their parent).</li>
+      <li>Each candidate carries the recipe it was solved with.</li>
+      <li>Typed outcomes: ok, skipped, infeasible, failed.</li>
+      <li>The CI is always returned as the baseline.</li>
+      <li>The data bundle is hashed in the manifest, along with the solver versions.</li>
+      <li>Regression against v4.2 compares metrics, not identical books.</li>
+    </ul></div>
+
+  <h2 id="pipeline">Pipeline</h2>
+  <p>Steps 1–5 build one frozen <code>Context</code> per client. Step 2 does not depend on the household, so it is cached and reused across a batch of clients. Every strategy reads the same Context.</p>
+  <div class="io"><span class="chip">persona.json (schema 0.6.0)</span><span class="chip">ci.json (CI schema 0.1.0, tax lots)</span></div>
+  <div class="pipe" role="list">
+    <div class="step" role="listitem"><div class="num">1</div><div class="card"><h3>Client Intake <code>s1_client_intake</code></h3>
+      <p>Validates both files, builds one row per tax lot, and profiles the household.</p>
+      <div class="io2"><b>in</b><span>persona, CI</span>
+      <b>does</b><span>schema and <code>rules.py</code> checks · persona gates and exclusions · lot table (value, basis, gain fraction, term, exit fee, locked, sellable) · each deposit as its own instrument (D9) · household profile (horizon = max(plan age, life expectancy, 90), need, Social Security by claim age, loss limit <i>L</i>, risk direction)</span>
+      <b>out</b><span><code>ClientProfile</code>, <code>LotBook</code>, validation report</span></div></div></div>
+    <div class="step" role="listitem"><div class="num">2</div><div class="card"><h3>Market Data <code>s2_market_data</code> <span class="badge">cached per Engine</span></h3>
+      <p>Loads prices and rates from ASSET_DATA. Nothing here depends on the client.</p>
+      <div class="io2"><b>in</b><span>ASSET_DATA_V2</span>
+      <b>does</b><span>one price source per product · distributions · monthly total returns (2016-11 to 2026-10) with jump repair · weekly returns (for the risk rule) · 3-month and 5-year Treasury · TIPS 5-year real yield · 5-year breakeven · CPI · FDIC national rates · product master (sleeve, expense ratio, yield)</span>
+      <b>out</b><span><code>MarketData</code></span></div></div></div>
+    <div class="step" role="listitem"><div class="num">3</div><div class="card"><h3>Tax &amp; Cost Models <code>s3_tax_cost_models</code></h3>
+      <p>Builds this household's tax and cost models behind swappable interfaces.</p>
+      <div class="io2"><b>in</b><span>tax tables, state rules, COSTS, profile, lots</span>
+      <b>does</b><span><code>TaxModel</code>: marginal rates, retirement rate, exact price, linearise, bracket room, drag · <code>CostModel</code>: half spreads, tickets, exit and closure charges, advisory fees</span>
+      <b>out</b><span><code>TaxCostModels</code></span></div></div></div>
+    <div class="step" role="listitem"><div class="num">4</div><div class="card"><h3>Universe Screening <code>s4_universe_screening</code></h3>
+      <p>Decides which funds this client may buy.</p>
+      <div class="io2"><b>in</b><span>market data, profile, tax drag</span>
+      <b>does</b><span>hygiene · history · expense cap · liquidity · tax drag · exclusions · risk-tolerance and experience gates · correlation clusters · shortlist of 2 per sleeve (+ reserve funds for near-term needs) · within-sleeve pick</span>
+      <b>out</b><span><code>Universe</code> (shortlist, buyable pairs, a log row per product)</span></div></div></div>
+    <div class="step" role="listitem"><div class="num">5</div><div class="card"><h3>Market Model <code>s5_market_model</code></h3>
+      <p>The return and risk model the optimiser works from.</p>
+      <div class="io2"><b>in</b><span>universe, market data, tax rates, lots</span>
+      <b>does</b><span>Ledoit–Wolf covariance · Black–Litterman expected returns (4 views) · one-year bootstrap scenarios (2,000 to optimise, 10,000 to evaluate) · deposit and annuity returns · after-tax returns per bucket · κ (after-tax value of $1) · tax drag</span>
+      <b>out</b><span><code>MarketModel</code>; the Context is frozen here</span></div></div></div>
+    <div class="step" role="listitem"><div class="num">6</div><div class="card"><h3>Strategies <code>strategies/</code> + <code>finishers/</code></h3>
+      <p>One script per strategy. Each script defines targets, objectives and variants; the shared solver builds and prices every book.</p>
+      <div class="strat">
+        <div><code>a1_cvar_options</code><br>0–5 PIs</div><div><code>benchmark_60_40</code><br>0–1</div><div><code>benchmark_equal_weight</code><br>0–1 (1/N)</div>
+        <div><code>benchmark_target_date</code><br>0–1</div><div><code>a3_hrp</code><br>0–3</div><div><code>a3_erc</code><br>0–3</div>
+        <div><code>a5_glide_path</code><br>0–4</div><div><code>a4_tips_floor</code><br>0–2</div><div><code>staged_transition</code><br>0–5 (plans)</div>
+        <div><code>a6_goals_dp</code><br>1 + policy map</div><div><code>relax_round</code><br>finisher (default)</div><div><code>milp_finish</code><br>finisher (alternative)</div>
+      </div></div></div>
+    <div class="step" role="listitem"><div class="num">7</div><div class="card"><h3>Output &amp; Validation <code>s7_output_validation</code></h3>
+      <p>Checks every final book, places buys into real accounts, removes duplicates and writes the PIs.</p>
+      <div class="io2"><b>in</b><span>all candidates</span>
+      <b>does</b><span><code>check_book</code> · risk rule (mark, never drop) · safe placement · de-duplication · PI JSON + actions + extras · round trip through step 1 · manifest</span>
+      <b>out</b><span><code>StrategyResult</code>: status, PIs, notes</span></div></div></div>
+  </div>
+  <div class="io"><span class="chip out">PI JSON files (CI schema 0.1.0)</span><span class="chip out">candidates.csv</span><span class="chip out">run.json</span><span class="chip">→ later: simulation · back-test · decision</span></div>
+
+  <h2 id="api">API</h2>
+  <pre><code>import optengine as oe
+
+eng = oe.Engine(data_root="C:/LPL")                       # loads step 2 and the static step-3 tables once
+ctx = eng.prepare(persona="persona.json", ci="ci.json")   # steps 1, 3, 4, 5 -> frozen Context (dicts accepted too)
+
+oe.list_strategies                                      # names, kinds, what each one needs
+res = eng.run(ctx, "a1_cvar_options")                     # StrategyResult(status, pis, notes, timings)
+res = eng.run(ctx, "a6_goals_dp")                         # reuses ctx.a1_grid, solved once
+everything = eng.run_all(ctx, finisher="relax_round")     # every strategy + the CI baseline
+
+for pi in everything.pis:
+    pi.save("out/")                                       # PI JSON + _actions.json + _extras.json
+
+pis = oe.run_strategy("a5_glide_path", persona="p.json", ci="c.json", data_root="C:/LPL").pis   # one-liner
+
+eng = oe.Engine(data_root="C:/LPL", tax=TeamTaxModel, costs=TeamCostModel)                    # team engines, later</code></pre>
+  <div class="tbl"><table>
+    <tr><th>Status</th><th>Meaning</th></tr>
+    <tr><td><code>ok</code></td><td>PIs returned</td></tr>
+    <tr><td><code>skipped</code></td><td>the strategy does not apply, with the reason (for example "no buyable TIPS fund in the shortlist")</td></tr>
+    <tr><td><code>infeasible</code></td><td>no book meets the constraints; the true solver status is kept</td></tr>
+    <tr><td><code>failed</code></td><td>an error, with the traceback in the notes</td></tr>
+  </table></div>
+
+  <h2 id="strategies">Strategies</h2>
+  <p>Strategies that need an advisor PI as input (PI-tracking, Advisor PI) are not included.</p>
+  <div class="tbl"><table>
+    <tr><th>Script</th><th>Kind</th><th>PIs</th><th>Basis for several PIs</th><th>Needs</th></tr>
+    <tr><td><code>a1_cvar_options.py</code></td><td>optimizer</td><td>0–5</td><td>20-point grid → Pareto (return, CVaR, cost) → Minimal change, Low-cost partial, Balanced, Growth, Defensive</td><td><code>a1_grid</code></td></tr>
+    <tr><td><code>benchmark_60_40.py</code></td><td>benchmark</td><td>0–1</td><td>one target</td><td>buyable US equity and bond sleeves</td></tr>
+    <tr><td><code>benchmark_equal_weight.py</code></td><td>benchmark</td><td>0–1</td><td>1/N across sleeves</td><td>a buyable non-cash sleeve</td></tr>
+    <tr><td><code>benchmark_target_date.py</code></td><td>benchmark</td><td>0–1</td><td>closest vintage</td><td>a target-date fund with a vintage year</td></tr>
+    <tr><td><code>a3_hrp.py</code></td><td>allocator</td><td>0–3</td><td>λ = 5, 25, 100</td><td>covariance of the buyable funds</td></tr>
+    <tr><td><code>a3_erc.py</code></td><td>allocator</td><td>0–3</td><td>λ = 5, 25, 100</td><td>covariance of the buyable funds</td></tr>
+    <tr><td><code>a5_glide_path.py</code></td><td>allocator</td><td>0–4</td><td>glide variants S25/S15 × 30%/40%</td><td>growth and defensive sleeves</td></tr>
+    <tr><td><code>a4_tips_floor.py</code></td><td>allocator</td><td>0–2</td><td>floor at 100% and 80%</td><td>a TIPS fund, the TIPS real yield, an essential-spending gap</td></tr>
+    <tr><td><code>staged_transition.py</code></td><td>plan</td><td>0–5</td><td>one per A1 option worth staging</td><td><code>a1_grid</code>, bracket room</td></tr>
+    <tr><td><code>a6_goals_dp.py</code></td><td>goals_dp</td><td>1</td><td>Day-0 book + policy map</td><td><code>a1_grid</code> frontier, cash flows</td></tr>
+    <tr><td><code>finishers/relax_round.py</code></td><td>finisher</td><td>—</td><td>rounds to real trades and re-solves</td><td>a candidate's recipe</td></tr>
+    <tr><td><code>finishers/milp_finish.py</code></td><td>finisher</td><td>—</td><td>whole-holding MILP with ticket charges</td><td>a candidate's recipe</td></tr>
+  </table></div>
+  <p><b>The strategy contract:</b> <code>NAME</code>, <code>KIND</code>, <code>applies(ctx) → (bool, reason)</code>, <code>build(ctx) → [Candidate]</code>. Adding a strategy means adding one file and one line in the registry.</p>
+
+  <h2 id="layout">Package layout</h2>
+  <pre><code>optengine/
+  __init__.py  engine.py  config.py  contracts.py
+  steps/       s1_client_intake.py  s2_market_data.py  s3_tax_cost_models.py
+               s4_universe_screening.py  s5_market_model.py  s7_output_validation.py
+  interfaces/  tax.py (TaxModel + default)   costs.py (CostModel + default)
+  core/        solver.py  a1_grid.py  evaluate.py  risk_rule.py  check_book.py  placement.py  dedupe.py
+  strategies/  a1_cvar_options.py  benchmark_60_40.py  benchmark_equal_weight.py  benchmark_target_date.py
+               a3_hrp.py  a3_erc.py  a5_glide_path.py  a4_tips_floor.py  staged_transition.py  a6_goals_dp.py
+  finishers/   relax_round.py  milp_finish.py
+  output/      pi_writer.py  roundtrip.py  manifest.py
+  schemas/     policy_map.v1.json  staged_plan.v1.json
+tests/         per step · per strategy · contract · invariants · regression vs v4.2 · generator batch</code></pre>
+
+  <h2 id="interfaces">Interfaces for the team's engines</h2>
+  <div class="tbl"><table>
+    <tr><th>Interface</th><th>Methods</th><th>Today</th><th>Later</th></tr>
+    <tr><td><code>TaxModel</code></td><td><code>marginal_rates</code>, <code>retirement_rate</code>, <code>price(sells)</code>, <code>linearise(lots)</code>, <code>bracket_room</code>, <code>drag</code></td><td>M4 + state rules</td><td>tax team</td></tr>
+    <tr><td><code>CostModel</code></td><td><code>per_dollar</code>, <code>ticket</code>, <code>exit_fee</code>, <code>closure_fee</code>, <code>advisory_fee_new</code>, <code>fee_ci</code></td><td>COSTS_V2</td><td>transition team</td></tr>
+    <tr><td>Simulation input</td><td>PI JSON + <code>policy_map.v1.json</code> (year × wealth → equity share)</td><td>none</td><td>simulation team</td></tr>
+    <tr><td>Back-test input</td><td>PI JSON</td><td>none</td><td>back-test team</td></tr>
+  </table></div>
+  <p>Each interface ships with a contract test: the same sale lists must give the same exact tax, and linear coefficients that let the optimiser's tax loop converge.</p>
+
+  <h2 id="outputs">Outputs of one run</h2>
+  <div class="tbl"><table>
+    <tr><th>File</th><th>Contents</th></tr>
+    <tr><td><code>pis/&lt;label&gt;.json</code></td><td>the PI in CI schema 0.1.0, with real accounts and lots</td></tr>
+    <tr><td><code>pis/&lt;label&gt;_actions.json</code></td><td>sells by lot, buys by account, tax and cost detail, recipe, flags</td></tr>
+    <tr><td><code>pis/&lt;label&gt;_extras.json</code></td><td>A6 policy map, staged year-2 plan</td></tr>
+    <tr><td><code>candidates.csv</code></td><td>one row per candidate: return, CVaR, feasible + reason, tax, cost, turnover, break-even, status</td></tr>
+    <tr><td><code>run.json</code></td><td>inputs (relative paths), data-bundle hash, config, seeds, solver versions, timings, skipped strategies with reasons</td></tr>
+    <tr><td><code>assumptions_log.json</code>, <code>synthetic_used.json</code>, <code>sources_log.csv</code></td><td>every assumption and SYNTHETIC value used, and every source read</td></tr>
+  </table></div>
+  <p>There is no winner. Choosing among the PIs is the job of the simulation, back-test and decision layers.</p>
+
+  <h2 id="build">Build order (when approved)</h2>
+  <div class="tbl"><table>
+    <tr><th>Phase</th><th>Work</th><th>Effort</th></tr>
+    <tr><td>0</td><td>save v4.2's results on 11 households as the reference</td><td>½ day</td></tr>
+    <tr><td>1</td><td>skeleton and data contracts</td><td>½ day</td></tr>
+    <tr><td>2</td><td>steps 1–5 (with the deposit fix)</td><td>2 days</td></tr>
+    <tr><td>3</td><td>core: solver, <code>a1_grid</code>, risk rule, <code>check_book</code>, placement</td><td>1½ days</td></tr>
+    <tr><td>4</td><td>10 strategy scripts + 2 finishers</td><td>2 days</td></tr>
+    <tr><td>5</td><td>step 7: output and round trip</td><td>1 day</td></tr>
+    <tr><td>6</td><td>tests, regression, docs</td><td>1 day</td></tr>
+  </table></div>
+  <p><b>Regression rule:</b> metrics within 1 basis point and tax within $1 of v4.2. Two differences are expected, and each will be measured and reported: the deposit fix and safe placement.</p>
+
+  <h2 id="maths">Maths: the steps</h2>
+  <div class="math">
+    <h3>Step 1: lots and deposits</h3>
+    <p>For each tax lot \(l\): gain fraction \(g_l = (V_l - B_l)/V_l\). The term is long if the lot has been held more than one year. A lot is taxable on sale only in the taxable bucket.</p>
+    <p>Deposit return over the next 12 months (D9), with maturity \(\tau_m\) years away (\(0 \le \tau_m \le 1\); a savings account has \(\tau_m = 1\)):</p>
+    \[ r_{\text{dep}} = \text{rate}\cdot \tau_m + r_{\text{FDIC}}(\text{term})\cdot(1-\tau_m), \qquad \sigma_{\text{dep}} = 0 \]
+
+    <h3>Step 2: returns</h3>
+    \[ r_t = \frac{P_t + D_t}{P_{t-1}} - 1 \]
+    <p>Weekly returns use Friday closes. A fund-month further from its sleeve's median than the threshold is replaced by that median.</p>
+
+    <h3>Step 3: tax and costs</h3>
+    <p>Exact tax: \(\text{Tax}(s) = T(\text{base} + \text{realised gains}) - T(\text{base})\), with federal and state brackets, preferential rates and NIIT. The LP uses a linear bound:</p>
+    \[ t \ge \tau_{st}\,x + \tau_{lt}\,y + z,\qquad t \ge \tau_{lt}(x+y) + z,\qquad x=\sum_{\text{short}} g_l s_l,\; y=\sum_{\text{long}} g_l s_l \]
+    <p>Here \(z\) is the non-qualified annuity gain at the ordinary rate, plus 10% under age 59½.</p>
+    \[ \text{cost} = \sum_l (\tfrac12\text{spread}_l + \text{exit}_l)\,s_l + \sum_c \tfrac12\text{spread}_c\, b_c + \text{tickets},\qquad \text{drag} = \sum_k y_k\,\tau_k \]
+
+    <h3>Step 4: screening score (lower is better)</h3>
+    \[ \text{score} = \text{ER}\cdot(2 \text{ if low cost}) + \text{drag}\cdot(2 \text{ if tax efficiency}) + 0.10\,\sigma \;(\text{if capital preservation}) \]
+    <p>Funds are clustered (complete linkage) when correlation \(\rho \ge\) the threshold, and the best-scoring member of each cluster is kept. The shortlist keeps 2 funds per sleeve.</p>
+
+    <h3>Step 5: market model</h3>
+    <p>Ledoit–Wolf, constant correlation: \(\hat\Sigma = \delta F + (1-\delta) S\), annualised ×12. Here \(S\) is the sample covariance, \(F\) the constant-correlation target and \(\delta\) the optimal shrinkage.</p>
+    <p>Black–Litterman uses the market weights \(w\) and the market risk premium MRP:</p>
+    \[ \lambda = \frac{\text{MRP}}{w^\top\Sigma w},\qquad \pi = \lambda\Sigma w,\qquad \Omega_{ii} = \frac{1-c_i}{c_i}\,\tau\, p_i^\top\Sigma p_i,\quad \tau = 0.05 \]
+    \[ \mu_{\text{ex}} = \big[(\tau\Sigma)^{-1} + P^\top\Omega^{-1}P\big]^{-1}\big[(\tau\Sigma)^{-1}\pi + P^\top\Omega^{-1}Q\big],\qquad \mu = r_f + \mu_{\text{ex}} \]
+    <p>The four views:</p>
+    <ul>
+      <li>bonds = 5-year Treasury − bill;</li>
+      <li>TIPS = 5-year real yield + breakeven − bill;</li>
+      <li>US equity = dividend yield + real earnings growth + breakeven − bill;</li>
+      <li>international − US.</li>
+    </ul>
+    <p>Scenarios: de-mean the monthly history, re-centre it on \(\mu\), then draw 12-month paths with a stationary bootstrap (mean block 12 months):</p>
+    \[ R_i = \prod_{h=1}^{12}\big(1 + X_{\text{idx}(i,h)}\big) - 1 \]
+    \[ \mu^{\text{after}}_{\text{taxable}} = \mu - \text{ER} - \text{fee} - \text{drag},\quad \mu^{\text{after}}_{\text{deferred/free}} = \mu - \text{ER} - \text{fee},\quad \kappa = \{1,\;1-\tau_{\text{ret}},\;1\} \]
+
+    <h3>Step 6: the shared LP</h3>
+    <p>Variables: sells \(s_l \ge 0\) and buys \(b_c \ge 0\). The new book is \(v = h - As + b\). Scenario after-tax wealth:</p>
+    \[ W_i = \sum_c \kappa_c\, v_c\,(1 + R_{ic} - \text{ER}_c - \text{fee}_c - \text{drag}_c) \]
+    \[ \text{CVaR}_{95} = \zeta + \frac{1}{0.05N}\sum_i u_i,\quad u_i \ge W_0 - W_i - \zeta,\; u_i \ge 0,\qquad \text{CVaR}_{95} \le L\,W_0 \]
+    \[ \lVert A v\rVert_2 \le k\,\sigma_{\text{CI}} \quad (k=1 \text{ same},\; 0.9 \text{ less},\; \text{none for more}) \]
+    <p>Other constraints:</p>
+    <ul>
+      <li>self-financing in each bucket;</li>
+      <li>\(s \le V\); locked lots have \(s = 0\);</li>
+      <li>buy caps (40% per fund), stock caps (5% each, 20% in total) and crypto cap (5%);</li>
+      <li>turnover \(\le m\) × non-cash value;</li>
+      <li>reserve \(\ge\) near-term liquidity need;</li>
+      <li>\(t \le\) max tax this year.</li>
+    </ul>
+    \[ \textbf{optimise:}\;\max\; H\,\mathbb{E}[\text{gain}] - \gamma\,\text{CVaR}_{95} - t - \text{cost}\qquad \textbf{track:}\;\min\; \sum_g \lvert v_g - w_g V\rvert + \lambda(t+\text{cost}) - 0.001\,H\,\mathbb{E}[\text{gain}] \]
+    <p>Exact-tax loop: solve, then price \(T^* = \text{TaxModel.price}(s)\). If \(\lvert T^* - t\rvert > \max(\$50,\,1\%\,T^*)\), set \(\tau_{\text{eff}} = T^*/\text{realised gain}\) and re-solve, up to 4 times.</p>
+
+    <h3>Step 7: checks</h3>
+    \[ \text{same book} \iff \frac{\sum\lvert v - v'\rvert}{\sum v} \le 1\%,\qquad \text{break-even} = \frac{\text{one-time cost}}{\mathbb{E}[\text{gain}] - \mathbb{E}[\text{gain}_{\text{CI}}]} \]
+    <p>Risk rule:</p>
+    <ul>
+      <li>the worst weekly drawdown must be \(\le L\);</li>
+      <li>a paired bootstrap of the same weeks (1,000 resamples, 95% interval) on \(\sigma_{\text{cand}} - \sigma_{\text{CI}}\): "less" needs the interval wholly below 0; "same" needs it not wholly above 0.</li>
+    </ul>
+    <p>Safe placement: in each account, buys = sale proceeds − its share of tax and cost + its own cash. No dollar moves between accounts.</p>
+  </div>
+
+  <h2 id="maths-strat">Maths: the strategies</h2>
+  <div class="math">
+    <h3>A1: CVaR options</h3>
+    <p>Optimise mode on the grid \(\gamma \in \{0.5,1,2,4,8\} \times m \in \{0,0.25,0.5,1\}\) (20 solves). Then:</p>
+    <ul>
+      <li>keep \(\text{CVaR} \le L\) and the Pareto front on (return ↑, CVaR ↓, one-time cost ↓);</li>
+      <li>remove duplicates (L1 ≤ 1%);</li>
+      <li>keep books whose gain beats the CI's ("less" clients also keep books with lower CVaR).</li>
+    </ul>
+    <p>Labels:</p>
+    <ul>
+      <li>argmax return → <b>Growth</b>; argmin CVaR → <b>Defensive</b>;</li>
+      <li>cheapest option that pays tax → <b>Low-cost partial</b>; minimum turnover → <b>Minimal change</b>;</li>
+      <li>nearest to the normalised centre of (return, CVaR, turnover) → <b>Balanced</b>.</li>
+    </ul>
+
+    <h3>Benchmarks</h3>
+    <p>Tracking mode with \(\lambda = 0.1\) (an almost full move). Targets: 60/40 = \(\{w_{eq}=0.6,\;w_{bd}=0.4\}\); 1/N = \(1/n_s\) on each non-cash sleeve; target-date = 1.0 on the fund whose vintage \(\approx\) birth year + retirement age.</p>
+
+    <h3>A3 HRP: hierarchical risk parity</h3>
+    \[ d_{ij} = \sqrt{\tfrac{1-\rho_{ij}}{2}},\qquad \alpha = 1 - \frac{V_a}{V_a + V_b},\quad V = w_{\text{ivp}}^\top\Sigma\, w_{\text{ivp}} \]
+    <p>Single linkage, quasi-diagonal order, then recursive bisection. Fund weights are summed per sleeve and tracked with \(\lambda \in \{5,25,100\}\).</p>
+
+    <h3>A3 ERC: equal risk contribution</h3>
+    \[ \min_x\; \tfrac12 x^\top\Sigma x - \tfrac1n\sum_i \log x_i,\qquad w = \frac{x}{\sum x}\;\Rightarrow\; w_i(\Sigma w)_i \text{ equal for all } i \]
+
+    <h3>A5: glide path</h3>
+    \[ e = \begin{cases} e_R & \text{retired} \\ e_0 & \text{years left} \ge S \\ e_R + (e_0 - e_R)\,\dfrac{\text{years left}}{S} & \text{otherwise} \end{cases} \]
+    <p>Variants: \(S \in \{25,15\}\), \(e_R \in \{30\%,40\%\}\). Within growth and within defensive, sleeves are weighted by world market size. Tracked with \(\lambda = 25\).</p>
+
+    <h3>A4: TIPS floor</h3>
+    \[ \text{gap}_t = \max(\text{ess}\cdot\text{need} - \text{guaranteed}_t,\,0),\qquad \text{PV} = \sum_t \frac{\text{gap}_t}{(1+r_{\text{real}})^t},\qquad \text{TIPS} \ge f\cdot\text{PV} \]
+    <p>Floors \(f \in \{1, 0.8\}\), capped at 95% of the tradable value, solved with the A1 objective at \(\gamma = 2,\, m = 1\).</p>
+
+    <h3>Staged transition</h3>
+    \[ R = \max\{G: \text{MTR}(\text{base}+G) \le \text{MTR}(\text{base}) + 0.005\},\qquad \text{PV} = t_1 + \frac{t_2}{1+r_f} \]
+    <ul>
+      <li><b>Year 1:</b> tax-free and forced sales, then long-term gain lots in increasing tax per dollar, until \(R\) is used.</li>
+      <li><b>Year 2:</b> the rest; short-term lots count as long-term.</li>
+      <li><b>Kept</b> when the single-year tax − PV ≥ $100.</li>
+    </ul>
+
+    <h3>A6: goals-based DP</h3>
+    \[ V_T(w) = 1,\qquad V_t(w) = \max_k \frac1N\sum_i V_{t+1}\big((w - c_t)(1 + r_{k,i})\big),\quad V_t(w) = 0 \text{ if } w < c_t \]
+    \[ k^* = \arg\max_k\; \mathbb{E}\big[V_1\big((W_0 - \text{cost}_k - c_0)(1 + r_k)\big)\big],\qquad \text{share}_t(w) = e\big(k^*_t(w)\big) \]
+    <p>15 frontier books, 300 wealth points, 2,000 scenarios, inflation 2.5% (SYNTHETIC). M6, or the future simulator, follows \(\text{share}_t(w)\) each year.</p>
+
+    <h3>Finishers</h3>
+    <p><b>Relax-and-round:</b> each holding becomes all, none or part, using the $250 minimum and whole-contract rules. With \(s_l\) fixed to \(V_l\) or 0 and \(b < 250 \Rightarrow 0\), the same LP is re-solved and re-priced.</p>
+    <p><b>MILP:</b> binaries per holding and per buy. \(\sum s \ge V z_{\text{all}}\), \(\sum s \ge 250\, z_{\text{part}}\), \(b \ge 250\,u\); tickets are in the objective. HiGHS, 30 s limit, 0.5% gap.</p>
+  </div>
+
+  <footer>Built from Step4_M0_M8, which is unchanged. A companion file, <code>ARCHITECTURE_OPTENGINE_2026-11-15.md</code>, holds the same content in Markdown.</footer>
+</div>

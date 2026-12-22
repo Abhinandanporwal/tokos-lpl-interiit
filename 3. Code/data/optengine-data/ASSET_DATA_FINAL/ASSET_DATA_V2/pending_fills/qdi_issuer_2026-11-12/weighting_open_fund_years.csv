@@ -1,0 +1,4 @@
+product_id,year,payments_weighted_by_total_only,payments_in_year,share_used,share_lowest_possible,share_highest_possible,interval_width,note
+FCOM,2020,4,4,0.9955,0.9900,1.0000,0.0100,total-only weights may include long-term gains; interval = every way the true weights could lie between 0 and the printed total
+FREL,2017,4,4,0.0256,0.0100,0.0400,0.0300,total-only weights may include long-term gains; interval = every way the true weights could lie between 0 and the printed total
+FXAIX,2019,3,4,0.9852,0.9800,0.9895,0.0095,total-only weights may include long-term gains; interval = every way the true weights could lie between 0 and the printed total

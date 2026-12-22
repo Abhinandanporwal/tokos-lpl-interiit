@@ -1,0 +1,41 @@
+# The interpreter the ENGINES run under, never the server's.
+#
+# `config.py` spawns every engine with its own Python (SLOW_ENGINE_PYTHON) so
+# that a replacement optimiser can need a different numpy, a different scipy
+# and a different solver without any of it reaching the API process. This file
+# is that environment.
+#
+# It is not hand-written and it is not each engine's own requirements.txt:
+# those disagree with one another (the transition engine's vendored copy asks
+# for numpy==1.26.4, the optimiser for 2.3.4) and the stack deliberately runs
+# them all on the optimiser's set, D-005. This is `pip freeze` of the
+# environment the engines are actually known to run in, so a container
+# reproduces a configuration that has been observed to work rather than one
+# that merely resolves.
+#
+# Regenerate against the venv that a real run used, never by resolving afresh:
+#     .venv-slow/bin/pip freeze > api/requirements-engines.txt
+attrs==26.1.0
+cffi==2.1.1
+clarabel==0.11.1
+cloudpickle==3.1.3
+cvxpy==1.9.3
+highspy==1.16.0
+Jinja2==3.1.6
+joblib==1.6.0
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+MarkupSafe==3.0.4
+numpy==2.3.4
+osqp==1.1.3
+pandas==2.3.3
+pycparser==3.12
+python-dateutil==4.0.0
+pytz==2026.6
+qdldl==0.1.9.post1
+referencing==0.37.0
+rpds-py==2026.9.1
+scipy==1.18.1
+scs==3.3.1
+sparsediffpy==0.6.1
+tzdata==2026.6

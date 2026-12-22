@@ -1,0 +1,33 @@
+{
+  "samples": [
+    {
+      "sample": "P01",
+      "description": "Working couple in Illinois",
+      "folder": "examples/samples/P01",
+      "status": "needs_input",
+      "missing_inputs": 131
+    },
+    {
+      "sample": "P04",
+      "description": "Retired single person in Oregon",
+      "folder": "examples/samples/P04",
+      "status": "needs_input",
+      "missing_inputs": 130
+    },
+    {
+      "sample": "P23",
+      "description": "Working single parent in Texas",
+      "folder": "examples/samples/P23",
+      "status": "needs_input",
+      "missing_inputs": 148
+    },
+    {
+      "sample": "P48",
+      "description": "Working single person in Florida",
+      "folder": "examples/samples/P48",
+      "status": "needs_input",
+      "missing_inputs": 130
+    }
+  ],
+  "fabricated_complete_records": false
+}

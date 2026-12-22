@@ -1,0 +1,70 @@
+{
+ "income_tax": false,
+ "year_basis": 2026,
+ "std": {
+  "single": 0,
+  "mfj": 0,
+  "hoh": 0
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 0,
+  "mfj": 0,
+  "dependent": 0
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 0
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "exempt",
+  "ira": "exempt",
+  "tiers": [],
+  "covers": [],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "separate_tax",
+  "over": 290000,
+  "rate": 0.07,
+  "over2": 1000000,
+  "rate2": 0.099,
+  "lt_only": true
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": false,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-WA-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "cg": [
+   "https://dor.wa.gov/forms-publications/publications-subject/special-notices/new-tiered-rates-washingtons-capital-gains-tax (7% to $1M, 9.9% above, from 2025)",
+   "https://dor.wa.gov/taxes-rates/other-taxes/capital-gains-tax/do-you-owe-capital-gains-tax (2026 standard deduction $290,000; retirement accounts and real estate exempt)"
+  ]
+ },
+ "unverified": [],
+ "notes": [
+  "The 9.9% tier is applied to taxable gains above $1,000,000 (after the deduction)."
+ ],
+ "state": "WA",
+ "tax_year": 2026,
+ "brackets": {
+  "single": [],
+  "mfj": [],
+  "hoh": []
+ },
+ "bracket_provenance": {},
+ "treasury_taxable": false,
+ "build_flags": []
+}

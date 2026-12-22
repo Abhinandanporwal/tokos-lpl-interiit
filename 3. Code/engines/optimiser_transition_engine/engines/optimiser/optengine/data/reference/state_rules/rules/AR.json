@@ -1,0 +1,155 @@
+{
+ "year_basis": 2025,
+ "std": {
+  "single": 2470,
+  "mfj": 4940,
+  "hoh": 2470.0
+ },
+ "personal": {
+  "kind": "credit",
+  "single": 29,
+  "mfj": 58,
+  "dependent": 29
+ },
+ "age65": {
+  "kind": "credit",
+  "per_person": 29
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "exclusion",
+  "ira": "exclusion",
+  "tiers": [
+   {
+    "min_age": 59.5,
+    "per_person": 6000
+   }
+  ],
+  "covers": [
+   "pension",
+   "ira"
+  ],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "exclude_pct",
+  "pct": 0.5
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-AR-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "std": [
+   "https://www.dfa.arkansas.gov/wp-content/uploads/2025_AR1000F_and_AR1000NR_Instructions.pdf (standard deduction $2,470; MFJ $4,940)"
+  ],
+  "personal": [
+   "same booklet, line 7A: $29 per personal tax credit; 65+ credit $29"
+  ],
+  "retirement": [
+   "same booklet, line 18A: $6,000 exemption, employer plans and traditional IRA after 59 1/2"
+  ],
+  "cg": [
+   "https://law.justia.com/codes/arkansas/title-26/subtitle-5/chapter-51/subchapter-8/section-26-51-815/ (50% of net capital gain exempt; gain above $10M exempt)"
+  ],
+  "ss": [
+   "https://www.law.cornell.edu/regulations/arkansas/1-26-Ark-Code-R-51-404(b-parens-7) (Ark. Code R. 51-404(b)(7): SS excluded from gross income)"
+  ],
+  "std_hoh": [
+   "data L-B0038-V00004 (2025)"
+  ],
+  "updates": [
+   "TAX_DATA_FINAL tax/ENGINE/current_values.csv (rows listed in notes)"
+  ]
+ },
+ "unverified": [],
+ "notes": [
+  "The 65+ $29 credit is allowed only to those not claiming the retirement exemption; modelled as always allowed (small).",
+  "V1.1 update (S1, owner 15 Nov 2026): brackets/single/-1/1 = 0.037 from TAX_DATA_FINAL rows E016774 (tier 1); the record states the top rate for net taxable income of 100,000 and over; the compiled schedule's top band starts at 4,600 (tier-7 rows): rate applied to the existing band as approved; the band start is unchanged (mismatch logged). Owner A1 (15 Nov 2026): this is the 100k-and-over schedule, kept for everyone; the under-100k table (0% below 5,599, E000101, then 2/3/3.4% bands not in the data) is not modelled: tax overstated by up to about $300 below 100k (estimate); marginal 3.7% above about $26k either way",
+  "V1.1 update (S1, owner 15 Nov 2026): brackets/mfj/-1/1 = 0.037 from TAX_DATA_FINAL rows E016774 (tier 1); the record states the top rate for net taxable income of 100,000 and over; the compiled schedule's top band starts at 4,600 (tier-7 rows): rate applied to the existing band as approved; the band start is unchanged (mismatch logged). Owner A1 (15 Nov 2026): this is the 100k-and-over schedule, kept for everyone; the under-100k table (0% below 5,599, E000101, then 2/3/3.4% bands not in the data) is not modelled: tax overstated by up to about $300 below 100k (estimate); marginal 3.7% above about $26k either way",
+  "V1.1 update (S1, owner 15 Nov 2026): brackets/hoh/-1/1 = 0.037 from TAX_DATA_FINAL rows E016774 (tier 1); the record states the top rate for net taxable income of 100,000 and over; the compiled schedule's top band starts at 4,600 (tier-7 rows): rate applied to the existing band as approved; the band start is unchanged (mismatch logged). Owner A1 (15 Nov 2026): this is the 100k-and-over schedule, kept for everyone; the under-100k table (0% below 5,599, E000101, then 2/3/3.4% bands not in the data) is not modelled: tax overstated by up to about $300 below 100k (estimate); marginal 3.7% above about $26k either way"
+ ],
+ "state": "AR",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.02
+   ],
+   [
+    4600.0,
+    0.037
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.02
+   ],
+   [
+    4600.0,
+    0.037
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.02
+   ],
+   [
+    4600.0,
+    0.037
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-AR-2026-ordinary_income-single-01-bracket_rate",
+    "T-brackets-BR-AR-2026-ordinary_income-single-01-bracket_lower",
+    "T-brackets-BR-AR-2026-ordinary_income-single-02-bracket_rate",
+    "T-brackets-BR-AR-2026-ordinary_income-single-02-bracket_lower"
+   ],
+   "notes": []
+  },
+  "mfj": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-AR-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+    "T-brackets-BR-AR-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+    "T-brackets-BR-AR-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+    "T-brackets-BR-AR-2026-ordinary_income-married_filing_jointly-02-bracket_lower"
+   ],
+   "notes": []
+  },
+  "hoh": {
+   "source": "hoh schedule in data is 2021: single schedule of a newer year used"
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": [
+  {
+   "state": "AR",
+   "fs": "hoh",
+   "check": "hoh brackets",
+   "result": "FALLBACK",
+   "detail": "hoh schedule in data is 2021: single schedule of a newer year used"
+  }
+ ]
+}

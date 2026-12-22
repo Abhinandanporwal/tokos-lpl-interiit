@@ -1,0 +1,24 @@
+ticker,expense_ratio,source,source_url,as_of,retrieved_on,note
+SPY,0.000945,SSGA SPDR ETF Listing (net expense ratio),https://www.ssga.com/library-content/products/fund-docs/etfs/us/information-schedules/spdr-etf-listing.pdf,2026-07-09,2026-11-12,
+DIA,0.0016,SSGA SPDR ETF Listing (net expense ratio),https://www.ssga.com/library-content/products/fund-docs/etfs/us/information-schedules/spdr-etf-listing.pdf,2026-07-09,2026-11-12,
+MDY,0.0023,SSGA SPDR ETF Listing (net expense ratio),https://www.ssga.com/library-content/products/fund-docs/etfs/us/information-schedules/spdr-etf-listing.pdf,2026-07-09,2026-11-12,
+GLDM,0.0010,SSGA SPDR ETF Listing (net expense ratio),https://www.ssga.com/library-content/products/fund-docs/etfs/us/information-schedules/spdr-etf-listing.pdf,2026-07-09,2026-11-12,
+BNDX,0.0007,StockAnalysis Vanguard ETF list,https://stockanalysis.com/etf/provider/vanguard,,2026-11-12,page shows no date
+BSV,0.0003,StockAnalysis Vanguard ETF list,https://stockanalysis.com/etf/provider/vanguard,,2026-11-12,page shows no date
+VCIT,0.0003,StockAnalysis Vanguard ETF list,https://stockanalysis.com/etf/provider/vanguard,,2026-11-12,page shows no date
+VEA,0.0003,StockAnalysis Vanguard ETF list,https://stockanalysis.com/etf/provider/vanguard,,2026-11-12,page shows no date
+VGK,0.0006,StockAnalysis Vanguard ETF list,https://stockanalysis.com/etf/provider/vanguard,,2026-11-12,page shows no date
+VNQI,0.0012,StockAnalysis Vanguard ETF list,https://stockanalysis.com/etf/provider/vanguard,,2026-11-12,page shows no date
+IAU,0.0025,StockAnalysis BlackRock ETF list,https://stockanalysis.com/etf/provider/blackrock,,2026-11-12,
+EEM,0.0072,StockAnalysis BlackRock ETF list,https://stockanalysis.com/etf/provider/blackrock,,2026-11-12,
+IBIT,0.0025,StockAnalysis BlackRock ETF list,https://stockanalysis.com/etf/provider/blackrock,,2026-11-12,
+SLV,0.0050,StockAnalysis BlackRock ETF list,https://stockanalysis.com/etf/provider/blackrock,,2026-11-12,
+DBC,0.0084,StockAnalysis Invesco ETF list,https://stockanalysis.com/etf/provider/invesco/,,2026-11-12,
+PDBC,0.0059,StockAnalysis Invesco ETF list,https://stockanalysis.com/etf/provider/invesco/,,2026-11-12,
+UUP,0.0078,StockAnalysis Invesco ETF list,https://stockanalysis.com/etf/provider/invesco/,,2026-11-12,
+UDN,0.0078,StockAnalysis Invesco ETF list,https://stockanalysis.com/etf/provider/invesco/,,2026-11-12,
+FBTC,0.0025,StockAnalysis Fidelity ETF list,https://stockanalysis.com/etf/provider/fidelity/,,2026-11-12,
+BAR,0.0017,StockAnalysis GraniteShares ETF list,https://stockanalysis.com/etf/provider/graniteshares/,,2026-11-12,
+SGOL,0.0017,StockAnalysis abrdn ETF list,https://stockanalysis.com/etf/provider/abrdn,,2026-11-12,page printed -0.17%; sign treated as layout artifact
+SIVR,0.0030,StockAnalysis abrdn ETF list,https://stockanalysis.com/etf/provider/abrdn,,2026-11-12,page printed -0.30%; sign treated as layout artifact
+PSLV,0.0053,Sprott Physical Silver Trust page (MER),https://sprott.com/investment-strategies/physical-bullion-trusts/silver/,2026-09-30,2026-11-12,closed-end trust; can trade at premium/discount to NAV

@@ -1,0 +1,39 @@
+{
+  "_note": "LOCKS = the values YOU expect, worked by hand (this file holds the author's hand-worked numbers for the unedited case; see WORKSHEET.md). null = not locked. The string NULL = must be empty/null. Change a lock only when you re-do the arithmetic.",
+  "tolerance": "0",
+  "stages": {
+    "inputs": {
+      "all": {"structurally_valid": true, "blocking_issue_codes": []}
+    },
+    "opening_lots": {
+      "A_NEW_H1_L1": {"units": "100", "basis": "100000", "acquisition_date": "2020-01-02"},
+      "A_NEW_H1_L2": {"units": "50", "basis": "50000", "acquisition_date": "2026-10-25"}
+    },
+    "sales": {
+      "B1:A_NEW_H1_L1": {"units": "100", "allocated_basis": "100000", "net_proceeds": "80000", "gain": "-20000", "term": "long_term", "disallowed_loss": "10000", "adjusted_gain": "-10000", "wash_status": "final_adjusted"},
+      "B2:A_NEW_H1_L2": {"units": "20", "allocated_basis": "24000", "net_proceeds": "30000", "gain": "6000", "term": "long_term", "disallowed_loss": "0", "adjusted_gain": "6000", "wash_status": "not_applicable_no_loss"}
+    },
+    "income": {
+      "B3:qualified_dividend": {"amount": "1000", "income_inclusion_amount": "1000"},
+      "B3:ordinary_dividend": {"amount": "250", "income_inclusion_amount": "250"}
+    },
+    "remaining_lots": {
+      "A_NEW_H1_L2": {"units": "30", "basis": "36000", "holding_start": "2020-01-02"}
+    },
+    "tax_facts": {
+      "income": {"noncapital_income": "134250", "qualified_dividends": "1000", "adjustments": "0"},
+      "prior_carryovers": {"short": "0", "long": "0"},
+      "capital_event:B1:A_NEW_H1_L1": {"character": "long_term", "adjusted_gain": "-10000"},
+      "capital_event:B2:A_NEW_H1_L2": {"character": "long_term", "adjusted_gain": "6000"}
+    },
+    "netting": {
+      "all": {"short_net": "0", "long_net": "-4000", "net_capital": "-4000", "preferential_gain": "0", "ordinary_gain": "0", "loss_deduction": "3000", "carryover_short": "0", "carryover_long": "1000"}
+    },
+    "tax": {
+      "all": {"adjusted_gross_income": "131250", "deduction": "16100", "taxable_income": "115150", "ordinary_taxable_income": "114150", "preferential_taxable_income": "1000", "regular_tax": "20144", "niit": "0", "nonrefundable_credits_used": "0", "bounded_federal_tax": "20144"}
+    },
+    "outcome": {
+      "all": {"status": "provisional", "ledger_status": "processed", "ledger_finality": "final", "blocking_issue_codes": []}
+    }
+  }
+}

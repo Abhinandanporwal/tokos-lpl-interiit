@@ -1,0 +1,17 @@
+label,fiscal_year_end,fund,period,qdi_percent,form,source_file
+BNYETF,2022-10-31,BNY Mellon US Large Cap Core Equity ETF,fiscal_year,100.00,BNY_table_QDI_percent,BNYETF_2022-10-31_0000940400-22-000440_primary-document.htm
+BNYETF,2023-10-31,BNY Mellon US Large Cap Core Equity ETF,fiscal_year,100.00,BNY_table_QDI_percent,BNYETF_2023-10-31_0000940400-24-000002_primary-document.htm
+BNYETF,2024-10-31,BNY Mellon US Large Cap Core Equity ETF,fiscal_year,93.46,BNY_table_QDI_percent,BNYETF_2024-10-31_0000940400-25-000004_primary-document.htm
+DIREX,2016-10-31,Direxion NASDAQ-100(R) Equal Weighted Index ETF,fiscal_year,100.00,Direxion_table_QDI_percent_second_column,DIREX_2016-10-31_0001104659-17-000187_a16-20396_1ncsr.htm
+DIREX,2017-10-31,Direxion NASDAQ-100(R) Equal Weighted Index ETF,fiscal_year,100.00,Direxion_table_QDI_percent_second_column,DIREX_2017-10-31_0001104659-18-000153_a17-27464_1ncsr.htm
+DIREX,2018-10-31,Direxion NASDAQ-100(R) Equal Weighted Index ETF,fiscal_year,100.00,Direxion_table_QDI_percent_second_column,DIREX_2018-10-31_0001104659-19-000390_a18-36871_1ncsr.htm
+DIREX,2019-10-31,Direxion NASDAQ-100(R) Equal Weighted Index ETF,fiscal_year,100.00,Direxion_table_QDI_percent_second_column,DIREX_2019-10-31_0001104659-19-076733_a19-23052_1ncsr.htm
+DIREX,2021-10-31,Direxion NASDAQ-100(R) Equal Weighted Index ETF,fiscal_year,27.73,Direxion_table_QDI_percent_second_column,DIREX_2021-10-31_0001104659-22-000321_tm213700d1_ncsr.htm
+DIREX,2022-10-31,Direxion NASDAQ-100(R) Equal Weighted Index ETF,fiscal_year,39.63,Direxion_table_QDI_percent_second_column,DIREX_2022-10-31_0001104659-22-131262_tm222901d1_ncsr.htm
+DIREX,2023-10-31,Direxion NASDAQ-100(R) Equal Weighted Index ETF,fiscal_year,100.00,Direxion_table_QDI_percent_second_column,DIREX_2023-10-31_0001104659-23-130318_tm2331036d1_ncsr.htm
+DIREX,2024-10-31,Direxion NASDAQ-100(R) Equal Weighted Index ETF,fiscal_year,100.00,Direxion_table_QDI_percent_second_column,DIREX_2024-10-31_0001133228-25-000113_dset-efp11635_ncsr.htm
+DIREX,2025-10-31,Direxion NASDAQ-100(R) Equal Weighted Index ETF,fiscal_year,100.00,Direxion_table_QDI_percent_second_column,DIREX_2025-10-31_0001133228-26-000012_dse-efp19599_ncsr.htm
+VANECK,2021-09-30,VanEck Semiconductor ETF,fiscal_year,91.75,VanEck_table_QDI_percent,VANECK_2021-09-30_0000930413-21-001949_c102592_ncsr.htm
+VANECK,2022-09-30,VanEck Semiconductor ETF,fiscal_year,100.00,VanEck_table_QDI_percent,VANECK_2022-09-30_0000930413-22-002023_c104897_ncsr.htm
+VANECK,2024-09-30,VanEck Semiconductor ETF,fiscal_year,100.00,VanEck_table_QDI_percent,VANECK_2024-09-30_0000930413-24-003277_c110273_ncsr-ixbrl.htm
+VANECK,2025-09-30,VanEck Semiconductor ETF,fiscal_year,100.00,VanEck_table_QDI_percent,VANECK_2025-09-30_0000930413-25-003577_c114276_ncsr-ixbrl.htm

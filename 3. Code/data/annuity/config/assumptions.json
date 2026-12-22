@@ -1,0 +1,254 @@
+{
+ "_about": "Every numeric assumption of annuity_synth. Code holds no numbers: change a value here, re-run, and every function and table follows. Each entry: value, unit, why (the reasoning), anchor (public figure it was set against, RECALLED FROM MEMORY unless marked DATA), band (low / base / high where a range is used). ASSUMPTIONS_AND_LOGIC.md explains each section (section id in _section).",
+ "version": "2.0",
+ "mortality": {
+  "_section": "A1",
+  "model": "Gompertz-Makeham hazard mu(x) = A + B*exp(theta*x); B and theta solved per basis and sex so the table reproduces two life-expectancy targets exactly",
+  "makeham_A": {
+   "value": {
+    "male": 0.0007,
+    "female": 0.0004
+   },
+   "unit": "per year",
+   "why": "age-independent (accident) mortality; only affects ages below about 45, which matter little for retirement decisions"
+  },
+  "targets": {
+   "why": "life expectancy at 65 fixes the level, at 85 fixes the old-age slope that drives annuity value and the tail of the planning horizon",
+   "population": {
+    "male": {
+     "e65": 18.09,
+     "e85": 6.0
+    },
+    "female": {
+     "e65": 20.7,
+     "e85": 7.05
+    },
+    "anchor": "VERIFIED 30 Nov 2026: SSA 2019 period life table (Trustees Report 2021/2022 version, ssa.gov/oact/STATS/table4c6_2019_TR2022.html): e65 men 18.09, women 20.70; e85 men 6.00, women 7.05 (2019 = last pre-pandemic year)"
+   },
+   "annuitant": {
+    "male": {
+     "e65": 21.0,
+     "e85": 7.3
+    },
+    "female": {
+     "e65": 23.2,
+     "e85": 8.5
+    },
+    "anchor": "Society of Actuaries 2012 Individual Annuity Mortality basic table projected to about 2026; annuity buyers and wealthier households live about 3 years longer at 65; CROSS-CHECK 30 Nov 2026: SOA Pri-2012 (retirement-plan retirees, a less select group than annuity buyers) gives 2019 e65 of about 19.7 (men) and 22.4 (women), so the annuitant figures (21.0 / 23.2) sit sensibly above it; the exact 2012 IAM figures were not re-read"
+   }
+  },
+  "table_base_year": {
+   "value": "year_of_latest_market_data",
+   "why": "the targets describe current mortality; the base year follows the data so the tables never go stale"
+  },
+  "qx_cap_below_omega": {
+   "value": 0.5,
+   "why": "observed old-age mortality levels off near 50% a year above about 105; Gompertz alone would exceed it"
+  },
+  "omega": {
+   "value": 120,
+   "unit": "age"
+  },
+  "improvement": {
+   "annual_rate_to_age_85": 0.008,
+   "linear_to_zero_at_age": 100,
+   "why": "mortality keeps falling over time; cohort figures (a person aged x today) apply it year by year",
+   "anchor": "SSA Trustees intermediate long-run reduction in age-sex-adjusted death rates (about 0.7-0.8% a year; 2025 TR: ultimate rates unchanged from 2024) and SOA MP scales about 1%; 0.8% sits inside that range (exact 2025 value not re-read, 30 Nov 2026)"
+  },
+  "unisex": {
+   "method": "survivor-weighted mix of the male and female tables, equal numbers at the blend age",
+   "blend_age": 50,
+   "why": "the persona has no sex field; unisex is also the legal basis for employer-plan annuities"
+  },
+  "default_sex_when_unknown": "unisex",
+  "health_multipliers": {
+   "why": "a multiplier on the hazard is how life underwriters express impaired health ('table rating')",
+   "rules": [
+    {
+     "persona_flag": "short_life_expectancy",
+     "multiplier": {
+      "low": 2.0,
+      "base": 2.5,
+      "high": 3.0
+     }
+    },
+    {
+     "persona_flag": "health_driven_early_retirement",
+     "multiplier": {
+      "low": 1.25,
+      "base": 1.5,
+      "high": 1.75
+     }
+    }
+   ],
+   "combine": "highest multiplier of the flags that are true; 1.0 when none is"
+  }
+ },
+ "planning": {
+  "_section": "A2",
+  "mortality_basis": {
+   "value": "annuitant",
+   "why": "advice clients are investors with assets to place; the wealth-longevity gradient puts them nearer annuitant than population mortality. 'population' is available for comparison"
+  },
+  "survival_threshold": {
+   "value": {
+    "short": 0.25,
+    "base": 0.1,
+    "long": 0.05
+   },
+   "unit": "probability someone in the household is still alive",
+   "why": "the plan must still work unless the household is among the luckiest 10% for longevity; 25% and 5% show the sensitivity"
+  },
+  "max_age": {
+   "value": 105,
+   "why": "beyond it the mortality model itself is a convention (qx cap)"
+  },
+  "checkpoint_rule": {
+   "step_years": 5,
+   "first_age_at_least": 75,
+   "why": "report outcomes every 5 years from 75 (the age range where depletion risk becomes material) up to the horizon; the horizon itself is always a checkpoint. A record's own checkpoint_ages win"
+  },
+  "couples": "last survivor of two independent lives; all ages are stated as the PRIMARY person's age",
+  "headline_metric": "lifetime success probability = sum over years t of P(last death in year t) x share of paths whose money lasts to t"
+ },
+ "income_annuity_pricing": {
+  "_section": "A3",
+  "mortality_basis": "annuitant, cohort from the pricing year",
+  "payments": "monthly in arrears",
+  "discount_curve": "Treasury par curve of the pricing date bootstrapped to annual spot rates (forward held flat beyond the longest point) plus a flat insurer spread",
+  "insurer_spread": {
+   "value": {
+    "low": 0.0035,
+    "base": 0.0075,
+    "high": 0.0115
+   },
+   "unit": "per year over Treasury",
+   "why": "insurers back income annuities with investment-grade credit earning about 1.0-1.5% over Treasuries, less defaults and investment cost; competition passes the rest to buyers",
+   "band_meaning": "low spread = low payout"
+  },
+  "premium_load": {
+   "value": {
+    "low": 0.05,
+    "base": 0.035,
+    "high": 0.02
+   },
+   "unit": "share of premium",
+   "why": "premium tax (0-3.5% by state, about 1% average) + commission (1-3%) + issue cost",
+   "band_meaning": "paired with the spread: 'low' band = low payout (high load)"
+  },
+  "real_curve_for_cpi_linked": "TIPS real par curve of the date; the shortest real point is held flat below its maturity",
+  "valuation_of_a_held_income_stream": "present value at the base spread with NO premium load (what the stream is worth to its owner, not what a new contract would cost)",
+  "review_bounds_life_only_65": {
+   "value": {
+    "male": [
+     0.055,
+     0.095
+    ],
+    "female": [
+     0.05,
+     0.09
+    ]
+   },
+   "why": "wide plausibility bounds used only by validate; a result outside them is reported for review, it is not a calibration target"
+  }
+ },
+ "variable_annuity": {
+  "_section": "A4",
+  "net_return_rule": "net = proxy blend total return + proxy blend expense ratio (prices are already net of it) - subaccount fee - M&E - administrative - riders on their bases",
+  "anchor": "DATA: the three real VAs in ASSET_DATA_V2/10_Annuities/facts.csv (Nationwide M&E 0.90%, funds 0.80%, GLWB 1.30%; Pacific Life 1.00%, 0.71%, rider 0.80%; Fidelity PRA 0.25%/0.10%) and the New York Life schedule 7,7,6,5,4,3,2",
+  "default_share_class_when_unknown": "B_share",
+  "default_allocation_when_unknown": {
+   "value": {
+    "low": "balanced_40_60",
+    "base": "balanced_60_40",
+    "high": "equity_80_20"
+   },
+   "why": "VAs with living benefits are mostly restricted to balanced / managed-volatility funds; the band covers the plausible range"
+  }
+ },
+ "glwb": {
+  "_section": "A5",
+  "valuation": "value of the guaranteed income = PV of the guaranteed withdrawals for life (survival from the mortality model, income-annuity discounting at the base spread, no load)",
+  "forfeit_value_rule": "value lost on surrender = max(0, PV of guaranteed withdrawals - account value); stated with the rate band",
+  "rate_band": {
+   "value": 0.0075,
+   "why": "product-to-product spread of withdrawal rates at a given age"
+  }
+ },
+ "index_crediting": {
+  "_section": "A6",
+  "why": "caps, participation rates and spreads are what an insurer's option budget buys; they are SOLVED on each date from the data, never set by hand",
+  "implied_vol": {
+   "window_trading_days": 252,
+   "premium_over_realised": 0.02,
+   "floor": 0.12,
+   "cap": 0.4,
+   "why": "implied volatility usually sits about 2 points above trailing realised; bounds keep crisis windows from producing absurd terms"
+  },
+  "risk_free": "Treasury par yield of the option term, converted to continuous",
+  "insurer_asset_spread": {
+   "value": 0.01,
+   "why": "general-account assets earn about 1% over Treasuries"
+  },
+  "insurer_margin": {
+   "max": 0.02,
+   "share_of_asset_yield": 0.4,
+   "why": "commission, expenses, capital and profit take about 1.5-2.5% a year; the share limit stops the margin exceeding what a low-rate year can support"
+  },
+  "asset_tenor_years": {
+   "fixed_indexed": 7,
+   "index_linked": 5,
+   "why": "insurers invest to the length of the surrender period"
+  },
+  "premium_bonus_cost": "bonus spread evenly over the surrender years as a level cut of the yearly option budget",
+  "max_cap_per_year_of_term": 1.0,
+  "uncapped_rule": "if the budget buys more than an uncapped call, the strategy is stated as uncapped with participation above 100%"
+ },
+ "fixed_and_mva": {
+  "_section": "A7",
+  "new_money_spread": "DATA: median base rate of the fixed MVA products in the catalogue minus the Treasury par yield of the same term on the catalogue's as-of date; interpolated by term",
+  "mva_k": {
+   "value": 0.0025,
+   "why": "the usual 'k' adjustment in index-based MVA formulas"
+  },
+  "mva_positive_limited_to_surrender_charge": true,
+  "nonforfeiture": {
+   "share_of_premium": 0.875,
+   "rate_offset": 0.0125,
+   "rate_floor": 0.0015,
+   "rate_cap": 0.03,
+   "rate_reference_term_years": 5,
+   "anchor": "VERIFIED 30 Nov 2026: NAIC Model 805 (and state copies, e.g. KRS 304.15-365, 215 ILCS 5/229.4a, Minn. 61A.245): 87.5% of premium accumulated at the 5-year CMT reduced by 125 basis points, at most 3%; the floor is 0.15% since the NAIC's 2020 amendment (it was 1%)"
+  },
+  "gmir_default": {
+   "value": 0.01,
+   "why": "the guaranteed minimum most contracts of the last decade state"
+  },
+  "renewal_discount_below_new_money": {
+   "value": {
+    "low": 0.01,
+    "base": 0.005,
+    "high": 0.0025
+   },
+   "reference_term_years": 3,
+   "why": "insurers renew in-force business below their new-money rate; low band = low renewal"
+  }
+ },
+ "exit_defaults": {
+  "_section": "A8",
+  "rule": "used ONLY when the client's own contract record lacks the term; leans against the transition (team rule) with a 0% favours band",
+  "free_withdrawal_when_unknown": {
+   "favours": 0.1,
+   "base": 0.0,
+   "against": 0.0,
+   "why": "same convention as the transition engine (R4): 10% is the standard share, the base assumes none"
+  },
+  "bonus_recapture_vesting": "linear over the surrender period: share recaptured in contract year t = max(0, 1 - (t-1)/N)"
+ },
+ "validation": {
+  "_section": "A9",
+  "test_dates_rule": "the earliest and latest curve dates in the data and the dates of the lowest and highest 10-year yield (found in the data, not chosen)",
+  "random_seed": 20261129,
+  "random_mva_cases": 200
+ }
+}

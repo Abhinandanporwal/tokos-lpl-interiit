@@ -1,0 +1,58 @@
+﻿topic_id,queue_group,domain,engine_function,title,scope,priority
+FED-01,FED-RP,Federal income tax,F1,Ordinary income rate schedules,FED,P1
+FED-02,FED-RP,Federal income tax,F1,"Standard deduction, age/blind additions, dependent standard deduction, personal exemption",FED,P1
+FED-03,FED-RP,Federal income tax,F1,Capital gain / qualified dividend rate bands and special gain rates,FED,P1
+FED-05,FED-RP,Federal income tax,F1,Alternative Minimum Tax parameters,FED,P2
+FED-08,FED-RP,Federal income tax,F1,Qualified business income / REIT dividend deduction (s.199A) parameters,FED,P2
+FED-10,FED-RP,Federal income tax,F1,"Credit amounts and phase-outs that interact with income (CTC, ACTC, ODC, CDCTC, EITC, education, saver's)",FED,P2
+FED-12b,FED-RP,Federal income tax,F1,Indexed loss and business thresholds,FED,P3
+EST-01a,FED-RP,Estate & gift,F5,Estate / gift / GST amounts and trust & estate income-tax brackets,FED,P1
+HLT-03a,FED-RP,Health & LTC tax items,F6,"Long-term-care premium deduction limits, per-diem exclusion, medical expense floor",FED,P2
+RET-01,FED-RET,Retirement accounts,F1,"Contribution limits, catch-ups, income phase-outs and plan limits",FED,P1
+FED-11,FED-SSA,Payroll & Social Security,F1,Payroll / SE tax parameters,FED,P2
+LAW-03,FED-SSA,Social Security benefits,F3,Social Security program parameters,FED,P1
+HLT-01,HLTH,Medicare,F6,Medicare Part B/D premiums and IRMAA tables,FED,P1
+HLT-02,HLTH,Affordable Care Act,F6,ACA premium tax credit and federal poverty guidelines,FED,P1
+HLT-03,HLTH,HSA / medical,F1,"HSA and HDHP limits, medical-deduction rules",FED,P2
+FED-04,FED-04,Federal income tax,F1,NIIT and Additional Medicare Tax rules,FED,P1
+FED-06,FED-06,Federal income tax,F1,Itemized deduction rules and limits,FED,P1
+FED-07,FED-07,Social Security taxation,F1,Taxation of Social Security benefits (s.86),FED,P1
+FED-09,FED-09,Federal income tax,F1,2025+ law changes (Pub. L. 119-21) that affect income-dependent deductions,FED,P1
+FED-12,FED-12,Federal income tax,F1,"Passive activity, rental and at-risk rules",FED,P2
+FED-14,FED-14,Federal income tax,F2,"Withholding, estimated tax and penalties",FED,P2
+FED-15,FED-15,Filing status,F1,"Filing status, dependents and joint-return rules (structured conditions)",FED,P2
+FED-16,FED-16,Interest-rate tables,F3,Applicable federal and s.7520 rates,FED,P3
+CAP-01,CAP-01,Capital gains,F2,Gain/loss mechanics,FED,P1
+CAP-02,CAP-02,Capital gains,F2,"Wash sales, constructive sales, straddles",FED,P1
+CAP-03,CAP-03,Capital gains,F2,Cost basis rules and broker reporting,FED,P1
+CAP-04,CAP-04,Special assets,F4,Special-treatment assets,FED,P1
+CAP-05,CAP-05,Investment income,F4,"Dividend, interest and distribution character",FED,P1
+CAP-06,CAP-06,Asset tax treatment,F4,Asset-class x vehicle tax-treatment matrix,FED,P1
+CAP-07,CAP-07,Fees & costs (tax side),F2,Tax treatment of advisory fees and trading costs,FED,P1
+CAP-08,CAP-08,Tax-advantaged accounts,F4,"529, ABLE, Coverdell, HSA, UTMA, Trump account rules",FED,P2
+RET-02,RET-02,Retirement distributions,F1,Required minimum distributions,FED,P1
+RET-03,RET-03,Retirement distributions,F2,"Early distributions, Roth rules, rollovers, NUA",FED,P1
+RET-04,RET-04,Retirement distributions,F2,Charitable and special retirement provisions,FED,P1
+RET-05,RET-05,Pensions,F1,Defined-benefit and pension-income taxation,FED,P2
+ANN-01,ANN-01,Annuities,F2,Annuity taxation (s.72),FED,P1
+ANN-02,ANN-02,Annuities,F2,s.1035 exchanges,FED,P1
+ANN-03,ANN-03,Life insurance,F2,Life insurance taxation,FED,P2
+EST-01b,EST-01b,Estate & gift,F5,"Estate, gift and GST rules",FED,P1
+LAW-01,LAW-01,Law calendar,F3,Tax-law change calendar 2016-2027+,FED,P1
+LAW-02,LAW-02,Indexing,F3,Inflation-indexing registry,FED,P1
+LAW-04,LAW-04,Test vectors,F0,Official worked examples and calculation worksheets,FED,P1
+LAW-05,LAW-05,Statistics,F0,IRS Statistics of Income calibration tables,FED,P3
+ST-01,ST-CORE,State income tax,F1,Individual income tax rate schedules (all filing statuses),STATE,P1
+ST-02,ST-CORE,State income tax,F1,"Deductions, exemptions and credits that depend on income or age",STATE,P1
+ST-03,ST-INV,State investment income,F1,"Capital gains, dividends and interest",STATE,P1
+ST-04,ST-INV,State investment income,F1,Municipal bond and U.S. obligation interest,STATE,P1
+ST-05,ST-RET,State retirement income,F1,"Pension, IRA/401(k), annuity, Roth conversion and early-distribution treatment",STATE,P1
+ST-06,ST-RET,State retirement income,F1,Social Security benefit taxation by state,STATE,P1
+ST-07,ST-EST,State estate & inheritance,F5,"Estate, inheritance, gift and succession taxes",STATE,P1
+ST-08,ST-PROP,Property & transfer tax,F1,Property tax and real-estate transaction taxes,STATE,P1
+ST-09,ST-RES,Residency,F1,"Residency, domicile, part-year and cross-state rules",STATE,P1
+ST-10,ST-MISC,State special taxes,F1,Surtaxes and special taxes that hit investors,STATE,P1
+ST-11,ST-MISC,State accounts,F4,"State rules for 529, ABLE, HSA and annuity/insurance products",STATE,P2
+ST-12,ST-MISC,State law calendar,F3,Enacted future changes and rate-change history 2016-2026,STATE,P1
+LOC-01,LOC-INC,Local income tax,F1,Local individual income taxes (resident and non-resident),LOCAL,P2
+LOC-02,ACS-PROP,Property tax (national),F1,County effective property-tax rates,NATIONAL,P2

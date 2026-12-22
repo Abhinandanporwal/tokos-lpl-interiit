@@ -1,0 +1,174 @@
+{
+ "year_basis": 2025,
+ "std": {
+  "single": 8750,
+  "mfj": 17500,
+  "hoh": 8500.0
+ },
+ "personal": {
+  "kind": "deduction",
+  "single": 930,
+  "mfj": 1860,
+  "dependent": 930
+ },
+ "age65": {
+  "kind": "deduction",
+  "per_person": 800,
+  "age_deduction": 12000,
+  "reduced_by_agi": {
+   "start": {
+    "single": 50000,
+    "mfj": 75000
+   },
+   "agi_excludes_ss": true
+  }
+ },
+ "ss": {
+  "mode": "exempt"
+ },
+ "retirement": {
+  "pension": "taxable",
+  "ira": "taxable",
+  "tiers": [],
+  "covers": [],
+  "agi_limit": null,
+  "shares_cap_with_ss": false
+ },
+ "cg": {
+  "mode": "ordinary"
+ },
+ "muni": {
+  "in_state_taxable": false,
+  "out_state_taxable": true,
+  "provenance": {
+   "treasury": "T-investment_tax_rules-INV-VA-2026-treasury_interest-taxable_fraction"
+  }
+ },
+ "surtax": [],
+ "local": {
+  "mode": "none",
+  "base": "wages"
+ },
+ "src": {
+  "std": [
+   "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/2025-760-instructions.pdf (2025 and 2026: $8,750 / $17,500; age deduction $12,000 each, reduced $1 per $1 of AFAGI over $50,000 single / $75,000 married)"
+  ],
+  "personal": [
+   "https://www.tax.virginia.gov/exemptions ($930 each; +$800 if 65+)"
+  ],
+  "ss": [
+   "https://www.tax.virginia.gov/subtractions (SS exempt)"
+  ],
+  "std_hoh": [
+   "data L-B0196-V00049 (2024)"
+  ]
+ },
+ "unverified": [],
+ "notes": [
+  "Standard deduction reverts to $3,000 / $6,000 after 2026 under current law."
+ ],
+ "state": "VA",
+ "tax_year": 2026,
+ "income_tax": true,
+ "brackets": {
+  "single": [
+   [
+    0.0,
+    0.02
+   ],
+   [
+    3000.0,
+    0.03
+   ],
+   [
+    5000.0,
+    0.05
+   ],
+   [
+    17000.0,
+    0.0575
+   ]
+  ],
+  "mfj": [
+   [
+    0.0,
+    0.02
+   ],
+   [
+    3000.0,
+    0.03
+   ],
+   [
+    5000.0,
+    0.05
+   ],
+   [
+    17000.0,
+    0.0575
+   ]
+  ],
+  "hoh": [
+   [
+    0.0,
+    0.02
+   ],
+   [
+    3000.0,
+    0.03
+   ],
+   [
+    5000.0,
+    0.05
+   ],
+   [
+    17000.0,
+    0.0575
+   ]
+  ]
+ },
+ "bracket_provenance": {
+  "single": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-VA-2026-ordinary_income-single-01-bracket_rate",
+    "T-brackets-BR-VA-2026-ordinary_income-single-01-bracket_lower",
+    "T-brackets-BR-VA-2026-ordinary_income-single-02-bracket_rate",
+    "T-brackets-BR-VA-2026-ordinary_income-single-02-bracket_lower",
+    "T-brackets-BR-VA-2026-ordinary_income-single-03-bracket_rate",
+    "T-brackets-BR-VA-2026-ordinary_income-single-03-bracket_lower",
+    "T-brackets-BR-VA-2026-ordinary_income-single-04-bracket_rate",
+    "T-brackets-BR-VA-2026-ordinary_income-single-04-bracket_lower"
+   ],
+   "notes": []
+  },
+  "mfj": {
+   "source": "tax_team",
+   "tax_year": 2026,
+   "fact_ids": [
+    "T-brackets-BR-VA-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+    "T-brackets-BR-VA-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+    "T-brackets-BR-VA-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+    "T-brackets-BR-VA-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+    "T-brackets-BR-VA-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+    "T-brackets-BR-VA-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+    "T-brackets-BR-VA-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+    "T-brackets-BR-VA-2026-ordinary_income-married_filing_jointly-04-bracket_lower"
+   ],
+   "notes": []
+  },
+  "hoh": {
+   "source": "no hoh schedule in data: single schedule used (conservative)"
+  }
+ },
+ "treasury_taxable": false,
+ "build_flags": [
+  {
+   "state": "VA",
+   "fs": "hoh",
+   "check": "hoh brackets",
+   "result": "FALLBACK",
+   "detail": "no hoh schedule in data: single schedule used (conservative)"
+  }
+ ]
+}

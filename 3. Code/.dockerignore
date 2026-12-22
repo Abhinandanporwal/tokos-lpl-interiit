@@ -1,0 +1,56 @@
+# The build context is the repository root, because the image needs both
+# `frontend/` and `backend/`. Everything below is either rebuilt inside the image or
+# must never leave the machine.
+
+# The engines and research half of this repository. Since `app/web-and-api`
+# was merged in, the root also holds the dataset, the notebooks and the
+# submission zips -- about 380 MB that the image does not use and that would
+# otherwise be sent to the Docker daemon on every build. The engines the
+# server drives are MOUNTED at run time; they are not these folders and they
+# are not baked in. See the Dockerfile.
+data
+engine
+integrated_engine
+transition_engine
+notebooks
+personas
+research
+results
+final_submission_*
+AI_USAGE.md
+ASSUMPTIONS.md
+anonymity.md
+requirements.txt
+
+# Rebuilt in the image. node_modules especially: it holds Windows-native
+# binaries that would be copied over the Linux ones `npm ci` installs.
+**/node_modules
+**/.next
+**/out
+**/__pycache__
+**/*.pyc
+**/.venv
+**/.venv-*
+
+# Secrets. `.env.local` is gitignored and must stay out of the layer cache
+# too -- an image is a lot easier to hand round than a working tree.
+**/.env
+**/.env.local
+**/.env.*.local
+
+# Runs hold real portfolios. They are a volume, not image content.
+backend/jobs
+backend/**/jobs-e2e
+
+# Local noise.
+.git
+**/.claude
+**/.scratch
+**/*.log
+**/out.bak
+**/tsconfig.tsbuildinfo
+**/.DS_Store
+
+# The engines, the pipeline and the data are mounted at run time, never baked in.
+engines
+pipeline

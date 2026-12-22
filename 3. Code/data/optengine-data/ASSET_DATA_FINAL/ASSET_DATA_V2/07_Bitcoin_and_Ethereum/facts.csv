@@ -1,0 +1,3 @@
+product_id,field,value,unit,as_of_date,quote,source_locator,note,source_file,source_row
+IBIT,Fund Inception,01/05/2024,as published,2026-11-10,Fund Inception | 01/05/2024,"BlackRock product-data workbook, Performance sheet",,07_Bitcoin_and_Ethereum\facts_and_metadata\loop_verified_laptop2\B0026__T-IBIT__IBIT_facts.csv,1
+IBIT,Issuer historical Ex-Dividends indicator,--,as published,2026-11-10,"Nov 09, 2026 | 42.308141 | -- | 1406320000","BlackRock product-data workbook, Historical sheet; Ex-Dividends column",,07_Bitcoin_and_Ethereum\facts_and_metadata\loop_verified_laptop2\B0026__T-IBIT__IBIT_facts.csv,2

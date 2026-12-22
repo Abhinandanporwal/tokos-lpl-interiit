@@ -1,0 +1,5 @@
+Ether, rolling window 1000, 1253 forecast days (2021-11-03 to 2026-10-30)
+log-score gain +0.0055 nats/day (t +1.08, one-sided p 0.141) | level-corrected +0.0080 (t +1.62, p 0.053) | QL gain +2.2% (t +1.58)
+halves (raw): +0.0001 / +0.0109 | fitted gap multiplier theta: median 0.54 (min 0.39, max 0.82); theta = 1 means variance grows with calendar days
+criteria: {'a_p_raw_and_corrected_below_0.05': False, 'b_same_sign_both_halves': True, 'c_gain_at_least_0.005': True, 'd_failed_refits_at_most_5pct': np.True_, 'e_ql_same_sign': True}
+NOT CONFIRMED

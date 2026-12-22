@@ -1,0 +1,52 @@
+product_id,jurisdiction,state_share,territory_share_exempt_everywhere,document
+VWAHX,Alabama,0.0402,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Alaska,0.0004,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Arizona,0.0155,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Arkansas,0.0056,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,California,0.1004,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Colorado,0.0298,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Connecticut,0.0061,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Delaware,0.0017,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,District of Columbia,0.0149,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Florida,0.0565,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Georgia,0.0335,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Hawaii,0.002,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Idaho,0.0016,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Illinois,0.069,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Indiana,0.0062,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Iowa,0.0033,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Kansas,0.0013,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Kentucky,0.0167,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Louisiana,0.0132,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Maine,0.0029,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Maryland,0.0129,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Massachusetts,0.0176,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Michigan,0.0169,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Minnesota,0.008,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Mississippi,0.003,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Missouri,0.0108,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Montana,0.0006,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Nebraska,0.0072,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Nevada,0.003,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,New Hampshire,0.0019,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,New Jersey,0.0279,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,New Mexico,0.002,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,New York,0.1209,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,North Carolina,0.0059,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,North Dakota,0.003,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Ohio,0.0298,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Oklahoma,0.0043,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Oregon,0.0091,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Pennsylvania,0.0609,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Rhode Island,0.0021,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,South Carolina,0.0193,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,South Dakota,0.0012,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Tennessee,0.0121,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Texas,0.0755,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Utah,0.0154,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Vermont,0.0011,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Virginia,0.0178,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Washington,0.0163,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,West Virginia,0.0059,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Wisconsin,0.0378,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf
+VWAHX,Wyoming,0.0002,0.0328,vanguard_tax_exempt_by_state_tax_year_2025.pdf

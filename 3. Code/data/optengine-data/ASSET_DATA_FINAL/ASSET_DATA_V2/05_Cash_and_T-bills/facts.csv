@@ -1,0 +1,3 @@
+product_id,field,value,unit,as_of_date,quote,source_locator,note,source_file,source_row
+SGOV,fund_inception_date,"May 26, 2020",date as published,2026-11-10,"Fund Inception
+May 26, 2020",Product page; Fund Inception,,05_Cash_and_T-bills\facts_and_metadata\loop_verified_laptop2\B0019__T-SGOV__SGOV_inception.csv,1

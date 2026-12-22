@@ -1,0 +1,17 @@
+{
+ "what": "IRS Publication 939 Table VI: ordinary joint life and last survivor annuities, two lives, expected return multiples (annuity starting date after June 30, 1986; one age scale for both lives, no sex)",
+ "source": "IRS Publication 939 (Rev. December 2025), https://www.irs.gov/pub/irs-pdf/p939.pdf, pages 27 to 43 of 85",
+ "pdf_sha256": "83bc40482e7bd7c8ef7b7f34e5e37586402143ef007ec42bc7e5cd79f65df651",
+ "pdf_bytes": 3034288,
+ "fetched": "2026-12-01",
+ "file": "annuity_table_vi_two_lives.csv",
+ "file_sha256": "d01071005a13bb89ac9c6d76690cc50bb4b4a2f037fbe9757e4133d74f8f3720",
+ "layout": "upper triangle only: age_a <= age_b, ages 5 to 115, 6,216 rows; the table is symmetric (the publication prints 505 cells in both orders; all equal)",
+ "checks": [
+  "12,321 cells = 111 x 111 rebuilt from the printed upper triangle; the 505 cells printed in both orders agree exactly",
+  "Publication's own worked example: ages 70 and 67 -> 22.0 (our cell 22.0); with Table V age 70 = 16.0 the spouse's multiple is 6.0, as printed",
+  "every cell is at least the larger of the two one-life Table V multiples (0 violations)",
+  "multiples do not rise as either age rises, with ONE printed exception: ages 63 and 113 print 21.8 after 21.6 at age 112 (a printing quirk of 0.2 at age 113; kept as printed)"
+ ],
+ "limits": "the other worked examples in the publication use no table cell (arithmetic only), so one cell is tested against a printed answer; the rest rely on symmetry, monotonicity and the Table V floor"
+}

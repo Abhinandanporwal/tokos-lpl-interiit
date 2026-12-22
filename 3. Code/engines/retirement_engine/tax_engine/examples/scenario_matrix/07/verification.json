@@ -1,0 +1,32 @@
+{
+  "case": "07",
+  "title": "Capital loss carryovers and unrealized loss holding",
+  "passed": true,
+  "checks": {
+    "validation_matches_expected": true,
+    "unresolved_annual_total_not_zero": true,
+    "annual_fields_not_confused_with_diagnostics": true,
+    "carryovers_preserved": true,
+    "no_fabricated_realizations": true,
+    "internal_loss_limit": true,
+    "rule_gap_not_missing_client_fact": true,
+    "texas_tax_zero": true
+  },
+  "expected": {
+    "validation": "complete",
+    "annual_income_tax_total": null,
+    "scope": "Supported numeric diagnostic or explicitly expected coverage refusal.",
+    "internal_netting_expected": {
+      "net_loss": -10000,
+      "deduction_limit": "3000.0",
+      "deduction": "3000.0",
+      "fact_ids": [
+        "L-B0025-V00026"
+      ]
+    }
+  },
+  "actual_regular_tax": null,
+  "validation": "complete",
+  "finality": "unsupported",
+  "scope": "Expected calculations/refusals only; annual tax coverage remains incomplete."
+}

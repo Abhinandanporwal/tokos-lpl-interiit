@@ -1,0 +1,6 @@
+# 20. Michigan and Alabama's self-employment add-back (22 Nov 2026; D165)
+
+The user, 22 Nov 2026: "fix these" (Michigan not done; Alabama's income base). The state data files are the tax engine 's copies.
+- **Michigan** (before: refused, the old model with a flag): flat 4.25 percent of (AGI - exemptions); no standard deduction; the exemption allowance of 5,800 per filer (two on a joint return) and dependent and 3,400 more per blind filer (tax year 2025 figures; 5,900 for 2026 is in secondary sources only and is not used); age 65 gives nothing. The retirement subtraction follows Worksheet 3.3 of the 2025 booklet (Section D, written for people born 1946 to 1966; from tax year 2026 every birth year gets the maximum) at the tax year 2026 phase-in of 100 percent (Public Act 4 of 2023): military retirement in full; public and private benefits together (private, IRA, annuity, government) up to 65,897 single / 131,794 joint LESS the military amount (`state_retirement_rules_2026.json`). Not modelled: Section B (born before 1946: public benefits in full), Michigan's city income taxes, the Tier 2 / Tier 3 standard deduction alternative, the 2026 indexed maximum (not official).
+- **Alabama**: one half of the self-employment tax is added back to the Alabama income (its adjustment list has no such line).
+Tests: `tests/test_state_m070.py`.

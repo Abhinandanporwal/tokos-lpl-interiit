@@ -1,0 +1,38 @@
+product_id,domain,level_steps,steps (date x our level before/after),our_first_level_over_last_level,kind
+APTV,01 Equities & indices,2,2017-12-05 x1.0167 (Yahoo event ratio 1.193); 2026-04-01 x0.8664,0.8809,spin-off / other corporate action not applied in our closes
+BDX,01 Equities & indices,1,2026-02-10 x1.0180 (Yahoo event ratio 1.272),1.0221,spin-off / other corporate action not applied in our closes
+BIIB,01 Equities & indices,1,2017-02-02 x0.9363,0.9363,spin-off / other corporate action not applied in our closes
+CRH,01 Equities & indices,158,2016-11-25 x0.9783; 2016-12-12 x1.0129; 2016-12-27 x1.0101; 2017-01-11 x1.0289; 2017-01-26 x0.9703; 2017-02-15 x1.0063; 2017-03-02 x1.0327; 2017-03-17 x0.9601,0.9905,spin-off / other corporate action not applied in our closes
+DD,01 Equities & indices,2,2019-06-03 x1.4175 (Yahoo event ratio 0.4725); 2025-11-03 x0.9861 (Yahoo event ratio 2.39),1.3949,spin-off / other corporate action not applied in our closes
+DHR,01 Equities & indices,1,2023-10-02 x0.9958 (Yahoo event ratio 1.128),0.9958,spin-off / other corporate action not applied in our closes
+DTE,01 Equities & indices,1,2021-07-01 x1.0091 (Yahoo event ratio 1.175),1.0091,spin-off / other corporate action not applied in our closes
+ECHO,01 Equities & indices,1,2019-09-10 x1.2340 (Yahoo event ratio 1.234),1.2340,spin-off / other corporate action not applied in our closes
+EXC,01 Equities & indices,1,2022-02-02 x0.9954 (Yahoo event ratio 1.402),0.9954,spin-off / other corporate action not applied in our closes
+FDX,01 Equities & indices,1,2026-06-01 x0.9796 (Yahoo event ratio 1.241),0.9796,spin-off / other corporate action not applied in our closes
+FER,01 Equities & indices,0,,1.0466,slow drift
+FLEX,01 Equities & indices,1,2024-01-02 x0.9653 (Yahoo event ratio 1.327),0.9653,spin-off / other corporate action not applied in our closes
+FTV,01 Equities & indices,2,2020-10-09 x1.0227 (Yahoo event ratio 1.195); 2025-06-30 x0.9647 (Yahoo event ratio 1.327),0.9866,spin-off / other corporate action not applied in our closes
+GE,01 Equities & indices,3,2019-02-26 x1.0366 (Yahoo event ratio 1.04); 2023-01-04 x1.0312 (Yahoo event ratio 1.281); 2024-04-02 x1.0041 (Yahoo event ratio 1.253),1.0734,spin-off / other corporate action not applied in our closes
+HON,01 Equities & indices,4,2018-10-01 x1.0108 (Yahoo event ratio 1.011); 2018-10-29 x1.0255 (Yahoo event ratio 1.032); 2025-10-30 x1.0057 (Yahoo event ratio 1.061); 2026-06-29 x1.9070 (Yahoo event ratio 0.9535),1.9881,spin-off / other corporate action not applied in our closes
+HPE,01 Equities & indices,2,2017-04-03 x1.0138 (Yahoo event ratio 1.335); 2017-09-01 x1.0085 (Yahoo event ratio 1.289),1.0224,spin-off / other corporate action not applied in our closes
+HSIC,01 Equities & indices,1,2019-02-08 x0.9891 (Yahoo event ratio 1.275),0.9891,spin-off / other corporate action not applied in our closes
+HWM,01 Equities & indices,2,2020-02-05 x1.0066; 2020-04-01 x1.3040,1.3126,spin-off / other corporate action not applied in our closes
+IBKR,01 Equities & indices,25,2018-10-08 x0.9546; 2018-10-22 x0.9263; 2018-11-05 x1.1138; 2018-11-19 x0.9724; 2018-12-04 x0.9906; 2018-12-19 x1.0059; 2019-01-04 x0.9810; 2019-01-18 x0.9667,1.0000,spin-off / other corporate action not applied in our closes
+IBM,01 Equities & indices,1,2021-11-04 x1.0124 (Yahoo event ratio 1.046),1.0124,spin-off / other corporate action not applied in our closes
+ILMN,01 Equities & indices,1,2024-06-25 x1.0093 (Yahoo event ratio 1.028),1.0093,spin-off / other corporate action not applied in our closes
+IP,01 Equities & indices,1,2021-10-01 x1.0065 (Yahoo event ratio 1.056),1.0065,spin-off / other corporate action not applied in our closes
+J,01 Equities & indices,2,2024-09-30 x1.0096 (Yahoo event ratio 1.197); 2025-05-16 x1.0066 (Yahoo event ratio 1.01),1.0163,spin-off / other corporate action not applied in our closes
+LEN,01 Equities & indices,2,2017-11-09 x1.0170 (Yahoo event ratio 1.017); 2025-01-21 x0.9926 (Yahoo event ratio 1.033),1.0095,spin-off / other corporate action not applied in our closes
+LH,01 Equities & indices,1,2023-07-03 x0.9943 (Yahoo event ratio 1.164),0.9943,spin-off / other corporate action not applied in our closes
+MMM,01 Equities & indices,1,2024-04-01 x1.0266 (Yahoo event ratio 1.196),1.0266,spin-off / other corporate action not applied in our closes
+MRK,01 Equities & indices,1,2021-06-03 x1.0114 (Yahoo event ratio 1.048),1.0114,spin-off / other corporate action not applied in our closes
+O,08 Real estate (listed REIT / fund),1,2021-11-15 x1.0126 (Yahoo event ratio 1.032),1.0126,spin-off / other corporate action not applied in our closes
+PFE,01 Equities & indices,1,2020-11-17 x1.0303 (Yahoo event ratio 1.054),1.0303,spin-off / other corporate action not applied in our closes
+RTX,01 Equities & indices,1,2020-04-03 x0.9422 (Yahoo event ratio 1.589),0.9422,spin-off / other corporate action not applied in our closes
+SKYD,01 Equities & indices,1,2026-10-14 x0.8198,0.8198,spin-off / other corporate action not applied in our closes
+SPGI,01 Equities & indices,1,2026-07-01 x1.0371 (Yahoo event ratio 1.057),1.0371,spin-off / other corporate action not applied in our closes
+T,01 Equities & indices,1,2022-04-11 x1.0361 (Yahoo event ratio 1.324),1.0361,spin-off / other corporate action not applied in our closes
+TRI,01 Equities & indices,1,2026-05-04 x1.0157,1.0157,spin-off / other corporate action not applied in our closes
+TT,01 Equities & indices,1,2020-03-02 x1.0049 (Yahoo event ratio 1.289),1.0049,spin-off / other corporate action not applied in our closes
+WDC,01 Equities & indices,1,2025-02-24 x1.0131 (Yahoo event ratio 1.323),1.0131,spin-off / other corporate action not applied in our closes
+ZBH,01 Equities & indices,1,2022-03-01 x1.0104 (Yahoo event ratio 1.03),1.0104,spin-off / other corporate action not applied in our closes
