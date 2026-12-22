@@ -1,0 +1,2 @@
+**/01_Equities_and_indices/prices.csv filter=lfs diff=lfs merge=lfs -text
+*.mp4 filter=lfs diff=lfs merge=lfs -text
