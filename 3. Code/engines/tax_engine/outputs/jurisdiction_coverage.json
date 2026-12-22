@@ -1,0 +1,3107 @@
+{
+  "annual_all_state_coverage": false,
+  "jurisdictions": [
+    {
+      "state": "AK",
+      "annual_residence_income_tax": "explicit_no_tax_finding_conditional_on_validated_full_year_residence",
+      "negative_finding_fact_ids": [
+        "L-B0451-V00008"
+      ],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "mfj": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "AL",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 3,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-AL-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-AL-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-AL-2026-ordinary_income-single-03-bracket_lower",
+            "T-brackets-BR-AL-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-AL-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-AL-2026-ordinary_income-single-03-bracket_rate",
+            "T-brackets-BR-AL-2026-ordinary_income-single-01-bracket_upper",
+            "T-brackets-BR-AL-2026-ordinary_income-single-02-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_primary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 3,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-AL-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-AL-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-AL-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+            "T-brackets-BR-AL-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-AL-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-AL-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+            "T-brackets-BR-AL-2026-ordinary_income-married_filing_jointly-01-bracket_upper",
+            "T-brackets-BR-AL-2026-ordinary_income-married_filing_jointly-02-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_primary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": true,
+          "band_count": 3,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-AL-2026-ordinary_income-married_filing_separately-01-bracket_lower",
+            "T-brackets-BR-AL-2026-ordinary_income-married_filing_separately-02-bracket_lower",
+            "T-brackets-BR-AL-2026-ordinary_income-married_filing_separately-03-bracket_lower",
+            "T-brackets-BR-AL-2026-ordinary_income-married_filing_separately-01-bracket_rate",
+            "T-brackets-BR-AL-2026-ordinary_income-married_filing_separately-02-bracket_rate",
+            "T-brackets-BR-AL-2026-ordinary_income-married_filing_separately-03-bracket_rate",
+            "T-brackets-BR-AL-2026-ordinary_income-married_filing_separately-01-bracket_upper",
+            "T-brackets-BR-AL-2026-ordinary_income-married_filing_separately-02-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_primary"
+          ]
+        },
+        "hoh": {
+          "internal_schedule_only": true,
+          "band_count": 3,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-AL-2026-ordinary_income-head_of_household-01-bracket_lower",
+            "T-brackets-BR-AL-2026-ordinary_income-head_of_household-02-bracket_lower",
+            "T-brackets-BR-AL-2026-ordinary_income-head_of_household-03-bracket_lower",
+            "T-brackets-BR-AL-2026-ordinary_income-head_of_household-01-bracket_rate",
+            "T-brackets-BR-AL-2026-ordinary_income-head_of_household-02-bracket_rate",
+            "T-brackets-BR-AL-2026-ordinary_income-head_of_household-03-bracket_rate",
+            "T-brackets-BR-AL-2026-ordinary_income-head_of_household-01-bracket_upper",
+            "T-brackets-BR-AL-2026-ordinary_income-head_of_household-02-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_primary"
+          ]
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "AR",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 2,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-AR-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-AR-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-AR-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-AR-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-AR-2026-ordinary_income-single-01-bracket_upper"
+          ],
+          "verification_labels": [
+            "unverified"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 2,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-AR-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-AR-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-AR-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-AR-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-AR-2026-ordinary_income-married_filing_jointly-01-bracket_upper"
+          ],
+          "verification_labels": [
+            "unverified"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "AZ",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 1,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-AZ-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-AZ-2026-ordinary_income-single-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 1,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-AZ-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-AZ-2026-ordinary_income-married_filing_jointly-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "CA",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 9,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-CA-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-single-03-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-single-04-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-single-05-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-single-06-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-single-07-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-single-08-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-single-09-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-single-03-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-single-04-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-single-05-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-single-06-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-single-07-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-single-08-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-single-09-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-single-01-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-single-02-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-single-03-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-single-04-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-single-05-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-single-06-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-single-07-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-single-08-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_primary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 9,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-04-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-05-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-06-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-07-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-08-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-09-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-05-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-06-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-07-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-08-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-09-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-01-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-02-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-03-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-04-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-05-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-06-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-07-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_jointly-08-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_primary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": true,
+          "band_count": 9,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-01-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-02-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-03-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-04-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-05-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-06-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-07-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-08-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-09-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-01-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-02-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-03-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-04-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-05-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-06-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-07-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-08-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-09-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-01-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-02-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-03-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-04-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-05-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-06-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-07-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-married_filing_separately-08-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_primary"
+          ]
+        },
+        "hoh": {
+          "internal_schedule_only": true,
+          "band_count": 9,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-01-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-02-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-03-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-04-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-05-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-06-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-07-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-08-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-09-bracket_lower",
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-01-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-02-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-03-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-04-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-05-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-06-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-07-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-08-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-09-bracket_rate",
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-01-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-02-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-03-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-04-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-05-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-06-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-07-bracket_upper",
+            "T-brackets-BR-CA-2026-ordinary_income-head_of_household-08-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_primary"
+          ]
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "CO",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 1,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-CO-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-CO-2026-ordinary_income-single-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 1,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-CO-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-CO-2026-ordinary_income-married_filing_jointly-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "CT",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 7,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-CT-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-CT-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-CT-2026-ordinary_income-single-03-bracket_lower",
+            "T-brackets-BR-CT-2026-ordinary_income-single-04-bracket_lower",
+            "T-brackets-BR-CT-2026-ordinary_income-single-05-bracket_lower",
+            "T-brackets-BR-CT-2026-ordinary_income-single-06-bracket_lower",
+            "T-brackets-BR-CT-2026-ordinary_income-single-07-bracket_lower",
+            "T-brackets-BR-CT-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-CT-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-CT-2026-ordinary_income-single-03-bracket_rate",
+            "T-brackets-BR-CT-2026-ordinary_income-single-04-bracket_rate",
+            "T-brackets-BR-CT-2026-ordinary_income-single-05-bracket_rate",
+            "T-brackets-BR-CT-2026-ordinary_income-single-06-bracket_rate",
+            "T-brackets-BR-CT-2026-ordinary_income-single-07-bracket_rate",
+            "T-brackets-BR-CT-2026-ordinary_income-single-01-bracket_upper",
+            "T-brackets-BR-CT-2026-ordinary_income-single-02-bracket_upper",
+            "T-brackets-BR-CT-2026-ordinary_income-single-03-bracket_upper",
+            "T-brackets-BR-CT-2026-ordinary_income-single-04-bracket_upper",
+            "T-brackets-BR-CT-2026-ordinary_income-single-05-bracket_upper",
+            "T-brackets-BR-CT-2026-ordinary_income-single-06-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 7,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+            "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-04-bracket_lower",
+            "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-05-bracket_lower",
+            "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-06-bracket_lower",
+            "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-07-bracket_lower",
+            "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+            "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+            "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-05-bracket_rate",
+            "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-06-bracket_rate",
+            "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-07-bracket_rate",
+            "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-01-bracket_upper",
+            "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-02-bracket_upper",
+            "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-03-bracket_upper",
+            "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-04-bracket_upper",
+            "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-05-bracket_upper",
+            "T-brackets-BR-CT-2026-ordinary_income-married_filing_jointly-06-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "DC",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 7,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-DC-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-DC-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-DC-2026-ordinary_income-single-03-bracket_lower",
+            "T-brackets-BR-DC-2026-ordinary_income-single-04-bracket_lower",
+            "T-brackets-BR-DC-2026-ordinary_income-single-05-bracket_lower",
+            "T-brackets-BR-DC-2026-ordinary_income-single-06-bracket_lower",
+            "T-brackets-BR-DC-2026-ordinary_income-single-07-bracket_lower",
+            "T-brackets-BR-DC-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-DC-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-DC-2026-ordinary_income-single-03-bracket_rate",
+            "T-brackets-BR-DC-2026-ordinary_income-single-04-bracket_rate",
+            "T-brackets-BR-DC-2026-ordinary_income-single-05-bracket_rate",
+            "T-brackets-BR-DC-2026-ordinary_income-single-06-bracket_rate",
+            "T-brackets-BR-DC-2026-ordinary_income-single-07-bracket_rate",
+            "T-brackets-BR-DC-2026-ordinary_income-single-01-bracket_upper",
+            "T-brackets-BR-DC-2026-ordinary_income-single-02-bracket_upper",
+            "T-brackets-BR-DC-2026-ordinary_income-single-03-bracket_upper",
+            "T-brackets-BR-DC-2026-ordinary_income-single-04-bracket_upper",
+            "T-brackets-BR-DC-2026-ordinary_income-single-05-bracket_upper",
+            "T-brackets-BR-DC-2026-ordinary_income-single-06-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 7,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-DC-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-DC-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-DC-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+            "T-brackets-BR-DC-2026-ordinary_income-married_filing_jointly-04-bracket_lower",
+            "T-brackets-BR-DC-2026-ordinary_income-married_filing_jointly-05-bracket_lower",
+            "T-brackets-BR-DC-2026-ordinary_income-married_filing_jointly-06-bracket_lower",
+            "T-brackets-BR-DC-2026-ordinary_income-married_filing_jointly-07-bracket_lower",
+            "T-brackets-BR-DC-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-DC-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-DC-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+            "T-brackets-BR-DC-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+            "T-brackets-BR-DC-2026-ordinary_income-married_filing_jointly-05-bracket_rate",
+            "T-brackets-BR-DC-2026-ordinary_income-married_filing_jointly-06-bracket_rate",
+            "T-brackets-BR-DC-2026-ordinary_income-married_filing_jointly-07-bracket_rate",
+            "T-brackets-BR-DC-2026-ordinary_income-married_filing_jointly-01-bracket_upper",
+            "T-brackets-BR-DC-2026-ordinary_income-married_filing_jointly-02-bracket_upper",
+            "T-brackets-BR-DC-2026-ordinary_income-married_filing_jointly-03-bracket_upper",
+            "T-brackets-BR-DC-2026-ordinary_income-married_filing_jointly-04-bracket_upper",
+            "T-brackets-BR-DC-2026-ordinary_income-married_filing_jointly-05-bracket_upper",
+            "T-brackets-BR-DC-2026-ordinary_income-married_filing_jointly-06-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "DE",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 7,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-DE-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-DE-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-DE-2026-ordinary_income-single-03-bracket_lower",
+            "T-brackets-BR-DE-2026-ordinary_income-single-04-bracket_lower",
+            "T-brackets-BR-DE-2026-ordinary_income-single-05-bracket_lower",
+            "T-brackets-BR-DE-2026-ordinary_income-single-06-bracket_lower",
+            "T-brackets-BR-DE-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-DE-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-DE-2026-ordinary_income-single-03-bracket_rate",
+            "T-brackets-BR-DE-2026-ordinary_income-single-04-bracket_rate",
+            "T-brackets-BR-DE-2026-ordinary_income-single-05-bracket_rate",
+            "T-brackets-BR-DE-2026-ordinary_income-single-06-bracket_rate",
+            "T-brackets-BR-DE-2026-ordinary_income-single-01-bracket_upper",
+            "T-brackets-BR-DE-2026-ordinary_income-single-02-bracket_upper",
+            "T-brackets-BR-DE-2026-ordinary_income-single-03-bracket_upper",
+            "T-brackets-BR-DE-2026-ordinary_income-single-04-bracket_upper",
+            "T-brackets-BR-DE-2026-ordinary_income-single-05-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 7,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+            "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-04-bracket_lower",
+            "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-05-bracket_lower",
+            "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-06-bracket_lower",
+            "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+            "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+            "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-05-bracket_rate",
+            "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-06-bracket_rate",
+            "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-01-bracket_upper",
+            "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-02-bracket_upper",
+            "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-03-bracket_upper",
+            "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-04-bracket_upper",
+            "T-brackets-BR-DE-2026-ordinary_income-married_filing_jointly-05-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "FL",
+      "annual_residence_income_tax": "explicit_no_tax_finding_conditional_on_validated_full_year_residence",
+      "negative_finding_fact_ids": [
+        "T-profiles-STP-FL-2026-individual_income_tax_applicable"
+      ],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "mfj": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "GA",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 1,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-GA-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-GA-2026-ordinary_income-single-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_primary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 1,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-GA-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-GA-2026-ordinary_income-married_filing_jointly-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_primary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "HI",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 12,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-HI-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-HI-2026-ordinary_income-single-10-bracket_lower",
+            "T-brackets-BR-HI-2026-ordinary_income-single-11-bracket_lower",
+            "T-brackets-BR-HI-2026-ordinary_income-single-12-bracket_lower",
+            "T-brackets-BR-HI-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-HI-2026-ordinary_income-single-03-bracket_lower",
+            "T-brackets-BR-HI-2026-ordinary_income-single-04-bracket_lower",
+            "T-brackets-BR-HI-2026-ordinary_income-single-05-bracket_lower",
+            "T-brackets-BR-HI-2026-ordinary_income-single-06-bracket_lower",
+            "T-brackets-BR-HI-2026-ordinary_income-single-07-bracket_lower",
+            "T-brackets-BR-HI-2026-ordinary_income-single-08-bracket_lower",
+            "T-brackets-BR-HI-2026-ordinary_income-single-09-bracket_lower",
+            "T-brackets-BR-HI-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-HI-2026-ordinary_income-single-10-bracket_rate",
+            "T-brackets-BR-HI-2026-ordinary_income-single-11-bracket_rate",
+            "T-brackets-BR-HI-2026-ordinary_income-single-12-bracket_rate",
+            "T-brackets-BR-HI-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-HI-2026-ordinary_income-single-03-bracket_rate",
+            "T-brackets-BR-HI-2026-ordinary_income-single-04-bracket_rate",
+            "T-brackets-BR-HI-2026-ordinary_income-single-05-bracket_rate",
+            "T-brackets-BR-HI-2026-ordinary_income-single-06-bracket_rate",
+            "T-brackets-BR-HI-2026-ordinary_income-single-07-bracket_rate",
+            "T-brackets-BR-HI-2026-ordinary_income-single-08-bracket_rate",
+            "T-brackets-BR-HI-2026-ordinary_income-single-09-bracket_rate",
+            "T-brackets-BR-HI-2026-ordinary_income-single-01-bracket_upper",
+            "T-brackets-BR-HI-2026-ordinary_income-single-10-bracket_upper",
+            "T-brackets-BR-HI-2026-ordinary_income-single-11-bracket_upper",
+            "T-brackets-BR-HI-2026-ordinary_income-single-02-bracket_upper",
+            "T-brackets-BR-HI-2026-ordinary_income-single-03-bracket_upper",
+            "T-brackets-BR-HI-2026-ordinary_income-single-04-bracket_upper",
+            "T-brackets-BR-HI-2026-ordinary_income-single-05-bracket_upper",
+            "T-brackets-BR-HI-2026-ordinary_income-single-06-bracket_upper",
+            "T-brackets-BR-HI-2026-ordinary_income-single-07-bracket_upper",
+            "T-brackets-BR-HI-2026-ordinary_income-single-08-bracket_upper",
+            "T-brackets-BR-HI-2026-ordinary_income-single-09-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 12,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-10-bracket_lower",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-11-bracket_lower",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-12-bracket_lower",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-04-bracket_lower",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-05-bracket_lower",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-06-bracket_lower",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-07-bracket_lower",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-08-bracket_lower",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-09-bracket_lower",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-10-bracket_rate",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-11-bracket_rate",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-12-bracket_rate",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-05-bracket_rate",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-06-bracket_rate",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-07-bracket_rate",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-08-bracket_rate",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-09-bracket_rate",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-01-bracket_upper",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-10-bracket_upper",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-11-bracket_upper",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-02-bracket_upper",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-03-bracket_upper",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-04-bracket_upper",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-05-bracket_upper",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-06-bracket_upper",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-07-bracket_upper",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-08-bracket_upper",
+            "T-brackets-BR-HI-2026-ordinary_income-married_filing_jointly-09-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "IA",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 1,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-IA-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-IA-2026-ordinary_income-single-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 1,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-IA-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-IA-2026-ordinary_income-married_filing_jointly-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "ID",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 2,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-ID-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-ID-2026-ordinary_income-single-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "unverified"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 2,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-ID-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-ID-2026-ordinary_income-married_filing_jointly-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "unverified"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "IL",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 1,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-IL-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-IL-2026-ordinary_income-single-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_primary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 1,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-IL-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-IL-2026-ordinary_income-married_filing_jointly-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_primary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "IN",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 1,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-IN-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-IN-2026-ordinary_income-single-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_primary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 1,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-IN-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-IN-2026-ordinary_income-married_filing_jointly-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_primary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "KS",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 2,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-KS-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-KS-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-KS-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-KS-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-KS-2026-ordinary_income-single-01-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 2,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-KS-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-KS-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-KS-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-KS-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-KS-2026-ordinary_income-married_filing_jointly-01-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "KY",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 1,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-KY-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-KY-2026-ordinary_income-single-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 1,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-KY-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-KY-2026-ordinary_income-married_filing_jointly-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "LA",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 1,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-LA-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-LA-2026-ordinary_income-single-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 1,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-LA-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-LA-2026-ordinary_income-married_filing_jointly-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "MA",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 2,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-MA-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-MA-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-MA-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-MA-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-MA-2026-ordinary_income-single-01-bracket_upper"
+          ],
+          "verification_labels": [
+            "unverified"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 2,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-MA-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-MA-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-MA-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-MA-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-MA-2026-ordinary_income-married_filing_jointly-01-bracket_upper"
+          ],
+          "verification_labels": [
+            "unverified"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "MD",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 10,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-MD-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-MD-2026-ordinary_income-single-10-bracket_lower",
+            "T-brackets-BR-MD-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-MD-2026-ordinary_income-single-03-bracket_lower",
+            "T-brackets-BR-MD-2026-ordinary_income-single-04-bracket_lower",
+            "T-brackets-BR-MD-2026-ordinary_income-single-05-bracket_lower",
+            "T-brackets-BR-MD-2026-ordinary_income-single-06-bracket_lower",
+            "T-brackets-BR-MD-2026-ordinary_income-single-07-bracket_lower",
+            "T-brackets-BR-MD-2026-ordinary_income-single-08-bracket_lower",
+            "T-brackets-BR-MD-2026-ordinary_income-single-09-bracket_lower",
+            "T-brackets-BR-MD-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-MD-2026-ordinary_income-single-10-bracket_rate",
+            "T-brackets-BR-MD-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-MD-2026-ordinary_income-single-03-bracket_rate",
+            "T-brackets-BR-MD-2026-ordinary_income-single-04-bracket_rate",
+            "T-brackets-BR-MD-2026-ordinary_income-single-05-bracket_rate",
+            "T-brackets-BR-MD-2026-ordinary_income-single-06-bracket_rate",
+            "T-brackets-BR-MD-2026-ordinary_income-single-07-bracket_rate",
+            "T-brackets-BR-MD-2026-ordinary_income-single-08-bracket_rate",
+            "T-brackets-BR-MD-2026-ordinary_income-single-09-bracket_rate",
+            "T-brackets-BR-MD-2026-ordinary_income-single-01-bracket_upper",
+            "T-brackets-BR-MD-2026-ordinary_income-single-02-bracket_upper",
+            "T-brackets-BR-MD-2026-ordinary_income-single-03-bracket_upper",
+            "T-brackets-BR-MD-2026-ordinary_income-single-04-bracket_upper",
+            "T-brackets-BR-MD-2026-ordinary_income-single-05-bracket_upper",
+            "T-brackets-BR-MD-2026-ordinary_income-single-06-bracket_upper",
+            "T-brackets-BR-MD-2026-ordinary_income-single-07-bracket_upper",
+            "T-brackets-BR-MD-2026-ordinary_income-single-08-bracket_upper",
+            "T-brackets-BR-MD-2026-ordinary_income-single-09-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 10,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-10-bracket_lower",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-04-bracket_lower",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-05-bracket_lower",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-06-bracket_lower",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-07-bracket_lower",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-08-bracket_lower",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-09-bracket_lower",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-10-bracket_rate",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-05-bracket_rate",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-06-bracket_rate",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-07-bracket_rate",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-08-bracket_rate",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-09-bracket_rate",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-01-bracket_upper",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-02-bracket_upper",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-03-bracket_upper",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-04-bracket_upper",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-05-bracket_upper",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-06-bracket_upper",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-07-bracket_upper",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-08-bracket_upper",
+            "T-brackets-BR-MD-2026-ordinary_income-married_filing_jointly-09-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "ME",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 3,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-ME-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-ME-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-ME-2026-ordinary_income-single-03-bracket_lower",
+            "T-brackets-BR-ME-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-ME-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-ME-2026-ordinary_income-single-03-bracket_rate",
+            "T-brackets-BR-ME-2026-ordinary_income-single-01-bracket_upper",
+            "T-brackets-BR-ME-2026-ordinary_income-single-02-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_primary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 3,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-ME-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-ME-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-ME-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+            "T-brackets-BR-ME-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-ME-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-ME-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+            "T-brackets-BR-ME-2026-ordinary_income-married_filing_jointly-01-bracket_upper",
+            "T-brackets-BR-ME-2026-ordinary_income-married_filing_jointly-02-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_primary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": true,
+          "band_count": 3,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-ME-2026-ordinary_income-married_filing_separately-01-bracket_lower",
+            "T-brackets-BR-ME-2026-ordinary_income-married_filing_separately-02-bracket_lower",
+            "T-brackets-BR-ME-2026-ordinary_income-married_filing_separately-03-bracket_lower",
+            "T-brackets-BR-ME-2026-ordinary_income-married_filing_separately-01-bracket_rate",
+            "T-brackets-BR-ME-2026-ordinary_income-married_filing_separately-02-bracket_rate",
+            "T-brackets-BR-ME-2026-ordinary_income-married_filing_separately-03-bracket_rate",
+            "T-brackets-BR-ME-2026-ordinary_income-married_filing_separately-01-bracket_upper",
+            "T-brackets-BR-ME-2026-ordinary_income-married_filing_separately-02-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_primary"
+          ]
+        },
+        "hoh": {
+          "internal_schedule_only": true,
+          "band_count": 3,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-ME-2026-ordinary_income-head_of_household-01-bracket_lower",
+            "T-brackets-BR-ME-2026-ordinary_income-head_of_household-02-bracket_lower",
+            "T-brackets-BR-ME-2026-ordinary_income-head_of_household-03-bracket_lower",
+            "T-brackets-BR-ME-2026-ordinary_income-head_of_household-01-bracket_rate",
+            "T-brackets-BR-ME-2026-ordinary_income-head_of_household-02-bracket_rate",
+            "T-brackets-BR-ME-2026-ordinary_income-head_of_household-03-bracket_rate",
+            "T-brackets-BR-ME-2026-ordinary_income-head_of_household-01-bracket_upper",
+            "T-brackets-BR-ME-2026-ordinary_income-head_of_household-02-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_primary"
+          ]
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "MI",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 1,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-MI-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-MI-2026-ordinary_income-single-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_primary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 1,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-MI-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-MI-2026-ordinary_income-married_filing_jointly-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_primary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "MN",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 4,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-MN-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-MN-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-MN-2026-ordinary_income-single-03-bracket_lower",
+            "T-brackets-BR-MN-2026-ordinary_income-single-04-bracket_lower",
+            "T-brackets-BR-MN-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-MN-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-MN-2026-ordinary_income-single-03-bracket_rate",
+            "T-brackets-BR-MN-2026-ordinary_income-single-04-bracket_rate",
+            "T-brackets-BR-MN-2026-ordinary_income-single-01-bracket_upper",
+            "T-brackets-BR-MN-2026-ordinary_income-single-02-bracket_upper",
+            "T-brackets-BR-MN-2026-ordinary_income-single-03-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 4,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-MN-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-MN-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-MN-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+            "T-brackets-BR-MN-2026-ordinary_income-married_filing_jointly-04-bracket_lower",
+            "T-brackets-BR-MN-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-MN-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-MN-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+            "T-brackets-BR-MN-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+            "T-brackets-BR-MN-2026-ordinary_income-married_filing_jointly-01-bracket_upper",
+            "T-brackets-BR-MN-2026-ordinary_income-married_filing_jointly-02-bracket_upper",
+            "T-brackets-BR-MN-2026-ordinary_income-married_filing_jointly-03-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "MO",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 8,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-MO-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-MO-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-MO-2026-ordinary_income-single-03-bracket_lower",
+            "T-brackets-BR-MO-2026-ordinary_income-single-04-bracket_lower",
+            "T-brackets-BR-MO-2026-ordinary_income-single-05-bracket_lower",
+            "T-brackets-BR-MO-2026-ordinary_income-single-06-bracket_lower",
+            "T-brackets-BR-MO-2026-ordinary_income-single-07-bracket_lower",
+            "T-brackets-BR-MO-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-MO-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-MO-2026-ordinary_income-single-03-bracket_rate",
+            "T-brackets-BR-MO-2026-ordinary_income-single-04-bracket_rate",
+            "T-brackets-BR-MO-2026-ordinary_income-single-05-bracket_rate",
+            "T-brackets-BR-MO-2026-ordinary_income-single-06-bracket_rate",
+            "T-brackets-BR-MO-2026-ordinary_income-single-07-bracket_rate",
+            "T-brackets-BR-MO-2026-ordinary_income-single-01-bracket_upper",
+            "T-brackets-BR-MO-2026-ordinary_income-single-02-bracket_upper",
+            "T-brackets-BR-MO-2026-ordinary_income-single-03-bracket_upper",
+            "T-brackets-BR-MO-2026-ordinary_income-single-04-bracket_upper",
+            "T-brackets-BR-MO-2026-ordinary_income-single-05-bracket_upper",
+            "T-brackets-BR-MO-2026-ordinary_income-single-06-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 8,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+            "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-04-bracket_lower",
+            "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-05-bracket_lower",
+            "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-06-bracket_lower",
+            "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-07-bracket_lower",
+            "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+            "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+            "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-05-bracket_rate",
+            "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-06-bracket_rate",
+            "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-07-bracket_rate",
+            "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-01-bracket_upper",
+            "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-02-bracket_upper",
+            "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-03-bracket_upper",
+            "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-04-bracket_upper",
+            "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-05-bracket_upper",
+            "T-brackets-BR-MO-2026-ordinary_income-married_filing_jointly-06-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "MS",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 2,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-MS-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-MS-2026-ordinary_income-single-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 2,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-MS-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-MS-2026-ordinary_income-married_filing_jointly-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "MT",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 2,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-MT-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-MT-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-MT-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-MT-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-MT-2026-ordinary_income-single-01-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 2,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-MT-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-MT-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-MT-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-MT-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-MT-2026-ordinary_income-married_filing_jointly-01-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "NC",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 1,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-NC-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-NC-2026-ordinary_income-single-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 1,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-NC-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-NC-2026-ordinary_income-married_filing_jointly-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "ND",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 3,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-ND-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-ND-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-ND-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-ND-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-ND-2026-ordinary_income-single-01-bracket_upper"
+          ],
+          "verification_labels": [
+            "unverified"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 3,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-ND-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-ND-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-ND-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-ND-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-ND-2026-ordinary_income-married_filing_jointly-01-bracket_upper"
+          ],
+          "verification_labels": [
+            "unverified"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "NE",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 3,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-NE-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-NE-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-NE-2026-ordinary_income-single-03-bracket_lower",
+            "T-brackets-BR-NE-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-NE-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-NE-2026-ordinary_income-single-03-bracket_rate",
+            "T-brackets-BR-NE-2026-ordinary_income-single-01-bracket_upper",
+            "T-brackets-BR-NE-2026-ordinary_income-single-02-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 3,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-NE-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-NE-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-NE-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+            "T-brackets-BR-NE-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-NE-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-NE-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+            "T-brackets-BR-NE-2026-ordinary_income-married_filing_jointly-01-bracket_upper",
+            "T-brackets-BR-NE-2026-ordinary_income-married_filing_jointly-02-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "NH",
+      "annual_residence_income_tax": "explicit_no_tax_finding_conditional_on_validated_full_year_residence",
+      "negative_finding_fact_ids": [
+        "T-profiles-STP-NH-2026-individual_income_tax_applicable",
+        "L-B0075-V00006"
+      ],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "mfj": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "NJ",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 7,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-NJ-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-NJ-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-NJ-2026-ordinary_income-single-03-bracket_lower",
+            "T-brackets-BR-NJ-2026-ordinary_income-single-04-bracket_lower",
+            "T-brackets-BR-NJ-2026-ordinary_income-single-05-bracket_lower",
+            "T-brackets-BR-NJ-2026-ordinary_income-single-06-bracket_lower",
+            "T-brackets-BR-NJ-2026-ordinary_income-single-07-bracket_lower",
+            "T-brackets-BR-NJ-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-NJ-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-NJ-2026-ordinary_income-single-03-bracket_rate",
+            "T-brackets-BR-NJ-2026-ordinary_income-single-04-bracket_rate",
+            "T-brackets-BR-NJ-2026-ordinary_income-single-05-bracket_rate",
+            "T-brackets-BR-NJ-2026-ordinary_income-single-06-bracket_rate",
+            "T-brackets-BR-NJ-2026-ordinary_income-single-07-bracket_rate",
+            "T-brackets-BR-NJ-2026-ordinary_income-single-01-bracket_upper",
+            "T-brackets-BR-NJ-2026-ordinary_income-single-02-bracket_upper",
+            "T-brackets-BR-NJ-2026-ordinary_income-single-03-bracket_upper",
+            "T-brackets-BR-NJ-2026-ordinary_income-single-04-bracket_upper",
+            "T-brackets-BR-NJ-2026-ordinary_income-single-05-bracket_upper",
+            "T-brackets-BR-NJ-2026-ordinary_income-single-06-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 8,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+            "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-04-bracket_lower",
+            "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-05-bracket_lower",
+            "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-06-bracket_lower",
+            "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-07-bracket_lower",
+            "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-08-bracket_lower",
+            "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+            "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+            "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-05-bracket_rate",
+            "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-06-bracket_rate",
+            "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-07-bracket_rate",
+            "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-08-bracket_rate",
+            "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-01-bracket_upper",
+            "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-02-bracket_upper",
+            "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-03-bracket_upper",
+            "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-04-bracket_upper",
+            "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-05-bracket_upper",
+            "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-06-bracket_upper",
+            "T-brackets-BR-NJ-2026-ordinary_income-married_filing_jointly-07-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "NM",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 6,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-NM-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-NM-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-NM-2026-ordinary_income-single-03-bracket_lower",
+            "T-brackets-BR-NM-2026-ordinary_income-single-04-bracket_lower",
+            "T-brackets-BR-NM-2026-ordinary_income-single-05-bracket_lower",
+            "T-brackets-BR-NM-2026-ordinary_income-single-06-bracket_lower",
+            "T-brackets-BR-NM-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-NM-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-NM-2026-ordinary_income-single-03-bracket_rate",
+            "T-brackets-BR-NM-2026-ordinary_income-single-04-bracket_rate",
+            "T-brackets-BR-NM-2026-ordinary_income-single-05-bracket_rate",
+            "T-brackets-BR-NM-2026-ordinary_income-single-06-bracket_rate",
+            "T-brackets-BR-NM-2026-ordinary_income-single-01-bracket_upper",
+            "T-brackets-BR-NM-2026-ordinary_income-single-02-bracket_upper",
+            "T-brackets-BR-NM-2026-ordinary_income-single-03-bracket_upper",
+            "T-brackets-BR-NM-2026-ordinary_income-single-04-bracket_upper",
+            "T-brackets-BR-NM-2026-ordinary_income-single-05-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 6,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+            "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-04-bracket_lower",
+            "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-05-bracket_lower",
+            "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-06-bracket_lower",
+            "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+            "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+            "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-05-bracket_rate",
+            "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-06-bracket_rate",
+            "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-01-bracket_upper",
+            "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-02-bracket_upper",
+            "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-03-bracket_upper",
+            "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-04-bracket_upper",
+            "T-brackets-BR-NM-2026-ordinary_income-married_filing_jointly-05-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "NV",
+      "annual_residence_income_tax": "explicit_no_tax_finding_conditional_on_validated_full_year_residence",
+      "negative_finding_fact_ids": [
+        "L-B0078-V00003"
+      ],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "mfj": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "NY",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 9,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-NY-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-NY-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-NY-2026-ordinary_income-single-03-bracket_lower",
+            "T-brackets-BR-NY-2026-ordinary_income-single-04-bracket_lower",
+            "T-brackets-BR-NY-2026-ordinary_income-single-05-bracket_lower",
+            "T-brackets-BR-NY-2026-ordinary_income-single-06-bracket_lower",
+            "T-brackets-BR-NY-2026-ordinary_income-single-07-bracket_lower",
+            "T-brackets-BR-NY-2026-ordinary_income-single-08-bracket_lower",
+            "T-brackets-BR-NY-2026-ordinary_income-single-09-bracket_lower",
+            "T-brackets-BR-NY-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-NY-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-NY-2026-ordinary_income-single-03-bracket_rate",
+            "T-brackets-BR-NY-2026-ordinary_income-single-04-bracket_rate",
+            "T-brackets-BR-NY-2026-ordinary_income-single-05-bracket_rate",
+            "T-brackets-BR-NY-2026-ordinary_income-single-06-bracket_rate",
+            "T-brackets-BR-NY-2026-ordinary_income-single-07-bracket_rate",
+            "T-brackets-BR-NY-2026-ordinary_income-single-08-bracket_rate",
+            "T-brackets-BR-NY-2026-ordinary_income-single-09-bracket_rate",
+            "T-brackets-BR-NY-2026-ordinary_income-single-01-bracket_upper",
+            "T-brackets-BR-NY-2026-ordinary_income-single-02-bracket_upper",
+            "T-brackets-BR-NY-2026-ordinary_income-single-03-bracket_upper",
+            "T-brackets-BR-NY-2026-ordinary_income-single-04-bracket_upper",
+            "T-brackets-BR-NY-2026-ordinary_income-single-05-bracket_upper",
+            "T-brackets-BR-NY-2026-ordinary_income-single-06-bracket_upper",
+            "T-brackets-BR-NY-2026-ordinary_income-single-07-bracket_upper",
+            "T-brackets-BR-NY-2026-ordinary_income-single-08-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 9,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-04-bracket_lower",
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-05-bracket_lower",
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-06-bracket_lower",
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-07-bracket_lower",
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-08-bracket_lower",
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-09-bracket_lower",
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-05-bracket_rate",
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-06-bracket_rate",
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-07-bracket_rate",
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-08-bracket_rate",
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-09-bracket_rate",
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-01-bracket_upper",
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-02-bracket_upper",
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-03-bracket_upper",
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-04-bracket_upper",
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-05-bracket_upper",
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-06-bracket_upper",
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-07-bracket_upper",
+            "T-brackets-BR-NY-2026-ordinary_income-married_filing_jointly-08-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "OH",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 2,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-OH-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-OH-2026-ordinary_income-single-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 2,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-OH-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-OH-2026-ordinary_income-married_filing_jointly-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "OK",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 4,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-OK-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-OK-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-OK-2026-ordinary_income-single-03-bracket_lower",
+            "T-brackets-BR-OK-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-OK-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-OK-2026-ordinary_income-single-03-bracket_rate",
+            "T-brackets-BR-OK-2026-ordinary_income-single-01-bracket_upper",
+            "T-brackets-BR-OK-2026-ordinary_income-single-02-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 4,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-OK-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-OK-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-OK-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+            "T-brackets-BR-OK-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-OK-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-OK-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+            "T-brackets-BR-OK-2026-ordinary_income-married_filing_jointly-01-bracket_upper",
+            "T-brackets-BR-OK-2026-ordinary_income-married_filing_jointly-02-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "OR",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 4,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-OR-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-OR-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-OR-2026-ordinary_income-single-03-bracket_lower",
+            "T-brackets-BR-OR-2026-ordinary_income-single-04-bracket_lower",
+            "T-brackets-BR-OR-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-OR-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-OR-2026-ordinary_income-single-03-bracket_rate",
+            "T-brackets-BR-OR-2026-ordinary_income-single-04-bracket_rate",
+            "T-brackets-BR-OR-2026-ordinary_income-single-01-bracket_upper",
+            "T-brackets-BR-OR-2026-ordinary_income-single-02-bracket_upper",
+            "T-brackets-BR-OR-2026-ordinary_income-single-03-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 4,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-OR-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-OR-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-OR-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+            "T-brackets-BR-OR-2026-ordinary_income-married_filing_jointly-04-bracket_lower",
+            "T-brackets-BR-OR-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-OR-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-OR-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+            "T-brackets-BR-OR-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+            "T-brackets-BR-OR-2026-ordinary_income-married_filing_jointly-01-bracket_upper",
+            "T-brackets-BR-OR-2026-ordinary_income-married_filing_jointly-02-bracket_upper",
+            "T-brackets-BR-OR-2026-ordinary_income-married_filing_jointly-03-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "PA",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 1,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-PA-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-PA-2026-ordinary_income-single-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 1,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-PA-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-PA-2026-ordinary_income-married_filing_jointly-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "RI",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 3,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-RI-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-RI-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-RI-2026-ordinary_income-single-03-bracket_lower",
+            "T-brackets-BR-RI-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-RI-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-RI-2026-ordinary_income-single-03-bracket_rate",
+            "T-brackets-BR-RI-2026-ordinary_income-single-01-bracket_upper",
+            "T-brackets-BR-RI-2026-ordinary_income-single-02-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 3,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-RI-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-RI-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-RI-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+            "T-brackets-BR-RI-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-RI-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-RI-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+            "T-brackets-BR-RI-2026-ordinary_income-married_filing_jointly-01-bracket_upper",
+            "T-brackets-BR-RI-2026-ordinary_income-married_filing_jointly-02-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "SC",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 2,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-SC-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-SC-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-SC-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-SC-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-SC-2026-ordinary_income-single-01-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_primary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 2,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-SC-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-SC-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-SC-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-SC-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-SC-2026-ordinary_income-married_filing_jointly-01-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_primary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "SD",
+      "annual_residence_income_tax": "explicit_no_tax_finding_conditional_on_validated_full_year_residence",
+      "negative_finding_fact_ids": [
+        "L-B0085-V00003"
+      ],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "mfj": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "TN",
+      "annual_residence_income_tax": "explicit_no_tax_finding_conditional_on_validated_full_year_residence",
+      "negative_finding_fact_ids": [
+        "L-B0086-V00003",
+        "L-B0086-V00004"
+      ],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "mfj": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "TX",
+      "annual_residence_income_tax": "explicit_no_tax_finding_conditional_on_validated_full_year_residence",
+      "negative_finding_fact_ids": [
+        "L-B0087-V00003"
+      ],
+      "annual_local_income_tax": "explicit_no_tax_finding_conditional_on_full_year_and_no_other_source",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "mfj": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "UT",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 1,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-UT-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-UT-2026-ordinary_income-single-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 1,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-UT-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-UT-2026-ordinary_income-married_filing_jointly-01-bracket_rate"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "VA",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 4,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-VA-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-VA-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-VA-2026-ordinary_income-single-03-bracket_lower",
+            "T-brackets-BR-VA-2026-ordinary_income-single-04-bracket_lower",
+            "T-brackets-BR-VA-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-VA-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-VA-2026-ordinary_income-single-03-bracket_rate",
+            "T-brackets-BR-VA-2026-ordinary_income-single-04-bracket_rate",
+            "T-brackets-BR-VA-2026-ordinary_income-single-01-bracket_upper",
+            "T-brackets-BR-VA-2026-ordinary_income-single-02-bracket_upper",
+            "T-brackets-BR-VA-2026-ordinary_income-single-03-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 4,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-VA-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-VA-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-VA-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+            "T-brackets-BR-VA-2026-ordinary_income-married_filing_jointly-04-bracket_lower",
+            "T-brackets-BR-VA-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-VA-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-VA-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+            "T-brackets-BR-VA-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+            "T-brackets-BR-VA-2026-ordinary_income-married_filing_jointly-01-bracket_upper",
+            "T-brackets-BR-VA-2026-ordinary_income-married_filing_jointly-02-bracket_upper",
+            "T-brackets-BR-VA-2026-ordinary_income-married_filing_jointly-03-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "VT",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 4,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-VT-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-VT-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-VT-2026-ordinary_income-single-03-bracket_lower",
+            "T-brackets-BR-VT-2026-ordinary_income-single-04-bracket_lower",
+            "T-brackets-BR-VT-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-VT-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-VT-2026-ordinary_income-single-03-bracket_rate",
+            "T-brackets-BR-VT-2026-ordinary_income-single-04-bracket_rate",
+            "T-brackets-BR-VT-2026-ordinary_income-single-01-bracket_upper",
+            "T-brackets-BR-VT-2026-ordinary_income-single-02-bracket_upper",
+            "T-brackets-BR-VT-2026-ordinary_income-single-03-bracket_upper"
+          ],
+          "verification_labels": [
+            "unverified"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 4,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-VT-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-VT-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-VT-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+            "T-brackets-BR-VT-2026-ordinary_income-married_filing_jointly-04-bracket_lower",
+            "T-brackets-BR-VT-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-VT-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-VT-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+            "T-brackets-BR-VT-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+            "T-brackets-BR-VT-2026-ordinary_income-married_filing_jointly-01-bracket_upper",
+            "T-brackets-BR-VT-2026-ordinary_income-married_filing_jointly-02-bracket_upper",
+            "T-brackets-BR-VT-2026-ordinary_income-married_filing_jointly-03-bracket_upper"
+          ],
+          "verification_labels": [
+            "unverified"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "WA",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "mfj": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "WI",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 4,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-WI-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-WI-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-WI-2026-ordinary_income-single-03-bracket_lower",
+            "T-brackets-BR-WI-2026-ordinary_income-single-04-bracket_lower",
+            "T-brackets-BR-WI-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-WI-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-WI-2026-ordinary_income-single-03-bracket_rate",
+            "T-brackets-BR-WI-2026-ordinary_income-single-04-bracket_rate",
+            "T-brackets-BR-WI-2026-ordinary_income-single-01-bracket_upper",
+            "T-brackets-BR-WI-2026-ordinary_income-single-02-bracket_upper",
+            "T-brackets-BR-WI-2026-ordinary_income-single-03-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 4,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-WI-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-WI-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-WI-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+            "T-brackets-BR-WI-2026-ordinary_income-married_filing_jointly-04-bracket_lower",
+            "T-brackets-BR-WI-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-WI-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-WI-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+            "T-brackets-BR-WI-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+            "T-brackets-BR-WI-2026-ordinary_income-married_filing_jointly-01-bracket_upper",
+            "T-brackets-BR-WI-2026-ordinary_income-married_filing_jointly-02-bracket_upper",
+            "T-brackets-BR-WI-2026-ordinary_income-married_filing_jointly-03-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "WV",
+      "annual_residence_income_tax": "unsupported_positive_or_special_tax",
+      "negative_finding_fact_ids": [],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": true,
+          "band_count": 5,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-WV-2026-ordinary_income-single-01-bracket_lower",
+            "T-brackets-BR-WV-2026-ordinary_income-single-02-bracket_lower",
+            "T-brackets-BR-WV-2026-ordinary_income-single-03-bracket_lower",
+            "T-brackets-BR-WV-2026-ordinary_income-single-04-bracket_lower",
+            "T-brackets-BR-WV-2026-ordinary_income-single-05-bracket_lower",
+            "T-brackets-BR-WV-2026-ordinary_income-single-01-bracket_rate",
+            "T-brackets-BR-WV-2026-ordinary_income-single-02-bracket_rate",
+            "T-brackets-BR-WV-2026-ordinary_income-single-03-bracket_rate",
+            "T-brackets-BR-WV-2026-ordinary_income-single-04-bracket_rate",
+            "T-brackets-BR-WV-2026-ordinary_income-single-05-bracket_rate",
+            "T-brackets-BR-WV-2026-ordinary_income-single-01-bracket_upper",
+            "T-brackets-BR-WV-2026-ordinary_income-single-02-bracket_upper",
+            "T-brackets-BR-WV-2026-ordinary_income-single-03-bracket_upper",
+            "T-brackets-BR-WV-2026-ordinary_income-single-04-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfj": {
+          "internal_schedule_only": true,
+          "band_count": 5,
+          "source_years": [
+            "2026"
+          ],
+          "fact_ids": [
+            "T-brackets-BR-WV-2026-ordinary_income-married_filing_jointly-01-bracket_lower",
+            "T-brackets-BR-WV-2026-ordinary_income-married_filing_jointly-02-bracket_lower",
+            "T-brackets-BR-WV-2026-ordinary_income-married_filing_jointly-03-bracket_lower",
+            "T-brackets-BR-WV-2026-ordinary_income-married_filing_jointly-04-bracket_lower",
+            "T-brackets-BR-WV-2026-ordinary_income-married_filing_jointly-05-bracket_lower",
+            "T-brackets-BR-WV-2026-ordinary_income-married_filing_jointly-01-bracket_rate",
+            "T-brackets-BR-WV-2026-ordinary_income-married_filing_jointly-02-bracket_rate",
+            "T-brackets-BR-WV-2026-ordinary_income-married_filing_jointly-03-bracket_rate",
+            "T-brackets-BR-WV-2026-ordinary_income-married_filing_jointly-04-bracket_rate",
+            "T-brackets-BR-WV-2026-ordinary_income-married_filing_jointly-05-bracket_rate",
+            "T-brackets-BR-WV-2026-ordinary_income-married_filing_jointly-01-bracket_upper",
+            "T-brackets-BR-WV-2026-ordinary_income-married_filing_jointly-02-bracket_upper",
+            "T-brackets-BR-WV-2026-ordinary_income-married_filing_jointly-03-bracket_upper",
+            "T-brackets-BR-WV-2026-ordinary_income-married_filing_jointly-04-bracket_upper"
+          ],
+          "verification_labels": [
+            "verified_secondary"
+          ]
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    },
+    {
+      "state": "WY",
+      "annual_residence_income_tax": "explicit_no_tax_finding_conditional_on_validated_full_year_residence",
+      "negative_finding_fact_ids": [
+        "T-profiles-STP-WY-2026-individual_income_tax_applicable"
+      ],
+      "annual_local_income_tax": "unsupported",
+      "source_residency_allocations": "unsupported",
+      "ordinary_schedule_building_blocks": {
+        "single": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "mfj": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "mfs": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "hoh": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        },
+        "qss": {
+          "internal_schedule_only": false,
+          "gap": "No homogeneous ordinary-income schedule for this state/status"
+        }
+      }
+    }
+  ]
+}

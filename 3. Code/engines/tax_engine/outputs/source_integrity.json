@@ -1,0 +1,8 @@
+{
+  "unchanged": true,
+  "files_checked": 1626,
+  "baseline": "source_material_manifest_current.json",
+  "changed_or_missing": [],
+  "new_source_files": [],
+  "note": "Current baseline records the canonical latest source layout; no historical manifest is used for this check. All files hashed for integrity only; archived code was not used as implementation."
+}

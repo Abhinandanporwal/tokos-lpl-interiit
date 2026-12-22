@@ -1,0 +1,32 @@
+\contentsline {section}{\numberline {1}Purpose, scope and method}{3}{section.1}%
+\contentsline {paragraph}{Status definitions.}{3}{section*.2}%
+\contentsline {section}{\numberline {2}Coverage summary}{3}{section.2}%
+\contentsline {section}{\numberline {3}Priority recommendations}{4}{section.3}%
+\contentsline {section}{\numberline {4}Income taxation and annual liability}{5}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Filing status, ordinary brackets and income recognition}{5}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Self-employment and employment taxes}{5}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}Social Security benefits}{5}{subsection.4.3}%
+\contentsline {subsection}{\numberline {4.4}Alternative minimum tax and other taxes}{5}{subsection.4.4}%
+\contentsline {section}{\numberline {5}Capital gains, losses and investment income}{5}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Realizations, basis and holding period}{5}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Loss netting, annual deduction and carryovers}{6}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Wash sales}{6}{subsection.5.3}%
+\contentsline {subsection}{\numberline {5.4}Qualified dividends and preferential gains}{6}{subsection.5.4}%
+\contentsline {subsection}{\numberline {5.5}Interest, distributions and NIIT}{6}{subsection.5.5}%
+\contentsline {section}{\numberline {6}Deductions and credits}{7}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Standard deduction and filing circumstances}{7}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Itemized deductions and charitable contributions}{7}{subsection.6.2}%
+\contentsline {subsection}{\numberline {6.3}Senior, tips, overtime and vehicle-loan deductions}{7}{subsection.6.3}%
+\contentsline {subsection}{\numberline {6.4}Credits and qualified business income}{7}{subsection.6.4}%
+\contentsline {section}{\numberline {7}Retirement accounts and annuities}{7}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Traditional IRA contributions, distributions and conversions}{7}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}Roth, required minimum distributions and penalties}{8}{subsection.7.2}%
+\contentsline {subsection}{\numberline {7.3}Annuities and tax-free exchanges}{8}{subsection.7.3}%
+\contentsline {section}{\numberline {8}State and local taxes}{8}{section.8}%
+\contentsline {subsection}{\numberline {8.1}Residence-state income tax and special taxes}{8}{subsection.8.1}%
+\contentsline {subsection}{\numberline {8.2}Part-year, nonresident and local allocations}{8}{subsection.8.2}%
+\contentsline {section}{\numberline {9}Health-related calculations}{9}{section.9}%
+\contentsline {subsection}{\numberline {9.1}Medicare IRMAA}{9}{subsection.9.1}%
+\contentsline {subsection}{\numberline {9.2}Affordable Care Act premium tax credit}{9}{subsection.9.2}%
+\contentsline {section}{\numberline {10}Scope decisions and unresolved questions}{9}{section.10}%
+\contentsline {section}{\numberline {11}Verification strategy}{9}{section.11}%

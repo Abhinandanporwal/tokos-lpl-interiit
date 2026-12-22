@@ -1,0 +1,57 @@
+[
+  {
+    "case": "01",
+    "cli_matches_api": true,
+    "current_contract": "CI_PI/ci/schema/ci.schema.json"
+  },
+  {
+    "case": "02",
+    "cli_matches_api": true,
+    "current_contract": "CI_PI/ci/schema/ci.schema.json"
+  },
+  {
+    "case": "03",
+    "cli_matches_api": true,
+    "current_contract": "CI_PI/ci/schema/ci.schema.json"
+  },
+  {
+    "case": "04",
+    "cli_matches_api": true,
+    "current_contract": "CI_PI/ci/schema/ci.schema.json"
+  },
+  {
+    "case": "05",
+    "cli_matches_api": true,
+    "current_contract": "CI_PI/ci/schema/ci.schema.json"
+  },
+  {
+    "case": "06",
+    "cli_matches_api": true,
+    "current_contract": "CI_PI/ci/schema/ci.schema.json"
+  },
+  {
+    "case": "07",
+    "cli_matches_api": true,
+    "current_contract": "CI_PI/ci/schema/ci.schema.json"
+  },
+  {
+    "case": "08",
+    "cli_matches_api": true,
+    "current_contract": "CI_PI/ci/schema/ci.schema.json"
+  },
+  {
+    "case": "09",
+    "cli_matches_api": true,
+    "current_contract": "CI_PI/ci/schema/ci.schema.json"
+  },
+  {
+    "case": "10",
+    "cli_matches_api": true,
+    "current_contract": "CI_PI/ci/schema/ci.schema.json"
+  },
+  {
+    "case": "11",
+    "cli_matches_api": true,
+    "current_contract": "CI_PI/ci/schema/ci.schema.json"
+  }
+]

@@ -1,0 +1,187 @@
+{
+  "scenario": "Explicitly synthetic random test, seed 20261112",
+  "input_validation": "complete",
+  "missing_client_inputs": 0,
+  "expected": {
+    "synthetic": true,
+    "seed": 20261112,
+    "salary": 133000,
+    "portfolio_value": 450000,
+    "standard_deduction": "16100.0",
+    "taxable_represented_income": "116900.0",
+    "regular_rate_schedule_tax": "20654.000",
+    "state_income_tax": 0,
+    "local_income_tax": 0,
+    "annual_income_tax_total": null,
+    "finality_status": "unsupported",
+    "policy_fact_ids": [
+      "T-parameters-24-standard_deduction",
+      "T-parameters-388-standard_deduction_single",
+      "L-B0403-V00001",
+      "T-parameters-4..1.0-ordinary_brackets.rate",
+      "T-parameters-4..2.0-ordinary_brackets.rate",
+      "T-parameters-4..3.0-ordinary_brackets.rate",
+      "T-parameters-4..4.0-ordinary_brackets.rate",
+      "T-parameters-4..5.0-ordinary_brackets.rate",
+      "T-parameters-4..6.0-ordinary_brackets.rate",
+      "T-parameters-4..7.0-ordinary_brackets.rate",
+      "T-parameters-4..1.1-ordinary_brackets.up_to_taxable_income",
+      "T-parameters-4..2.1-ordinary_brackets.up_to_taxable_income",
+      "T-parameters-4..3.1-ordinary_brackets.up_to_taxable_income",
+      "T-parameters-4..4.1-ordinary_brackets.up_to_taxable_income",
+      "T-parameters-4..5.1-ordinary_brackets.up_to_taxable_income",
+      "T-parameters-4..6.1-ordinary_brackets.up_to_taxable_income"
+    ]
+  },
+  "actual": {
+    "represented_income_gross": "133000",
+    "federal": {
+      "federal_total": null,
+      "regular_income_tax": null,
+      "agi": null,
+      "taxable_income": null,
+      "niit": null,
+      "amt": null,
+      "credits": null,
+      "qbi_deduction": null,
+      "payroll_self_employment_tax": null,
+      "effective_rate": null,
+      "marginal_rate": null,
+      "magi": {
+        "niit": null,
+        "aca": null,
+        "senior_deduction": null,
+        "irmaa_current_year": null
+      },
+      "ordinary_rate_schedule": [
+        {
+          "upper_usd": "12400.0",
+          "rate_fraction": "0.1"
+        },
+        {
+          "upper_usd": "50400.0",
+          "rate_fraction": "0.12"
+        },
+        {
+          "upper_usd": "105700.0",
+          "rate_fraction": "0.22"
+        },
+        {
+          "upper_usd": "201775.0",
+          "rate_fraction": "0.24"
+        },
+        {
+          "upper_usd": "256225.0",
+          "rate_fraction": "0.32"
+        },
+        {
+          "upper_usd": "640600.0",
+          "rate_fraction": "0.35"
+        },
+        {
+          "upper_usd": null,
+          "rate_fraction": "0.37"
+        }
+      ],
+      "base_standard_deduction_parameter": "16100.0",
+      "standard_deduction_on_represented_income": "16100.0",
+      "taxable_represented_income": "116900.0",
+      "ordinary_taxable_represented_income": "116900.0",
+      "preferential_taxable_represented_income": "0",
+      "ordinary_rate_schedule_tax_on_represented_income": "20654.000",
+      "regular_rate_schedule_tax_on_represented_income": "20654.000",
+      "preferential_stacking": null,
+      "represented_scope": "Conditional arithmetic for represented streams only; excludes unresolved annual events, AMT, credits, NIIT and other taxes.",
+      "ordinary_schedule_right_derivative": "0.24",
+      "ordinary_schedule_right_derivative_definition": "Derivative of the ordinary marginal rate schedule alone per additional dollar of ordinary taxable represented income. Excludes preferential-stack displacement, changing deductions, credits and all other taxes; not an all-in marginal rate."
+    },
+    "state": {
+      "jurisdiction": "TX",
+      "annual_income_tax": "0",
+      "other_jurisdictions": [],
+      "scope": "Residence-state individual income tax only; source-state components remain separate."
+    },
+    "local": {
+      "annual_income_tax": "0",
+      "residence_locality": null,
+      "school_district": null
+    }
+  },
+  "verification": {
+    "checks": {
+      "validation_complete": true,
+      "schema_valid": true,
+      "no_missing_client_inputs": true,
+      "represented_gross_matches": true,
+      "deduction_matches": true,
+      "taxable_matches": true,
+      "regular_schedule_matches": true,
+      "state_zero": true,
+      "local_zero": true,
+      "no_unrealized_gain_as_income": true,
+      "annual_total_honestly_unavailable": true
+    },
+    "all_passed": true,
+    "scope": "One valid synthetic scenario; numerical subcomponents checked, not certification of complete annual tax coverage."
+  },
+  "annual_finality": "unsupported",
+  "annual_income_tax_total": null,
+  "remaining_unsupported": [
+    {
+      "code": "missing_transaction_contract",
+      "message": "CI has one cost_basis and acquisition_date per holding but no transaction type, trade date, proceeds, quantity, lot_id, selected lot or adjusted-basis ledger. A holding is not a sale or a tax lot."
+    },
+    {
+      "code": "missing_transaction_contract",
+      "message": "CI has no lot_id, units, account_id or lot-selection instruction; FIFO, specific identification and average-basis elections cannot be represented."
+    },
+    {
+      "code": "missing_transaction_contract",
+      "message": "CI has no purchase/sale event stream, replacement quantities, substantially-identical identification, account_id, owner or spouse-account links. A 61-day cross-account replacement window cannot be established."
+    },
+    {
+      "code": "missing_transaction_contract",
+      "message": "ira_details contains after_tax_basis and prior_year_end_balance, but CI has no account_id, account owner, distribution/conversion amount/date, year-end aggregate IRA balance or rollover/event classification. Persona rmd_taken_this_year is not the taxable character of all annual distributions."
+    },
+    {
+      "code": "missing_transaction_contract",
+      "message": "CI has no conversion/distribution events or amounts, Roth contribution basis, conversion-year ledgers, first Roth funding year, account owner or distribution ordering facts."
+    },
+    {
+      "code": "missing_transaction_contract",
+      "message": "annuity_details gives payout-rate, income flag, 1035-eligibility flag and surrender schedule, but no actual payment/withdrawal/exchange amount/date, contract_id, investment-in-contract history, annuity starting date, expected return, exchange counterparty or partial-exchange facts."
+    },
+    {
+      "code": "missing_transaction_contract",
+      "message": "Persona life_events provides only type/year/amount; it does not define sale proceeds versus gain, selling expenses, business basis or detailed closing date. It cannot be treated as a caller-supplied realization."
+    },
+    {
+      "code": "missing_transaction_contract",
+      "message": "CI_PI contains only current_investment_schema.md; no PI or transaction/realization schema is supplied."
+    },
+    {
+      "code": "annual_events_not_represented",
+      "message": "CI is a holdings snapshot, with no current-year event/realization contract or completeness attestation. Full annual gross income and AGI cannot be certified."
+    },
+    {
+      "code": "annual_realizations_incomplete",
+      "message": "Annual event contract is absent; full annual federal income/AGI/tax cannot be certified."
+    },
+    {
+      "code": "amt_input_contract_gap",
+      "message": "No AMT preference/adjustment detail, private-activity-bond interest, ISO exercise facts, or AMT credit carryforward fields; AMT not assumed zero."
+    },
+    {
+      "code": "credits_unsupported",
+      "message": "Credit eligibility/recapture and credit amounts are not fully represented or implemented; credits not assumed zero."
+    },
+    {
+      "code": "niit_magi_and_allocation_gap",
+      "message": "Generic estimated MAGI is not a verified NIIT MAGI; allocable NII deductions are not separately represented. NIIT not guessed."
+    },
+    {
+      "code": "qbi_payroll_unsupported",
+      "message": "QBI/net business profit and payroll/SE taxable wage bases are not fully represented; no tax is inferred from gross income."
+    }
+  ]
+}

@@ -1,0 +1,2990 @@
+{
+  "policy_snapshot": {
+    "target_year": 2026,
+    "snapshot_id": "2026-33f8db362926ae08660fa15c86f2647417f27c4101fab2daad1d7b7c2bd24843",
+    "source_root": "<user folder>\\Desktop\\repository\\annual_tax_engine\\TAX_DATA_STANDARD",
+    "files_sha256": {
+      "00_TAX_DATA_GUIDE.md": "9ee1ff26ddfaaf5ec4c4481eefcead4969dea59be44f04757c17f90ed9ce6e38",
+      "coverage/coverage_federal_topic.csv": "c14cb4c5a94d74d71d64714f278d0c4a9440832569871dbbbd833473a5315c94",
+      "coverage/coverage_state_topic.csv": "1407e695993a3d0a4f907e9fa2feb498cafea4451acf8f7203d2bf1589b00bd4",
+      "coverage/gaps_state_topic_no_2026.csv": "73b13e6f4f7323be565549ae92fac3e667988657feab80ad052097846387d926",
+      "docs/TAX_DATA_DECISIONS_AND_LIMITATIONS.md": "c9e5256479206afee00d34cc551b2bcb1b407257b971f916f625b2bfe77e2fc6",
+      "evidence/evidence_loop.csv": "bde58446e24fbf8e3cf74a9b2a2059609234166d40090a96dee98bd5532a3d98",
+      "evidence/evidence_taxteam_sources.csv": "823d01e0df491c34a5286c99beeb77f1a9cb6c1b47cd26008fd4b54cfde3a696",
+      "reference/filing_status_vocabulary.csv": "bbee846d756c4341df28d92fc83c44ddcb58eeb3a686dd32b05060dad99e55c9",
+      "reference/param_catalog.csv": "1b58b5e5bd7028138311ea8baaf9da2e1a598ea1318d7381d2a8f39b2552a9f0",
+      "reference/topics.csv": "d222ffda583a0c09acebee9fbfe7ae6dc62f6f5ec1dda86572c6282ffc350949",
+      "reference/unit_vocabulary.csv": "77ab35e797dcf0486ee6d4744096339e9293763bef8b25a8ec532d2158f289bf",
+      "schemas/evidence_loop.schema.json": "60609e0a2ba30f454d533f7f46636e21b2a0785ef9488cf825177bf4083c5dfb",
+      "schemas/facts.schema.json": "3d1cb67d8170298fe55217762934ca2dfeddfdca0a75946cf679b775b9e51df4",
+      "tables/federal_facts.csv": "691773afb407dffad7ec5c31b37052ec75bf30ecc853a64e0b93676137908199",
+      "tables/law_index.csv": "67d77a5efafe1654971d165cfc4d85af2e433144f42ddc428e7d3213ac882bcc",
+      "tables/law_text_verbatim.csv": "1b9f18021f0f9ee41384adfd9b3e7387849ae276474b1f3fda2a5c6c01873e40",
+      "tables/local_facts.csv": "bd2165e1da9006f1ed05348d11c8912d6a012d0da92b64865ca9c1f1b610ef56",
+      "tables/local_property_census_acs.csv": "4786ecdbd10df725558c20200623f79c8219cd726600e1017351dc4229cf29de",
+      "tables/rmd_tables.csv": "c7fa596f031dba8764aa783a10269bfb1f19367c71506117a40e66157596825a",
+      "tables/rules_text.csv": "0b0052ad8fe6e7fca00ec5f44a5533cbc81aa96087ee9ba52a8d77cd83ae5298",
+      "tables/state_facts.csv": "065d0819d97bce4c2917411e4f9fb0c2ff591f5ec3079c15c59de6a152009066",
+      "verification/VERIFICATION_REPORT.md": "21d6a536578ff8cce6f01ee0bbd2558b74d52e8785e8cd91e9b7a3ead2c29af4"
+    },
+    "selection_convention": "2026 law is selected independently of the event year. Earlier-source facts retain their evidence and source years; explicit prior-year bundle fallbacks are provisional.",
+    "evidence_status": "Supplied verification preserved; no source URL accessed; build verification does not certify executable coverage."
+  },
+  "facts": 34550,
+  "by_source": {
+    "loop": 30923,
+    "tax_team": 3627
+  },
+  "by_year": {
+    "2016": 293,
+    "2017": 208,
+    "2018": 839,
+    "2019": 176,
+    "2020": 434,
+    "2021": 2290,
+    "2022": 565,
+    "2023": 582,
+    "2024": 8936,
+    "2025": 11506,
+    "2026": 5835,
+    "undated": 2886
+  },
+  "fallback_rows": 25829,
+  "unit_anomalies": [
+    "T-parameters-36-senior_deduction_sunset_after",
+    "T-parameters-462-form706_due_months_all",
+    "L-B0208-V00049",
+    "L-B0221-V00106",
+    "L-B0221-V00108",
+    "L-B0221-V00107",
+    "L-B0221-V00109",
+    "L-B0221-V00110",
+    "L-B0223-V00035",
+    "L-B0223-V00033",
+    "L-B0223-V00034",
+    "L-B0223-V00036",
+    "L-B0223-V00003",
+    "L-B0231-V00027",
+    "L-B0247-V00016",
+    "L-B0247-V00017",
+    "L-B0247-V00014",
+    "L-B0247-V00015",
+    "L-B0308-V00027",
+    "L-B0245-V00031",
+    "L-B0245-V00032",
+    "L-B0245-V00033"
+  ],
+  "loop_missing_evidence": [],
+  "exact_key_duplicate_groups": 94,
+  "exact_key_conflicts": [
+    {
+      "key": [
+        "FED",
+        "EST-01a",
+        "estate_rate",
+        "not_applicable",
+        "Table A unified rate schedule, decedents dying in 2020; rate on excess over the column A amount",
+        "2020"
+      ],
+      "fact_ids": [
+        "L-B0124-V00272",
+        "L-B0124-V00275",
+        "L-B0124-V00278",
+        "L-B0124-V00281",
+        "L-B0124-V00284",
+        "L-B0124-V00287",
+        "L-B0124-V00290",
+        "L-B0124-V00293",
+        "L-B0124-V00296",
+        "L-B0124-V00299",
+        "L-B0124-V00302",
+        "L-B0124-V00304"
+      ],
+      "values": [
+        [
+          "fraction",
+          "0.18"
+        ],
+        [
+          "fraction",
+          "0.2"
+        ],
+        [
+          "fraction",
+          "0.22"
+        ],
+        [
+          "fraction",
+          "0.24"
+        ],
+        [
+          "fraction",
+          "0.26"
+        ],
+        [
+          "fraction",
+          "0.28"
+        ],
+        [
+          "fraction",
+          "0.3"
+        ],
+        [
+          "fraction",
+          "0.32"
+        ],
+        [
+          "fraction",
+          "0.34"
+        ],
+        [
+          "fraction",
+          "0.37"
+        ],
+        [
+          "fraction",
+          "0.39"
+        ],
+        [
+          "fraction",
+          "0.4"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "FED",
+        "FED-10",
+        "child_dependent_care_qualifying_expense_ceiling_childcare_ex",
+        "other",
+        "",
+        "2026"
+      ],
+      "fact_ids": [
+        "T-parameters-208-child_dependent_care_qualifying_expense_ceiling_childcare_ex",
+        "T-parameters-209-child_dependent_care_qualifying_expense_ceiling_childcare_ex"
+      ],
+      "values": [
+        [
+          "usd",
+          "3000.0"
+        ],
+        [
+          "usd",
+          "6000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "FED",
+        "FED-10",
+        "saver_credit_agi_lower_bound",
+        "all",
+        "lower bound of this table row (line 8 over this amount); applies to all three columns",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0425-V00011",
+        "L-B0425-V00016",
+        "L-B0425-V00021",
+        "L-B0425-V00026",
+        "L-B0425-V00031",
+        "L-B0425-V00036",
+        "L-B0425-V00041",
+        "L-B0425-V00046",
+        "L-B0425-V00051"
+      ],
+      "values": [
+        [
+          "usd",
+          "23750.0"
+        ],
+        [
+          "usd",
+          "25500.0"
+        ],
+        [
+          "usd",
+          "35625.0"
+        ],
+        [
+          "usd",
+          "38250.0"
+        ],
+        [
+          "usd",
+          "39500.0"
+        ],
+        [
+          "usd",
+          "47500.0"
+        ],
+        [
+          "usd",
+          "51000.0"
+        ],
+        [
+          "usd",
+          "59250.0"
+        ],
+        [
+          "usd",
+          "79000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "FED",
+        "FED-10",
+        "saver_credit_agi_upper_bound",
+        "all",
+        "upper bound of this table row (line 8 not over this amount); applies to all three columns",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0425-V00007",
+        "L-B0425-V00012",
+        "L-B0425-V00017",
+        "L-B0425-V00022",
+        "L-B0425-V00027",
+        "L-B0425-V00032",
+        "L-B0425-V00037",
+        "L-B0425-V00042",
+        "L-B0425-V00047"
+      ],
+      "values": [
+        [
+          "usd",
+          "23750.0"
+        ],
+        [
+          "usd",
+          "25500.0"
+        ],
+        [
+          "usd",
+          "35625.0"
+        ],
+        [
+          "usd",
+          "38250.0"
+        ],
+        [
+          "usd",
+          "39500.0"
+        ],
+        [
+          "usd",
+          "47500.0"
+        ],
+        [
+          "usd",
+          "51000.0"
+        ],
+        [
+          "usd",
+          "59250.0"
+        ],
+        [
+          "usd",
+          "79000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "FED",
+        "RET-01",
+        "trad_ira_deduction_phaseout_hi",
+        "other",
+        "",
+        "2026"
+      ],
+      "fact_ids": [
+        "T-parameters-83-trad_ira_deduction_phaseout_hi",
+        "T-parameters-85-trad_ira_deduction_phaseout_hi",
+        "T-parameters-87-trad_ira_deduction_phaseout_hi"
+      ],
+      "values": [
+        [
+          "usd",
+          "149000.0"
+        ],
+        [
+          "usd",
+          "252000.0"
+        ],
+        [
+          "usd",
+          "91000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "FED",
+        "RET-01",
+        "trad_ira_deduction_phaseout_lo",
+        "other",
+        "",
+        "2026"
+      ],
+      "fact_ids": [
+        "T-parameters-82-trad_ira_deduction_phaseout_lo",
+        "T-parameters-84-trad_ira_deduction_phaseout_lo",
+        "T-parameters-86-trad_ira_deduction_phaseout_lo"
+      ],
+      "values": [
+        [
+          "usd",
+          "129000.0"
+        ],
+        [
+          "usd",
+          "242000.0"
+        ],
+        [
+          "usd",
+          "81000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "FED",
+        "RET-04",
+        "rmd_applicable_age",
+        "not_applicable",
+        "",
+        "undated"
+      ],
+      "fact_ids": [
+        "L-B0447-V00013",
+        "L-B0447-V00014"
+      ],
+      "values": [
+        [
+          "age",
+          "73.0"
+        ],
+        [
+          "age",
+          "75.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "DC",
+        "ST-07",
+        "bracket_base_tax",
+        "not_applicable",
+        "tentative tax table (Column A-D) for death year 2026; tax = Column C + Column D rate on the excess over Column A; Column C",
+        "2026"
+      ],
+      "fact_ids": [
+        "L-B0043-V00088",
+        "L-B0043-V00092",
+        "L-B0043-V00096",
+        "L-B0043-V00100",
+        "L-B0043-V00104",
+        "L-B0043-V00108",
+        "L-B0043-V00111"
+      ],
+      "values": [
+        [
+          "usd",
+          "0.0"
+        ],
+        [
+          "usd",
+          "121299.0"
+        ],
+        [
+          "usd",
+          "1299.0"
+        ],
+        [
+          "usd",
+          "249299.0"
+        ],
+        [
+          "usd",
+          "385299.0"
+        ],
+        [
+          "usd",
+          "529299.0"
+        ],
+        [
+          "usd",
+          "681299.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "DC",
+        "ST-07",
+        "bracket_lower",
+        "not_applicable",
+        "tentative tax table (Column A-D) for death year 2026; tax = Column C + Column D rate on the excess over Column A",
+        "2026"
+      ],
+      "fact_ids": [
+        "L-B0043-V00085",
+        "L-B0043-V00089",
+        "L-B0043-V00093",
+        "L-B0043-V00097",
+        "L-B0043-V00101",
+        "L-B0043-V00105"
+      ],
+      "values": [
+        [
+          "usd",
+          "4988400.0"
+        ],
+        [
+          "usd",
+          "5000000.0"
+        ],
+        [
+          "usd",
+          "6000000.0"
+        ],
+        [
+          "usd",
+          "7000000.0"
+        ],
+        [
+          "usd",
+          "8000000.0"
+        ],
+        [
+          "usd",
+          "9000000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "DC",
+        "ST-07",
+        "bracket_rate",
+        "not_applicable",
+        "tentative tax table (Column A-D) for death year 2026; tax = Column C + Column D rate on the excess over Column A",
+        "2026"
+      ],
+      "fact_ids": [
+        "L-B0043-V00087",
+        "L-B0043-V00091",
+        "L-B0043-V00095",
+        "L-B0043-V00099",
+        "L-B0043-V00103",
+        "L-B0043-V00107",
+        "L-B0043-V00110"
+      ],
+      "values": [
+        [
+          "fraction",
+          "0.112"
+        ],
+        [
+          "fraction",
+          "0.12"
+        ],
+        [
+          "fraction",
+          "0.128"
+        ],
+        [
+          "fraction",
+          "0.136"
+        ],
+        [
+          "fraction",
+          "0.144"
+        ],
+        [
+          "fraction",
+          "0.152"
+        ],
+        [
+          "fraction",
+          "0.16"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "DC",
+        "ST-07",
+        "bracket_upper",
+        "not_applicable",
+        "tentative tax table (Column A-D) for death year 2026; tax = Column C + Column D rate on the excess over Column A",
+        "2026"
+      ],
+      "fact_ids": [
+        "L-B0043-V00086",
+        "L-B0043-V00090",
+        "L-B0043-V00094",
+        "L-B0043-V00098",
+        "L-B0043-V00102",
+        "L-B0043-V00106"
+      ],
+      "values": [
+        [
+          "usd",
+          "10000000.0"
+        ],
+        [
+          "usd",
+          "5000000.0"
+        ],
+        [
+          "usd",
+          "6000000.0"
+        ],
+        [
+          "usd",
+          "7000000.0"
+        ],
+        [
+          "usd",
+          "8000000.0"
+        ],
+        [
+          "usd",
+          "9000000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "DE",
+        "ST-08",
+        "senior_school_tax_credit_cap",
+        "not_applicable",
+        "homeowners age 65 or over",
+        "undated"
+      ],
+      "fact_ids": [
+        "L-B0222-V00016",
+        "L-B0222-V00017"
+      ],
+      "values": [
+        [
+          "usd",
+          "400.0"
+        ],
+        [
+          "usd",
+          "500.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "IA",
+        "ST-07",
+        "bracket_base_tax",
+        "estate",
+        "class B; decedents dying on or after January 1, 2023 but before January 1, 2024 (form note: rates already reduced by the applicable rate reduction); tax = base tax + rate x excess over lower bound (column 'Of Excess Over')",
+        "2023"
+      ],
+      "fact_ids": [
+        "L-B0655-V00151",
+        "L-B0655-V00155",
+        "L-B0655-V00159",
+        "L-B0655-V00163",
+        "L-B0655-V00167"
+      ],
+      "values": [
+        [
+          "usd",
+          "0.0"
+        ],
+        [
+          "usd",
+          "1950.0"
+        ],
+        [
+          "usd",
+          "250.0"
+        ],
+        [
+          "usd",
+          "2750.0"
+        ],
+        [
+          "usd",
+          "550.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "IA",
+        "ST-07",
+        "bracket_base_tax",
+        "estate",
+        "class C; decedents dying on or after January 1, 2023 but before January 1, 2024 (form note: rates already reduced by the applicable rate reduction); tax = base tax + rate x excess over lower bound (column 'Of Excess Over')",
+        "2023"
+      ],
+      "fact_ids": [
+        "L-B0655-V00174",
+        "L-B0655-V00178"
+      ],
+      "values": [
+        [
+          "usd",
+          "0.0"
+        ],
+        [
+          "usd",
+          "2000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "IA",
+        "ST-07",
+        "bracket_lower",
+        "estate",
+        "class B; decedents dying on or after January 1, 2023 but before January 1, 2024 (form note: rates already reduced by the applicable rate reduction); tax = base tax + rate x excess over lower bound (column 'Of Excess Over')",
+        "2023"
+      ],
+      "fact_ids": [
+        "L-B0655-V00148",
+        "L-B0655-V00152",
+        "L-B0655-V00156",
+        "L-B0655-V00160",
+        "L-B0655-V00164"
+      ],
+      "values": [
+        [
+          "usd",
+          "0.0"
+        ],
+        [
+          "usd",
+          "100000.0"
+        ],
+        [
+          "usd",
+          "12500.0"
+        ],
+        [
+          "usd",
+          "25000.0"
+        ],
+        [
+          "usd",
+          "75000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "IA",
+        "ST-07",
+        "bracket_lower",
+        "estate",
+        "class C; decedents dying on or after January 1, 2023 but before January 1, 2024 (form note: rates already reduced by the applicable rate reduction); tax = base tax + rate x excess over lower bound (column 'Of Excess Over')",
+        "2023"
+      ],
+      "fact_ids": [
+        "L-B0655-V00171",
+        "L-B0655-V00175"
+      ],
+      "values": [
+        [
+          "usd",
+          "0.0"
+        ],
+        [
+          "usd",
+          "50000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "IA",
+        "ST-07",
+        "bracket_rate",
+        "estate",
+        "class B; decedents dying on or after January 1, 2023 but before January 1, 2024 (form note: rates already reduced by the applicable rate reduction); tax = base tax + rate x excess over lower bound (column 'Of Excess Over')",
+        "2023"
+      ],
+      "fact_ids": [
+        "L-B0655-V00150",
+        "L-B0655-V00154",
+        "L-B0655-V00158",
+        "L-B0655-V00162",
+        "L-B0655-V00166"
+      ],
+      "values": [
+        [
+          "fraction",
+          "0.02"
+        ],
+        [
+          "fraction",
+          "0.024"
+        ],
+        [
+          "fraction",
+          "0.028"
+        ],
+        [
+          "fraction",
+          "0.032"
+        ],
+        [
+          "fraction",
+          "0.036"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "IA",
+        "ST-07",
+        "bracket_rate",
+        "estate",
+        "class C; decedents dying on or after January 1, 2023 but before January 1, 2024 (form note: rates already reduced by the applicable rate reduction); tax = base tax + rate x excess over lower bound (column 'Of Excess Over')",
+        "2023"
+      ],
+      "fact_ids": [
+        "L-B0655-V00173",
+        "L-B0655-V00177"
+      ],
+      "values": [
+        [
+          "fraction",
+          "0.04"
+        ],
+        [
+          "fraction",
+          "0.048"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "IA",
+        "ST-07",
+        "bracket_upper",
+        "estate",
+        "class B; decedents dying on or after January 1, 2023 but before January 1, 2024 (form note: rates already reduced by the applicable rate reduction); tax = base tax + rate x excess over lower bound (column 'Of Excess Over')",
+        "2023"
+      ],
+      "fact_ids": [
+        "L-B0655-V00149",
+        "L-B0655-V00153",
+        "L-B0655-V00157",
+        "L-B0655-V00161",
+        "L-B0655-V00165"
+      ],
+      "values": [
+        [
+          "usd",
+          "100000.0"
+        ],
+        [
+          "usd",
+          "12500.0"
+        ],
+        [
+          "usd",
+          "150000.0"
+        ],
+        [
+          "usd",
+          "25000.0"
+        ],
+        [
+          "usd",
+          "75000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "IA",
+        "ST-07",
+        "bracket_upper",
+        "estate",
+        "class C; decedents dying on or after January 1, 2023 but before January 1, 2024 (form note: rates already reduced by the applicable rate reduction); tax = base tax + rate x excess over lower bound (column 'Of Excess Over')",
+        "2023"
+      ],
+      "fact_ids": [
+        "L-B0655-V00172",
+        "L-B0655-V00176"
+      ],
+      "values": [
+        [
+          "usd",
+          "100000.0"
+        ],
+        [
+          "usd",
+          "50000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "MA",
+        "ST-02",
+        "additional_exemption_age65",
+        "all",
+        "per person age 65 or over before January 1, 2026 (Form 1 line 2c)",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0055-V00010",
+        "L-B0055-V00011"
+      ],
+      "values": [
+        [
+          "usd",
+          "1700.0"
+        ],
+        [
+          "usd",
+          "700.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NE",
+        "ST-08",
+        "relief_percentage",
+        "all",
+        "household income relief scale row; the percentage applies to all four columns",
+        "2026"
+      ],
+      "fact_ids": [
+        "L-B0242-V00233",
+        "L-B0242-V00242",
+        "L-B0242-V00251",
+        "L-B0242-V00260",
+        "L-B0242-V00269",
+        "L-B0242-V00278",
+        "L-B0242-V00287",
+        "L-B0242-V00296",
+        "L-B0242-V00305",
+        "L-B0242-V00314",
+        "L-B0242-V00323"
+      ],
+      "values": [
+        [
+          "fraction",
+          "0.0"
+        ],
+        [
+          "fraction",
+          "0.1"
+        ],
+        [
+          "fraction",
+          "0.2"
+        ],
+        [
+          "fraction",
+          "0.3"
+        ],
+        [
+          "fraction",
+          "0.4"
+        ],
+        [
+          "fraction",
+          "0.5"
+        ],
+        [
+          "fraction",
+          "0.6"
+        ],
+        [
+          "fraction",
+          "0.7"
+        ],
+        [
+          "fraction",
+          "0.8"
+        ],
+        [
+          "fraction",
+          "0.9"
+        ],
+        [
+          "fraction",
+          "1.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY",
+        "LOC-01",
+        "local_new_york_city_resident_income_tax",
+        "hoh",
+        "",
+        "2025"
+      ],
+      "fact_ids": [
+        "T-parameters-1030-local_new_york_city_resident_income_tax",
+        "T-parameters-1031-local_new_york_city_resident_income_tax",
+        "T-parameters-1032-local_new_york_city_resident_income_tax",
+        "T-parameters-1033-local_new_york_city_resident_income_tax"
+      ],
+      "values": [
+        [
+          "text",
+          "resident 0.03078; nonresident 0 over 0"
+        ],
+        [
+          "text",
+          "resident 0.03762; nonresident 0 over 14400"
+        ],
+        [
+          "text",
+          "resident 0.03819; nonresident 0 over 30000"
+        ],
+        [
+          "text",
+          "resident 0.03876; nonresident 0 over 60000"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY",
+        "LOC-01",
+        "local_new_york_city_resident_income_tax",
+        "mfj",
+        "",
+        "2025"
+      ],
+      "fact_ids": [
+        "T-parameters-1026-local_new_york_city_resident_income_tax",
+        "T-parameters-1027-local_new_york_city_resident_income_tax",
+        "T-parameters-1028-local_new_york_city_resident_income_tax",
+        "T-parameters-1029-local_new_york_city_resident_income_tax"
+      ],
+      "values": [
+        [
+          "text",
+          "resident 0.03078; nonresident 0 over 0"
+        ],
+        [
+          "text",
+          "resident 0.03762; nonresident 0 over 21600"
+        ],
+        [
+          "text",
+          "resident 0.03819; nonresident 0 over 45000"
+        ],
+        [
+          "text",
+          "resident 0.03876; nonresident 0 over 90000"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY",
+        "LOC-01",
+        "local_new_york_city_resident_income_tax",
+        "single",
+        "",
+        "2025"
+      ],
+      "fact_ids": [
+        "T-parameters-1022-local_new_york_city_resident_income_tax",
+        "T-parameters-1023-local_new_york_city_resident_income_tax",
+        "T-parameters-1024-local_new_york_city_resident_income_tax",
+        "T-parameters-1025-local_new_york_city_resident_income_tax"
+      ],
+      "values": [
+        [
+          "text",
+          "resident 0.03078; nonresident 0 over 0"
+        ],
+        [
+          "text",
+          "resident 0.03762; nonresident 0 over 12000"
+        ],
+        [
+          "text",
+          "resident 0.03819; nonresident 0 over 25000"
+        ],
+        [
+          "text",
+          "resident 0.03876; nonresident 0 over 50000"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "OH",
+        "ST-01",
+        "bracket_base_tax",
+        "all",
+        "(b) 'For taxable years beginning in 2024 and thereafter' (ORC 5747.02(A)(3)(b)); only the 2024 year is recorded here; the statute's annual GDP-deflator adjustment in (A)(5) is not reflected in this capture; levy applies to every individual",
+        "2024"
+      ],
+      "fact_ids": [
+        "L-B0186-V00015",
+        "L-B0186-V00018"
+      ],
+      "values": [
+        [
+          "usd",
+          "2394.32"
+        ],
+        [
+          "usd",
+          "360.69"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "OH",
+        "ST-02",
+        "retirement_income_band_lower",
+        "all",
+        "R.C. 5747.055(B) schedule of credit by retirement income received; available only if MAGI less exemptions is under $100,000; statute states no tax year (tax_year N/A); lower bound is exclusive ('over')",
+        "undated"
+      ],
+      "fact_ids": [
+        "L-B0493-V00005",
+        "L-B0493-V00008",
+        "L-B0493-V00011",
+        "L-B0493-V00014",
+        "L-B0493-V00017"
+      ],
+      "values": [
+        [
+          "usd",
+          "1500.0"
+        ],
+        [
+          "usd",
+          "3000.0"
+        ],
+        [
+          "usd",
+          "500.0"
+        ],
+        [
+          "usd",
+          "5000.0"
+        ],
+        [
+          "usd",
+          "8000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "OH",
+        "ST-02",
+        "retirement_income_band_upper",
+        "all",
+        "R.C. 5747.055(B) schedule of credit by retirement income received; available only if MAGI less exemptions is under $100,000; statute states no tax year (tax_year N/A); upper bound is inclusive ('not more than' / 'or less')",
+        "undated"
+      ],
+      "fact_ids": [
+        "L-B0493-V00003",
+        "L-B0493-V00006",
+        "L-B0493-V00009",
+        "L-B0493-V00012",
+        "L-B0493-V00015"
+      ],
+      "values": [
+        [
+          "usd",
+          "1500.0"
+        ],
+        [
+          "usd",
+          "3000.0"
+        ],
+        [
+          "usd",
+          "500.0"
+        ],
+        [
+          "usd",
+          "5000.0"
+        ],
+        [
+          "usd",
+          "8000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "OH",
+        "ST-02",
+        "retirement_income_credit_amount",
+        "all",
+        "R.C. 5747.055(B) schedule of credit by retirement income received; available only if MAGI less exemptions is under $100,000; statute states no tax year (tax_year N/A)",
+        "undated"
+      ],
+      "fact_ids": [
+        "L-B0493-V00004",
+        "L-B0493-V00007",
+        "L-B0493-V00010",
+        "L-B0493-V00013",
+        "L-B0493-V00016",
+        "L-B0493-V00018"
+      ],
+      "values": [
+        [
+          "usd",
+          "0.0"
+        ],
+        [
+          "usd",
+          "130.0"
+        ],
+        [
+          "usd",
+          "200.0"
+        ],
+        [
+          "usd",
+          "25.0"
+        ],
+        [
+          "usd",
+          "50.0"
+        ],
+        [
+          "usd",
+          "80.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "OR",
+        "LOC-01",
+        "local_multnomah_county_preschool_for_all",
+        "mfj",
+        "",
+        "2026"
+      ],
+      "fact_ids": [
+        "T-parameters-1020-local_multnomah_county_preschool_for_all",
+        "T-parameters-1021-local_multnomah_county_preschool_for_all"
+      ],
+      "values": [
+        [
+          "text",
+          "resident 0.015; nonresident 0.015 over 200000"
+        ],
+        [
+          "text",
+          "resident 0.03; nonresident 0.03 over 400000"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "OR",
+        "LOC-01",
+        "local_multnomah_county_preschool_for_all",
+        "single",
+        "",
+        "2026"
+      ],
+      "fact_ids": [
+        "T-parameters-1018-local_multnomah_county_preschool_for_all",
+        "T-parameters-1019-local_multnomah_county_preschool_for_all"
+      ],
+      "values": [
+        [
+          "text",
+          "resident 0.015; nonresident 0.015 over 125000"
+        ],
+        [
+          "text",
+          "resident 0.03; nonresident 0.03 over 250000"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "PA",
+        "LOC-01",
+        "local_philadelphia_wage_tax",
+        "all",
+        "",
+        "2026"
+      ],
+      "fact_ids": [
+        "T-parameters-1008-local_philadelphia_wage_tax",
+        "T-parameters-1009-local_philadelphia_wage_tax"
+      ],
+      "values": [
+        [
+          "text",
+          "resident 0.03735; nonresident 0.03425 over 0"
+        ],
+        [
+          "text",
+          "resident 0.0374; nonresident 0.0343 over 0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "WA",
+        "ST-02",
+        "state_estate_tax_exemption",
+        "all",
+        "",
+        "2026"
+      ],
+      "fact_ids": [
+        "T-parameters-1005-state_estate_tax_exemption",
+        "T-parameters-1006-state_estate_tax_exemption"
+      ],
+      "values": [
+        [
+          "usd",
+          "3000000.0"
+        ],
+        [
+          "usd",
+          "3076000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "WA",
+        "ST-07",
+        "exemption_amount",
+        "all",
+        "estate; beneficiary all",
+        "2026"
+      ],
+      "fact_ids": [
+        "T-estate-EST-WA-2026-estate-2026-01-01-exemption_amount",
+        "T-estate-EST-WA-2026-estate-2026-07-01-exemption_amount"
+      ],
+      "values": [
+        [
+          "usd",
+          "3000000.0"
+        ],
+        [
+          "usd",
+          "3076000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "WA",
+        "ST-07",
+        "maximum_rate",
+        "all",
+        "estate; beneficiary all",
+        "2026"
+      ],
+      "fact_ids": [
+        "T-estate-EST-WA-2026-estate-2026-01-01-maximum_rate",
+        "T-estate-EST-WA-2026-estate-2026-07-01-maximum_rate"
+      ],
+      "values": [
+        [
+          "fraction",
+          "0.2"
+        ],
+        [
+          "fraction",
+          "0.35"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "bracket_lower",
+        "hoh",
+        "resident_income_tax; nyc_taxable_income; from 2025-01-01",
+        "2025"
+      ],
+      "fact_ids": [
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-head_of_household-0-2025-01-01-bracket_lower",
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-head_of_household-14400-2025-01-01-bracket_lower",
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-head_of_household-30000-2025-01-01-bracket_lower",
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-head_of_household-60000-2025-01-01-bracket_lower"
+      ],
+      "values": [
+        [
+          "usd",
+          "0.0"
+        ],
+        [
+          "usd",
+          "14400.0"
+        ],
+        [
+          "usd",
+          "30000.0"
+        ],
+        [
+          "usd",
+          "60000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "bracket_lower",
+        "mfj",
+        "resident_income_tax; nyc_taxable_income; from 2025-01-01",
+        "2025"
+      ],
+      "fact_ids": [
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-married_filing_jointly-0-2025-01-01-bracket_lower",
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-married_filing_jointly-21600-2025-01-01-bracket_lower",
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-married_filing_jointly-45000-2025-01-01-bracket_lower",
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-married_filing_jointly-90000-2025-01-01-bracket_lower"
+      ],
+      "values": [
+        [
+          "usd",
+          "0.0"
+        ],
+        [
+          "usd",
+          "21600.0"
+        ],
+        [
+          "usd",
+          "45000.0"
+        ],
+        [
+          "usd",
+          "90000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "bracket_lower",
+        "single",
+        "resident_income_tax; nyc_taxable_income; from 2025-01-01",
+        "2025"
+      ],
+      "fact_ids": [
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-single-0-2025-01-01-bracket_lower",
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-single-12000-2025-01-01-bracket_lower",
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-single-25000-2025-01-01-bracket_lower",
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-single-50000-2025-01-01-bracket_lower"
+      ],
+      "values": [
+        [
+          "usd",
+          "0.0"
+        ],
+        [
+          "usd",
+          "12000.0"
+        ],
+        [
+          "usd",
+          "25000.0"
+        ],
+        [
+          "usd",
+          "50000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "bracket_upper",
+        "hoh",
+        "resident_income_tax; nyc_taxable_income; from 2025-01-01",
+        "2025"
+      ],
+      "fact_ids": [
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-head_of_household-0-2025-01-01-bracket_upper",
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-head_of_household-14400-2025-01-01-bracket_upper",
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-head_of_household-30000-2025-01-01-bracket_upper"
+      ],
+      "values": [
+        [
+          "usd",
+          "14400.0"
+        ],
+        [
+          "usd",
+          "30000.0"
+        ],
+        [
+          "usd",
+          "60000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "bracket_upper",
+        "mfj",
+        "resident_income_tax; nyc_taxable_income; from 2025-01-01",
+        "2025"
+      ],
+      "fact_ids": [
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-married_filing_jointly-0-2025-01-01-bracket_upper",
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-married_filing_jointly-21600-2025-01-01-bracket_upper",
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-married_filing_jointly-45000-2025-01-01-bracket_upper"
+      ],
+      "values": [
+        [
+          "usd",
+          "21600.0"
+        ],
+        [
+          "usd",
+          "45000.0"
+        ],
+        [
+          "usd",
+          "90000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "bracket_upper",
+        "single",
+        "resident_income_tax; nyc_taxable_income; from 2025-01-01",
+        "2025"
+      ],
+      "fact_ids": [
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-single-0-2025-01-01-bracket_upper",
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-single-12000-2025-01-01-bracket_upper",
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-single-25000-2025-01-01-bracket_upper"
+      ],
+      "values": [
+        [
+          "usd",
+          "12000.0"
+        ],
+        [
+          "usd",
+          "25000.0"
+        ],
+        [
+          "usd",
+          "50000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "nyc_bracket_base_tax",
+        "hoh",
+        "full-year New York City resident; Head of household - filing status 4",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0281-V00062",
+        "L-B0281-V00066"
+      ],
+      "values": [
+        [
+          "usd",
+          "1030.0"
+        ],
+        [
+          "usd",
+          "443.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "nyc_bracket_base_tax",
+        "mfj",
+        "full-year New York City resident; Married filing jointly and qualifying surviving spouse - filing status 2 and 5",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0281-V00009",
+        "L-B0281-V00017"
+      ],
+      "values": [
+        [
+          "usd",
+          "1545.0"
+        ],
+        [
+          "usd",
+          "665.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "nyc_bracket_base_tax",
+        "mfs",
+        "full-year New York City resident; Single and married filing separately - filing status 1 and 3",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0281-V00041",
+        "L-B0281-V00049"
+      ],
+      "values": [
+        [
+          "usd",
+          "369.0"
+        ],
+        [
+          "usd",
+          "858.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "nyc_bracket_base_tax",
+        "qss",
+        "full-year New York City resident; Married filing jointly and qualifying surviving spouse - filing status 2 and 5",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0281-V00013",
+        "L-B0281-V00021"
+      ],
+      "values": [
+        [
+          "usd",
+          "1545.0"
+        ],
+        [
+          "usd",
+          "665.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "nyc_bracket_base_tax",
+        "single",
+        "full-year New York City resident; Single and married filing separately - filing status 1 and 3",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0281-V00037",
+        "L-B0281-V00045"
+      ],
+      "values": [
+        [
+          "usd",
+          "369.0"
+        ],
+        [
+          "usd",
+          "858.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "nyc_bracket_lower",
+        "hoh",
+        "full-year New York City resident; Head of household - filing status 4",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0281-V00057",
+        "L-B0281-V00060",
+        "L-B0281-V00064"
+      ],
+      "values": [
+        [
+          "usd",
+          "0.0"
+        ],
+        [
+          "usd",
+          "14400.0"
+        ],
+        [
+          "usd",
+          "30000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "nyc_bracket_lower",
+        "mfj",
+        "full-year New York City resident; Married filing jointly and qualifying surviving spouse - filing status 2 and 5",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0281-V00001",
+        "L-B0281-V00007",
+        "L-B0281-V00015"
+      ],
+      "values": [
+        [
+          "usd",
+          "0.0"
+        ],
+        [
+          "usd",
+          "21600.0"
+        ],
+        [
+          "usd",
+          "45000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "nyc_bracket_lower",
+        "mfs",
+        "full-year New York City resident; Single and married filing separately - filing status 1 and 3",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0281-V00032",
+        "L-B0281-V00039",
+        "L-B0281-V00047"
+      ],
+      "values": [
+        [
+          "usd",
+          "0.0"
+        ],
+        [
+          "usd",
+          "12000.0"
+        ],
+        [
+          "usd",
+          "25000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "nyc_bracket_lower",
+        "qss",
+        "full-year New York City resident; Married filing jointly and qualifying surviving spouse - filing status 2 and 5",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0281-V00004",
+        "L-B0281-V00011",
+        "L-B0281-V00019"
+      ],
+      "values": [
+        [
+          "usd",
+          "0.0"
+        ],
+        [
+          "usd",
+          "21600.0"
+        ],
+        [
+          "usd",
+          "45000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "nyc_bracket_lower",
+        "single",
+        "full-year New York City resident; Single and married filing separately - filing status 1 and 3",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0281-V00029",
+        "L-B0281-V00035",
+        "L-B0281-V00043"
+      ],
+      "values": [
+        [
+          "usd",
+          "0.0"
+        ],
+        [
+          "usd",
+          "12000.0"
+        ],
+        [
+          "usd",
+          "25000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "nyc_bracket_rate",
+        "hoh",
+        "full-year New York City resident; Head of household - filing status 4; rate applies to the excess over the lower bound",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0281-V00063",
+        "L-B0281-V00067"
+      ],
+      "values": [
+        [
+          "fraction",
+          "0.03762"
+        ],
+        [
+          "fraction",
+          "0.03819"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "nyc_bracket_rate",
+        "mfj",
+        "full-year New York City resident; Married filing jointly and qualifying surviving spouse - filing status 2 and 5; rate applies to the excess over the lower bound",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0281-V00010",
+        "L-B0281-V00018"
+      ],
+      "values": [
+        [
+          "fraction",
+          "0.03762"
+        ],
+        [
+          "fraction",
+          "0.03819"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "nyc_bracket_rate",
+        "mfs",
+        "full-year New York City resident; Single and married filing separately - filing status 1 and 3; rate applies to the excess over the lower bound",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0281-V00042",
+        "L-B0281-V00050"
+      ],
+      "values": [
+        [
+          "fraction",
+          "0.03762"
+        ],
+        [
+          "fraction",
+          "0.03819"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "nyc_bracket_rate",
+        "qss",
+        "full-year New York City resident; Married filing jointly and qualifying surviving spouse - filing status 2 and 5; rate applies to the excess over the lower bound",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0281-V00014",
+        "L-B0281-V00022"
+      ],
+      "values": [
+        [
+          "fraction",
+          "0.03762"
+        ],
+        [
+          "fraction",
+          "0.03819"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "nyc_bracket_rate",
+        "single",
+        "full-year New York City resident; Single and married filing separately - filing status 1 and 3; rate applies to the excess over the lower bound",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0281-V00038",
+        "L-B0281-V00046"
+      ],
+      "values": [
+        [
+          "fraction",
+          "0.03762"
+        ],
+        [
+          "fraction",
+          "0.03819"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "nyc_bracket_upper",
+        "hoh",
+        "full-year New York City resident; Head of household - filing status 4",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0281-V00058",
+        "L-B0281-V00061",
+        "L-B0281-V00065"
+      ],
+      "values": [
+        [
+          "usd",
+          "14400.0"
+        ],
+        [
+          "usd",
+          "30000.0"
+        ],
+        [
+          "usd",
+          "60000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "nyc_bracket_upper",
+        "mfj",
+        "full-year New York City resident; Married filing jointly and qualifying surviving spouse - filing status 2 and 5",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0281-V00002",
+        "L-B0281-V00008",
+        "L-B0281-V00016"
+      ],
+      "values": [
+        [
+          "usd",
+          "21600.0"
+        ],
+        [
+          "usd",
+          "45000.0"
+        ],
+        [
+          "usd",
+          "90000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "nyc_bracket_upper",
+        "mfs",
+        "full-year New York City resident; Single and married filing separately - filing status 1 and 3",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0281-V00033",
+        "L-B0281-V00040",
+        "L-B0281-V00048"
+      ],
+      "values": [
+        [
+          "usd",
+          "12000.0"
+        ],
+        [
+          "usd",
+          "25000.0"
+        ],
+        [
+          "usd",
+          "50000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "nyc_bracket_upper",
+        "qss",
+        "full-year New York City resident; Married filing jointly and qualifying surviving spouse - filing status 2 and 5",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0281-V00005",
+        "L-B0281-V00012",
+        "L-B0281-V00020"
+      ],
+      "values": [
+        [
+          "usd",
+          "21600.0"
+        ],
+        [
+          "usd",
+          "45000.0"
+        ],
+        [
+          "usd",
+          "90000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "nyc_bracket_upper",
+        "single",
+        "full-year New York City resident; Single and married filing separately - filing status 1 and 3",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0281-V00030",
+        "L-B0281-V00036",
+        "L-B0281-V00044"
+      ],
+      "values": [
+        [
+          "usd",
+          "12000.0"
+        ],
+        [
+          "usd",
+          "25000.0"
+        ],
+        [
+          "usd",
+          "50000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "resident_rate",
+        "hoh",
+        "resident_income_tax; nyc_taxable_income; from 2025-01-01",
+        "2025"
+      ],
+      "fact_ids": [
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-head_of_household-0-2025-01-01-resident_rate",
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-head_of_household-14400-2025-01-01-resident_rate",
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-head_of_household-30000-2025-01-01-resident_rate",
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-head_of_household-60000-2025-01-01-resident_rate"
+      ],
+      "values": [
+        [
+          "fraction",
+          "0.03078"
+        ],
+        [
+          "fraction",
+          "0.03762"
+        ],
+        [
+          "fraction",
+          "0.03819"
+        ],
+        [
+          "fraction",
+          "0.03876"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "resident_rate",
+        "mfj",
+        "resident_income_tax; nyc_taxable_income; from 2025-01-01",
+        "2025"
+      ],
+      "fact_ids": [
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-married_filing_jointly-0-2025-01-01-resident_rate",
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-married_filing_jointly-21600-2025-01-01-resident_rate",
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-married_filing_jointly-45000-2025-01-01-resident_rate",
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-married_filing_jointly-90000-2025-01-01-resident_rate"
+      ],
+      "values": [
+        [
+          "fraction",
+          "0.03078"
+        ],
+        [
+          "fraction",
+          "0.03762"
+        ],
+        [
+          "fraction",
+          "0.03819"
+        ],
+        [
+          "fraction",
+          "0.03876"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY:New York City",
+        "LOC-01",
+        "resident_rate",
+        "single",
+        "resident_income_tax; nyc_taxable_income; from 2025-01-01",
+        "2025"
+      ],
+      "fact_ids": [
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-single-0-2025-01-01-resident_rate",
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-single-12000-2025-01-01-resident_rate",
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-single-25000-2025-01-01-resident_rate",
+        "T-local_income-LOC-US-NY-NYC-2025-resident_income_tax-single-50000-2025-01-01-resident_rate"
+      ],
+      "values": [
+        [
+          "fraction",
+          "0.03078"
+        ],
+        [
+          "fraction",
+          "0.03762"
+        ],
+        [
+          "fraction",
+          "0.03819"
+        ],
+        [
+          "fraction",
+          "0.03876"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "OR:Multnomah County",
+        "LOC-01",
+        "bracket_lower",
+        "mfj",
+        "preschool_for_all; multnomah_taxable_income; from 2026-01-01",
+        "2026"
+      ],
+      "fact_ids": [
+        "T-local_income-LOC-US-OR-MULTNOMAH-2026-preschool_for_all-married_filing_jointly-200000-2026-01-01-bracket_lower",
+        "T-local_income-LOC-US-OR-MULTNOMAH-2026-preschool_for_all-married_filing_jointly-400000-2026-01-01-bracket_lower"
+      ],
+      "values": [
+        [
+          "usd",
+          "200000.0"
+        ],
+        [
+          "usd",
+          "400000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "OR:Multnomah County",
+        "LOC-01",
+        "bracket_lower",
+        "single",
+        "preschool_for_all; multnomah_taxable_income; from 2026-01-01",
+        "2026"
+      ],
+      "fact_ids": [
+        "T-local_income-LOC-US-OR-MULTNOMAH-2026-preschool_for_all-single-125000-2026-01-01-bracket_lower",
+        "T-local_income-LOC-US-OR-MULTNOMAH-2026-preschool_for_all-single-250000-2026-01-01-bracket_lower"
+      ],
+      "values": [
+        [
+          "usd",
+          "125000.0"
+        ],
+        [
+          "usd",
+          "250000.0"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "OR:Multnomah County",
+        "LOC-01",
+        "nonresident_rate",
+        "mfj",
+        "preschool_for_all; multnomah_taxable_income; from 2026-01-01",
+        "2026"
+      ],
+      "fact_ids": [
+        "T-local_income-LOC-US-OR-MULTNOMAH-2026-preschool_for_all-married_filing_jointly-200000-2026-01-01-nonresident_rate",
+        "T-local_income-LOC-US-OR-MULTNOMAH-2026-preschool_for_all-married_filing_jointly-400000-2026-01-01-nonresident_rate"
+      ],
+      "values": [
+        [
+          "fraction",
+          "0.015"
+        ],
+        [
+          "fraction",
+          "0.03"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "OR:Multnomah County",
+        "LOC-01",
+        "nonresident_rate",
+        "single",
+        "preschool_for_all; multnomah_taxable_income; from 2026-01-01",
+        "2026"
+      ],
+      "fact_ids": [
+        "T-local_income-LOC-US-OR-MULTNOMAH-2026-preschool_for_all-single-125000-2026-01-01-nonresident_rate",
+        "T-local_income-LOC-US-OR-MULTNOMAH-2026-preschool_for_all-single-250000-2026-01-01-nonresident_rate"
+      ],
+      "values": [
+        [
+          "fraction",
+          "0.015"
+        ],
+        [
+          "fraction",
+          "0.03"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "OR:Multnomah County",
+        "LOC-01",
+        "resident_rate",
+        "mfj",
+        "preschool_for_all; multnomah_taxable_income; from 2026-01-01",
+        "2026"
+      ],
+      "fact_ids": [
+        "T-local_income-LOC-US-OR-MULTNOMAH-2026-preschool_for_all-married_filing_jointly-200000-2026-01-01-resident_rate",
+        "T-local_income-LOC-US-OR-MULTNOMAH-2026-preschool_for_all-married_filing_jointly-400000-2026-01-01-resident_rate"
+      ],
+      "values": [
+        [
+          "fraction",
+          "0.015"
+        ],
+        [
+          "fraction",
+          "0.03"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "OR:Multnomah County",
+        "LOC-01",
+        "resident_rate",
+        "single",
+        "preschool_for_all; multnomah_taxable_income; from 2026-01-01",
+        "2026"
+      ],
+      "fact_ids": [
+        "T-local_income-LOC-US-OR-MULTNOMAH-2026-preschool_for_all-single-125000-2026-01-01-resident_rate",
+        "T-local_income-LOC-US-OR-MULTNOMAH-2026-preschool_for_all-single-250000-2026-01-01-resident_rate"
+      ],
+      "values": [
+        [
+          "fraction",
+          "0.015"
+        ],
+        [
+          "fraction",
+          "0.03"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "IA",
+        "ST-05",
+        "retirement_exclusion_plan_rule",
+        "all",
+        "qualifying distribution type under the age/disability condition (Schedule 1 line 7)",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0048-V00054",
+        "L-B0048-V00055",
+        "L-B0048-V00057",
+        "L-B0048-V00058"
+      ],
+      "values": [
+        [
+          "text",
+          "Annuity distributions pursuant to IRC section 402(a)."
+        ],
+        [
+          "text",
+          "Distributions from individual retirement plans (IRA) authorized under section 408 of the Internal Revenue Code (IRC)"
+        ],
+        [
+          "text",
+          "Distributions from qualified deferred compensation plans governed by the Employee Retirement Income Securities Act (ERISA) including a 401(k), 403(b), and 457(b) plan;"
+        ],
+        [
+          "text",
+          "Distributions from qualified pension plans as described in Treasury Regulation section 1.401-1(b)(1)(i), including IPERS;"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "IN",
+        "ST-09",
+        "reciprocal_agreement_state",
+        "not_applicable",
+        "reciprocal pair with Indiana for salaries, wages, tips and commissions only",
+        "undated"
+      ],
+      "fact_ids": [
+        "L-B0214-V00018",
+        "L-B0214-V00019",
+        "L-B0214-V00020",
+        "L-B0214-V00021",
+        "L-B0214-V00022"
+      ],
+      "values": [
+        [
+          "text",
+          "Kentucky"
+        ],
+        [
+          "text",
+          "Michigan"
+        ],
+        [
+          "text",
+          "Ohio"
+        ],
+        [
+          "text",
+          "Pennsylvania"
+        ],
+        [
+          "text",
+          "Wisconsin"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "KS",
+        "ST-05",
+        "federal_retirement_benefit_subtraction",
+        "all",
+        "current text fetched 2026-11-08; no year wording; tax years 2016-2024 not checked",
+        "undated"
+      ],
+      "fact_ids": [
+        "L-B0052-V00065",
+        "L-B0052-V00066"
+      ],
+      "values": [
+        [
+          "text",
+          "Amounts received as annuities under the federal civil service retirement system from the civil service retirement and disability fund"
+        ],
+        [
+          "text",
+          "other amounts received as retirement benefits in whatever form which were earned for being employed by the federal government or for service in the armed forces of the United States"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "ME",
+        "ST-01",
+        "standard_deduction_rule",
+        "not_applicable",
+        "tax years beginning on or after January 1, 2020",
+        "2020"
+      ],
+      "fact_ids": [
+        "L-B0324-V00136",
+        "L-B0324-V00186"
+      ],
+      "values": [
+        [
+          "text",
+          "equal to the federal standard deduction amount, subject to the Maine"
+        ],
+        [
+          "text",
+          "equal to the federal standard deduction amount, subject to the Maine phase-out"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "ME",
+        "ST-02",
+        "standard_deduction_rule",
+        "not_applicable",
+        "tax years beginning on or after January 1, 2018",
+        "2018"
+      ],
+      "fact_ids": [
+        "L-B0324-V00007",
+        "L-B0324-V00020"
+      ],
+      "values": [
+        [
+          "text",
+          "amount is equal to the federal standard deduction amount, including the"
+        ],
+        [
+          "text",
+          "amount is equal to the federal standard deduction amount, including the additional standard deduction amount for age/blindness"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "ME",
+        "ST-09",
+        "part_year_allocation_rule",
+        "all",
+        "undated FAQ page (shows 'Revised: April 2, 2024'); part-year, nonresident and safe harbor filers; partial-year allocation is done through Schedule NR",
+        "undated"
+      ],
+      "fact_ids": [
+        "L-B0165-V00219",
+        "L-B0165-V00220"
+      ],
+      "values": [
+        [
+          "text",
+          "You are then allowed a nonresident credit calculated on Maine Schedule NR that will reduce your Maine tax by the portion of the tax that is related to the income you earned outside the state while a nonresident or safe harbor resident of Maine."
+        ],
+        [
+          "text",
+          "Your tax liability is first calculated as if you were a resident of Maine for the entire year."
+        ]
+      ]
+    },
+    {
+      "key": [
+        "MI",
+        "ST-05",
+        "michigan_1099r_code_eligibility",
+        "not_applicable",
+        "1099-R box 7 code 2 - Early distribution, exception applies; eligible only if: undated current chart; not stated per tax year",
+        "undated"
+      ],
+      "fact_ids": [
+        "L-B0616-V00140",
+        "L-B0616-V00145"
+      ],
+      "values": [
+        [
+          "text",
+          "Early retirement under the terms of the plan."
+        ],
+        [
+          "text",
+          "Part of a series of mainly equal periodic payments made for the life of the employee or the joint lives of the employee and their beneficiary"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "MI",
+        "ST-05",
+        "michigan_1099r_code_eligibility",
+        "not_applicable",
+        "1099-R box 7 code 7 - Normal distribution; eligible if: undated current chart; not stated per tax year",
+        "undated"
+      ],
+      "fact_ids": [
+        "L-B0616-V00143",
+        "L-B0616-V00146",
+        "L-B0616-V00147",
+        "L-B0616-V00148"
+      ],
+      "values": [
+        [
+          "text",
+          "Roth conversion if the participant is at least age 59\u00bd"
+        ],
+        [
+          "text",
+          "it's a distribution from a traditional IRA, the participant is at least 59\u00bd"
+        ],
+        [
+          "text",
+          "it's a normal distribution from a plan"
+        ],
+        [
+          "text",
+          "the person is 65 and part of a series of mainly equal periodic payments made for the life of the employee or the joint lives of the employee and their beneficiary"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "MI",
+        "ST-09",
+        "reciprocal_agreement_state",
+        "not_applicable",
+        "reciprocal agreement with Michigan; Michigan residents pay only Michigan tax on wages earned in these states",
+        "2021"
+      ],
+      "fact_ids": [
+        "L-B0178-V00055",
+        "L-B0178-V00056",
+        "L-B0178-V00057",
+        "L-B0178-V00058",
+        "L-B0178-V00059",
+        "L-B0178-V00060"
+      ],
+      "values": [
+        [
+          "text",
+          "Illinois"
+        ],
+        [
+          "text",
+          "Indiana"
+        ],
+        [
+          "text",
+          "Kentucky"
+        ],
+        [
+          "text",
+          "Minnesota"
+        ],
+        [
+          "text",
+          "Ohio"
+        ],
+        [
+          "text",
+          "Wisconsin"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "MT",
+        "ST-03",
+        "ltcg_treatment",
+        "not_applicable",
+        "",
+        "2023"
+      ],
+      "fact_ids": [
+        "L-B0542-V00025",
+        "L-B0542-V00026"
+      ],
+      "values": [
+        [
+          "text",
+          "Line 7\u2013Capital Gain or (Loss). Enter the same amount of your capital gain or loss that you reported on your federal income tax return."
+        ],
+        [
+          "text",
+          "TIP: If you are a resident, reporting capital gains on this line entitles you to a tax credit of 2 percent of the amount reported. See the Nonrefundable Credits"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "MT",
+        "ST-04",
+        "us_obligation_interest_subtraction",
+        "not_applicable",
+        "",
+        "2023"
+      ],
+      "fact_ids": [
+        "L-B0542-V00029",
+        "L-B0542-V00038",
+        "L-B0542-V00039"
+      ],
+      "values": [
+        [
+          "text",
+          "Interest on obligations that are only guaranteed by the United States government are not tax exempt. If you received interest or mutual fund dividends attributable to Government National Mortgage Association (Ginnie Mae) bonds, Federal National Mortgage Association (Fannie Mae) bonds, or Federal Home Loan Mortgage [[PAGE 28]] Page 212023 Montana Form 2 Instructions Corporation (FHLMAC) securities, you cannot subtract this interest or mutual fund dividends."
+        ],
+        [
+          "text",
+          "Line 2\u2013Interest and Mutual Funds Dividends from Federal Bonds, Notes, and Obligations. If you received interest on United States government obligations and mutual fund dividends attributable to that interest, you may subtract these amounts from your Federal Adjusted Gross Income if they are included in your Federal Adjusted Gross Income on Form 2. Additionally, if you received interest on obligations from U.S. territory or government agency obligations that are specifically exempt by federal law, or any mutual fund dividends attributable to this interest, you can subtract these amounts from your Federal Adjusted Gross Income if they are included in your Federal Adjusted Gross Income on Form 2."
+        ],
+        [
+          "text",
+          "United States obligations that are exempt include: \u25cf Series E, EE, F, G, H, and I savings bonds \u25cf U.S. treasury bills \u25cf U.S. government notes \u25cf U.S. government certificates."
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NJ",
+        "ST-03",
+        "capital_gains_treatment_schedule_nj_dop",
+        "not_applicable",
+        "",
+        "2018"
+      ],
+      "fact_ids": [
+        "L-B0547-V00019",
+        "L-B0547-V00020"
+      ],
+      "values": [
+        [
+          "text",
+          "Complete Schedule NJ-DOP and enter the amount from Line 4."
+        ],
+        [
+          "text",
+          "Net gains or income from sale or disposition of property"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "NY",
+        "ST-03",
+        "ny_agi_starting_point_rule",
+        "all",
+        "NY AGI starts from federal AGI (line 19)",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0079-V00667",
+        "L-B0079-V00677"
+      ],
+      "values": [
+        [
+          "text",
+          "For most taxpayers, federal adjusted gross income is the amount from Form IT-201, line 19"
+        ],
+        [
+          "text",
+          "federal adjusted gross income is the amount from Form IT-201, line 19"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "OH",
+        "ST-05",
+        "railroad_benefits_deduction_item",
+        "not_applicable",
+        "Ohio Schedule A line 15 list item; deductible only to the extent included in federal AGI",
+        "2020"
+      ],
+      "fact_ids": [
+        "L-B0626-V00003",
+        "L-B0626-V00004",
+        "L-B0626-V00005",
+        "L-B0626-V00006",
+        "L-B0626-V00007"
+      ],
+      "values": [
+        [
+          "text",
+          "Dual railroad retirement benefits"
+        ],
+        [
+          "text",
+          "Railroad disability benefits"
+        ],
+        [
+          "text",
+          "Railroad retirement benefits"
+        ],
+        [
+          "text",
+          "Railroad unemployment benefits"
+        ],
+        [
+          "text",
+          "Supplemental railroad retirement benefits"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "OK",
+        "ST-03",
+        "ok_source_capital_gain_deduction_rule",
+        "all",
+        "condition 1: real or tangible personal property located in Oklahoma owned at least five uninterrupted years",
+        "2025"
+      ],
+      "fact_ids": [
+        "L-B0558-V00046",
+        "L-B0558-V00057"
+      ],
+      "values": [
+        [
+          "text",
+          "You can deduct qualifying gains receiving capital treatment"
+        ],
+        [
+          "text",
+          "You can deduct qualifying gains receiving capital treatment that are included in Federal AGI"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "PA",
+        "ST-03",
+        "capital_gain_treatment",
+        "all",
+        "",
+        "undated"
+      ],
+      "fact_ids": [
+        "L-B0082-V00010",
+        "L-B0716-V00001"
+      ],
+      "values": [
+        [
+          "text",
+          "Pennsylvania makes no provision for capital gains. There are no provisions for long-term and short-term gains."
+        ],
+        [
+          "text",
+          "makes no provision for capital gains"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "PA",
+        "ST-04",
+        "other_state_obligation_interest_taxable",
+        "all",
+        "",
+        "undated"
+      ],
+      "fact_ids": [
+        "L-B0082-V00008",
+        "L-B0082-V00014",
+        "L-B0716-V00003"
+      ],
+      "values": [
+        [
+          "text",
+          "Interest on obligations of other states, territories and their political subdivisions, and instrumentalities is taxable for PA PIT purposes."
+        ],
+        [
+          "text",
+          "is taxable for PA PIT purposes"
+        ],
+        [
+          "text",
+          "is taxable for Pennsylvania personal income tax purposes"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "PA",
+        "ST-04",
+        "pa_direct_obligation_interest_exempt",
+        "all",
+        "",
+        "undated"
+      ],
+      "fact_ids": [
+        "L-B0082-V00006",
+        "L-B0716-V00005"
+      ],
+      "values": [
+        [
+          "text",
+          "Interest is not taxable income if received from direct obligations of the Commonwealth of Pennsylvania, its political subdivisions and authorities or the U.S. government."
+        ],
+        [
+          "text",
+          "not taxable income"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "PA",
+        "ST-04",
+        "us_gov_obligation_interest_exempt",
+        "all",
+        "",
+        "undated"
+      ],
+      "fact_ids": [
+        "L-B0082-V00005",
+        "L-B0082-V00013",
+        "L-B0716-V00004"
+      ],
+      "values": [
+        [
+          "text",
+          "Interest on obligations issued by or on behalf of the U.S. government is not subject to PA PIT."
+        ],
+        [
+          "text",
+          "is not subject to PA PIT"
+        ],
+        [
+          "text",
+          "is not subject to Pennsylvania personal income tax"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "PA",
+        "ST-09",
+        "reciprocity_partner",
+        "all",
+        "reciprocal agreement partner of PA (one of six listed); current page, not dated",
+        "undated"
+      ],
+      "fact_ids": [
+        "L-B0189-V00017",
+        "L-B0189-V00018",
+        "L-B0189-V00019",
+        "L-B0189-V00020",
+        "L-B0189-V00021",
+        "L-B0189-V00022"
+      ],
+      "values": [
+        [
+          "text",
+          "Indiana"
+        ],
+        [
+          "text",
+          "Maryland"
+        ],
+        [
+          "text",
+          "New Jersey"
+        ],
+        [
+          "text",
+          "Ohio"
+        ],
+        [
+          "text",
+          "Virginia"
+        ],
+        [
+          "text",
+          "West Virginia"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "TX",
+        "ST-10",
+        "no_state_income_tax",
+        "not_applicable",
+        "",
+        "undated"
+      ],
+      "fact_ids": [
+        "L-B0258-V00001",
+        "L-B0258-V00002",
+        "L-B0258-V00003"
+      ],
+      "values": [
+        [
+          "text",
+          "Texans pay federal income taxes"
+        ],
+        [
+          "text",
+          "Texans pay only federal and not state"
+        ],
+        [
+          "text",
+          "Texans pay only federal and not state or local"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "UT",
+        "ST-05",
+        "railroad_retirement_subtraction_code",
+        "not_applicable",
+        "",
+        "2021"
+      ],
+      "fact_ids": [
+        "L-B0635-V00016",
+        "L-B0635-V00017"
+      ],
+      "values": [
+        [
+          "text",
+          "Federal law does not permit states to tax railroad retirement"
+        ],
+        [
+          "text",
+          "Railroad retirement pensions are deductible only if taxed on the federal return"
+        ]
+      ]
+    },
+    {
+      "key": [
+        "UT",
+        "ST-05",
+        "retirement_credit_qualifying_income_rule",
+        "not_applicable",
+        "Retirement credit (code 18) qualifying income",
+        "2016"
+      ],
+      "fact_ids": [
+        "L-B0635-V00018",
+        "L-B0635-V00019",
+        "L-B0635-V00020",
+        "L-B0635-V00021"
+      ],
+      "values": [
+        [
+          "text",
+          "Amounts paid by the United States, a state thereof, or the District of Columbia."
+        ],
+        [
+          "text",
+          "Amounts paid from an annuity contract bought under a plan your employer contributed to and you cannot revoke under IRC Section 404(a)(2)."
+        ],
+        [
+          "text",
+          "Amounts purchased by an employee under a plan that meets the requirements of IRC Section 408 (IRA plans)."
+        ],
+        [
+          "text",
+          "Qualifying income is pensions, annuities or taxable retirement Social Security benefits."
+        ]
+      ]
+    },
+    {
+      "key": [
+        "WV",
+        "ST-03",
+        "federal_conformity_starting_point",
+        "all",
+        "Undated live agency page (West Virginia Personal Income Tax Act section). No tax year named, so tax_year N/A. Individuals and joint filers.",
+        "undated"
+      ],
+      "fact_ids": [
+        "L-B0093-V00071",
+        "L-B0093-V00078"
+      ],
+      "values": [
+        [
+          "text",
+          "The starting point for determining West Virginia personal income tax liability of individuals, and married persons filing a joint return, is the taxpayer\u2019s federal adjusted gross income for the taxable year."
+        ],
+        [
+          "text",
+          "federal adjusted gross income for the taxable year"
+        ]
+      ]
+    }
+  ],
+  "conflict_interpretation": "Candidate ambiguities, not confirmed conflicting tax law. Some source tables repeat a parameter/condition across rows whose coordinates survive only in evidence or original strings. Executable selectors must establish those coordinates or reject the ambiguity.",
+  "alias_limit": "Parameter names differ across sources/years. Exact-key diagnostics do not resolve aliases or prove consistency. Executable modules use documented explicit parameter mappings.",
+  "coverage_scope": "Inventory only; see docs/COVERAGE.md and component documentation for implemented cases."
+}

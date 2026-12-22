@@ -1,0 +1,56 @@
+{
+  "cases": [
+    {
+      "case": 1,
+      "passed": true,
+      "checks": {
+        "structural_valid": true,
+        "annual_total_not_invented": true,
+        "new_contract_selected": true,
+        "short": true,
+        "long": true,
+        "no_realizations": true,
+        "regular": true
+      },
+      "finality": "unsupported"
+    },
+    {
+      "case": 2,
+      "passed": true,
+      "checks": {
+        "structural_valid": true,
+        "annual_total_not_invented": true,
+        "new_contract_selected": true,
+        "reported_taxable_once": true,
+        "regular": true
+      },
+      "finality": "unsupported"
+    },
+    {
+      "case": 3,
+      "passed": true,
+      "checks": {
+        "structural_valid": true,
+        "annual_total_not_invented": true,
+        "new_contract_selected": true,
+        "no_imputed_basis": true,
+        "status": true
+      },
+      "finality": "needs_input"
+    },
+    {
+      "case": 4,
+      "passed": true,
+      "checks": {
+        "structural_valid": true,
+        "annual_total_not_invented": true,
+        "new_contract_selected": true,
+        "retirement_refused": true,
+        "annuity_refused": true,
+        "prior_balance": true
+      },
+      "finality": "unsupported"
+    }
+  ],
+  "all_passed": true
+}

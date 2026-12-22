@@ -1,0 +1,734 @@
+{
+  "engine_version": "0.1.0",
+  "scenario_id": "P01",
+  "scenario_tax_year": 2026,
+  "policy_snapshot": {
+    "target_year": 2026,
+    "snapshot_id": "2026-a765352346adf1f8c0e5eb7fc9e85a04bc432aa9f0532b7d1150949fe529afcc",
+    "source_root": "<user folder>\\Desktop\\annual_tax_engine\\TAX_DATA_STANDARD",
+    "files_sha256": {
+      "00_TAX_DATA_GUIDE.md": "649481aa051187c1d8d2cf7d570423c9d826ff78048cb4f95334a0327b9472a7",
+      "coverage/coverage_federal_topic.csv": "16181deff34e3dd50b02165bed761f43ab4ff120a71e0a3a8b11a1af04fc8a7d",
+      "coverage/coverage_state_topic.csv": "f388d974c123ff821de9db7ad84a054af5401eb64d74d0477f1696f1fca3f46b",
+      "coverage/gaps_state_topic_no_2026.csv": "6c83181090bdfac8fe7641803f4c8e0c21f69f083cb339e9d103d85d883737df",
+      "docs/TAX_DATA_DECISIONS_AND_LIMITATIONS.md": "c9e5256479206afee00d34cc551b2bcb1b407257b971f916f625b2bfe77e2fc6",
+      "evidence/evidence_loop.csv": "51bbc1eae725586f0dd5d011bf0fe8409fa724bceb91b790053fc7fbcf33e462",
+      "evidence/evidence_taxteam_sources.csv": "3d4da01fd491fc15fafb8ef4bc9fda0fcebdc1084ba5a50169c2b203ebe78e55",
+      "reference/filing_status_vocabulary.csv": "2e8316b4129b3cdde8cd148736af40bc5be092d2bcd98186b95d698af5f36f86",
+      "reference/param_catalog.csv": "9ca2faf7d89421e6b1d1dccd07d574f33a785f5e00cfbcc657bf3f5d6bce35b7",
+      "reference/topics.csv": "b2fbfe3153cae01570368b744756162c86fe4f3c2b1780db40893adf5b639737",
+      "reference/unit_vocabulary.csv": "adc1545931763b1d3cc3f6b9b0409d3033ffc847fa35631510db4606b9aa4e8f",
+      "schemas/evidence_loop.schema.json": "4fac2632ab178d6377152d2e4d9541b52de577881bf8f347872c140a4ccc0327",
+      "schemas/facts.schema.json": "79dabd13a14e422ec7e9f0b2d0b9849fa6850a3e349bcb890e2abf5e60749ea2",
+      "tables/federal_facts.csv": "7490fe08fd5fba15324e9ad7de05a16175ef89d54c530ad654b2d4b7748698ac",
+      "tables/law_index.csv": "e155c34a7e4cb897b473ed6183f02b65ec8021c9d6864fc193d34545bbf3e167",
+      "tables/law_text_verbatim.csv": "c6be926d96f9ce0cba9b7c8be17f51e99a9386f7659bdc16388000522a365edf",
+      "tables/local_facts.csv": "eb8be33308d5260c5b7da092bed8f42f995677ae5e9412db9bbabe3aba623c42",
+      "tables/local_property_census_acs.csv": "2b1470471b15d72250597d0e2160b9cdd7d8ee75eadb2eda714364a710b44fba",
+      "tables/rmd_tables.csv": "e2072e4a3678ba0d9d800e22bca779f61483e72138075895ae63e2441752af9c",
+      "tables/rules_text.csv": "5c79b0669637625b048f864e755d15a3ea8c3c0bf00f0aa7718109e8f158dbfe",
+      "tables/state_facts.csv": "28bc2a6c205b55721128d7e27040d0402382360f17021057e12bcc2210826e36",
+      "verification/VERIFICATION_REPORT.md": "48eecb85b7eb97bd5f11e1b2b803275a89835b72cdb7891f359eb240a8335950"
+    },
+    "selection_convention": "Fixed 2026; explicit latest-earlier fallbacks only; no automatic historical or projected tax-law switching.",
+    "evidence_status": "Supplied verification preserved; no source URL accessed; build verification does not certify executable coverage.",
+    "input_contracts_sha256": {
+      "Persona/PERSONA_SCHEMA.md": "579ef1ff6252e1e575cae130885014d7aa599db935ca8e74e7cd44b415238664",
+      "CI_PI/current_investment_schema.md": "65d0fef9b202cb62c1a608197582b02f30f5fab29c2a1a208e60a40a70dec36e"
+    }
+  },
+  "finality_status": "needs_input",
+  "components": {
+    "validation": {
+      "status": "needs_input",
+      "values": {
+        "structural_valid": false,
+        "input_path": "persona_income_and_ci_snapshot",
+        "ages": {},
+        "jurisdictions": {},
+        "field_states": {
+          "/household/mfs_facts": "not_applicable",
+          "/household/retirement_state": "same_as_current_state"
+        },
+        "units": {
+          "money": "USD in supplied valuation-date dollars",
+          "rates": "decimal fractions",
+          "dates": "ISO YYYY-MM-DD"
+        }
+      },
+      "issues": [
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/retirement_state",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/dependents",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/primary",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/spouse",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/local_jurisdiction",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/school_district",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/other_state_income_states",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/planned_move",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/spouse_death_year",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/mfs_facts",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/household/unmarried_partner",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/label",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/origin",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/generation",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/seed",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/retirement",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/wealth",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/risk",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/profile",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/liquidity",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/tax_inputs",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/flags",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/derived",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/provenance",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/estate_and_giving",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/life_events",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/transition_preferences",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/persona/unknown_fields",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "Persona/PERSONA_SCHEMA.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/ci_portfolio_id",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "CI_PI/current_investment_schema.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/persona_id",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "CI_PI/current_investment_schema.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/generation_tier",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "CI_PI/current_investment_schema.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/valuation_date",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "CI_PI/current_investment_schema.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/total_market_value",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "CI_PI/current_investment_schema.md"
+        },
+        {
+          "code": "schema_invalid",
+          "path": "/portfolio/holdings",
+          "message": "Required supplied-schema field is absent.",
+          "status": "needs_input",
+          "source": "CI_PI/current_investment_schema.md"
+        }
+      ],
+      "trace": [
+        {
+          "stage": "validation",
+          "sources": [
+            "Persona/PERSONA_SCHEMA.md",
+            "Persona/PARAMETERS (2).md",
+            "CI_PI/current_investment_schema.md"
+          ],
+          "input_provenance": [],
+          "note": "No schema defaults, imputed amounts, income projections, account IDs, owners or events were added."
+        }
+      ],
+      "assumptions": []
+    },
+    "realizations": {
+      "status": "needs_input",
+      "values": {
+        "taxable_events": null
+      },
+      "issues": [
+        {
+          "code": "validation_dependency",
+          "path": "/",
+          "message": "Resolve schema and cross-field validation errors before annual calculations.",
+          "status": "needs_input",
+          "source": ""
+        }
+      ],
+      "trace": [],
+      "assumptions": []
+    },
+    "income": {
+      "status": "needs_input",
+      "values": {
+        "gross_income": null,
+        "agi": null
+      },
+      "issues": [
+        {
+          "code": "validation_dependency",
+          "path": "/",
+          "message": "Resolve schema and cross-field validation errors before annual calculations.",
+          "status": "needs_input",
+          "source": ""
+        }
+      ],
+      "trace": [],
+      "assumptions": []
+    },
+    "federal": {
+      "status": "needs_input",
+      "values": {
+        "federal_total": null
+      },
+      "issues": [
+        {
+          "code": "validation_dependency",
+          "path": "/",
+          "message": "Resolve schema and cross-field validation errors before annual calculations.",
+          "status": "needs_input",
+          "source": ""
+        }
+      ],
+      "trace": [],
+      "assumptions": []
+    },
+    "state": {
+      "status": "needs_input",
+      "values": {
+        "annual_income_tax": null
+      },
+      "issues": [
+        {
+          "code": "validation_dependency",
+          "path": "/",
+          "message": "Resolve schema and cross-field validation errors before annual calculations.",
+          "status": "needs_input",
+          "source": ""
+        }
+      ],
+      "trace": [],
+      "assumptions": []
+    },
+    "local": {
+      "status": "needs_input",
+      "values": {
+        "annual_income_tax": null
+      },
+      "issues": [
+        {
+          "code": "validation_dependency",
+          "path": "/",
+          "message": "Resolve schema and cross-field validation errors before annual calculations.",
+          "status": "needs_input",
+          "source": ""
+        }
+      ],
+      "trace": [],
+      "assumptions": []
+    },
+    "health": {
+      "status": "needs_input",
+      "values": {
+        "annual_health_total": null
+      },
+      "issues": [
+        {
+          "code": "validation_dependency",
+          "path": "/",
+          "message": "Resolve schema and cross-field validation errors before annual calculations.",
+          "status": "needs_input",
+          "source": ""
+        }
+      ],
+      "trace": [],
+      "assumptions": []
+    }
+  },
+  "annual_income_tax_total": null,
+  "health_amounts": {
+    "annual_health_total": null
+  },
+  "health_included_in_income_tax_total": false,
+  "effective_rate": null,
+  "effective_rate_definition": "Complete annual income tax total / annual gross taxable income before adjustments; unavailable when either dependency is unresolved or denominator is zero.",
+  "marginal_rate_definition": "Any component diagnostic rate describes only its stated income character and fixed other inputs; it is not an all-in annual marginal rate.",
+  "assumptions": [],
+  "missing_inputs": [
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/retirement_state",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/dependents",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/primary",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/spouse",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/local_jurisdiction",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/school_district",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/other_state_income_states",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/planned_move",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/spouse_death_year",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/mfs_facts",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/household/unmarried_partner",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/label",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/origin",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/generation",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/seed",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/retirement",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/wealth",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/risk",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/profile",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/liquidity",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/tax_inputs",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/flags",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/derived",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/provenance",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/estate_and_giving",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/life_events",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/transition_preferences",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/persona/unknown_fields",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "Persona/PERSONA_SCHEMA.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/ci_portfolio_id",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "CI_PI/current_investment_schema.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/persona_id",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "CI_PI/current_investment_schema.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/generation_tier",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "CI_PI/current_investment_schema.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/valuation_date",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "CI_PI/current_investment_schema.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/total_market_value",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "CI_PI/current_investment_schema.md"
+    },
+    {
+      "code": "schema_invalid",
+      "path": "/portfolio/holdings",
+      "message": "Required supplied-schema field is absent.",
+      "status": "needs_input",
+      "source": "CI_PI/current_investment_schema.md"
+    },
+    {
+      "code": "validation_dependency",
+      "path": "/",
+      "message": "Resolve schema and cross-field validation errors before annual calculations.",
+      "status": "needs_input",
+      "source": ""
+    },
+    {
+      "code": "validation_dependency",
+      "path": "/",
+      "message": "Resolve schema and cross-field validation errors before annual calculations.",
+      "status": "needs_input",
+      "source": ""
+    },
+    {
+      "code": "validation_dependency",
+      "path": "/",
+      "message": "Resolve schema and cross-field validation errors before annual calculations.",
+      "status": "needs_input",
+      "source": ""
+    },
+    {
+      "code": "validation_dependency",
+      "path": "/",
+      "message": "Resolve schema and cross-field validation errors before annual calculations.",
+      "status": "needs_input",
+      "source": ""
+    },
+    {
+      "code": "validation_dependency",
+      "path": "/",
+      "message": "Resolve schema and cross-field validation errors before annual calculations.",
+      "status": "needs_input",
+      "source": ""
+    },
+    {
+      "code": "validation_dependency",
+      "path": "/",
+      "message": "Resolve schema and cross-field validation errors before annual calculations.",
+      "status": "needs_input",
+      "source": ""
+    }
+  ],
+  "unsupported_rules": [],
+  "trace": [
+    {
+      "stage": "validation",
+      "sources": [
+        "Persona/PERSONA_SCHEMA.md",
+        "Persona/PARAMETERS (2).md",
+        "CI_PI/current_investment_schema.md"
+      ],
+      "input_provenance": [],
+      "note": "No schema defaults, imputed amounts, income projections, account IDs, owners or events were added."
+    }
+  ],
+  "deferred_integrations": {
+    "status": "deferred",
+    "documentation": "docs/DEFERRED_INTEGRATIONS.md",
+    "modules": [
+      "advisory_fees",
+      "fund_expenses",
+      "trading_transfer_costs",
+      "surrender_contract_charges",
+      "forfeited_annuity_guarantees",
+      "estate_gift_inheritance_transfers"
+    ],
+    "deduction_or_basis_effect_assumed": false
+  }
+}

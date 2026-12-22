@@ -1,0 +1,39 @@
+[
+  {
+    "check": "persona_schema_matches_supplied",
+    "passed": true
+  },
+  {
+    "check": "ci_schema_matches_supplied",
+    "passed": true
+  },
+  {
+    "sample": "P01",
+    "cli_exit": 0,
+    "status": "needs_input",
+    "missing_input_count": 297
+  },
+  {
+    "sample": "P04",
+    "cli_exit": 0,
+    "status": "needs_input",
+    "missing_input_count": 253
+  },
+  {
+    "sample": "P23",
+    "cli_exit": 0,
+    "status": "needs_input",
+    "missing_input_count": 289
+  },
+  {
+    "sample": "P48",
+    "cli_exit": 0,
+    "status": "needs_input",
+    "missing_input_count": 253
+  },
+  {
+    "check": "source_folders_unchanged",
+    "passed": true,
+    "files_checked": 1540
+  }
+]
