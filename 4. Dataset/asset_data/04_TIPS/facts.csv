@@ -1,0 +1,10 @@
+product_id,field,value,unit,as_of_date,quote,source_locator,note,source_file,source_row
+SCHP,inception_date,2010-08-05,,,Fund Inception 08/05/2010,S4-R0008,tier=B; retrieved_on=2026-11-07T01:52:07Z,04_TIPS\facts_and_metadata\old_loop_clean\SCHP_facts.csv,1
+SCHP,total_expense_ratio_pct,0.030,,,Total Expense Ratio 0.030%,S4-R0008,tier=B; retrieved_on=2026-11-07T01:52:07Z,04_TIPS\facts_and_metadata\old_loop_clean\SCHP_facts.csv,2
+SCHP,index_name,Bloomberg US Treasury Inflation-Linked Bond Index (Series-L),,,Index Name Bloomberg US Treasury Inflation-Linked Bond Index (Series-L),S4-R0008,tier=B; retrieved_on=2026-11-07T01:52:07Z,04_TIPS\facts_and_metadata\old_loop_clean\SCHP_facts.csv,3
+SCHP,distribution_yield_ttm_pct,5.10 as of 2026-09-30,,,Distribution Yield (TTM) As of 09/30/2026 09/30/2026 5.10%,S4-R0008,tier=B; retrieved_on=2026-11-07T01:52:07Z,04_TIPS\facts_and_metadata\old_loop_clean\SCHP_facts.csv,4
+SCHP,sec_yield_30day_pct,7.02 as of 2026-11-04,,,SEC Yield (30 Day) As of 11/04/2026 11/04/2026 7.02%,S4-R0008,tier=B; retrieved_on=2026-11-07T01:52:07Z,04_TIPS\facts_and_metadata\old_loop_clean\SCHP_facts.csv,5
+SCHP,distribution_list_coverage_statement,"page says the list starts 2009-01-01 or inception, whichever is later; the export file starts 2016-11-01",,,"historical distributions are listed starting from January 1, 2009 or the fund's inception date, whichever is later, to the most recent data available.",S4-R0008,tier=B; retrieved_on=2026-11-07T01:52:07Z,04_TIPS\facts_and_metadata\old_loop_clean\SCHP_facts.csv,6
+SCHP,legal_structure,not stated on the page,,,not stated in fetched documents,S4-R0008,tier=B; retrieved_on=2026-11-07T01:52:07Z,04_TIPS\facts_and_metadata\old_loop_clean\SCHP_facts.csv,7
+SCHP,tax_form_1099_vs_K1,not stated on the page,,,not stated in fetched documents,S4-R0008,tier=B; retrieved_on=2026-11-07T01:52:07Z,04_TIPS\facts_and_metadata\old_loop_clean\SCHP_facts.csv,8
+SCHP,split_history,not stated on the page or in the two CSV files,,,not stated in fetched documents,S4-R0008,tier=B; retrieved_on=2026-11-07T01:52:07Z,04_TIPS\facts_and_metadata\old_loop_clean\SCHP_facts.csv,9

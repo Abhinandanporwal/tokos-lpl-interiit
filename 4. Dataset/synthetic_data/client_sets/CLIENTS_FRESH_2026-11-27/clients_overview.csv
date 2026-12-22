@@ -1,0 +1,101 @@
+client,state,filing_status,age_primary,age_spouse,employment_primary,household_earnings,investable_wealth,accounts,account_types,holdings,in_scope_value,held_away_value,excluded_value,risk_direction,max_tolerable_loss,deduction_method,retirement_age_primary
+FR001,MD,married_joint,61.1,61.8,employee,129000.0,620691.0,6,bank_deposit plan_401k_traditional rollover_ira roth_ira,13,290233.31,330455.69,2.0,same,0.23,standard,70.0
+FR002,VT,single,56.2,,employee,161000.0,546345.0,2,bank_deposit plan_401k_traditional,4,516286.0,30059.0,0.0,same,0.19,standard,67.0
+FR003,OH,single,68.1,,retired,0.0,292333.0,2,annuity_nonqualified bank_deposit,2,289120.0,3212.0,1.0,less,0.25,standard,65.0
+FR004,CA,single,56.6,,self_employed,744000.0,1979097.0,3,bank_deposit plan_401k_traditional taxable_brokerage,7,40155.0,1893048.0,45894.0,same,0.08,standard,70.0
+FR005,MN,married_joint,49.6,52.9,employee,239000.0,616560.0,7,bank_deposit plan_401k_traditional rollover_ira roth_ira taxable_brokerage,13,262845.0,330766.0,22949.0,same,0.23,itemized,65.0
+FR006,PA,married_joint,57.8,50.9,self_employed,331000.0,1545107.0,7,bank_deposit rollover_ira roth_ira sep_ira taxable_brokerage traditional_ira,28,868867.36,665107.64,11132.0,same,0.12,standard,65.0
+FR007,WY,married_joint,61.8,57.7,employee,186000.0,196189.0,1,bank_deposit,1,196188.0,0.0,1.0,same,0.21,standard,65.0
+FR008,WV,single,63.7,,employee,156000.0,124482.0,1,bank_deposit,1,113009.0,0.0,11473.0,same,0.13,standard,65.0
+FR009,NE,single,51.3,,employee,61000.0,251340.0,3,bank_deposit plan_401k_traditional taxable_brokerage,5,240933.0,10405.0,2.0,same,0.09,standard,65.0
+FR010,SD,married_joint,60.9,58.6,employee,352000.0,737716.0,6,annuity_nonqualified bank_deposit plan_401k_traditional traditional_ira,17,156171.99,581542.01,2.0,same,0.17,standard,70.0
+FR011,ME,married_joint,51.4,52.3,employee,180000.0,245523.0,5,bank_deposit rollover_ira roth_ira,6,126812.48,118709.52,1.0,same,0.08,standard,62.0
+FR012,MI,single,78.0,,retired,0.0,234050.0,3,bank_deposit rollover_ira,5,47039.0,187009.0,2.0,less,0.27,standard,63.0
+FR013,CA,married_joint,48.7,42.3,employee,473000.0,655683.0,6,bank_deposit plan_401k_traditional rollover_ira taxable_brokerage traditional_ira,23,123201.17,530759.83,1722.0,more,0.07,itemized,62.0
+FR014,MO,married_joint,80.2,77.9,retired,0.0,829500.0,4,bank_deposit rollover_ira taxable_brokerage traditional_ira,10,745745.0,42450.0,41305.0,same,0.18,standard,64.0
+FR015,MS,married_joint,77.5,75.2,retired,0.0,823763.0,3,bank_deposit plan_457b_governmental taxable_brokerage,9,372873.0,450889.0,1.0,same,0.25,itemized,67.0
+FR016,MI,married_joint,64.1,58.9,self_employed,72000.0,188158.0,5,bank_deposit roth_ira sep_ira traditional_ira,20,165211.0,22946.0,1.0,same,0.15,standard,67.0
+FR017,PA,married_joint,76.0,78.0,self_employed,40000.0,2798271.0,5,bank_deposit roth_ira taxable_brokerage traditional_ira,17,2602224.02,155889.98,40157.0,same,0.13,itemized,78.0
+FR018,NJ,married_joint,40.2,35.5,self_employed,2356000.0,1170249.0,2,bank_deposit plan_401k_traditional,4,556441.0,613806.0,2.0,same,0.21,itemized,67.0
+FR019,CO,married_joint,56.4,52.5,employee,205000.0,213651.0,3,bank_deposit plan_401k_traditional,5,81458.0,104656.0,27537.0,same,0.07,standard,70.0
+FR020,ID,single,47.8,,employee,108000.0,217987.0,4,bank_deposit plan_401k_traditional rollover_ira roth_ira,14,27685.6,182269.4,8032.0,same,0.13,standard,65.0
+FR021,CO,married_joint,67.9,65.8,employee,201000.0,142839.0,4,bank_deposit plan_401k_roth plan_401k_traditional,9,73628.24,69209.76,1.0,less,0.11,standard,70.0
+FR022,UT,married_joint,44.9,45.6,employee,136000.0,369535.0,7,bank_deposit plan_401k_traditional roth_ira taxable_brokerage traditional_ira,11,17208.0,352324.0,3.0,same,0.21,standard,65.0
+FR023,IA,married_joint,58.3,55.9,employee,99000.0,331043.0,5,bank_deposit rollover_ira roth_ira traditional_ira,8,242130.23,88910.77,2.0,same,0.28,standard,65.0
+FR024,GA,head_of_household,38.1,,employee,160000.0,453185.0,3,bank_deposit plan_401k_traditional taxable_brokerage,5,206514.0,246669.0,2.0,same,0.17,standard,65.0
+FR025,CA,married_joint,62.4,62.7,retired,0.0,348780.0,4,bank_deposit rollover_ira roth_ira,11,168807.41,179971.59,1.0,less,0.22,itemized,59.0
+FR026,SC,single,80.1,,retired,0.0,465805.0,2,bank_deposit traditional_ira,2,458921.0,6883.0,1.0,same,0.23,standard,63.0
+FR027,SC,single,50.1,,employee,139000.0,1742753.0,2,bank_deposit plan_401k_traditional,3,1502966.0,239786.0,1.0,more,0.26,standard,62.0
+FR028,CA,single,67.4,,retired,0.0,3837727.0,3,bank_deposit rollover_ira taxable_brokerage,17,2552746.0,1284978.0,3.0,same,0.14,standard,64.0
+FR029,MS,single,79.2,,retired,0.0,265601.0,2,bank_deposit taxable_brokerage,4,258142.0,7457.0,2.0,same,0.3,itemized,60.0
+FR030,MD,married_joint,69.2,68.6,retired,195000.0,4834641.0,5,bank_deposit plan_401k_traditional rollover_ira roth_ira traditional_ira,15,276922.65,3014595.35,1543123.0,less,0.13,standard,65.0
+FR031,PA,single,67.2,,retired,0.0,141118.0,2,bank_deposit,2,114730.0,14914.0,11474.0,same,0.06,standard,61.0
+FR032,PA,married_joint,58.7,47.8,employee,130000.0,601187.0,2,bank_deposit plan_401k_traditional,8,517433.0,83753.0,1.0,same,0.11,standard,65.0
+FR033,VA,single,73.8,,retired,0.0,566309.0,3,bank_deposit rollover_ira taxable_brokerage,5,525463.0,29370.0,11476.0,same,0.06,itemized,63.0
+FR034,NY,married_joint,61.2,61.4,self_employed,211000.0,669336.0,8,bank_deposit plan_401k_traditional rollover_ira roth_ira sep_ira taxable_brokerage traditional_ira,20,370612.99,166782.01,131941.0,same,0.07,standard,67.0
+FR035,CA,single,46.1,,employee,48000.0,166015.0,3,bank_deposit plan_401k_roth plan_401k_traditional,11,112143.07,53869.93,2.0,same,0.11,standard,65.0
+FR036,CA,married_joint,61.2,62.7,employee,160000.0,1085463.0,3,annuity_nonqualified bank_deposit plan_401k_traditional,5,745746.0,335471.0,4246.0,same,0.09,standard,70.0
+FR037,DE,married_joint,50.6,43.6,employee,310000.0,596253.0,6,bank_deposit plan_401k_roth plan_401k_traditional taxable_brokerage,19,229216.83,335828.17,31208.0,same,0.17,itemized,67.0
+FR038,TN,married_joint,59.9,60.6,employee,65000.0,177029.0,4,bank_deposit plan_401k_roth plan_401k_traditional,5,24120.05,152906.95,2.0,same,0.22,standard,62.0
+FR039,OK,married_joint,74.3,68.5,retired,52000.0,404424.0,6,bank_deposit plan_401k_traditional rollover_ira roth_ira taxable_brokerage,19,52062.75,281800.25,70561.0,less,0.09,standard,61.0
+FR040,RI,single,69.5,,self_employed,10000.0,478999.0,3,bank_deposit rollover_ira sep_ira,10,206403.19,261121.81,11474.0,same,0.28,standard,70.0
+FR041,ND,married_joint,78.3,74.7,retired,0.0,1043472.0,4,bank_deposit rollover_ira roth_ira,11,35740.03,979047.97,28684.0,same,0.13,standard,62.0
+FR042,KY,single,69.1,,employee,42000.0,143183.0,4,bank_deposit plan_401k_traditional roth_ira traditional_ira,7,29829.0,113352.0,2.0,less,0.11,standard,72.0
+FR043,MN,married_joint,59.4,57.4,employee,124000.0,824911.0,8,bank_deposit plan_401k_roth plan_401k_traditional rollover_ira roth_ira traditional_ira,31,197878.79,581138.21,45894.0,less,0.21,standard,62.0
+FR044,FL,married_joint,48.9,51.4,employee,233000.0,273058.0,3,bank_deposit plan_401k_traditional taxable_brokerage,9,32124.0,240933.0,1.0,same,0.28,standard,65.0
+FR045,KS,married_joint,71.4,64.6,retired,0.0,314361.0,6,bank_deposit rollover_ira roth_ira taxable_brokerage,25,224868.49,86162.51,3330.0,same,0.14,standard,69.0
+FR046,IN,married_joint,54.0,54.3,employee,193000.0,268985.0,5,bank_deposit rollover_ira roth_ira taxable_brokerage,19,53845.9,215138.1,1.0,same,0.06,standard,65.0
+FR047,WA,single,80.6,,retired,0.0,204140.0,2,annuity_nonqualified bank_deposit,2,200777.0,3361.0,2.0,same,0.25,standard,62.0
+FR048,NY,married_joint,65.1,59.3,employee,162000.0,159016.0,2,annuity_nonqualified bank_deposit,2,154885.0,4130.0,1.0,same,0.09,standard,70.0
+FR049,OH,married_joint,38.5,38.2,employee,180000.0,151559.0,4,bank_deposit plan_401k_traditional taxable_brokerage,13,28682.0,122875.0,2.0,same,0.26,standard,67.0
+FR050,TX,head_of_household,51.9,,self_employed,35000.0,421634.0,2,bank_deposit plan_401k_traditional,2,403850.0,15718.0,2066.0,less,0.27,standard,70.0
+FR051,NY,married_joint,43.3,39.9,employee,322000.0,250341.0,6,bank_deposit plan_401k_traditional rollover_ira taxable_brokerage,18,74574.0,175766.0,1.0,same,0.2,standard,70.0
+FR052,MN,single,78.1,,retired,0.0,106699.0,2,bank_deposit traditional_ira,8,60807.0,43597.0,2295.0,same,0.19,standard,64.0
+FR053,AR,married_joint,72.3,72.8,self_employed,236000.0,706738.0,4,bank_deposit rollover_ira sep_ira traditional_ira,13,77672.82,629064.18,1.0,same,0.19,standard,74.0
+FR054,TX,single,73.7,,self_employed,155000.0,832942.0,3,bank_deposit taxable_brokerage traditional_ira,13,791638.0,40155.0,1149.0,same,0.21,standard,77.0
+FR055,DC,single,72.4,,retired,0.0,299102.0,2,bank_deposit,2,298298.0,803.0,1.0,less,0.29,standard,66.0
+FR056,KY,married_joint,55.0,57.1,employee,310000.0,1437570.0,3,bank_deposit plan_401k_traditional taxable_brokerage,8,1226466.0,211103.0,1.0,same,0.18,standard,65.0
+FR057,NC,married_joint,47.1,48.1,employee,100000.0,180585.0,5,bank_deposit plan_401k_traditional rollover_ira traditional_ira,14,8031.0,172553.0,1.0,same,0.19,standard,67.0
+FR058,AL,married_joint,68.9,70.1,retired,161000.0,2099564.0,4,bank_deposit rollover_ira roth_ira traditional_ira,6,1835684.0,263879.0,1.0,same,0.2,standard,61.0
+FR059,HI,married_joint,61.8,52.6,self_employed,155000.0,119319.0,6,bank_deposit rollover_ira roth_ira sep_ira traditional_ira,11,48186.0,45892.0,25241.0,same,0.11,standard,65.0
+FR060,OH,married_joint,48.7,43.6,employee,146000.0,451922.0,6,bank_deposit plan_401k_traditional roth_ira taxable_brokerage traditional_ira,24,241048.0,207431.0,3443.0,same,0.13,standard,62.0
+FR061,AL,single,61.1,,retired,0.0,272714.0,5,annuity_nonqualified bank_deposit roth_ira traditional_ira,17,259289.0,13423.0,2.0,same,0.3,standard,58.0
+FR062,KY,single,53.4,,employee,14000.0,149149.0,1,taxable_brokerage,2,149149.0,0.0,0.0,more,0.26,standard,67.0
+FR063,WI,married_joint,65.4,61.6,retired,99000.0,983927.0,2,bank_deposit plan_403b,2,980943.0,2982.0,2.0,less,0.22,standard,63.0
+FR064,TX,married_joint,38.1,34.6,employee,158000.0,102328.0,7,bank_deposit plan_401k_roth plan_401k_traditional rollover_ira roth_ira,23,19093.32,83232.68,2.0,same,0.27,standard,67.0
+FR065,TX,married_joint,67.1,69.3,retired,0.0,1061255.0,4,bank_deposit roth_ira traditional_ira,9,355996.02,642155.98,63103.0,same,0.07,standard,62.0
+FR066,CT,married_joint,53.7,53.6,self_employed,131000.0,520875.0,8,bank_deposit plan_403b rollover_ira roth_ira sep_ira taxable_brokerage,13,77644.45,435198.55,8032.0,same,0.23,standard,65.0
+FR067,CA,married_joint,63.9,63.5,employee,74000.0,153968.0,5,bank_deposit plan_401k_traditional traditional_ira,16,41302.0,112664.0,2.0,same,0.09,standard,67.0
+FR068,PA,single,65.8,,retired,0.0,481752.0,2,bank_deposit rollover_ira,4,367136.0,114615.0,1.0,same,0.17,standard,65.0
+FR069,TX,married_joint,53.1,44.3,employee,242000.0,883079.0,7,bank_deposit plan_401k_traditional rollover_ira roth_ira taxable_brokerage traditional_ira,14,229460.0,452839.0,200780.0,same,0.25,itemized,65.0
+FR070,NV,married_joint,61.8,61.8,employee,221000.0,446760.0,4,bank_deposit roth_ira traditional_ira,11,149760.91,251105.09,45894.0,same,0.2,standard,67.0
+FR071,WA,married_joint,53.0,51.0,employee,194000.0,1491493.0,1,bank_deposit,1,1279242.0,0.0,212251.0,same,0.12,standard,70.0
+FR072,TN,married_joint,80.9,76.8,retired,0.0,121614.0,4,bank_deposit rollover_ira roth_ira traditional_ira,12,60658.3,60954.7,1.0,less,0.08,standard,63.0
+FR073,MA,married_joint,68.4,65.7,retired,0.0,1303680.0,4,bank_deposit rollover_ira taxable_brokerage traditional_ira,19,63091.08,1240585.92,3.0,same,0.18,standard,62.0
+FR074,FL,married_joint,62.4,62.6,self_employed,1230000.0,3249735.0,3,bank_deposit plan_401k_traditional taxable_brokerage,5,803111.0,2446622.0,2.0,same,0.28,itemized,67.0
+FR075,AK,married_joint,51.4,50.0,employee,155000.0,488063.0,3,bank_deposit plan_401k_traditional taxable_brokerage,3,7572.0,480489.0,2.0,same,0.19,standard,65.0
+FR076,NC,married_joint,49.2,50.1,employee,123000.0,418192.0,4,bank_deposit plan_401k_traditional taxable_brokerage,4,14914.0,403276.0,2.0,same,0.25,standard,62.0
+FR077,AZ,married_joint,70.4,66.1,retired,0.0,2232421.0,6,bank_deposit rollover_ira roth_ira taxable_brokerage traditional_ira,18,1665453.9,500421.1,66546.0,same,0.22,standard,65.0
+FR078,CA,married_joint,47.3,48.5,employee,221000.0,374686.0,7,bank_deposit plan_401k_traditional roth_ira taxable_brokerage traditional_ira,23,108315.78,266368.22,2.0,same,0.26,itemized,65.0
+FR079,KY,married_joint,73.0,72.6,employee,360000.0,4633955.0,5,annuity_nonqualified bank_deposit rollover_ira taxable_brokerage traditional_ira,19,4573146.0,60807.0,2.0,same,0.11,standard,73.0
+FR080,OR,married_joint,40.3,44.8,employee,558000.0,801391.0,6,bank_deposit plan_401k_roth plan_401k_traditional rollover_ira taxable_brokerage traditional_ira,19,164894.94,636494.06,2.0,same,0.09,itemized,65.0
+FR081,IN,single,58.4,,employee,99000.0,1766846.0,4,bank_deposit rollover_ira taxable_brokerage,14,1009626.0,734273.0,22947.0,same,0.2,standard,70.0
+FR082,IL,married_joint,64.0,63.4,employee,319000.0,2553896.0,7,bank_deposit plan_401k_traditional rollover_ira roth_ira taxable_brokerage traditional_ira,11,985024.57,1568868.43,3.0,same,0.22,standard,65.0
+FR083,KY,married_joint,59.7,54.7,retired,25000.0,447563.0,5,bank_deposit roth_ira traditional_ira,14,297993.25,146929.75,2640.0,same,0.17,standard,55.0
+FR084,WA,married_joint,55.8,55.8,employee,273000.0,2662489.0,5,bank_deposit plan_401k_traditional rollover_ira taxable_brokerage,8,367136.0,2292367.0,2986.0,same,0.29,standard,62.0
+FR085,FL,married_joint,55.4,56.5,employee,268000.0,1613004.0,5,bank_deposit plan_401k_traditional traditional_ira,15,409587.0,728891.0,474526.0,more,0.2,standard,67.0
+FR086,TN,married_joint,74.1,73.0,retired,0.0,517892.0,7,bank_deposit plan_401k_traditional rollover_ira roth_ira taxable_brokerage,21,179175.92,338714.08,2.0,same,0.22,standard,60.0
+FR087,PA,single,71.4,,retired,0.0,356696.0,4,annuity_nonqualified bank_deposit roth_ira traditional_ira,8,216062.52,140632.48,1.0,same,0.18,standard,64.0
+FR088,NV,single,71.6,,retired,0.0,312067.0,2,bank_deposit taxable_brokerage,5,239785.0,1.0,72281.0,same,0.23,standard,59.0
+FR089,CA,single,73.4,,retired,0.0,325834.0,2,bank_deposit,2,277647.0,25240.0,22947.0,less,0.15,standard,64.0
+FR090,MS,single,73.5,,employee,20000.0,646964.0,4,bank_deposit roth_ira taxable_brokerage traditional_ira,9,542295.27,104207.73,461.0,less,0.18,standard,74.0
+FR091,NM,single,77.4,,retired,0.0,1284118.0,3,bank_deposit taxable_brokerage,13,1062401.0,94651.0,127066.0,same,0.25,standard,61.0
+FR092,AZ,single,46.6,,employee,118000.0,387788.0,4,bank_deposit plan_401k_roth plan_401k_traditional traditional_ira,16,68838.0,318949.0,1.0,same,0.3,standard,67.0
+FR093,NC,single,74.1,,self_employed,122000.0,1349228.0,3,bank_deposit taxable_brokerage traditional_ira,6,665435.0,674613.0,9180.0,same,0.24,standard,75.0
+FR094,IA,single,65.9,,retired,0.0,1498148.0,6,annuity_nonqualified bank_deposit roth_ira taxable_brokerage traditional_ira,12,1341568.52,148773.48,7806.0,same,0.25,standard,64.0
+FR095,MI,single,70.5,,retired,0.0,2392126.0,4,bank_deposit rollover_ira roth_ira taxable_brokerage,11,2111036.0,269615.0,11475.0,same,0.16,standard,61.0
+FR096,OH,head_of_household,37.1,,unemployed,0.0,1776862.0,2,bank_deposit taxable_brokerage,11,1399709.0,145741.0,231412.0,more,0.19,itemized,43.0
+FR097,NH,single,46.4,,employee,117000.0,118172.0,2,bank_deposit plan_401k_traditional,4,103257.0,14914.0,1.0,less,0.17,standard,65.0
+FR098,LA,married_joint,72.8,74.0,retired,0.0,307821.0,3,bank_deposit rollover_ira,7,76542.99,116547.01,114731.0,same,0.13,standard,68.0
+FR099,MT,head_of_household,51.5,,self_employed,992000.0,2588315.0,3,bank_deposit plan_403b taxable_brokerage,6,1835684.0,752629.0,2.0,same,0.26,itemized,70.0
+FR100,MI,married_joint,56.6,56.0,employee,111000.0,101995.0,2,bank_deposit taxable_brokerage,2,1835.0,100159.0,1.0,more,0.08,standard,62.0

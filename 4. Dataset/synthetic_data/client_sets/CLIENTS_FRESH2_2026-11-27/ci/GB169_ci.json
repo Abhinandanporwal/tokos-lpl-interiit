@@ -1,0 +1,1683 @@
+{
+ "schema_version": "0.1.0",
+ "ci_id": "GB169-v1",
+ "persona_id": "GB169",
+ "persona_schema_version": "0.12.0",
+ "variant_id": "v1",
+ "origin": "realistic",
+ "generation": {
+  "tier": "realistic_pool",
+  "seed": 20271128169,
+  "generator_version": "clients100-2026-11-16",
+  "plausibility_score": null,
+  "plausibility_percentile": null,
+  "coverage_cell": "73+|single|not_working|1M-5M"
+ },
+ "valuation_date": "2026-11-07",
+ "tax_year": 2026,
+ "dollar_basis": "2026_usd",
+ "total_value": 1531647.0,
+ "wealth_reconciliation": {
+  "persona_investable_wealth": 1531649.0,
+  "excluded_value": 2.0,
+  "difference": 0.0,
+  "tolerance": 0.0,
+  "pass": true
+ },
+ "value_by_scope": {
+  "in_scope": 1376762.0,
+  "held_away": 154885.0,
+  "restricted": 0.0
+ },
+ "aggregates": {
+  "prior_year_end_traditional_balance": {
+   "primary": 0.0,
+   "spouse": null
+  }
+ },
+ "accounts": [
+  {
+   "account_id": "ACC01",
+   "account_type": "bank_deposit",
+   "tax_bucket": "taxable",
+   "owner": "primary",
+   "registration": "individual",
+   "scope": "held_away",
+   "custodian_other_firm": true,
+   "transferable_in_kind": false,
+   "advisory_fee": {
+    "rate": null,
+    "paid_from_account_id": null
+   },
+   "plan_fee": {
+    "annual_amount": null,
+    "rate": null
+   },
+   "value": 154885.0,
+   "account_facts": {
+    "retirement": null,
+    "roth": null,
+    "annuity": null,
+    "hsa": null,
+    "bank": {
+     "rate": 0.0038,
+     "maturity_date": null,
+     "early_withdrawal_penalty_months": null,
+     "fdic_insured": true
+    },
+    "education_or_custodial": null,
+    "inherited_ira": null,
+    "equity_compensation": null
+   },
+   "holdings": [
+    {
+     "holding_id": "H001",
+     "holding_name": "Savings and checking",
+     "product_type": "bank_deposit",
+     "exposure_class": "bank_deposit_cd",
+     "data_domain": "cash_and_t_bills",
+     "product_ref": {
+      "ticker": null,
+      "cusip": null,
+      "catalog_id": "FDIC:Savings"
+     },
+     "market_value": 154885.0,
+     "units": null,
+     "performance_source": {
+      "kind": "deposit_rate",
+      "series_ref": "Savings | National Rate",
+      "first_date": "2016-11-14",
+      "proxy_label": null,
+      "proxy_reason": null,
+      "distribution_data_tier": null,
+      "data_tier_label": null
+     },
+     "costs": {
+      "expense_ratio_gross": null,
+      "expense_ratio_net": null,
+      "fee_12b1": null,
+      "front_load": null,
+      "cost_to_sell_per_trade": null,
+      "cost_to_sell_pct": null,
+      "expense_source": "cost_dataset"
+     },
+     "exit_terms": {
+      "kind": "none",
+      "applies_to": null,
+      "anchor_date": null,
+      "end_date": null,
+      "schedule": [],
+      "free_withdrawal_pct": null,
+      "market_value_adjustment": null
+     },
+     "income": {
+      "trailing_yield": 0.0038,
+      "ordinary_interest": 1.0,
+      "ordinary_dividend": null,
+      "qualified_dividend": null,
+      "tax_exempt_interest": null,
+      "tax_exempt_issuer_state": null,
+      "treasury_interest": null,
+      "reit_dividend": null,
+      "capital_gain_distribution": null,
+      "return_of_capital": null,
+      "character_source": "assumption"
+     },
+     "liquidity": {
+      "sellable": true,
+      "days_to_sell": 1,
+      "lockup_end_date": null,
+      "redemption_frequency": "daily"
+     },
+     "tax_flags": {
+      "qsbs": {
+       "flag": null,
+       "issue_date": null,
+       "issuer_gross_assets_at_issue": null
+      },
+      "qof": {
+       "flag": null,
+       "deferred_gain": null,
+       "investment_date": null
+      },
+      "k1_reporting": null,
+      "collectible": null,
+      "foreign_tax_paid": null,
+      "purchased_within_30_days": null
+     },
+     "lots": [
+      {
+       "lot_id": "L001",
+       "acquisition_date": null,
+       "units": null,
+       "market_value": 154885.0,
+       "basis_total": 154885.0,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "account_id": "ACC02",
+   "account_type": "taxable_brokerage",
+   "tax_bucket": "taxable",
+   "owner": "primary",
+   "registration": "individual",
+   "scope": "in_scope",
+   "custodian_other_firm": false,
+   "transferable_in_kind": true,
+   "advisory_fee": {
+    "rate": null,
+    "paid_from_account_id": null
+   },
+   "plan_fee": {
+    "annual_amount": null,
+    "rate": null
+   },
+   "value": 1376762.0,
+   "account_facts": {
+    "retirement": null,
+    "roth": null,
+    "annuity": null,
+    "hsa": null,
+    "bank": null,
+    "education_or_custodial": null,
+    "inherited_ira": null,
+    "equity_compensation": null
+   },
+   "holdings": [
+    {
+     "holding_id": "H002",
+     "holding_name": "SPAXX",
+     "product_type": "money_market_fund",
+     "exposure_class": "cash_and_t_bills",
+     "data_domain": "cash_and_t_bills",
+     "product_ref": {
+      "ticker": "SPAXX",
+      "cusip": null,
+      "catalog_id": "asset_data:SPAXX"
+     },
+     "market_value": 45892.0,
+     "units": 45892.0,
+     "performance_source": {
+      "kind": "price_series",
+      "series_ref": "SPAXX",
+      "first_date": "2016-11-10",
+      "proxy_label": null,
+      "proxy_reason": null,
+      "distribution_data_tier": null,
+      "data_tier_label": null
+     },
+     "costs": {
+      "expense_ratio_gross": 0.0042,
+      "expense_ratio_net": null,
+      "fee_12b1": null,
+      "front_load": null,
+      "cost_to_sell_per_trade": null,
+      "cost_to_sell_pct": null,
+      "expense_source": "sec_fund_metadata"
+     },
+     "exit_terms": {
+      "kind": "none",
+      "applies_to": null,
+      "anchor_date": null,
+      "end_date": null,
+      "schedule": [],
+      "free_withdrawal_pct": null,
+      "market_value_adjustment": null
+     },
+     "income": {
+      "trailing_yield": 0.033633,
+      "ordinary_interest": 0.0,
+      "ordinary_dividend": null,
+      "qualified_dividend": null,
+      "tax_exempt_interest": null,
+      "tax_exempt_issuer_state": null,
+      "treasury_interest": null,
+      "reit_dividend": null,
+      "capital_gain_distribution": 0.0,
+      "return_of_capital": 0.0,
+      "character_source": "per_payment_data"
+     },
+     "liquidity": {
+      "sellable": true,
+      "days_to_sell": 1,
+      "lockup_end_date": null,
+      "redemption_frequency": "daily"
+     },
+     "tax_flags": {
+      "qsbs": {
+       "flag": false,
+       "issue_date": null,
+       "issuer_gross_assets_at_issue": null
+      },
+      "qof": {
+       "flag": false,
+       "deferred_gain": null,
+       "investment_date": null
+      },
+      "k1_reporting": false,
+      "collectible": false,
+      "foreign_tax_paid": null,
+      "purchased_within_30_days": false
+     },
+     "lots": [
+      {
+       "lot_id": "L002",
+       "acquisition_date": "2018-07-19",
+       "units": 33646.85,
+       "market_value": 33646.85,
+       "basis_total": 33646.85,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      },
+      {
+       "lot_id": "L003",
+       "acquisition_date": "2024-01-21",
+       "units": 12245.15,
+       "market_value": 12245.15,
+       "basis_total": 12245.15,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      }
+     ]
+    },
+    {
+     "holding_id": "H003",
+     "holding_name": "GL",
+     "product_type": "stock",
+     "exposure_class": "individual_stock",
+     "data_domain": "equities_and_indices",
+     "product_ref": {
+      "ticker": "GL",
+      "cusip": null,
+      "catalog_id": "asset_data:GL"
+     },
+     "market_value": 83112.11,
+     "units": 528.7702,
+     "performance_source": {
+      "kind": "price_series",
+      "series_ref": "GL",
+      "first_date": "2016-11-10",
+      "proxy_label": null,
+      "proxy_reason": null,
+      "distribution_data_tier": null,
+      "data_tier_label": null
+     },
+     "costs": {
+      "expense_ratio_gross": null,
+      "expense_ratio_net": null,
+      "fee_12b1": null,
+      "front_load": null,
+      "cost_to_sell_per_trade": null,
+      "cost_to_sell_pct": null,
+      "expense_source": "cost_dataset"
+     },
+     "exit_terms": {
+      "kind": "none",
+      "applies_to": null,
+      "anchor_date": null,
+      "end_date": null,
+      "schedule": [],
+      "free_withdrawal_pct": null,
+      "market_value_adjustment": null
+     },
+     "income": {
+      "trailing_yield": 0.008016,
+      "ordinary_interest": null,
+      "ordinary_dividend": 0.0,
+      "qualified_dividend": 0.0,
+      "tax_exempt_interest": null,
+      "tax_exempt_issuer_state": null,
+      "treasury_interest": null,
+      "reit_dividend": null,
+      "capital_gain_distribution": 0.0,
+      "return_of_capital": 0.0,
+      "character_source": "per_payment_data"
+     },
+     "liquidity": {
+      "sellable": true,
+      "days_to_sell": 1,
+      "lockup_end_date": null,
+      "redemption_frequency": "daily"
+     },
+     "tax_flags": {
+      "qsbs": {
+       "flag": false,
+       "issue_date": null,
+       "issuer_gross_assets_at_issue": null
+      },
+      "qof": {
+       "flag": false,
+       "deferred_gain": null,
+       "investment_date": null
+      },
+      "k1_reporting": false,
+      "collectible": false,
+      "foreign_tax_paid": null,
+      "purchased_within_30_days": false
+     },
+     "lots": [
+      {
+       "lot_id": "L004",
+       "acquisition_date": "2019-07-14",
+       "units": 245.4835,
+       "market_value": 38585.1,
+       "basis_total": 22596.76,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      },
+      {
+       "lot_id": "L005",
+       "acquisition_date": "2022-04-16",
+       "units": 283.2867,
+       "market_value": 44527.01,
+       "basis_total": 29158.7,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      }
+     ]
+    },
+    {
+     "holding_id": "H004",
+     "holding_name": "ETN",
+     "product_type": "stock",
+     "exposure_class": "individual_stock",
+     "data_domain": "equities_and_indices",
+     "product_ref": {
+      "ticker": "ETN",
+      "cusip": null,
+      "catalog_id": "asset_data:ETN"
+     },
+     "market_value": 321700.24,
+     "units": 941.4147,
+     "performance_source": {
+      "kind": "price_series",
+      "series_ref": "ETN",
+      "first_date": "2016-11-10",
+      "proxy_label": null,
+      "proxy_reason": null,
+      "distribution_data_tier": null,
+      "data_tier_label": null
+     },
+     "costs": {
+      "expense_ratio_gross": null,
+      "expense_ratio_net": null,
+      "fee_12b1": null,
+      "front_load": null,
+      "cost_to_sell_per_trade": null,
+      "cost_to_sell_pct": null,
+      "expense_source": "cost_dataset"
+     },
+     "exit_terms": {
+      "kind": "none",
+      "applies_to": null,
+      "anchor_date": null,
+      "end_date": null,
+      "schedule": [],
+      "free_withdrawal_pct": null,
+      "market_value_adjustment": null
+     },
+     "income": {
+      "trailing_yield": 0.009657,
+      "ordinary_interest": null,
+      "ordinary_dividend": 0.0,
+      "qualified_dividend": 0.0,
+      "tax_exempt_interest": null,
+      "tax_exempt_issuer_state": null,
+      "treasury_interest": null,
+      "reit_dividend": null,
+      "capital_gain_distribution": 0.0,
+      "return_of_capital": 0.0,
+      "character_source": "per_payment_data"
+     },
+     "liquidity": {
+      "sellable": true,
+      "days_to_sell": 1,
+      "lockup_end_date": null,
+      "redemption_frequency": "daily"
+     },
+     "tax_flags": {
+      "qsbs": {
+       "flag": false,
+       "issue_date": null,
+       "issuer_gross_assets_at_issue": null
+      },
+      "qof": {
+       "flag": false,
+       "deferred_gain": null,
+       "investment_date": null
+      },
+      "k1_reporting": false,
+      "collectible": false,
+      "foreign_tax_paid": null,
+      "purchased_within_30_days": false
+     },
+     "lots": [
+      {
+       "lot_id": "L006",
+       "acquisition_date": "2020-07-16",
+       "units": 358.871,
+       "market_value": 122633.4,
+       "basis_total": 33575.97,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      },
+      {
+       "lot_id": "L007",
+       "acquisition_date": "2022-10-08",
+       "units": 510.8543,
+       "market_value": 174569.13,
+       "basis_total": 69900.19,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      },
+      {
+       "lot_id": "L008",
+       "acquisition_date": "2023-03-19",
+       "units": 71.6894,
+       "market_value": 24497.71,
+       "basis_total": 11481.06,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      }
+     ]
+    },
+    {
+     "holding_id": "H005",
+     "holding_name": "GLW",
+     "product_type": "stock",
+     "exposure_class": "individual_stock",
+     "data_domain": "equities_and_indices",
+     "product_ref": {
+      "ticker": "GLW",
+      "cusip": null,
+      "catalog_id": "asset_data:GLW"
+     },
+     "market_value": 52180.75,
+     "units": 491.6682,
+     "performance_source": {
+      "kind": "price_series",
+      "series_ref": "GLW",
+      "first_date": "2016-11-10",
+      "proxy_label": null,
+      "proxy_reason": null,
+      "distribution_data_tier": null,
+      "data_tier_label": null
+     },
+     "costs": {
+      "expense_ratio_gross": null,
+      "expense_ratio_net": null,
+      "fee_12b1": null,
+      "front_load": null,
+      "cost_to_sell_per_trade": null,
+      "cost_to_sell_pct": null,
+      "expense_source": "cost_dataset"
+     },
+     "exit_terms": {
+      "kind": "none",
+      "applies_to": null,
+      "anchor_date": null,
+      "end_date": null,
+      "schedule": [],
+      "free_withdrawal_pct": null,
+      "market_value_adjustment": null
+     },
+     "income": {
+      "trailing_yield": 0.010553,
+      "ordinary_interest": null,
+      "ordinary_dividend": 0.0,
+      "qualified_dividend": 0.0,
+      "tax_exempt_interest": null,
+      "tax_exempt_issuer_state": null,
+      "treasury_interest": null,
+      "reit_dividend": null,
+      "capital_gain_distribution": 0.0,
+      "return_of_capital": 0.0,
+      "character_source": "per_payment_data"
+     },
+     "liquidity": {
+      "sellable": true,
+      "days_to_sell": 1,
+      "lockup_end_date": null,
+      "redemption_frequency": "daily"
+     },
+     "tax_flags": {
+      "qsbs": {
+       "flag": false,
+       "issue_date": null,
+       "issuer_gross_assets_at_issue": null
+      },
+      "qof": {
+       "flag": false,
+       "deferred_gain": null,
+       "investment_date": null
+      },
+      "k1_reporting": false,
+      "collectible": false,
+      "foreign_tax_paid": null,
+      "purchased_within_30_days": false
+     },
+     "lots": [
+      {
+       "lot_id": "L009",
+       "acquisition_date": "2019-10-24",
+       "units": 201.0782,
+       "market_value": 21340.43,
+       "basis_total": 5990.12,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      },
+      {
+       "lot_id": "L010",
+       "acquisition_date": "2020-03-29",
+       "units": 290.59,
+       "market_value": 30840.32,
+       "basis_total": 6026.84,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      }
+     ]
+    },
+    {
+     "holding_id": "H006",
+     "holding_name": "UAL",
+     "product_type": "stock",
+     "exposure_class": "individual_stock",
+     "data_domain": "equities_and_indices",
+     "product_ref": {
+      "ticker": "UAL",
+      "cusip": null,
+      "catalog_id": "asset_data:UAL"
+     },
+     "market_value": 164926.51,
+     "units": 1462.8925,
+     "performance_source": {
+      "kind": "price_series",
+      "series_ref": "UAL",
+      "first_date": "2016-11-10",
+      "proxy_label": null,
+      "proxy_reason": null,
+      "distribution_data_tier": null,
+      "data_tier_label": null
+     },
+     "costs": {
+      "expense_ratio_gross": null,
+      "expense_ratio_net": null,
+      "fee_12b1": null,
+      "front_load": null,
+      "cost_to_sell_per_trade": null,
+      "cost_to_sell_pct": null,
+      "expense_source": "cost_dataset"
+     },
+     "exit_terms": {
+      "kind": "none",
+      "applies_to": null,
+      "anchor_date": null,
+      "end_date": null,
+      "schedule": [],
+      "free_withdrawal_pct": null,
+      "market_value_adjustment": null
+     },
+     "income": {
+      "trailing_yield": 0.0,
+      "ordinary_interest": null,
+      "ordinary_dividend": null,
+      "qualified_dividend": null,
+      "tax_exempt_interest": null,
+      "tax_exempt_issuer_state": null,
+      "treasury_interest": null,
+      "reit_dividend": null,
+      "capital_gain_distribution": null,
+      "return_of_capital": null,
+      "character_source": "unknown"
+     },
+     "liquidity": {
+      "sellable": true,
+      "days_to_sell": 1,
+      "lockup_end_date": null,
+      "redemption_frequency": "daily"
+     },
+     "tax_flags": {
+      "qsbs": {
+       "flag": false,
+       "issue_date": null,
+       "issuer_gross_assets_at_issue": null
+      },
+      "qof": {
+       "flag": false,
+       "deferred_gain": null,
+       "investment_date": null
+      },
+      "k1_reporting": false,
+      "collectible": false,
+      "foreign_tax_paid": null,
+      "purchased_within_30_days": false
+     },
+     "lots": [
+      {
+       "lot_id": "L011",
+       "acquisition_date": "2019-03-13",
+       "units": 589.7587,
+       "market_value": 66489.4,
+       "basis_total": 47894.3,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      },
+      {
+       "lot_id": "L012",
+       "acquisition_date": "2022-06-26",
+       "units": 307.8383,
+       "market_value": 34705.69,
+       "basis_total": 11854.85,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      },
+      {
+       "lot_id": "L013",
+       "acquisition_date": "2023-10-15",
+       "units": 565.2955,
+       "market_value": 63731.42,
+       "basis_total": 21888.24,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      }
+     ]
+    },
+    {
+     "holding_id": "H007",
+     "holding_name": "FAST",
+     "product_type": "stock",
+     "exposure_class": "individual_stock",
+     "data_domain": "equities_and_indices",
+     "product_ref": {
+      "ticker": "FAST",
+      "cusip": null,
+      "catalog_id": "asset_data:FAST"
+     },
+     "market_value": 126925.36,
+     "units": 2395.2701,
+     "performance_source": {
+      "kind": "price_series",
+      "series_ref": "FAST",
+      "first_date": "2016-11-10",
+      "proxy_label": null,
+      "proxy_reason": null,
+      "distribution_data_tier": null,
+      "data_tier_label": null
+     },
+     "costs": {
+      "expense_ratio_gross": null,
+      "expense_ratio_net": null,
+      "fee_12b1": null,
+      "front_load": null,
+      "cost_to_sell_per_trade": null,
+      "cost_to_sell_pct": null,
+      "expense_source": "cost_dataset"
+     },
+     "exit_terms": {
+      "kind": "none",
+      "applies_to": null,
+      "anchor_date": null,
+      "end_date": null,
+      "schedule": [],
+      "free_withdrawal_pct": null,
+      "market_value_adjustment": null
+     },
+     "income": {
+      "trailing_yield": 0.018871,
+      "ordinary_interest": null,
+      "ordinary_dividend": 0.0,
+      "qualified_dividend": 0.0,
+      "tax_exempt_interest": null,
+      "tax_exempt_issuer_state": null,
+      "treasury_interest": null,
+      "reit_dividend": null,
+      "capital_gain_distribution": 0.0,
+      "return_of_capital": 0.0,
+      "character_source": "per_payment_data"
+     },
+     "liquidity": {
+      "sellable": true,
+      "days_to_sell": 1,
+      "lockup_end_date": null,
+      "redemption_frequency": "daily"
+     },
+     "tax_flags": {
+      "qsbs": {
+       "flag": false,
+       "issue_date": null,
+       "issuer_gross_assets_at_issue": null
+      },
+      "qof": {
+       "flag": false,
+       "deferred_gain": null,
+       "investment_date": null
+      },
+      "k1_reporting": false,
+      "collectible": false,
+      "foreign_tax_paid": null,
+      "purchased_within_30_days": false
+     },
+     "lots": [
+      {
+       "lot_id": "L014",
+       "acquisition_date": "2023-02-15",
+       "units": 565.6747,
+       "market_value": 29975.1,
+       "basis_total": 15013.01,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      },
+      {
+       "lot_id": "L015",
+       "acquisition_date": "2025-09-03",
+       "units": 1829.5954,
+       "market_value": 96950.26,
+       "basis_total": 90601.56,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      }
+     ]
+    },
+    {
+     "holding_id": "H008",
+     "holding_name": "WTW",
+     "product_type": "stock",
+     "exposure_class": "individual_stock",
+     "data_domain": "equities_and_indices",
+     "product_ref": {
+      "ticker": "WTW",
+      "cusip": null,
+      "catalog_id": "asset_data:WTW"
+     },
+     "market_value": 249888.84,
+     "units": 759.8639,
+     "performance_source": {
+      "kind": "price_series",
+      "series_ref": "WTW",
+      "first_date": "2016-11-10",
+      "proxy_label": null,
+      "proxy_reason": null,
+      "distribution_data_tier": null,
+      "data_tier_label": null
+     },
+     "costs": {
+      "expense_ratio_gross": null,
+      "expense_ratio_net": null,
+      "fee_12b1": null,
+      "front_load": null,
+      "cost_to_sell_per_trade": null,
+      "cost_to_sell_pct": null,
+      "expense_source": "cost_dataset"
+     },
+     "exit_terms": {
+      "kind": "none",
+      "applies_to": null,
+      "anchor_date": null,
+      "end_date": null,
+      "schedule": [],
+      "free_withdrawal_pct": null,
+      "market_value_adjustment": null
+     },
+     "income": {
+      "trailing_yield": 0.011555,
+      "ordinary_interest": null,
+      "ordinary_dividend": 0.0,
+      "qualified_dividend": 0.0,
+      "tax_exempt_interest": null,
+      "tax_exempt_issuer_state": null,
+      "treasury_interest": null,
+      "reit_dividend": null,
+      "capital_gain_distribution": 0.0,
+      "return_of_capital": 0.0,
+      "character_source": "per_payment_data"
+     },
+     "liquidity": {
+      "sellable": true,
+      "days_to_sell": 1,
+      "lockup_end_date": null,
+      "redemption_frequency": "daily"
+     },
+     "tax_flags": {
+      "qsbs": {
+       "flag": false,
+       "issue_date": null,
+       "issuer_gross_assets_at_issue": null
+      },
+      "qof": {
+       "flag": false,
+       "deferred_gain": null,
+       "investment_date": null
+      },
+      "k1_reporting": false,
+      "collectible": false,
+      "foreign_tax_paid": null,
+      "purchased_within_30_days": false
+     },
+     "lots": [
+      {
+       "lot_id": "L016",
+       "acquisition_date": "2018-05-25",
+       "units": 161.6547,
+       "market_value": 53161.77,
+       "basis_total": 25098.51,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      },
+      {
+       "lot_id": "L017",
+       "acquisition_date": "2019-01-01",
+       "units": 236.7751,
+       "market_value": 77865.86,
+       "basis_total": 35956.67,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      },
+      {
+       "lot_id": "L018",
+       "acquisition_date": "2020-08-06",
+       "units": 361.4341,
+       "market_value": 118861.21,
+       "basis_total": 72268.75,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      }
+     ]
+    },
+    {
+     "holding_id": "H009",
+     "holding_name": "STT",
+     "product_type": "stock",
+     "exposure_class": "individual_stock",
+     "data_domain": "equities_and_indices",
+     "product_ref": {
+      "ticker": "STT",
+      "cusip": null,
+      "catalog_id": "asset_data:STT"
+     },
+     "market_value": 73438.75,
+     "units": 443.5779,
+     "performance_source": {
+      "kind": "price_series",
+      "series_ref": "STT",
+      "first_date": "2016-11-10",
+      "proxy_label": null,
+      "proxy_reason": null,
+      "distribution_data_tier": null,
+      "data_tier_label": null
+     },
+     "costs": {
+      "expense_ratio_gross": null,
+      "expense_ratio_net": null,
+      "fee_12b1": null,
+      "front_load": null,
+      "cost_to_sell_per_trade": null,
+      "cost_to_sell_pct": null,
+      "expense_source": "cost_dataset"
+     },
+     "exit_terms": {
+      "kind": "none",
+      "applies_to": null,
+      "anchor_date": null,
+      "end_date": null,
+      "schedule": [],
+      "free_withdrawal_pct": null,
+      "market_value_adjustment": null
+     },
+     "income": {
+      "trailing_yield": 0.020778,
+      "ordinary_interest": null,
+      "ordinary_dividend": 0.0,
+      "qualified_dividend": 0.0,
+      "tax_exempt_interest": null,
+      "tax_exempt_issuer_state": null,
+      "treasury_interest": null,
+      "reit_dividend": null,
+      "capital_gain_distribution": 0.0,
+      "return_of_capital": 0.0,
+      "character_source": "per_payment_data"
+     },
+     "liquidity": {
+      "sellable": true,
+      "days_to_sell": 1,
+      "lockup_end_date": null,
+      "redemption_frequency": "daily"
+     },
+     "tax_flags": {
+      "qsbs": {
+       "flag": false,
+       "issue_date": null,
+       "issuer_gross_assets_at_issue": null
+      },
+      "qof": {
+       "flag": false,
+       "deferred_gain": null,
+       "investment_date": null
+      },
+      "k1_reporting": false,
+      "collectible": false,
+      "foreign_tax_paid": null,
+      "purchased_within_30_days": false
+     },
+     "lots": [
+      {
+       "lot_id": "L019",
+       "acquisition_date": "2017-06-26",
+       "units": 93.8491,
+       "market_value": 15537.65,
+       "basis_total": 8241.83,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      },
+      {
+       "lot_id": "L020",
+       "acquisition_date": "2022-05-22",
+       "units": 349.7288,
+       "market_value": 57901.1,
+       "basis_total": 23596.2,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      }
+     ]
+    },
+    {
+     "holding_id": "H010",
+     "holding_name": "CPRT",
+     "product_type": "stock",
+     "exposure_class": "individual_stock",
+     "data_domain": "equities_and_indices",
+     "product_ref": {
+      "ticker": "CPRT",
+      "cusip": null,
+      "catalog_id": "asset_data:CPRT"
+     },
+     "market_value": 75129.44,
+     "units": 2351.4691,
+     "performance_source": {
+      "kind": "price_series",
+      "series_ref": "CPRT",
+      "first_date": "2016-11-10",
+      "proxy_label": null,
+      "proxy_reason": null,
+      "distribution_data_tier": null,
+      "data_tier_label": null
+     },
+     "costs": {
+      "expense_ratio_gross": null,
+      "expense_ratio_net": null,
+      "fee_12b1": null,
+      "front_load": null,
+      "cost_to_sell_per_trade": null,
+      "cost_to_sell_pct": null,
+      "expense_source": "cost_dataset"
+     },
+     "exit_terms": {
+      "kind": "none",
+      "applies_to": null,
+      "anchor_date": null,
+      "end_date": null,
+      "schedule": [],
+      "free_withdrawal_pct": null,
+      "market_value_adjustment": null
+     },
+     "income": {
+      "trailing_yield": 0.0,
+      "ordinary_interest": null,
+      "ordinary_dividend": null,
+      "qualified_dividend": null,
+      "tax_exempt_interest": null,
+      "tax_exempt_issuer_state": null,
+      "treasury_interest": null,
+      "reit_dividend": null,
+      "capital_gain_distribution": null,
+      "return_of_capital": null,
+      "character_source": "unknown"
+     },
+     "liquidity": {
+      "sellable": true,
+      "days_to_sell": 1,
+      "lockup_end_date": null,
+      "redemption_frequency": "daily"
+     },
+     "tax_flags": {
+      "qsbs": {
+       "flag": false,
+       "issue_date": null,
+       "issuer_gross_assets_at_issue": null
+      },
+      "qof": {
+       "flag": false,
+       "deferred_gain": null,
+       "investment_date": null
+      },
+      "k1_reporting": false,
+      "collectible": false,
+      "foreign_tax_paid": null,
+      "purchased_within_30_days": false
+     },
+     "lots": [
+      {
+       "lot_id": "L021",
+       "acquisition_date": "2016-11-15",
+       "units": 1217.7142,
+       "market_value": 38905.97,
+       "basis_total": 8397.72,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      },
+      {
+       "lot_id": "L022",
+       "acquisition_date": "2020-12-06",
+       "units": 1133.7549,
+       "market_value": 36223.47,
+       "basis_total": 31770.65,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      }
+     ]
+    },
+    {
+     "holding_id": "H011",
+     "holding_name": "SCHB",
+     "product_type": "etf",
+     "exposure_class": "us_total_mid_small",
+     "data_domain": "etfs_and_mutual_funds",
+     "product_ref": {
+      "ticker": "SCHB",
+      "cusip": null,
+      "catalog_id": "asset_data:SCHB"
+     },
+     "market_value": 25586.86,
+     "units": 907.3355,
+     "performance_source": {
+      "kind": "price_series",
+      "series_ref": "SCHB",
+      "first_date": "2016-11-10",
+      "proxy_label": null,
+      "proxy_reason": null,
+      "distribution_data_tier": null,
+      "data_tier_label": null
+     },
+     "costs": {
+      "expense_ratio_gross": 0.0003,
+      "expense_ratio_net": null,
+      "fee_12b1": null,
+      "front_load": null,
+      "cost_to_sell_per_trade": null,
+      "cost_to_sell_pct": null,
+      "expense_source": "sec_fund_metadata"
+     },
+     "exit_terms": {
+      "kind": "none",
+      "applies_to": null,
+      "anchor_date": null,
+      "end_date": null,
+      "schedule": [],
+      "free_withdrawal_pct": null,
+      "market_value_adjustment": null
+     },
+     "income": {
+      "trailing_yield": 0.010904,
+      "ordinary_interest": null,
+      "ordinary_dividend": 0.0288,
+      "qualified_dividend": 0.9712,
+      "tax_exempt_interest": null,
+      "tax_exempt_issuer_state": null,
+      "treasury_interest": null,
+      "reit_dividend": null,
+      "capital_gain_distribution": 0.0,
+      "return_of_capital": 0.0,
+      "character_source": "per_payment_data"
+     },
+     "liquidity": {
+      "sellable": true,
+      "days_to_sell": 1,
+      "lockup_end_date": null,
+      "redemption_frequency": "daily"
+     },
+     "tax_flags": {
+      "qsbs": {
+       "flag": false,
+       "issue_date": null,
+       "issuer_gross_assets_at_issue": null
+      },
+      "qof": {
+       "flag": false,
+       "deferred_gain": null,
+       "investment_date": null
+      },
+      "k1_reporting": false,
+      "collectible": false,
+      "foreign_tax_paid": null,
+      "purchased_within_30_days": false
+     },
+     "lots": [
+      {
+       "lot_id": "L023",
+       "acquisition_date": "2020-04-27",
+       "units": 275.5046,
+       "market_value": 7769.23,
+       "basis_total": 3104.47,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      },
+      {
+       "lot_id": "L024",
+       "acquisition_date": "2021-01-02",
+       "units": 192.9986,
+       "market_value": 5442.56,
+       "basis_total": 2926.82,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      },
+      {
+       "lot_id": "L025",
+       "acquisition_date": "2025-09-26",
+       "units": 438.8323,
+       "market_value": 12375.07,
+       "basis_total": 11216.55,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      }
+     ]
+    },
+    {
+     "holding_id": "H012",
+     "holding_name": "SPY",
+     "product_type": "etf",
+     "exposure_class": "us_large_cap",
+     "data_domain": "etfs_and_mutual_funds",
+     "product_ref": {
+      "ticker": "SPY",
+      "cusip": null,
+      "catalog_id": "asset_data:SPY"
+     },
+     "market_value": 54724.14,
+     "units": 74.6578,
+     "performance_source": {
+      "kind": "price_series",
+      "series_ref": "SPY",
+      "first_date": "2016-11-10",
+      "proxy_label": null,
+      "proxy_reason": null,
+      "distribution_data_tier": null,
+      "data_tier_label": null
+     },
+     "costs": {
+      "expense_ratio_gross": 0.000945,
+      "expense_ratio_net": null,
+      "fee_12b1": null,
+      "front_load": null,
+      "cost_to_sell_per_trade": null,
+      "cost_to_sell_pct": null,
+      "expense_source": "sec_fund_metadata"
+     },
+     "exit_terms": {
+      "kind": "none",
+      "applies_to": null,
+      "anchor_date": null,
+      "end_date": null,
+      "schedule": [],
+      "free_withdrawal_pct": null,
+      "market_value_adjustment": null
+     },
+     "income": {
+      "trailing_yield": 0.02069,
+      "ordinary_interest": null,
+      "ordinary_dividend": 0.105675,
+      "qualified_dividend": 0.394325,
+      "tax_exempt_interest": null,
+      "tax_exempt_issuer_state": null,
+      "treasury_interest": null,
+      "reit_dividend": null,
+      "capital_gain_distribution": 0.0,
+      "return_of_capital": 0.0,
+      "character_source": "per_payment_data"
+     },
+     "liquidity": {
+      "sellable": true,
+      "days_to_sell": 1,
+      "lockup_end_date": null,
+      "redemption_frequency": "daily"
+     },
+     "tax_flags": {
+      "qsbs": {
+       "flag": false,
+       "issue_date": null,
+       "issuer_gross_assets_at_issue": null
+      },
+      "qof": {
+       "flag": false,
+       "deferred_gain": null,
+       "investment_date": null
+      },
+      "k1_reporting": false,
+      "collectible": false,
+      "foreign_tax_paid": null,
+      "purchased_within_30_days": false
+     },
+     "lots": [
+      {
+       "lot_id": "L026",
+       "acquisition_date": "2019-01-23",
+       "units": 53.4327,
+       "market_value": 39166.14,
+       "basis_total": 14074.71,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      },
+      {
+       "lot_id": "L027",
+       "acquisition_date": "2019-09-11",
+       "units": 21.2251,
+       "market_value": 15558.0,
+       "basis_total": 6372.84,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      }
+     ]
+    },
+    {
+     "holding_id": "H013",
+     "holding_name": "VV",
+     "product_type": "etf",
+     "exposure_class": "us_large_cap",
+     "data_domain": "etfs_and_mutual_funds",
+     "product_ref": {
+      "ticker": "VV",
+      "cusip": null,
+      "catalog_id": "asset_data:VV"
+     },
+     "market_value": 51943.26,
+     "units": 153.8786,
+     "performance_source": {
+      "kind": "price_series",
+      "series_ref": "VV",
+      "first_date": "2016-11-10",
+      "proxy_label": null,
+      "proxy_reason": null,
+      "distribution_data_tier": null,
+      "data_tier_label": null
+     },
+     "costs": {
+      "expense_ratio_gross": 0.0003,
+      "expense_ratio_net": null,
+      "fee_12b1": null,
+      "front_load": null,
+      "cost_to_sell_per_trade": null,
+      "cost_to_sell_pct": null,
+      "expense_source": "sec_fund_metadata"
+     },
+     "exit_terms": {
+      "kind": "none",
+      "applies_to": null,
+      "anchor_date": null,
+      "end_date": null,
+      "schedule": [],
+      "free_withdrawal_pct": null,
+      "market_value_adjustment": null
+     },
+     "income": {
+      "trailing_yield": 0.0,
+      "ordinary_interest": null,
+      "ordinary_dividend": null,
+      "qualified_dividend": null,
+      "tax_exempt_interest": null,
+      "tax_exempt_issuer_state": null,
+      "treasury_interest": null,
+      "reit_dividend": null,
+      "capital_gain_distribution": null,
+      "return_of_capital": null,
+      "character_source": "unknown"
+     },
+     "liquidity": {
+      "sellable": true,
+      "days_to_sell": 1,
+      "lockup_end_date": null,
+      "redemption_frequency": "daily"
+     },
+     "tax_flags": {
+      "qsbs": {
+       "flag": false,
+       "issue_date": null,
+       "issuer_gross_assets_at_issue": null
+      },
+      "qof": {
+       "flag": false,
+       "deferred_gain": null,
+       "investment_date": null
+      },
+      "k1_reporting": false,
+      "collectible": false,
+      "foreign_tax_paid": null,
+      "purchased_within_30_days": false
+     },
+     "lots": [
+      {
+       "lot_id": "L028",
+       "acquisition_date": "2020-11-11",
+       "units": 38.9949,
+       "market_value": 13163.13,
+       "basis_total": 6479.39,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      },
+      {
+       "lot_id": "L029",
+       "acquisition_date": "2021-01-22",
+       "units": 76.4335,
+       "market_value": 25800.89,
+       "basis_total": 13770.26,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      },
+      {
+       "lot_id": "L030",
+       "acquisition_date": "2025-10-17",
+       "units": 38.4502,
+       "market_value": 12979.24,
+       "basis_total": 11804.21,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      }
+     ]
+    },
+    {
+     "holding_id": "H014",
+     "holding_name": "HYG",
+     "product_type": "etf",
+     "exposure_class": "bonds_nominal",
+     "data_domain": "bonds_nominal_treasuries",
+     "product_ref": {
+      "ticker": "HYG",
+      "cusip": null,
+      "catalog_id": "asset_data:HYG"
+     },
+     "market_value": 51313.74,
+     "units": 664.4276,
+     "performance_source": {
+      "kind": "price_series",
+      "series_ref": "HYG",
+      "first_date": "2016-11-10",
+      "proxy_label": null,
+      "proxy_reason": null,
+      "distribution_data_tier": null,
+      "data_tier_label": null
+     },
+     "costs": {
+      "expense_ratio_gross": 0.0049,
+      "expense_ratio_net": null,
+      "fee_12b1": null,
+      "front_load": null,
+      "cost_to_sell_per_trade": null,
+      "cost_to_sell_pct": null,
+      "expense_source": "sec_fund_metadata"
+     },
+     "exit_terms": {
+      "kind": "none",
+      "applies_to": null,
+      "anchor_date": null,
+      "end_date": null,
+      "schedule": [],
+      "free_withdrawal_pct": null,
+      "market_value_adjustment": null
+     },
+     "income": {
+      "trailing_yield": 0.060732,
+      "ordinary_interest": 1.0,
+      "ordinary_dividend": null,
+      "qualified_dividend": null,
+      "tax_exempt_interest": null,
+      "tax_exempt_issuer_state": null,
+      "treasury_interest": null,
+      "reit_dividend": null,
+      "capital_gain_distribution": 0.0,
+      "return_of_capital": 0.0,
+      "character_source": "per_payment_data"
+     },
+     "liquidity": {
+      "sellable": true,
+      "days_to_sell": 1,
+      "lockup_end_date": null,
+      "redemption_frequency": "daily"
+     },
+     "tax_flags": {
+      "qsbs": {
+       "flag": false,
+       "issue_date": null,
+       "issuer_gross_assets_at_issue": null
+      },
+      "qof": {
+       "flag": false,
+       "deferred_gain": null,
+       "investment_date": null
+      },
+      "k1_reporting": false,
+      "collectible": false,
+      "foreign_tax_paid": null,
+      "purchased_within_30_days": false
+     },
+     "lots": [
+      {
+       "lot_id": "L031",
+       "acquisition_date": "2021-11-30",
+       "units": 351.773,
+       "market_value": 27167.43,
+       "basis_total": 30125.84,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      },
+      {
+       "lot_id": "L032",
+       "acquisition_date": "2022-07-20",
+       "units": 65.6138,
+       "market_value": 5067.35,
+       "basis_total": 4992.55,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      },
+      {
+       "lot_id": "L033",
+       "acquisition_date": "2025-09-11",
+       "units": 247.0408,
+       "market_value": 19078.96,
+       "basis_total": 20020.19,
+       "basis_status": "known",
+       "how_acquired": "purchase",
+       "donor_basis": null,
+       "gift_date_value": null,
+       "date_of_death_value": null
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "derived": {
+  "after_tax_liquidation_value": null,
+  "embedded_gain_short_term": null,
+  "embedded_gain_long_term": null,
+  "exit_charges_total": null,
+  "max_position_share": null,
+  "blended_expense_ratio": null,
+  "effective_fee_drag": null,
+  "equity_share": null,
+  "income_yield": null,
+  "guaranteed_income_at_start_age": null,
+  "annualised_volatility": null,
+  "worst_backtest_fall": null,
+  "tax_bucket_shares": null
+ },
+ "provenance": [
+  {
+   "field": "/accounts",
+   "source_type": "synthetic",
+   "confidence": "low",
+   "source": "seeded draw",
+   "note": "equity share of retirement accounts = (110 - age)/100 + N(0, 0.10) + risk-direction shift (less -0.10, more +0.10) + experience shift (beginner -0.05, advanced +0.05), clipped to 15-95%; this is a team rule for generating a plausible existing portfolio, not advice"
+  },
+  {
+   "field": "/accounts/0",
+   "source_type": "scf_calibration",
+   "confidence": "medium",
+   "source": "SCF 2022 LIQ, MMMF, CALL, CDS (2025 dollars, x 1.04836)",
+   "note": "savings/checking = LIQ - MMMF - CALL; CDs from CDS (one term drawn from 6/12/24/36/60 months, issued within the term so maturity is ahead); rates = FDIC national rate series (<$100M), latest observation; bank accounts are held away; early-withdrawal penalty 3/6/12 months of interest (team assumption, shown as a fraction of the balance)"
+  },
+  {
+   "field": "/accounts",
+   "source_type": "scf_calibration",
+   "confidence": "medium",
+   "source": "SCF 2022 STOCKS, NSTOCKS, STMUTF, TFBMUTF, GBMUTF, OBMUTF, COMUTF, OMUTF, GOVTBND, MMMF, CALL",
+   "note": "[part 1 of 2] taxable brokerage = stocks (NSTOCKS names, 1-10, drawn from the 445 US stocks with a full price history) + funds by survey category (stock funds -> equity ETFs/funds, tax-free bond funds -> MUB, government bond funds -> Treasury funds, other bond funds -> core bond funds, combination funds -> balanced funds, other -> intl/REIT/gold/high-yield/TIPS/large cap) + money-market fund + individual Treasuries; 70/30 split into a second (spouse) account for 30% of couples above $150K; 80% in scope, 20% held away;"
+  },
+  {
+   "field": "/accounts",
+   "source_type": "scf_calibration",
+   "confidence": "medium",
+   "source": "SCF 2022 STOCKS, NSTOCKS, STMUTF, TFBMUTF, GBMUTF, OBMUTF, COMUTF, OMUTF, GOVTBND, MMMF, CALL",
+   "note": "[part 2 of 2] tickers drawn at random from the palette in products.py (our own choice of products, not a recommendation)"
+  },
+  {
+   "field": "/accounts",
+   "source_type": "derived",
+   "confidence": "medium",
+   "source": "asset_data price tables (close_as_published, split-adjusted)",
+   "note": "units = market value / closing price on the last price date on or before 2026-11-07; lot basis = lot units x the real closing price on the lot's acquisition date (2016-11-10 to 2026-08-31, never before the product's first price); 4% of lots are inherited (basis = value on that date); lot counts 1-4 by size"
+  },
+  {
+   "field": "/accounts",
+   "source_type": "scf_calibration",
+   "confidence": "medium",
+   "source": "SCF 2022 IRAKH, THRIFT; ICI 2026 Fact Book Figure 8.11 (Roth about 12.5% of IRA assets) used only as a probability; ci/reference/SOURCE_FACTS.md",
+   "note": "[part 1 of 2] IRAKH is split between the two spouses by a 35-75% draw and into traditional / rollover (50/50 draw) / SEP (40% of self-employed workers with over $10K) / Roth (55% of holders, 10-35% of the balance, never above 78); THRIFT goes to the employed spouse(s) in proportion to earnings (a retiree keeps the former employer's plan); 6% of plans are 403(b) and 3% governmental 457(b); a Roth 401(k) only where the persona contributes to one (5-35% of the plan); plan accounts are held away;"
+  },
+  {
+   "field": "/accounts",
+   "source_type": "scf_calibration",
+   "confidence": "medium",
+   "source": "SCF 2022 IRAKH, THRIFT; ICI 2026 Fact Book Figure 8.11 (Roth about 12.5% of IRA assets) used only as a probability; ci/reference/SOURCE_FACTS.md",
+   "note": "[part 2 of 2] plan fee $40-150 per participant for 60% of plans (client-stated, synthetic), unknown for the rest; 75% of IRAs in scope, 25% of in-scope accounts already pay an advisory fee of 0.50-1.25%"
+  },
+  {
+   "field": "/accounts",
+   "source_type": "derived",
+   "confidence": "medium",
+   "source": "2026 uniform-lifetime divisors from the engine table; price-only returns from the asset data",
+   "note": "[part 1 of 2] prior-year-end balance = balance / (1 + price-only return of the holdings since 2025-12-31; distributions and flows ignored); required distribution for a person who has reached the starting age (72 born 1950 or earlier, 73 born 1951-59, 75 born 1960 or later) = prior-year balance / divisor at the age reached in 2026 (Uniform Lifetime Table; the joint-life table for a much younger sole-beneficiary spouse is not used); 75% have taken it in full, 15% half, 10% none;"
+  },
+  {
+   "field": "/accounts",
+   "source_type": "derived",
+   "confidence": "medium",
+   "source": "2026 uniform-lifetime divisors from the engine table; price-only returns from the asset data",
+   "note": "[part 2 of 2] distributions this year = the required amount taken (retirees 60+ may also have taken 1-4% of an account, 40%); after-tax basis 0"
+  },
+  {
+   "field": "/wealth_reconciliation/excluded_value",
+   "source_type": "scf_calibration",
+   "confidence": "medium",
+   "source": "SCF 2022 NOTXBND, MORTBND, OBND, SAVBND, CASHLI, OTHFIN, TRUSTS, FUTPEN, CURRPEN",
+   "note": "the no-price-data components (user decision 12 Nov 2026) = wealth - included accounts; the components themselves sum to $0, the difference is the whole-dollar flooring of included amounts (at most a few dollars per category)"
+  }
+ ],
+ "unknown_fields": []
+}

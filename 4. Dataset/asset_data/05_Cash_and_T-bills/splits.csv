@@ -1,0 +1,2 @@
+product_id,date,ratio_from,ratio_to,split_ratio_as_published,source_file,source_row,data_status,fill_id
+BIL,2017-11-30,2,1,1:2,pending_fills\yahoo_2026-11-12\raw\BIL.json,events.splits key 1512052200,collected_yahoo_split_confirmed,YH-SPLITS-CONFIRMED

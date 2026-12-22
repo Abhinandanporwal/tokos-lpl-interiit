@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "prices",
+  "description": "One CSV row = one object; empty CSV cell = null/absent. Header row present, UTF-8, comma separated.",
+  "type": "object",
+  "properties": {
+    "product_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Ticker / product id exactly as the source names it (loop files: product_id column; collected files: file or ticker column, upper-case)."
+    },
+    "date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "ISO date YYYY-MM-DD of the observation as the source dates it.",
+      "format": "date"
+    },
+    "price_field": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Source column the number came from (nav_usd, market_close_usd, close_as_published, nav, nav_per_share_ishares, close_usd_per_troy_oz). NOT interpreted: 'close_as_published' of a mutual fund is not claimed to be its NAV."
+    },
+    "close": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Number as printed ($ and thousands commas removed, nothing else)."
+    },
+    "open": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "As printed or empty."
+    },
+    "high": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "As printed or empty."
+    },
+    "low": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "As printed or empty."
+    },
+    "volume": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "As printed or empty (N/A -> empty)."
+    },
+    "adjusted_close": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Source's own adjusted close where the file has one (Adjusted Close / AdjClose); empty otherwise."
+    },
+    "shares_outstanding": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "As printed or empty."
+    },
+    "total_net_assets_usd": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "As printed or empty."
+    },
+    "coverage": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Source's coverage / quality_flag / date_source_form text where the file has one."
+    },
+    "source_file": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Path of the source in asset_data (zip members: zip path + '::' + member)."
+    },
+    "source_row": {
+      "type": [
+        "integer"
+      ],
+      "description": "csv: record number after the header (1 = first data record); xlsx: sheet row number (header = row 1). Locates the exact source cell row."
+    }
+  },
+  "required": [
+    "source_file",
+    "source_row"
+  ]
+}

@@ -1,0 +1,4 @@
+# REVIEW_LOG (28 Nov 2026): fresh client set 3 (blind validation of the frozen final stack, D-044)
+- Same approved generator (copy in _build): SEED 20271129, N 200, doubled quotas, survey households of the three earlier sets excluded (the exclusion of set 2 re-drawn exactly as it was drawn: 200 households from the frame without the first two sets), persona id prefix HC. 0 problems.
+- The frame after exclusions has 1023 households; the quota sampler relaxed its quotas 14 times (set 2: 3), so the sample is less balanced than the quotas: age 73+ 24 (quota 36), single_parent 5 (14), not_working 49 (76), 1M-5M 53 (60), couples 134 (120). Logged, not corrected: no client value was chosen by hand; this is a property of the frame that is left.
+- Build time 4511 s. Persona schema 0.12.0 (as the earlier sets).

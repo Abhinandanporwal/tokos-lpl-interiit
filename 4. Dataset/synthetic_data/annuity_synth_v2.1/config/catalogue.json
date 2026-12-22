@@ -1,0 +1,486 @@
+{
+ "_about": "Structural assumptions and mappings of annuity_synth: product shapes, proxy mappings, where each input lives in the data root and which record fields are read. Code reads names from here, never literal tickers, series ids, paths or field names. Explained in ASSUMPTIONS_AND_LOGIC.md.",
+ "data_map": {
+  "_section": "A0",
+  "asset_root": "asset_data/asset_data",
+  "cost_table": "cost_data/cost_data/COST_TABLE_BY_PRODUCT.csv",
+  "cost_table_expense_ratio_column": "expense_ratio_percent_INFO_ONLY_do_not_charge",
+  "cost_table_expense_ratio_unit": "percent",
+  "nominal_curve": {
+   "file": "03_Bonds_and_nominal_Treasuries/series.csv",
+   "series_prefix": "treasury_par_yield_curve:",
+   "maturity_regex": "par_(\\d+(?:_\\d+)?)(mo|yr)_pct",
+   "unit": "percent"
+  },
+  "real_curve": {
+   "file": "04_TIPS/series.csv",
+   "series_prefix": "treasury_real_yield_curve:",
+   "maturity_regex": "real_(\\d+)yr_pct",
+   "unit": "percent"
+  },
+  "curve_required_maturities_years": [
+   1,
+   2,
+   3,
+   5,
+   7,
+   10,
+   20,
+   30
+  ],
+  "equity_index": {
+   "file": "01_Equities_and_indices/series.csv",
+   "series_id": "SP500",
+   "label": "S&P 500 (price index)"
+  },
+  "dividend_proxy": {
+   "prices_file": "02_ETFs_and_mutual_funds/prices.csv",
+   "distributions_file": "02_ETFs_and_mutual_funds/distributions.csv",
+   "ticker": "SPY",
+   "price_field": "close_as_published",
+   "preferred_source_contains": "loop_verified",
+   "why": "an S&P 500 fund's trailing 12-month payout / price is the index dividend yield"
+  },
+  "price_files_glob": "*/prices.csv",
+  "fixed_annuity_rates": {
+   "file": "other_tables/10_Annuities/annuity_terms/fidelity_deferred_fixed_rates_by_state/rates_all_states.csv",
+   "term_column": "guaranteePeriod",
+   "rate_column": "baseRate",
+   "rate_unit": "percent",
+   "as_of": "2026-11-11",
+   "why": "the rates were saved by hand on this date (asset_data LIMITATIONS section 7)"
+  },
+  "persona_files_glob": [
+   "persona_data/**/all_personas.json",
+   "client_sets/**/all_personas.json"
+  ],
+  "client_set_ci_glob": "client_sets/**/all_ci.json",
+  "ci_schema": "ci_schema/ci_schema/schema/ci.schema.json",
+  "ci_rules": "ci_schema/ci_schema/validators/rules.py"
+ },
+ "persona_fields": {
+  "_why": "persona schema 0.12.0 paths; a schema change is a change here, not in code",
+  "persona_id": "persona_id",
+  "valuation_date": "valuation_date",
+  "primary_dob": "household.primary.date_of_birth",
+  "spouse": "household.spouse",
+  "spouse_dob": "household.spouse.date_of_birth",
+  "spouse_death_year": "household.spouse_death_year",
+  "flags": "flags",
+  "checkpoint_ages": "retirement.checkpoint_ages",
+  "primary_sex_optional": "household.primary.sex",
+  "spouse_sex_optional": "household.spouse.sex"
+ },
+ "va_subaccount_categories": {
+  "_section": "A4",
+  "_why": "each category maps to index funds that HAVE prices and distributions in asset_data (checked by validate); Vanguard / Schwab funds keep the proxies clear of the files the stay-out rule excludes",
+  "us_large_cap": {
+   "VOO": 1.0
+  },
+  "us_growth": {
+   "VUG": 1.0
+  },
+  "us_mid_cap": {
+   "VO": 1.0
+  },
+  "us_small_cap": {
+   "VB": 1.0
+  },
+  "us_total_market": {
+   "VTI": 1.0
+  },
+  "international_developed": {
+   "VEA": 1.0
+  },
+  "international_total": {
+   "VXUS": 1.0
+  },
+  "emerging_markets": {
+   "VWO": 1.0
+  },
+  "bonds_core": {
+   "BND": 1.0
+  },
+  "bonds_corporate": {
+   "VCIT": 1.0
+  },
+  "tips": {
+   "SCHP": 1.0
+  },
+  "money_market": {
+   "VMFXX": 1.0
+  },
+  "real_estate": {
+   "VNQ": 1.0
+  },
+  "balanced_60_40": {
+   "VBIAX": 1.0
+  },
+  "balanced_40_60": {
+   "VTI": 0.24,
+   "VXUS": 0.16,
+   "BND": 0.6
+  },
+  "equity_80_20": {
+   "VTI": 0.48,
+   "VXUS": 0.32,
+   "BND": 0.2
+  },
+  "managed_volatility": {
+   "VTI": 0.3,
+   "VXUS": 0.15,
+   "BND": 0.45,
+   "VMFXX": 0.1
+  }
+ },
+ "va_share_classes": {
+  "_section": "A4",
+  "B_share": {
+   "mortality_and_expense": 0.0125,
+   "administrative": 0.0015,
+   "subaccount": 0.007,
+   "surrender": [
+    0.07,
+    0.07,
+    0.06,
+    0.05,
+    0.04,
+    0.03,
+    0.02
+   ]
+  },
+  "L_share": {
+   "mortality_and_expense": 0.015,
+   "administrative": 0.0015,
+   "subaccount": 0.007,
+   "surrender": [
+    0.08,
+    0.07,
+    0.06,
+    0.05
+   ]
+  },
+  "C_share": {
+   "mortality_and_expense": 0.016,
+   "administrative": 0.0015,
+   "subaccount": 0.007,
+   "surrender": []
+  },
+  "advisory_I_share": {
+   "mortality_and_expense": 0.002,
+   "administrative": 0.0005,
+   "subaccount": 0.005,
+   "surrender": []
+  },
+  "_verified": "30 Nov 2026: SEC / investor.gov variable-annuity bulletin: M&E 'usually around 1.25% of the account value per year' (B share set to it); administrative fees typically about 0.15% a year or a flat $25-30; L and C shares carry higher M&E for shorter or no surrender periods (SEC: 'L class ... higher ongoing fees')."
+ },
+ "va_rider_fees": {
+  "glwb": {
+   "rate": 0.011,
+   "base": "benefit_base"
+  },
+  "enhanced_death_benefit": {
+   "rate": 0.003,
+   "base": "death_benefit_base"
+  },
+  "return_of_premium_death_benefit": {
+   "rate": 0.0,
+   "base": "included in M&E"
+  }
+ },
+ "glwb_families": {
+  "_section": "A5",
+  "_why": "age steps, joint reduction and the indexed-above-variable pattern are the common structure of these riders; levels at the conservative end of 2024-2025 offers. Roll-up of the variable family = DATA (both real GLWB products: 5% simple for 10 years)",
+  "variable": {
+   "single_rate_by_age": [
+    [
+     55,
+     0.04
+    ],
+    [
+     60,
+     0.045
+    ],
+    [
+     65,
+     0.05
+    ],
+    [
+     70,
+     0.055
+    ],
+    [
+     75,
+     0.06
+    ],
+    [
+     80,
+     0.065
+    ]
+   ],
+   "joint_reduction": 0.005,
+   "rollup_simple": 0.05,
+   "rollup_years": 10,
+   "fee": 0.011,
+   "earliest_age": 55
+  },
+  "indexed": {
+   "single_rate_by_age": [
+    [
+     55,
+     0.0475
+    ],
+    [
+     60,
+     0.0525
+    ],
+    [
+     65,
+     0.0575
+    ],
+    [
+     70,
+     0.0625
+    ],
+    [
+     75,
+     0.0675
+    ],
+    [
+     80,
+     0.0725
+    ]
+   ],
+   "joint_reduction": 0.005,
+   "rollup_simple": 0.07,
+   "rollup_years": 10,
+   "fee": 0.011,
+   "earliest_age": 55
+  },
+  "rules": {
+   "step_up": "annual ratchet to the account value when higher",
+   "excess_withdrawal": "reduces the benefit base pro rata",
+   "account_exhausted": "income continues for life"
+  }
+ },
+ "exit_schedules": {
+  "_section": "A8",
+  "_why": "defaults for a contract record that lacks its schedule; the variable schedule is the longest real VA schedule we hold (DATA), the fixed one is the transition engine's D109 default, the indexed shapes are the common market shapes",
+  "variable": {
+   "schedule": [
+    0.07,
+    0.07,
+    0.06,
+    0.05,
+    0.04,
+    0.03,
+    0.02
+   ],
+   "mva": false
+  },
+  "fixed": {
+   "schedule": [
+    0.07,
+    0.07,
+    0.07,
+    0.06,
+    0.05,
+    0.04,
+    0.03,
+    0.02,
+    0.01,
+    0.01
+   ],
+   "mva": true
+  },
+  "fixed_indexed": {
+   "schedule": [
+    0.1,
+    0.09,
+    0.08,
+    0.07,
+    0.06,
+    0.05,
+    0.04,
+    0.03,
+    0.02,
+    0.01
+   ],
+   "mva": true
+  },
+  "index_linked": {
+   "schedule": [
+    0.08,
+    0.07,
+    0.06,
+    0.05,
+    0.04,
+    0.03
+   ],
+   "mva": false,
+   "interim_value": true
+  },
+  "immediate_income": {
+   "schedule": null,
+   "surrenderable": false
+  },
+  "deferred_income": {
+   "schedule": null,
+   "surrenderable": false
+  }
+ },
+ "index_strategies": {
+  "_section": "A6",
+  "_why": "example strategies used for the reference tables and as defaults when a contract's own terms are missing; any other strategy can be passed to indexed.solve_terms",
+  "default_for_fixed_indexed": "FIA_CAP_1Y",
+  "default_for_index_linked": "RILA_BUFFER10_1Y",
+  "FIA_CAP_1Y": {
+   "family": "fixed_indexed",
+   "method": "cap",
+   "term_years": 1,
+   "floor": 0.0,
+   "surrender": "fixed_indexed",
+   "premium_bonus": 0.0
+  },
+  "FIA_PARTICIPATION_1Y": {
+   "family": "fixed_indexed",
+   "method": "participation",
+   "term_years": 1,
+   "floor": 0.0,
+   "surrender": "fixed_indexed",
+   "premium_bonus": 0.0
+  },
+  "FIA_SPREAD_1Y": {
+   "family": "fixed_indexed",
+   "method": "spread",
+   "term_years": 1,
+   "floor": 0.0,
+   "surrender": "fixed_indexed",
+   "premium_bonus": 0.0,
+   "note": "real spread strategies sit on volatility-controlled indices not in the data; on the S&P 500 the spread is large"
+  },
+  "FIA_BONUS5_CAP_1Y": {
+   "family": "fixed_indexed",
+   "method": "cap",
+   "term_years": 1,
+   "floor": 0.0,
+   "surrender": "fixed_indexed",
+   "premium_bonus": 0.05
+  },
+  "RILA_BUFFER10_1Y": {
+   "family": "index_linked",
+   "method": "buffer",
+   "buffer": 0.1,
+   "term_years": 1,
+   "surrender": "index_linked"
+  },
+  "RILA_BUFFER20_1Y": {
+   "family": "index_linked",
+   "method": "buffer",
+   "buffer": 0.2,
+   "term_years": 1,
+   "surrender": "index_linked"
+  },
+  "RILA_FLOOR10_1Y": {
+   "family": "index_linked",
+   "method": "floor",
+   "floor": -0.1,
+   "term_years": 1,
+   "surrender": "index_linked"
+  },
+  "RILA_BUFFER10_6Y": {
+   "family": "index_linked",
+   "method": "buffer",
+   "buffer": 0.1,
+   "term_years": 6,
+   "surrender": "index_linked"
+  },
+  "RILA_BUFFER20_6Y": {
+   "family": "index_linked",
+   "method": "buffer",
+   "buffer": 0.2,
+   "term_years": 6,
+   "surrender": "index_linked"
+  }
+ },
+ "reference_grids": {
+  "_why": "only the rows printed in reference_tables/; every function accepts any value",
+  "mortality_ages": [
+   0,
+   120
+  ],
+  "cohort_ages": [
+   20,
+   105
+  ],
+  "joint_primary_ages": [
+   50,
+   95
+  ],
+  "joint_age_gaps": [
+   -10,
+   10
+  ],
+  "spia_ages": [
+   50,
+   90
+  ],
+  "spia_period_certain": [
+   0,
+   10,
+   15,
+   20
+  ],
+  "spia_cola": [
+   "none",
+   0.02,
+   0.03,
+   "cpi"
+  ],
+  "joint_survivor_percents": [
+   1.0,
+   0.6667,
+   0.5
+  ],
+  "joint_spouse_gaps": [
+   -10,
+   -5,
+   -3,
+   0,
+   3,
+   5
+  ],
+  "dia_purchase_ages": [
+   45,
+   80
+  ],
+  "dia_deferrals": [
+   2,
+   5,
+   10,
+   15,
+   20,
+   25,
+   30
+  ],
+  "dia_max_start_age": 90,
+  "qlac_max_start_age": 85,
+  "history_ages": [
+   55,
+   60,
+   65,
+   70,
+   75,
+   80,
+   85
+  ],
+  "history_period_certain": [
+   0,
+   10
+  ],
+  "glwb_ages": [
+   55,
+   95
+  ]
+ }
+}

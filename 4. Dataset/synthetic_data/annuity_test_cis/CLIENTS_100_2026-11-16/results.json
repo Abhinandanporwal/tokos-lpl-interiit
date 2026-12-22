@@ -1,0 +1,755 @@
+[
+ {
+  "template": "CL018-v1",
+  "case": "T01",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL018-v1",
+  "case": "T02",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL018-v1",
+  "case": "T03",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL018-v1",
+  "case": "T04",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL018-v1",
+  "case": "T05",
+  "status": "not applicable"
+ },
+ {
+  "template": "CL018-v1",
+  "case": "T06",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL018-v1",
+  "case": "T07",
+  "status": "not applicable"
+ },
+ {
+  "template": "CL018-v1",
+  "case": "T08",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL018-v1",
+  "case": "T09",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL018-v1",
+  "case": "T10",
+  "status": "not applicable"
+ },
+ {
+  "template": "CL018-v1",
+  "case": "T11",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL018-v1",
+  "case": "T12",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL018-v1",
+  "case": "T13",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL018-v1",
+  "case": "T14",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL018-v1",
+  "case": "T15",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL018-v1",
+  "case": "T16",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL025-v1",
+  "case": "T01",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL025-v1",
+  "case": "T02",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL025-v1",
+  "case": "T03",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL025-v1",
+  "case": "T04",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL025-v1",
+  "case": "T05",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL025-v1",
+  "case": "T06",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL025-v1",
+  "case": "T07",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL025-v1",
+  "case": "T08",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL025-v1",
+  "case": "T09",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL025-v1",
+  "case": "T10",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL025-v1",
+  "case": "T11",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL025-v1",
+  "case": "T12",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL025-v1",
+  "case": "T13",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL025-v1",
+  "case": "T14",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL025-v1",
+  "case": "T15",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL025-v1",
+  "case": "T16",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL042-v1",
+  "case": "T01",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL042-v1",
+  "case": "T02",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL042-v1",
+  "case": "T03",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL042-v1",
+  "case": "T04",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL042-v1",
+  "case": "T05",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL042-v1",
+  "case": "T06",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL042-v1",
+  "case": "T07",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL042-v1",
+  "case": "T08",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL042-v1",
+  "case": "T09",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL042-v1",
+  "case": "T10",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL042-v1",
+  "case": "T11",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL042-v1",
+  "case": "T12",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL042-v1",
+  "case": "T13",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL042-v1",
+  "case": "T14",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL042-v1",
+  "case": "T15",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL042-v1",
+  "case": "T16",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL052-v1",
+  "case": "T01",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL052-v1",
+  "case": "T02",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL052-v1",
+  "case": "T03",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL052-v1",
+  "case": "T04",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL052-v1",
+  "case": "T05",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL052-v1",
+  "case": "T06",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL052-v1",
+  "case": "T07",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL052-v1",
+  "case": "T08",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL052-v1",
+  "case": "T09",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL052-v1",
+  "case": "T10",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL052-v1",
+  "case": "T11",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL052-v1",
+  "case": "T12",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL052-v1",
+  "case": "T13",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL052-v1",
+  "case": "T14",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL052-v1",
+  "case": "T15",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL052-v1",
+  "case": "T16",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL078-v1",
+  "case": "T01",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL078-v1",
+  "case": "T02",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL078-v1",
+  "case": "T03",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL078-v1",
+  "case": "T04",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL078-v1",
+  "case": "T05",
+  "status": "not applicable"
+ },
+ {
+  "template": "CL078-v1",
+  "case": "T06",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL078-v1",
+  "case": "T07",
+  "status": "not applicable"
+ },
+ {
+  "template": "CL078-v1",
+  "case": "T08",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL078-v1",
+  "case": "T09",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL078-v1",
+  "case": "T10",
+  "status": "not applicable"
+ },
+ {
+  "template": "CL078-v1",
+  "case": "T11",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL078-v1",
+  "case": "T12",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL078-v1",
+  "case": "T13",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL078-v1",
+  "case": "T14",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL078-v1",
+  "case": "T15",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL078-v1",
+  "case": "T16",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL086-v1",
+  "case": "T01",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL086-v1",
+  "case": "T02",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL086-v1",
+  "case": "T03",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL086-v1",
+  "case": "T04",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL086-v1",
+  "case": "T05",
+  "status": "not applicable"
+ },
+ {
+  "template": "CL086-v1",
+  "case": "T06",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL086-v1",
+  "case": "T07",
+  "status": "not applicable"
+ },
+ {
+  "template": "CL086-v1",
+  "case": "T08",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL086-v1",
+  "case": "T09",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL086-v1",
+  "case": "T10",
+  "status": "not applicable"
+ },
+ {
+  "template": "CL086-v1",
+  "case": "T11",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL086-v1",
+  "case": "T12",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL086-v1",
+  "case": "T13",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL086-v1",
+  "case": "T14",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL086-v1",
+  "case": "T15",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL086-v1",
+  "case": "T16",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL088-v1",
+  "case": "T01",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL088-v1",
+  "case": "T02",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL088-v1",
+  "case": "T03",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL088-v1",
+  "case": "T04",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL088-v1",
+  "case": "T05",
+  "status": "not applicable"
+ },
+ {
+  "template": "CL088-v1",
+  "case": "T06",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL088-v1",
+  "case": "T07",
+  "status": "not applicable"
+ },
+ {
+  "template": "CL088-v1",
+  "case": "T08",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL088-v1",
+  "case": "T09",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL088-v1",
+  "case": "T10",
+  "status": "not applicable"
+ },
+ {
+  "template": "CL088-v1",
+  "case": "T11",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL088-v1",
+  "case": "T12",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL088-v1",
+  "case": "T13",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL088-v1",
+  "case": "T14",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL088-v1",
+  "case": "T15",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL088-v1",
+  "case": "T16",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL096-v1",
+  "case": "T01",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL096-v1",
+  "case": "T02",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL096-v1",
+  "case": "T03",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL096-v1",
+  "case": "T04",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL096-v1",
+  "case": "T05",
+  "status": "not applicable"
+ },
+ {
+  "template": "CL096-v1",
+  "case": "T06",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL096-v1",
+  "case": "T07",
+  "status": "not applicable"
+ },
+ {
+  "template": "CL096-v1",
+  "case": "T08",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL096-v1",
+  "case": "T09",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL096-v1",
+  "case": "T10",
+  "status": "not applicable"
+ },
+ {
+  "template": "CL096-v1",
+  "case": "T11",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL096-v1",
+  "case": "T12",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL096-v1",
+  "case": "T13",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL096-v1",
+  "case": "T14",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL096-v1",
+  "case": "T15",
+  "status": "pass",
+  "errors": []
+ },
+ {
+  "template": "CL096-v1",
+  "case": "T16",
+  "status": "pass",
+  "errors": []
+ }
+]

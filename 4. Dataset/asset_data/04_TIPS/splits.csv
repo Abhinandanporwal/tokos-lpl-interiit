@@ -1,0 +1,3 @@
+product_id,date,ratio_from,ratio_to,split_ratio_as_published,source_file,source_row,data_status,fill_id
+SCHP,2024-10-11,,,2.0,04_TIPS\price_nav\collected_manual_market_close\fullhistory_yahooformat__SCHP_market_close.csv,3571,,
+SCHP,2024-10-11,1,2,2:1,pending_fills\yahoo_2026-11-12\raw\SCHP.json,events.splits key 1728653400,collected_yahoo_split_confirmed,YH-SPLITS-CONFIRMED

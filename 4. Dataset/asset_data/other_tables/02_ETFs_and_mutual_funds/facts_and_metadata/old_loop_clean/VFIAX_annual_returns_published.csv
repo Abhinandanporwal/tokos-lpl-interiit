@@ -1,0 +1,16 @@
+product_id,calendar_year,total_return,capital_return,income_return,benchmark_total_return,source,tier,retrieved_on,quality_flag
+VFIAX,2011,0.0208,-0.0003,0.0211,0.0211,issuer fund profile page (S7-R0001),B,2026-11-07T01:42:26Z,published_issuer_figure_for_cross_check_only;not_a_distribution_amount
+VFIAX,2012,0.1596,0.1345,0.0252,0.16,issuer fund profile page (S7-R0001),B,2026-11-07T01:42:26Z,published_issuer_figure_for_cross_check_only;not_a_distribution_amount
+VFIAX,2013,0.3233,0.2968,0.0265,0.3239,issuer fund profile page (S7-R0001),B,2026-11-07T01:42:26Z,published_issuer_figure_for_cross_check_only;not_a_distribution_amount
+VFIAX,2014,0.1364,0.1146,0.0218,0.1369,issuer fund profile page (S7-R0001),B,2026-11-07T01:42:26Z,published_issuer_figure_for_cross_check_only;not_a_distribution_amount
+VFIAX,2015,0.0136,-0.0074,0.0211,0.0138,issuer fund profile page (S7-R0001),B,2026-11-07T01:42:26Z,published_issuer_figure_for_cross_check_only;not_a_distribution_amount
+VFIAX,2016,0.1193,0.096,0.0233,0.1196,issuer fund profile page (S7-R0001),B,2026-11-07T01:42:26Z,published_issuer_figure_for_cross_check_only;not_a_distribution_amount
+VFIAX,2017,0.2179,0.1948,0.023,0.2183,issuer fund profile page (S7-R0001),B,2026-11-07T01:42:26Z,published_issuer_figure_for_cross_check_only;not_a_distribution_amount
+VFIAX,2018,-0.0443,-0.0623,0.018,-0.0438,issuer fund profile page (S7-R0001),B,2026-11-07T01:42:26Z,published_issuer_figure_for_cross_check_only;not_a_distribution_amount
+VFIAX,2019,0.3146,0.2882,0.0264,0.3149,issuer fund profile page (S7-R0001),B,2026-11-07T01:42:26Z,published_issuer_figure_for_cross_check_only;not_a_distribution_amount
+VFIAX,2020,0.1837,0.1624,0.0212,0.184,issuer fund profile page (S7-R0001),B,2026-11-07T01:42:26Z,published_issuer_figure_for_cross_check_only;not_a_distribution_amount
+VFIAX,2021,0.2866,0.2691,0.0176,0.2871,issuer fund profile page (S7-R0001),B,2026-11-07T01:42:26Z,published_issuer_figure_for_cross_check_only;not_a_distribution_amount
+VFIAX,2022,-0.1815,-0.1949,0.0134,-0.1811,issuer fund profile page (S7-R0001),B,2026-11-07T01:42:26Z,published_issuer_figure_for_cross_check_only;not_a_distribution_amount
+VFIAX,2023,0.2624,0.2425,0.0199,0.2629,issuer fund profile page (S7-R0001),B,2026-11-07T01:42:26Z,published_issuer_figure_for_cross_check_only;not_a_distribution_amount
+VFIAX,2024,0.2497,0.2336,0.0161,0.2502,issuer fund profile page (S7-R0001),B,2026-11-07T01:42:26Z,published_issuer_figure_for_cross_check_only;not_a_distribution_amount
+VFIAX,2025,0.1783,0.1641,0.0142,0.1788,issuer fund profile page (S7-R0001),B,2026-11-07T01:42:26Z,published_issuer_figure_for_cross_check_only;not_a_distribution_amount

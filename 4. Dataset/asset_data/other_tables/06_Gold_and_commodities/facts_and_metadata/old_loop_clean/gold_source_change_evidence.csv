@@ -1,0 +1,24 @@
+month,weekday_rows,weekend_rows,weekdays_in_month_to_last_date,missing_weekdays,uk_bank_holidays_by_rule,uk_bank_holiday_rows_present,half_cent_weekday_values,half_cent_share_of_weekday_rows,source,tier,retrieved_on,quality_flag
+2025-01,22,0,23,1,1,0,0,0.000,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,evidence_table_calendar_rule_not_checked_against_LBMA
+2025-02,20,0,20,0,0,0,0,0.000,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,evidence_table_calendar_rule_not_checked_against_LBMA
+2025-03,21,0,21,0,0,0,0,0.000,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,evidence_table_calendar_rule_not_checked_against_LBMA
+2025-04,20,0,22,2,2,0,0,0.000,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,evidence_table_calendar_rule_not_checked_against_LBMA
+2025-05,20,0,22,2,2,0,0,0.000,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,evidence_table_calendar_rule_not_checked_against_LBMA
+2025-06,21,0,21,0,0,0,0,0.000,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,evidence_table_calendar_rule_not_checked_against_LBMA
+2025-07,23,0,23,0,0,0,0,0.000,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,evidence_table_calendar_rule_not_checked_against_LBMA
+2025-08,20,0,21,1,1,0,0,0.000,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,evidence_table_calendar_rule_not_checked_against_LBMA
+2025-09,22,0,22,0,0,0,0,0.000,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,evidence_table_calendar_rule_not_checked_against_LBMA
+2025-10,23,0,23,0,0,0,0,0.000,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,evidence_table_calendar_rule_not_checked_against_LBMA
+2025-11,20,0,20,0,0,0,0,0.000,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,evidence_table_calendar_rule_not_checked_against_LBMA
+2025-12,19,0,23,4,2,0,0,0.000,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,evidence_table_calendar_rule_not_checked_against_LBMA
+2026-01,21,0,22,1,1,0,0,0.000,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,evidence_table_calendar_rule_not_checked_against_LBMA
+2026-02,20,0,20,0,0,0,0,0.000,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,evidence_table_calendar_rule_not_checked_against_LBMA
+2026-03,22,0,22,0,0,0,0,0.000,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,evidence_table_calendar_rule_not_checked_against_LBMA
+2026-04,20,0,22,2,2,0,0,0.000,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,evidence_table_calendar_rule_not_checked_against_LBMA
+2026-05,21,10,21,0,2,2,13,0.619,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,evidence_table_calendar_rule_not_checked_against_LBMA
+2026-06,22,8,22,0,0,0,15,0.682,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,evidence_table_calendar_rule_not_checked_against_LBMA
+2026-07,23,8,23,0,0,0,13,0.565,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,evidence_table_calendar_rule_not_checked_against_LBMA
+2026-08,21,10,21,0,1,1,11,0.524,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,evidence_table_calendar_rule_not_checked_against_LBMA
+2026-09,22,8,22,0,0,0,14,0.636,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,evidence_table_calendar_rule_not_checked_against_LBMA
+2026-10,22,9,22,0,0,0,11,0.500,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,evidence_table_calendar_rule_not_checked_against_LBMA
+2026-11,2,1,2,0,0,0,1,0.500,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,evidence_table_calendar_rule_not_checked_against_LBMA

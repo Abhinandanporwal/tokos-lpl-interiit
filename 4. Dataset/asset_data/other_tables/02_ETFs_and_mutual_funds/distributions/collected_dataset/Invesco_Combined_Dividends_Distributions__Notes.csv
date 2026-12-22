@@ -1,0 +1,46 @@
+Invesco ETF distribution sources,Invesco ETF distribution sources
+
+QQQ distributions,QQQ distributions
+Input workbook,Invesco_QQQ_Dividends_Distributions.xlsx
+Rows included,41
+Fund,"Invesco QQQ Trust, Series 1 (QQQ)."
+Source,Three supplied screenshots of the Invesco Distributions table.
+Invesco fund page,https://www.invesco.com/us/en/financial-products/etfs/invesco-qqq-trust-series-1.html#Yields-%26-Distributions
+Coverage,"41 unique distributions by ex-date, from December 16, 2016 through September 21, 2026. The source filter was December 24, 2016 to September 21, 2026. Two overlapping screenshot rows were counted once. The December 16, 2016 distribution was supplied separately."
+Units and missing values,Amounts are USD per share. Numeric zeros are reported zeros. The source marker -- means no figure is displayed.
+Distribution classification,"The December 27, 2023 row shows a total of $0.21584 per share and ordinary income of $0.00000. The other categories show --. The workbook preserves those entries."
+Tax figures,The issuer’s table says distribution classifications can change after fiscal year-end. See the Invesco ETF Tax Center for final classifications.
+
+QQQM distributions,QQQM distributions
+Input workbook,Invesco_QQQM_Dividends_Distributions(1).xlsx
+Rows included,24
+Fund,Invesco NASDAQ 100 ETF (QQQM).
+Source,Two supplied screenshots of the official Invesco Yields & Distributions table.
+Invesco fund page,https://www.invesco.com/us/en/financial-products/etfs/invesco-nasdaq-100-etf.html#Yields-%26-Distributions
+Coverage,"24 unique distributions by ex-date, from December 21, 2020 through September 21, 2026. Four overlapping screenshot rows were counted once."
+Distribution frequency,"Quarterly, as shown by Invesco."
+Units and missing values,Amounts are USD per share. Numeric zeros are reported zeros. The source marker -- means no figure is displayed.
+Tax figures,The issuer’s table says distribution classifications can change after fiscal year-end. See the Invesco ETF Tax Center for final classifications.
+
+RSP distributions,RSP distributions
+Input workbook,Invesco_RSP_Dividends_Distributions(1).xlsx
+Rows included,40
+Fund,Invesco S&P 500 Equal Weight ETF (RSP).
+Source,Three supplied screenshots of the official Invesco Yields & Distributions table.
+Invesco fund page,https://www.invesco.com/us/en/financial-products/etfs/invesco-sp-500-equal-weight-etf.html#Yields-%26-Distributions
+Coverage,"40 unique distributions by ex-date, from December 16, 2016 through September 21, 2026. Three overlapping screenshot rows were counted once."
+Distribution frequency,"Quarterly, as shown by Invesco."
+Units and missing values,Amounts are USD per share. Numeric zeros are reported zeros. The source marker -- means no figure is displayed.
+Tax figures,The issuer’s table says distribution classifications can change after fiscal year-end. See the Invesco ETF Tax Center for final classifications.
+
+SPLV distributions,SPLV distributions
+Input workbook,Invesco_SPLV_Dividends_Distributions(1).xlsx
+Rows included,120
+Fund,Invesco S&P 500 Low Volatility ETF (SPLV).
+Source,Seven supplied screenshots of the official Invesco Yields & Distributions table.
+Invesco fund page,https://www.invesco.com/us/en/financial-products/etfs/invesco-sp-500-low-volatility-etf.html#Yields-%26-Distributions
+Coverage,"120 unique distributions by ex-date, from November 15, 2016 through October 19, 2026. Overlapping screenshot rows were counted once."
+Distribution frequency,"Monthly, as shown by Invesco."
+Units and missing values,Amounts are USD per share. Numeric zeros are reported zeros. The source marker -- means no figure is displayed.
+Date and amount checks,https://etfiq.com/funds/splv/dividends/ and https://www.slickcharts.com/symbol/SPLV/dividend. Screenshot values take precedence where they differ.
+Tax figures,The issuer’s table says distribution classifications can change after fiscal year-end. See the Invesco ETF Tax Center for final classifications.

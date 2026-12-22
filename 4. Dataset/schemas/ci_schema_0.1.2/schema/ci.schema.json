@@ -1,0 +1,2015 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Current investment (CI) portfolio, schema 0.1.2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "ci_id",
+    "persona_id",
+    "persona_schema_version",
+    "variant_id",
+    "origin",
+    "generation",
+    "valuation_date",
+    "tax_year",
+    "dollar_basis",
+    "total_value",
+    "wealth_reconciliation",
+    "value_by_scope",
+    "aggregates",
+    "accounts",
+    "derived",
+    "provenance",
+    "unknown_fields"
+  ],
+  "properties": {
+    "schema_version": {
+      "enum": [
+        "0.1.0",
+        "0.1.1",
+        "0.1.2"
+      ]
+    },
+    "ci_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_-]{1,40}$"
+    },
+    "persona_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_-]{1,40}$"
+    },
+    "persona_schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "variant_id": {
+      "type": "string",
+      "maxLength": 40
+    },
+    "origin": {
+      "enum": [
+        "realistic",
+        "curated",
+        "stress",
+        "boundary"
+      ]
+    },
+    "generation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tier",
+        "seed",
+        "generator_version",
+        "plausibility_score",
+        "plausibility_percentile",
+        "coverage_cell"
+      ],
+      "properties": {
+        "tier": {
+          "enum": [
+            "realistic_pool",
+            "stress_pool",
+            "boundary_set",
+            "hand_specified"
+          ]
+        },
+        "seed": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "generator_version": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 80
+        },
+        "plausibility_score": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "plausibility_percentile": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "coverage_cell": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 80
+        }
+      }
+    },
+    "valuation_date": {
+      "$ref": "#/$defs/date"
+    },
+    "tax_year": {
+      "type": "integer",
+      "minimum": 2016
+    },
+    "dollar_basis": {
+      "type": "string",
+      "pattern": "^[0-9]{4}_usd$",
+      "description": "Same dollars as the persona record (2026_usd)."
+    },
+    "total_value": {
+      "$ref": "#/$defs/money",
+      "description": "Sum of all accounts (held-away and restricted value counts). total_value + wealth_reconciliation.excluded_value must equal the persona's wealth.investable_wealth within wealth_reconciliation.tolerance (0 unless a decision loosens it)."
+    },
+    "wealth_reconciliation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "persona_investable_wealth",
+        "excluded_value",
+        "difference",
+        "tolerance",
+        "pass"
+      ],
+      "properties": {
+        "persona_investable_wealth": {
+          "$ref": "#/$defs/money"
+        },
+        "excluded_value": {
+          "$ref": "#/$defs/money",
+          "description": "Part of the persona's investable wealth that is not in this CI because we hold no data for it (whole-life cash value, trusts, savings bonds, other financial assets, pension lump sums, an indexed annuity whose terms the client does not supply). Not an account, not modelled."
+        },
+        "difference": {
+          "type": "number",
+          "description": "total_value + excluded_value - persona_investable_wealth."
+        },
+        "tolerance": {
+          "$ref": "#/$defs/money"
+        },
+        "pass": {
+          "type": "boolean"
+        }
+      }
+    },
+    "value_by_scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "in_scope",
+        "held_away",
+        "restricted"
+      ],
+      "properties": {
+        "in_scope": {
+          "$ref": "#/$defs/money"
+        },
+        "held_away": {
+          "$ref": "#/$defs/money"
+        },
+        "restricted": {
+          "$ref": "#/$defs/money"
+        }
+      }
+    },
+    "aggregates": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "prior_year_end_traditional_balance"
+      ],
+      "properties": {
+        "prior_year_end_traditional_balance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "primary",
+            "spouse"
+          ],
+          "properties": {
+            "primary": {
+              "$ref": "#/$defs/money_or_null"
+            },
+            "spouse": {
+              "$ref": "#/$defs/money_or_null"
+            }
+          },
+          "description": "All traditional, SEP and SIMPLE IRA balances of each person at the prior year end (pro-rata rule). Computed, not typed."
+        }
+      }
+    },
+    "accounts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "account_id",
+          "account_type",
+          "tax_bucket",
+          "owner",
+          "registration",
+          "scope",
+          "custodian_other_firm",
+          "transferable_in_kind",
+          "advisory_fee",
+          "plan_fee",
+          "value",
+          "account_facts",
+          "holdings"
+        ],
+        "properties": {
+          "account_id": {
+            "type": "string",
+            "maxLength": 40
+          },
+          "account_type": {
+            "enum": [
+              "taxable_brokerage",
+              "traditional_ira",
+              "roth_ira",
+              "rollover_ira",
+              "sep_ira",
+              "simple_ira",
+              "plan_401k_traditional",
+              "plan_401k_roth",
+              "plan_403b",
+              "plan_457b_governmental",
+              "plan_457b_nongovernmental",
+              "annuity_qualified",
+              "annuity_nonqualified",
+              "hsa",
+              "education_529",
+              "able",
+              "utma_ugma",
+              "inherited_ira",
+              "inherited_roth_ira",
+              "bank_deposit",
+              "equity_compensation"
+            ]
+          },
+          "tax_bucket": {
+            "enum": [
+              "taxable",
+              "tax_deferred",
+              "tax_free",
+              "after_tax_deferred_growth"
+            ]
+          },
+          "owner": {
+            "enum": [
+              "primary",
+              "spouse",
+              "joint",
+              "trust"
+            ]
+          },
+          "registration": {
+            "enum": [
+              "individual",
+              "joint",
+              "community_property",
+              "trust"
+            ]
+          },
+          "scope": {
+            "enum": [
+              "in_scope",
+              "held_away",
+              "restricted"
+            ]
+          },
+          "custodian_other_firm": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "transferable_in_kind": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "advisory_fee": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "rate",
+              "paid_from_account_id"
+            ],
+            "properties": {
+              "rate": {
+                "$ref": "#/$defs/share_or_null"
+              },
+              "paid_from_account_id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "maxLength": 80
+              }
+            },
+            "description": "Advisory or wrap fee already being paid on this account (rate), and which account pays it. This is the client's existing fee; the proposed side's fee is a backend assumption (cost_data) and is never written here."
+          },
+          "plan_fee": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "annual_amount",
+              "rate"
+            ],
+            "properties": {
+              "annual_amount": {
+                "$ref": "#/$defs/money_or_null"
+              },
+              "rate": {
+                "$ref": "#/$defs/share_or_null"
+              }
+            },
+            "description": "The workplace plan's own yearly fee on this account (record-keeping, administration, per-participant charges), as a money amount a year or as a rate of the balance; null means unknown and is never read as zero. It is not the funds' expense ratios and not the advisory fee. Only for employer-plan account types (401(k), 403(b), 457(b)); the cost data holds no public figure for it, so it comes from the client's plan statement."
+          },
+          "value": {
+            "$ref": "#/$defs/money"
+          },
+          "account_facts": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "retirement",
+              "roth",
+              "annuity",
+              "bank",
+              "hsa",
+              "education_or_custodial",
+              "inherited_ira",
+              "equity_compensation"
+            ],
+            "properties": {
+              "retirement": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "after_tax_basis",
+                  "prior_year_end_balance",
+                  "separation_date",
+                  "simple_first_participation_date",
+                  "employer_stock",
+                  "amounts_rolled_into_457b",
+                  "qlac_purchased",
+                  "distributions_taken_this_year",
+                  "rmd_taken_this_year"
+                ],
+                "properties": {
+                  "after_tax_basis": {
+                    "$ref": "#/$defs/money_or_null"
+                  },
+                  "prior_year_end_balance": {
+                    "$ref": "#/$defs/money_or_null"
+                  },
+                  "separation_date": {
+                    "$ref": "#/$defs/date_or_null"
+                  },
+                  "simple_first_participation_date": {
+                    "$ref": "#/$defs/date_or_null"
+                  },
+                  "employer_stock": {
+                    "type": [
+                      "object",
+                      "null"
+                    ],
+                    "additionalProperties": false,
+                    "required": [
+                      "cost_basis",
+                      "value"
+                    ],
+                    "properties": {
+                      "cost_basis": {
+                        "$ref": "#/$defs/money_or_null"
+                      },
+                      "value": {
+                        "$ref": "#/$defs/money_or_null"
+                      }
+                    }
+                  },
+                  "amounts_rolled_into_457b": {
+                    "$ref": "#/$defs/money_or_null"
+                  },
+                  "qlac_purchased": {
+                    "$ref": "#/$defs/money_or_null"
+                  },
+                  "distributions_taken_this_year": {
+                    "$ref": "#/$defs/money_or_null"
+                  },
+                  "rmd_taken_this_year": {
+                    "$ref": "#/$defs/money_or_null"
+                  }
+                },
+                "description": "Traditional IRA, rollover IRA, SEP, SIMPLE, 401(k), 403(b), 457(b)."
+              },
+              "roth": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "first_contribution_year",
+                  "conversions",
+                  "distributions_this_year"
+                ],
+                "properties": {
+                  "first_contribution_year": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 1998
+                  },
+                  "conversions": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": [
+                        "year",
+                        "amount"
+                      ],
+                      "properties": {
+                        "year": {
+                          "type": "integer",
+                          "minimum": 1998
+                        },
+                        "amount": {
+                          "$ref": "#/$defs/money"
+                        }
+                      }
+                    }
+                  },
+                  "distributions_this_year": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "amount",
+                      "taxable_part"
+                    ],
+                    "properties": {
+                      "amount": {
+                        "$ref": "#/$defs/money_or_null"
+                      },
+                      "taxable_part": {
+                        "$ref": "#/$defs/money_or_null"
+                      }
+                    }
+                  }
+                },
+                "description": "Roth IRA and Roth 401(k)."
+              },
+              "annuity": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "annuity_type",
+                  "qualified",
+                  "investment_in_contract",
+                  "issue_date",
+                  "annuitised",
+                  "income_start_date",
+                  "exclusion_ratio_expected_return",
+                  "guaranteed_payout_rate",
+                  "income_rider_value",
+                  "bonus_recapture",
+                  "guarantee_period_years",
+                  "crediting_rate",
+                  "guaranteed_minimum_crediting_rate",
+                  "premium_bonus_rate",
+                  "annuitant",
+                  "income_start_age",
+                  "annual_income_amount",
+                  "payout_option",
+                  "period_certain_years",
+                  "survivor_percent",
+                  "income_cola",
+                  "rider_rollup_rate",
+                  "rider_rollup_end_age",
+                  "payout_rate_by_age",
+                  "indexed_terms",
+                  "annual_charges",
+                  "owner_annuitant_beneficiary_differ",
+                  "spousal_continuation",
+                  "state_of_issue",
+                  "earlier_1035_exchange_date",
+                  "partial_1035_dates",
+                  "death_benefit"
+                ],
+                "properties": {
+                  "annuity_type": {
+                    "enum": [
+                      "fixed",
+                      "variable",
+                      "immediate_income",
+                      "deferred_income",
+                      "fixed_indexed",
+                      "index_linked"
+                    ]
+                  },
+                  "qualified": {
+                    "type": "boolean"
+                  },
+                  "investment_in_contract": {
+                    "$ref": "#/$defs/money_or_null"
+                  },
+                  "issue_date": {
+                    "$ref": "#/$defs/date_or_null"
+                  },
+                  "annuitised": {
+                    "type": [
+                      "boolean",
+                      "null"
+                    ]
+                  },
+                  "income_start_date": {
+                    "$ref": "#/$defs/date_or_null"
+                  },
+                  "exclusion_ratio_expected_return": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "guaranteed_payout_rate": {
+                    "$ref": "#/$defs/share_or_null"
+                  },
+                  "income_rider_value": {
+                    "$ref": "#/$defs/money_or_null"
+                  },
+                  "bonus_recapture": {
+                    "type": [
+                      "boolean",
+                      "null"
+                    ]
+                  },
+                  "guarantee_period_years": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "crediting_rate": {
+                    "$ref": "#/$defs/share_or_null"
+                  },
+                  "guaranteed_minimum_crediting_rate": {
+                    "$ref": "#/$defs/share_or_null"
+                  },
+                  "premium_bonus_rate": {
+                    "$ref": "#/$defs/share_or_null"
+                  },
+                  "annuitant": {
+                    "enum": [
+                      "primary",
+                      "spouse",
+                      "other",
+                      null
+                    ]
+                  },
+                  "income_start_age": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 120
+                  },
+                  "annual_income_amount": {
+                    "$ref": "#/$defs/money_or_null"
+                  },
+                  "payout_option": {
+                    "enum": [
+                      "life_only",
+                      "life_with_period_certain",
+                      "joint_and_survivor",
+                      "period_certain",
+                      "other",
+                      null
+                    ]
+                  },
+                  "period_certain_years": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "survivor_percent": {
+                    "$ref": "#/$defs/share_or_null"
+                  },
+                  "income_cola": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "fixed_rate"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "none",
+                          "fixed_rate",
+                          "cpi_linked",
+                          null
+                        ]
+                      },
+                      "fixed_rate": {
+                        "$ref": "#/$defs/share_or_null"
+                      }
+                    }
+                  },
+                  "rider_rollup_rate": {
+                    "$ref": "#/$defs/share_or_null"
+                  },
+                  "rider_rollup_end_age": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 120
+                  },
+                  "payout_rate_by_age": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": [
+                        "from_age",
+                        "rate"
+                      ],
+                      "properties": {
+                        "from_age": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 120
+                        },
+                        "rate": {
+                          "$ref": "#/$defs/share"
+                        }
+                      }
+                    }
+                  },
+                  "indexed_terms": {
+                    "type": [
+                      "object",
+                      "null"
+                    ],
+                    "additionalProperties": false,
+                    "required": [
+                      "index_name",
+                      "crediting_term_years",
+                      "cap",
+                      "participation_rate",
+                      "spread",
+                      "buffer",
+                      "floor",
+                      "return_basis",
+                      "return_modelled_from_data"
+                    ],
+                    "properties": {
+                      "index_name": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "maxLength": 80
+                      },
+                      "crediting_term_years": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ],
+                        "minimum": 0
+                      },
+                      "cap": {
+                        "$ref": "#/$defs/share_or_null"
+                      },
+                      "participation_rate": {
+                        "type": [
+                          "number",
+                          "null"
+                        ],
+                        "minimum": 0,
+                        "maximum": 10
+                      },
+                      "spread": {
+                        "$ref": "#/$defs/share_or_null"
+                      },
+                      "buffer": {
+                        "$ref": "#/$defs/share_or_null"
+                      },
+                      "floor": {
+                        "type": [
+                          "number",
+                          "null"
+                        ],
+                        "minimum": -1,
+                        "maximum": 1
+                      },
+                      "return_basis": {
+                        "enum": [
+                          "client_stated_crediting_rate",
+                          "contract_guaranteed_floor",
+                          "not_modelled",
+                          "synthetic_index_model"
+                        ]
+                      },
+                      "return_modelled_from_data": {
+                        "type": "boolean"
+                      }
+                    },
+                    "description": "Only for annuity_type fixed_indexed or index_linked (null otherwise). The client supplies the terms (no data exists for them). return_basis says what stands in for the return: client_stated_crediting_rate (the annuity block's crediting_rate) or contract_guaranteed_floor (guaranteed_minimum_crediting_rate), both labelled assumptions, or not_modelled. return_modelled_from_data is always false: every output that uses this holding must say 'return not modelled from data'. No index model is built. D1 amendment (30 Nov 2026, additive): return_basis synthetic_index_model = the synthetic index-crediting model (annuity_synth.indexed, labelled synthetic); only then may return_modelled_from_data be true."
+                  },
+                  "annual_charges": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "mortality_and_expense",
+                      "administrative",
+                      "rider",
+                      "subaccount"
+                    ],
+                    "properties": {
+                      "mortality_and_expense": {
+                        "$ref": "#/$defs/share_or_null"
+                      },
+                      "administrative": {
+                        "$ref": "#/$defs/share_or_null"
+                      },
+                      "rider": {
+                        "$ref": "#/$defs/share_or_null"
+                      },
+                      "subaccount": {
+                        "$ref": "#/$defs/share_or_null"
+                      }
+                    }
+                  },
+                  "owner_annuitant_beneficiary_differ": {
+                    "type": [
+                      "boolean",
+                      "null"
+                    ]
+                  },
+                  "spousal_continuation": {
+                    "type": [
+                      "boolean",
+                      "null"
+                    ]
+                  },
+                  "state_of_issue": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "pattern": "^[A-Z]{2}$"
+                  },
+                  "earlier_1035_exchange_date": {
+                    "$ref": "#/$defs/date_or_null"
+                  },
+                  "partial_1035_dates": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/date"
+                    }
+                  },
+                  "death_benefit": {
+                    "$ref": "#/$defs/money_or_null"
+                  },
+                  "interim_surrender_value": {
+                    "$ref": "#/$defs/money_or_null"
+                  },
+                  "interim_value_date": {
+                    "$ref": "#/$defs/date_or_null"
+                  }
+                },
+                "description": "Surrender schedule, free-withdrawal share and market-value adjustment are in the holding's exit_terms, not here. Income it pays: annual_income_amount (per year, in the contract's own dollars) from income_start_age (the age of the annuitant; annuitant says whose age, and may differ from the account owner) or income_start_date; payout_option, period_certain_years and survivor_percent say how long and to whom it is paid; income_cola says whether it grows. A rider's terms: income_rider_value (benefit base), rider_rollup_rate and rider_rollup_end_age, payout_rate_by_age (the contract's table of payout rates by the age at which income starts); guaranteed_payout_rate is the rate that applies at the income start. The engine reads the income of an annuity held in the CI from this block; an annuity outside the portfolio under review is a persona income stream (retirement.other_income, type annuity), and the same contract is never in both."
+              },
+              "bank": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "rate",
+                  "maturity_date",
+                  "early_withdrawal_penalty_months",
+                  "fdic_insured"
+                ],
+                "properties": {
+                  "rate": {
+                    "$ref": "#/$defs/share_or_null"
+                  },
+                  "maturity_date": {
+                    "$ref": "#/$defs/date_or_null"
+                  },
+                  "early_withdrawal_penalty_months": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "fdic_insured": {
+                    "type": [
+                      "boolean",
+                      "null"
+                    ]
+                  }
+                },
+                "description": "Bank deposit accounts and CDs."
+              },
+              "hsa": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "distributions_this_year"
+                ],
+                "properties": {
+                  "distributions_this_year": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "qualified_medical",
+                      "other"
+                    ],
+                    "properties": {
+                      "qualified_medical": {
+                        "$ref": "#/$defs/money_or_null"
+                      },
+                      "other": {
+                        "$ref": "#/$defs/money_or_null"
+                      }
+                    }
+                  }
+                }
+              },
+              "education_or_custodial": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "beneficiary_relationship",
+                  "open_date",
+                  "contributions_total",
+                  "custodial"
+                ],
+                "properties": {
+                  "beneficiary_relationship": {
+                    "enum": [
+                      "spouse",
+                      "child",
+                      "other_individual",
+                      "estate",
+                      "charity",
+                      "trust",
+                      "none_designated",
+                      null
+                    ]
+                  },
+                  "open_date": {
+                    "$ref": "#/$defs/date_or_null"
+                  },
+                  "contributions_total": {
+                    "$ref": "#/$defs/money_or_null"
+                  },
+                  "custodial": {
+                    "type": [
+                      "boolean",
+                      "null"
+                    ]
+                  }
+                },
+                "description": "529, ABLE, UTMA/UGMA."
+              },
+              "inherited_ira": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "owner_death_date",
+                  "beneficiary_relationship",
+                  "owner_reached_required_beginning_date"
+                ],
+                "properties": {
+                  "owner_death_date": {
+                    "$ref": "#/$defs/date_or_null"
+                  },
+                  "beneficiary_relationship": {
+                    "enum": [
+                      "spouse",
+                      "child",
+                      "other_individual",
+                      "estate",
+                      "charity",
+                      "trust",
+                      "none_designated",
+                      null
+                    ]
+                  },
+                  "owner_reached_required_beginning_date": {
+                    "type": [
+                      "boolean",
+                      "null"
+                    ]
+                  }
+                }
+              },
+              "equity_compensation": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "grant_type",
+                  "grant_date",
+                  "vest_date",
+                  "exercise_date",
+                  "strike_price",
+                  "shares",
+                  "fair_market_value"
+                ],
+                "properties": {
+                  "grant_type": {
+                    "enum": [
+                      "rsu",
+                      "nso",
+                      "iso",
+                      "espp",
+                      null
+                    ]
+                  },
+                  "grant_date": {
+                    "$ref": "#/$defs/date_or_null"
+                  },
+                  "vest_date": {
+                    "$ref": "#/$defs/date_or_null"
+                  },
+                  "exercise_date": {
+                    "$ref": "#/$defs/date_or_null"
+                  },
+                  "strike_price": {
+                    "$ref": "#/$defs/money_or_null"
+                  },
+                  "shares": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "fair_market_value": {
+                    "$ref": "#/$defs/money_or_null"
+                  }
+                }
+              }
+            },
+            "description": "Type-specific facts. A block is an object for the account types that need it (see allOf below) and null otherwise."
+          },
+          "holdings": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "holding_id",
+                "holding_name",
+                "product_type",
+                "exposure_class",
+                "data_domain",
+                "product_ref",
+                "market_value",
+                "units",
+                "performance_source",
+                "costs",
+                "exit_terms",
+                "income",
+                "liquidity",
+                "tax_flags",
+                "lots"
+              ],
+              "properties": {
+                "holding_id": {
+                  "type": "string",
+                  "maxLength": 40
+                },
+                "holding_name": {
+                  "type": "string",
+                  "maxLength": 80
+                },
+                "product_type": {
+                  "enum": [
+                    "stock",
+                    "etf",
+                    "mutual_fund",
+                    "money_market_fund",
+                    "individual_treasury",
+                    "bank_deposit",
+                    "cd",
+                    "crypto_spot",
+                    "gold_spot",
+                    "fixed_annuity",
+                    "variable_annuity",
+                    "income_annuity",
+                    "indexed_annuity"
+                  ]
+                },
+                "exposure_class": {
+                  "enum": [
+                    "individual_stock",
+                    "us_large_cap",
+                    "us_growth_nasdaq",
+                    "us_total_mid_small",
+                    "international_equity",
+                    "bonds_nominal",
+                    "tips",
+                    "cash_and_t_bills",
+                    "balanced_target_date",
+                    "real_estate_listed",
+                    "gold_and_commodities",
+                    "crypto",
+                    "annuity",
+                    "bank_deposit_cd"
+                  ]
+                },
+                "data_domain": {
+                  "enum": [
+                    "equities_and_indices",
+                    "etfs_and_mutual_funds",
+                    "bonds_nominal_treasuries",
+                    "tips",
+                    "cash_and_t_bills",
+                    "gold_and_commodities",
+                    "bitcoin_ethereum",
+                    "real_estate_listed",
+                    "annuities"
+                  ]
+                },
+                "product_ref": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "ticker",
+                    "cusip",
+                    "catalog_id"
+                  ],
+                  "properties": {
+                    "ticker": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "maxLength": 12
+                    },
+                    "cusip": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "maxLength": 12
+                    },
+                    "catalog_id": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "maxLength": 80
+                    }
+                  }
+                },
+                "market_value": {
+                  "$ref": "#/$defs/money"
+                },
+                "units": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0
+                },
+                "performance_source": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "kind",
+                    "series_ref",
+                    "first_date",
+                    "proxy_label",
+                    "proxy_reason",
+                    "distribution_data_tier",
+                    "data_tier_label"
+                  ],
+                  "properties": {
+                    "kind": {
+                      "enum": [
+                        "price_series",
+                        "labelled_proxy",
+                        "crediting_rate",
+                        "deposit_rate"
+                      ]
+                    },
+                    "series_ref": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "maxLength": 80
+                    },
+                    "first_date": {
+                      "$ref": "#/$defs/date_or_null"
+                    },
+                    "proxy_label": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "maxLength": 80
+                    },
+                    "proxy_reason": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "maxLength": 400
+                    },
+                    "distribution_data_tier": {
+                      "enum": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        null
+                      ]
+                    },
+                    "data_tier_label": {
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        null
+                      ]
+                    }
+                  },
+                  "description": "Where this holding's back-test return comes from: a price series in asset_data (series_ref, first_date), a labelled proxy (proxy_label names it; proxy_reason says why it was chosen), or a crediting or deposit rate. Every holding has one: assets with no data are not in the CI (exception, user-approved 15 Nov: an indexed annuity, a labelled proxy whose reason says 'return not modelled from data'). distribution_data_tier is the asset-data tier 1-4; data_tier_label is the asset-class PDF's Tier A (real), B (proxy), C (assumption)."
+                },
+                "costs": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "expense_ratio_gross",
+                    "expense_ratio_net",
+                    "fee_12b1",
+                    "front_load",
+                    "cost_to_sell_per_trade",
+                    "cost_to_sell_pct",
+                    "expense_source"
+                  ],
+                  "properties": {
+                    "expense_ratio_gross": {
+                      "$ref": "#/$defs/share_or_null"
+                    },
+                    "expense_ratio_net": {
+                      "$ref": "#/$defs/share_or_null"
+                    },
+                    "fee_12b1": {
+                      "$ref": "#/$defs/share_or_null"
+                    },
+                    "front_load": {
+                      "$ref": "#/$defs/share_or_null"
+                    },
+                    "cost_to_sell_per_trade": {
+                      "$ref": "#/$defs/money_or_null"
+                    },
+                    "cost_to_sell_pct": {
+                      "$ref": "#/$defs/share_or_null"
+                    },
+                    "expense_source": {
+                      "enum": [
+                        "sec_fund_metadata",
+                        "issuer_page",
+                        "cost_dataset",
+                        "team_assumption",
+                        "client_input",
+                        "unknown"
+                      ]
+                    }
+                  },
+                  "description": "Ongoing and selling costs of the product. The 12b-1 fee is informational (it is inside the expense ratio). front_load matters only for purchases (PI). The expense ratio is for display: fund prices and distributions already contain it, so it is never deducted again (asset_data/NOTE_expense_ratio_do_not_double_count.md); spreads, commissions and account fees are in cost_data."
+                },
+                "exit_terms": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "kind",
+                    "applies_to",
+                    "anchor_date",
+                    "end_date",
+                    "schedule",
+                    "free_withdrawal_pct",
+                    "market_value_adjustment"
+                  ],
+                  "properties": {
+                    "kind": {
+                      "enum": [
+                        "none",
+                        "redemption_fee",
+                        "deferred_sales_charge",
+                        "surrender_charge",
+                        "early_withdrawal_penalty"
+                      ]
+                    },
+                    "applies_to": {
+                      "enum": [
+                        "sale",
+                        "withdrawal",
+                        "both",
+                        null
+                      ]
+                    },
+                    "anchor_date": {
+                      "$ref": "#/$defs/date_or_null"
+                    },
+                    "end_date": {
+                      "$ref": "#/$defs/date_or_null"
+                    },
+                    "schedule": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "from_year",
+                          "rate"
+                        ],
+                        "properties": {
+                          "from_year": {
+                            "type": "integer",
+                            "minimum": 1
+                          },
+                          "rate": {
+                            "$ref": "#/$defs/share"
+                          }
+                        }
+                      },
+                      "description": "Charge by year counted from anchor_date (year 1 = first year after the anchor date). Empty when kind is none."
+                    },
+                    "free_withdrawal_pct": {
+                      "$ref": "#/$defs/share_or_null"
+                    },
+                    "market_value_adjustment": {
+                      "type": [
+                        "boolean",
+                        "null"
+                      ]
+                    }
+                  },
+                  "description": "Redemption fee, deferred sales charge, surrender charge or early-withdrawal penalty. Dates anchor the schedule; nothing here is a PS example value.",
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "kind": {
+                            "const": "none"
+                          }
+                        },
+                        "required": [
+                          "kind"
+                        ]
+                      },
+                      "then": {
+                        "properties": {
+                          "schedule": {
+                            "maxItems": 0
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                "income": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "trailing_yield",
+                    "ordinary_interest",
+                    "ordinary_dividend",
+                    "qualified_dividend",
+                    "tax_exempt_interest",
+                    "tax_exempt_issuer_state",
+                    "treasury_interest",
+                    "reit_dividend",
+                    "capital_gain_distribution",
+                    "return_of_capital",
+                    "character_source"
+                  ],
+                  "properties": {
+                    "trailing_yield": {
+                      "$ref": "#/$defs/share_or_null"
+                    },
+                    "ordinary_interest": {
+                      "$ref": "#/$defs/share_or_null"
+                    },
+                    "ordinary_dividend": {
+                      "$ref": "#/$defs/share_or_null"
+                    },
+                    "qualified_dividend": {
+                      "$ref": "#/$defs/share_or_null"
+                    },
+                    "tax_exempt_interest": {
+                      "$ref": "#/$defs/share_or_null"
+                    },
+                    "tax_exempt_issuer_state": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "pattern": "^[A-Z]{2}$"
+                    },
+                    "treasury_interest": {
+                      "$ref": "#/$defs/share_or_null"
+                    },
+                    "reit_dividend": {
+                      "$ref": "#/$defs/share_or_null"
+                    },
+                    "capital_gain_distribution": {
+                      "$ref": "#/$defs/share_or_null"
+                    },
+                    "return_of_capital": {
+                      "$ref": "#/$defs/share_or_null"
+                    },
+                    "character_source": {
+                      "enum": [
+                        "per_payment_data",
+                        "annual_fund_percentages",
+                        "assumption",
+                        "unknown"
+                      ]
+                    }
+                  },
+                  "description": "Share of each distribution by tax character (shares of the distribution, summing to at most 1). The catalog is the normal source; per-holding values are overrides. null = unknown."
+                },
+                "liquidity": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "sellable",
+                    "days_to_sell",
+                    "lockup_end_date",
+                    "redemption_frequency"
+                  ],
+                  "properties": {
+                    "sellable": {
+                      "type": "boolean"
+                    },
+                    "days_to_sell": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ],
+                      "minimum": 0
+                    },
+                    "lockup_end_date": {
+                      "$ref": "#/$defs/date_or_null"
+                    },
+                    "redemption_frequency": {
+                      "enum": [
+                        "daily",
+                        "monthly",
+                        "quarterly",
+                        "other",
+                        null
+                      ]
+                    }
+                  }
+                },
+                "tax_flags": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "qsbs",
+                    "qof",
+                    "k1_reporting",
+                    "collectible",
+                    "foreign_tax_paid",
+                    "purchased_within_30_days"
+                  ],
+                  "properties": {
+                    "qsbs": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": [
+                        "flag",
+                        "issue_date",
+                        "issuer_gross_assets_at_issue"
+                      ],
+                      "properties": {
+                        "flag": {
+                          "type": [
+                            "boolean",
+                            "null"
+                          ]
+                        },
+                        "issue_date": {
+                          "$ref": "#/$defs/date_or_null"
+                        },
+                        "issuer_gross_assets_at_issue": {
+                          "$ref": "#/$defs/money_or_null"
+                        }
+                      }
+                    },
+                    "qof": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": [
+                        "flag",
+                        "deferred_gain",
+                        "investment_date"
+                      ],
+                      "properties": {
+                        "flag": {
+                          "type": [
+                            "boolean",
+                            "null"
+                          ]
+                        },
+                        "deferred_gain": {
+                          "$ref": "#/$defs/money_or_null"
+                        },
+                        "investment_date": {
+                          "$ref": "#/$defs/date_or_null"
+                        }
+                      },
+                      "description": "Qualified opportunity fund: the gain that was deferred by investing in the fund and the date it was invested (the 180-day reinvestment window and the basis step-ups are federal rows, topic CAP-05). null = unknown."
+                    },
+                    "k1_reporting": {
+                      "type": [
+                        "boolean",
+                        "null"
+                      ]
+                    },
+                    "collectible": {
+                      "type": [
+                        "boolean",
+                        "null"
+                      ]
+                    },
+                    "foreign_tax_paid": {
+                      "$ref": "#/$defs/money_or_null"
+                    },
+                    "purchased_within_30_days": {
+                      "type": [
+                        "boolean",
+                        "null"
+                      ]
+                    }
+                  },
+                  "description": "null = unknown. Fund-level facts (K-1 versus 1099, collectible treatment of a gold trust) come from the catalog with a source; they are not assigned here from memory."
+                },
+                "lots": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "lot_id",
+                      "acquisition_date",
+                      "units",
+                      "market_value",
+                      "basis_total",
+                      "basis_status",
+                      "how_acquired",
+                      "donor_basis",
+                      "gift_date_value",
+                      "date_of_death_value"
+                    ],
+                    "properties": {
+                      "lot_id": {
+                        "type": "string",
+                        "maxLength": 40
+                      },
+                      "acquisition_date": {
+                        "$ref": "#/$defs/date_or_null"
+                      },
+                      "units": {
+                        "type": [
+                          "number",
+                          "null"
+                        ],
+                        "minimum": 0
+                      },
+                      "market_value": {
+                        "$ref": "#/$defs/money"
+                      },
+                      "basis_total": {
+                        "$ref": "#/$defs/money_or_null"
+                      },
+                      "basis_status": {
+                        "enum": [
+                          "known",
+                          "unknown",
+                          "not_applicable"
+                        ]
+                      },
+                      "how_acquired": {
+                        "enum": [
+                          "purchase",
+                          "gift",
+                          "inheritance",
+                          "reinvested_dividends",
+                          "employer_plan",
+                          "exchange_1035",
+                          "rollover",
+                          "other",
+                          null
+                        ]
+                      },
+                      "donor_basis": {
+                        "$ref": "#/$defs/money_or_null"
+                      },
+                      "gift_date_value": {
+                        "$ref": "#/$defs/money_or_null"
+                      },
+                      "date_of_death_value": {
+                        "$ref": "#/$defs/money_or_null"
+                      }
+                    },
+                    "description": "One tax lot. Taxable accounts: one or more lots with basis. Every other account type: exactly one lot with basis_status not_applicable (basis there is an account fact)."
+                  }
+                }
+              },
+              "description": "One product inside one account. Cost, exit and income terms live here; tax treatment comes from the account; basis and dates live on the lots."
+            }
+          }
+        },
+        "description": "One account. The wrapper (account type) decides the tax rules applied to the return of what it holds.",
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "account_type": {
+                  "enum": [
+                    "traditional_ira",
+                    "rollover_ira",
+                    "sep_ira",
+                    "simple_ira",
+                    "plan_401k_traditional",
+                    "plan_403b",
+                    "plan_457b_governmental",
+                    "plan_457b_nongovernmental"
+                  ]
+                }
+              },
+              "required": [
+                "account_type"
+              ]
+            },
+            "then": {
+              "properties": {
+                "account_facts": {
+                  "properties": {
+                    "retirement": {
+                      "type": "object"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "account_type": {
+                  "enum": [
+                    "roth_ira",
+                    "plan_401k_roth"
+                  ]
+                }
+              },
+              "required": [
+                "account_type"
+              ]
+            },
+            "then": {
+              "properties": {
+                "account_facts": {
+                  "properties": {
+                    "roth": {
+                      "type": "object"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "account_type": {
+                  "enum": [
+                    "annuity_qualified",
+                    "annuity_nonqualified"
+                  ]
+                }
+              },
+              "required": [
+                "account_type"
+              ]
+            },
+            "then": {
+              "properties": {
+                "account_facts": {
+                  "properties": {
+                    "annuity": {
+                      "type": "object"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "account_type": {
+                  "enum": [
+                    "hsa"
+                  ]
+                }
+              },
+              "required": [
+                "account_type"
+              ]
+            },
+            "then": {
+              "properties": {
+                "account_facts": {
+                  "properties": {
+                    "hsa": {
+                      "type": "object"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "account_type": {
+                  "enum": [
+                    "bank_deposit"
+                  ]
+                }
+              },
+              "required": [
+                "account_type"
+              ]
+            },
+            "then": {
+              "properties": {
+                "account_facts": {
+                  "properties": {
+                    "bank": {
+                      "type": "object"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "account_type": {
+                  "enum": [
+                    "education_529",
+                    "able",
+                    "utma_ugma"
+                  ]
+                }
+              },
+              "required": [
+                "account_type"
+              ]
+            },
+            "then": {
+              "properties": {
+                "account_facts": {
+                  "properties": {
+                    "education_or_custodial": {
+                      "type": "object"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "account_type": {
+                  "enum": [
+                    "inherited_ira",
+                    "inherited_roth_ira"
+                  ]
+                }
+              },
+              "required": [
+                "account_type"
+              ]
+            },
+            "then": {
+              "properties": {
+                "account_facts": {
+                  "properties": {
+                    "inherited_ira": {
+                      "type": "object"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "account_type": {
+                  "enum": [
+                    "equity_compensation"
+                  ]
+                }
+              },
+              "required": [
+                "account_type"
+              ]
+            },
+            "then": {
+              "properties": {
+                "account_facts": {
+                  "properties": {
+                    "equity_compensation": {
+                      "type": "object"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "derived": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "after_tax_liquidation_value",
+        "embedded_gain_short_term",
+        "embedded_gain_long_term",
+        "exit_charges_total",
+        "max_position_share",
+        "blended_expense_ratio",
+        "effective_fee_drag",
+        "equity_share",
+        "income_yield",
+        "guaranteed_income_at_start_age",
+        "annualised_volatility",
+        "worst_backtest_fall",
+        "tax_bucket_shares"
+      ],
+      "properties": {
+        "after_tax_liquidation_value": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "embedded_gain_short_term": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "embedded_gain_long_term": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "exit_charges_total": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "max_position_share": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "blended_expense_ratio": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "effective_fee_drag": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "equity_share": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "income_yield": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "guaranteed_income_at_start_age": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "annualised_volatility": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "worst_backtest_fall": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "tax_bucket_shares": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "required": [
+            "taxable",
+            "tax_deferred",
+            "tax_free",
+            "after_tax_deferred_growth"
+          ],
+          "properties": {
+            "taxable": {
+              "$ref": "#/$defs/share_or_null"
+            },
+            "tax_deferred": {
+              "$ref": "#/$defs/share_or_null"
+            },
+            "tax_free": {
+              "$ref": "#/$defs/share_or_null"
+            },
+            "after_tax_deferred_growth": {
+              "$ref": "#/$defs/share_or_null"
+            }
+          }
+        }
+      },
+      "description": "Computed by the engine, null until then. Metrics never live in the CI proper."
+    },
+    "provenance": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "field",
+          "source_type",
+          "confidence",
+          "source",
+          "note"
+        ],
+        "properties": {
+          "field": {
+            "$ref": "#/$defs/pointer"
+          },
+          "source_type": {
+            "enum": [
+              "client_input",
+              "lpl_reported",
+              "lpl_rule",
+              "research_benchmark",
+              "derived",
+              "public_proxy",
+              "team_assumption",
+              "synthetic",
+              "catalog",
+              "scf_calibration"
+            ]
+          },
+          "confidence": {
+            "enum": [
+              "high",
+              "medium",
+              "low"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "maxLength": 300
+          },
+          "note": {
+            "type": "string",
+            "maxLength": 600
+          }
+        }
+      }
+    },
+    "unknown_fields": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/pointer"
+      },
+      "description": "JSON pointers of fields whose value is unknown (null or a flagged default). Unknown is never zero."
+    }
+  },
+  "$defs": {
+    "money": {
+      "type": "number",
+      "minimum": 0
+    },
+    "money_or_null": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "share": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "share_or_null": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "date_or_null": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "state_code": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "pointer": {
+      "type": "string",
+      "pattern": "^/"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+date,weekday,uk_bank_holiday_by_rule,before_possible_source_change,previous_row_date,next_row_date,source,tier,retrieved_on,quality_flag
+2026-01-01,Thu,new_year,yes,2025-12-30,2026-01-02,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,missing_weekday_not_filled
+2026-04-03,Fri,good_friday,yes,2026-04-02,2026-04-07,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,missing_weekday_not_filled
+2026-04-06,Mon,easter_monday,yes,2026-04-02,2026-04-07,"GoldPrice.com (LBMA fixes + Metals.dev) via existing xlsx, per the note inside the file",B,2026-11-07,missing_weekday_not_filled

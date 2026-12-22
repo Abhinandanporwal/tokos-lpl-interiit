@@ -1,0 +1,5 @@
+persona_id,stream_index,plan_state,published_share_not_covered,draw_u,covered_by_social_security,rule
+CL041,0,TX,0.35,0.616071,True,"CRR Table 1 (2018) share, seeded draw 20261123; see _build/generate_covered_by_ss.py"
+CL055,0,MA,1.0,0.985532,False,"CRR Table 1 (2018) share, seeded draw 20261123; see _build/generate_covered_by_ss.py"
+CL072,0,OH,1.0,0.926349,False,"CRR Table 1 (2018) share, seeded draw 20261123; see _build/generate_covered_by_ss.py"
+CL074,0,CA,0.42,0.390509,False,"CRR Table 1 (2018) share, seeded draw 20261123; see _build/generate_covered_by_ss.py"

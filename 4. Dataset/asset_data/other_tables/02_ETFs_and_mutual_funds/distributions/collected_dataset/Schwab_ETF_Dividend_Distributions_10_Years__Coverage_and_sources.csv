@@ -1,0 +1,14 @@
+Ticker,ETF name,Record count,First ex-date,Last ex-date,Source
+SCHB,Schwab U.S. Broad Market ETF,42,2016-12-19,2026-09-23,https://www.schwabassetmanagement.com/products/schb
+SCHX,Schwab U.S. Large-Cap ETF,42,2016-12-19,2026-09-23,https://www.schwabassetmanagement.com/products/schx
+SCHM,Schwab U.S. Mid-Cap ETF,42,2016-12-19,2026-09-23,https://www.schwabassetmanagement.com/products/schm
+SCHA,Schwab U.S. Small-Cap ETF,41,2016-12-19,2026-09-23,https://www.schwabassetmanagement.com/products/scha
+SCHG,Schwab U.S. Large-Cap Growth ETF,43,2016-12-19,2026-09-23,https://www.schwabassetmanagement.com/products/schg
+SCHV,Schwab U.S. Large-Cap Value ETF,41,2016-12-19,2026-09-23,https://www.schwabassetmanagement.com/products/schv
+SCHD,Schwab U.S. Dividend Equity ETF,40,2016-12-19,2026-09-23,https://www.schwabassetmanagement.com/products/schd
+SCHH,Schwab U.S. REIT ETF,42,2016-12-19,2026-09-23,https://www.schwabassetmanagement.com/products/schh
+
+
+"Per-share amounts are as displayed by Schwab, including pre-split amounts. Blank means Schwab displayed --."
+"Period: November 7, 2016 through November 7, 2026, inclusive. Exported November 7, 2026."
+Split history should be accounted for when matching these historical amounts to shares or adjusted prices.

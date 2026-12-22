@@ -1,0 +1,2 @@
+# REVIEW_LOG (27 Nov 2026): fresh client set 2 (the last fresh test of the loop)
+- Same approved generator (copy in _build): SEED 20271128, N 200, quotas doubled, survey households drawn for CLIENTS_100_2026-11-16 and CLIENTS_FRESH_2026-11-27 excluded (re-drawn deterministically from their seeds), persona id prefix GB. 0 problems, 3 quota relaxations (single_parent 8 of 14, etc.; see build log). No client value chosen by hand. Sealed: pre-registration in LOOP_2026-11-24/ROUND_LOG.md (Round 36) written before generation.
